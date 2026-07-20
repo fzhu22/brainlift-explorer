@@ -1,0 +1,187 @@
+{
+ "slug": "alpha-ai-gtm-deep/children/B-fast-psychometric-assessment",
+ "folder": "alpha-ai-gtm-deep/children/B-fast-psychometric-assessment",
+ "title": "Grandchild B' — A Defensible Fast Above-Level Assessment (the credential's technical core)",
+ "headline": "The psychometric rigor is not back-office — it is the marketing asset.",
+ "owners": "Autonomous multi-agent BrainLift; grandchild of alpha-ai-gtm-deep via Child B (depth 2). Frame: market. Gate A/B applied.",
+ "purpose": {
+  "northStar": "Child B needs a credential that is hard-to-fake and defensible; this resolves what the underlying assessment must be. In scope: assessment design as a marketing + equity lever. Out of scope: recognition partnerships (Child B).",
+  "inScope": [],
+  "outOfScope": []
+ },
+ "dok2": [],
+ "insights": [],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "The diagnostic must be genuinely above-level and adaptive (IRT), not a grade-level quiz — because a defensible result is a shareable result.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "consumer enrichment placement quizzes (grade-level, non-adaptive).",
+   "nonObviousAngle": "overlaps psychometrics (grade-level tests hit a ceiling for high-ability kids; above-level/IRT gives the \"longer yardstick\" that discriminates the top tail) with marketing (a result that would survive a skeptic/educator is the only result worth sharing). So the rigor and the virality are the same thing. Why it wins: a \"top X%\" claim off a grade-level quiz is indefensible and un-shareable to skeptical parents/press; an above-level adaptive result is both credible and a status object.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "an above-level adaptive result is rated more defensible/shareable than a grade-level-quiz result; if a grade-level quiz yields an equally defensible result, it fails.",
+   "howToResolve": "",
+   "validation": "T1 PASS/PASS; T2 PASS; T3 HOLDS (Warne; talent-search psychometrics). Sources: Warne (2012) above-level testing - https://gwern.net/doc/iq/high/smpy/2012-warne.pdf ; Assouline et al. (2025) above-level testing in K-12 - https://iro.uiowa.edu/esploro/outputs/acceptedManuscript/9984791678202771",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": false
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": false
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "The diagnostic must be genuinely above-level and adaptive (IRT), not a grade-level quiz — ",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Grandchild B' — A Defensible Fast Above-Level Assessment (the credential's technical core)"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s1",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 0,
+  "facts": 0,
+  "insights": 0,
+  "spovs": 1,
+  "experts": 0,
+  "tiers": {
+   "Strong": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "alpha-ai-gtm-deep",
+  "title": "Alpha AI Go-To-Market (Deep): A Cross-Domain Strategy for Enrolling 10,000 Top-Percentile Families"
+ }
+}

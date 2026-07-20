@@ -1,0 +1,1803 @@
+{
+ "slug": "mcat-anki-learning-science-features",
+ "folder": "mcat-anki-learning-science-features",
+ "title": "Learning-Science Features to Build into a Fork of Anki for the MCAT — What to Implement, How, and What Backfires",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system. Roster: six cross-family researchers built from a first-principles map (researcher-foundations, -advocate, -adversary, -cartographer, -frontier, -edge), a citation-checker, a synthesizer, a spov-generator, a skeptic-validator, a red-teamer, two domain-expert personas, 2–3 spov-spikiness-testers, and this editor. Sibling reuse. This run is the feature-layer sibling of mcat-anki-study-app (the scoring/readiness/honesty architecture). It treats that run's validated insights and citation-checked facts as high-authority, pre-gated input (cited \"parent BrainL",
+ "purpose": {
+  "northStar": "Determine the spiky, defensible, feature-level positions a team should adopt when forking Anki for the MCAT: which learning-science features to build to push studying past recognition-level recall toward exam-style application, reasoning, and transfer; how to implement each on Anki's real substrate (Rust rslib / fsrs-rs, global custom-scheduling JavaScript, customData, card templates, cross-platform AnkiMobile/AnkiDroid constraints); and which proposed features backfire or are cargo-cult. The deliverable is reusable build context: each position names the concrete feature, where it physically runs, why it is non-redundant against the existing stack (AnKing + UWorld + Jack Westin), and the dated experiment or buildability check that would settle it.",
+  "inScope": [
+   "Card-design & retrieval features: student-authored miss→card scaffolds, disconfirmer fields, generation vs auto-gen, application vs recognition cards.",
+   "Transfer engineering: deep-structure sort gates, curated mechanism-discrimination drills, surface perturbation, the CARS boundary.",
+   "Difficulty & feedback features: per-family support-fading vs \"hard mode,\" MC distractor-feedback + error-classification engines.",
+   "Calibration & motivation features: committed-answer confidence capture + high-confidence-wrong routing; non-distorting vs distorting gamification.",
+   "AI's allowed lane: generating severe tests vs grading; the assisted-up/unassisted-down crutch kill-switch.",
+   "Scheduling-policy features layered over FSRS: exam-date desired-retention ramps.",
+   "The metric & architecture layer: falsifiable transfer KPIs (item discrimination + PFL); the two-tier desktop-prepare → cross-platform-review architecture."
+  ],
+  "outOfScope": [
+   "The three-score honesty / readiness architecture (Memory / Performance / Readiness, ranges, the give-up rule, leakage-controlled evaluation) — that is the sibling run (mcat-anki-study-app), reused here as input, not re-debated.",
+   "The fixed project rules themselves (fork Anki; shared Rust engine; AGPL; MCAT-specific) — givens, not debated.",
+   "Non-MCAT exams (USMLE, bar, NCLEX, LSAT/GRE appear only as out-of-distribution reach checks, never as targets).",
+   "Final production code, UI visual design, and pricing — this is reusable decision context, not an implementation."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "A. Anki implementation substrate & \"already-built-in vs genuine-gap\" map",
+   "sources": [
+    {
+     "name": "Anki manual / source / v3 scheduler FAQ",
+     "facts": [
+      "notes=fields, templates=blueprints, one note→many cards; Cloze is special (no extra templates); Image Occlusion native since 23.10 (Hide-All/Hide-One); deck options already include new/review mixing, random gather/sort, sibling burying, Auto Advance, Easy Days, FSRS, review order by due/relative-overdueness/ascending-retrievability; custom scheduling = GLOBAL JavaScript over states, sees only SchedulingContext{deck_name, seed}, runs at answer-time, and re-weights a per-card next interval — it cannot reorder the backend-built due queue; v3 scheduler can't be monkey-patched; customData ≤100 bytes / 8-byte keys; AnkiMobile no add-ons / AnkiDroid no Python (JS only); native clozes are HTML-converted → front-side incremental cloze needs Closet/fork."
+     ],
+     "summary": "the \"obvious\" features are built in; the fork-worthy gaps are substrate-limited learning features (concept-aware sequencing, calibration capture, principle-directed self-explanation, front-side incremental cloze, exam-date/per-deck scheduling, error-driven remediation) — and smart sequencing must be two-tier (desktop-prepare → cross-platform review).",
+     "links": [
+      "https://docs.ankiweb.net/",
+      "https://github.com/ankitects/anki",
+      "https://faqs.ankiweb.net/the-2021-scheduler.html"
+     ],
+     "subcategory": "A1. Anki primitives, scheduler, and cross-platform limits",
+     "id": "src-0-0"
+    },
+    {
+     "name": "FSRS Helper / releases / fsrs-rs / PR #4880",
+     "facts": [
+      "Helper already does Postpone/Advance/Load Balance/Easy Days/Disperse Siblings/Flatten/True Retention; FSRS-6 in 25.07 (decay w20, 21 params, RMSE −5–6%); per-deck DR in 25.09; FSRS-7 emerging (21→35 params, fractional intervals); PR #4880 (merged 2026-06-08) exposes decay + desired retention to custom scheduling; a native per-card-DR write is still an unmerged PR (per-card DR otherwise reachable only via add-on, per the forum)."
+     ],
+     "summary": "the scheduler is the strongest part — don't reimplement FSRS; add MCAT policy layers it doesn't own, riding the exposed decay/DR surface + desktop-prepared per-card targets.",
+     "links": [
+      "https://github.com/open-spaced-repetition/fsrs-rs",
+      "https://expertium.github.io/Benchmark.html",
+      "https://github.com/ankitects/anki/pull/4880"
+     ],
+     "subcategory": "A1. Anki primitives, scheduler, and cross-platform limits",
+     "id": "src-0-1"
+    }
+   ]
+  },
+  {
+   "name": "B. Retrieval / generation card-design features",
+   "sources": [
+    {
+     "name": "Generation & retrieval primaries (Slamecka & Graf 1978; Bertsch 2007; Roediger & Karpicke 2006/2008; Rowland 2014; Pan 2023)",
+     "facts": [
+      "generation > reading across test types; generation effect ~.40 (Bertsch 2007); testing > restudy delayed; testing g=0.50 weighted / 0.54 unweighted, cued > free/recognition, near-zero (g=0.03) without feedback at ≤50% (Rowland 2014); user-generated > premade d=0.45 memory / 0.29 application (Pan 2023)."
+     ],
+     "summary": "evidence points to card creation + production, not consuming more premade clozes.",
+     "links": [
+      "https://doi.org/10.1037/mac0000083",
+      "https://doi.org/10.3758/BF03193441",
+      "https://doi.org/10.1037/a0037559"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    },
+    {
+     "name": "MC lures, feedback, JOLs (Butler & Roediger 2008; Butler/Karpicke/Roediger 2008; Koriat & Bjork 2005; med-ed critiques 2023/2026)",
+     "facts": [
+      "MC lures create false knowledge; feedback reduces lure intrusions + doubles low-confidence-correct retention; JOLs with target present → illusion of competence; retrieval is cue-dependent; med-ed: isolated-fact/vignette-recognition undermines integration."
+     ],
+     "summary": "MC cards are valuable only as feedback-rich discrimination practice, not answer recognition.",
+     "links": [
+      "https://doi.org/10.3758/MC.36.3.604",
+      "https://doi.org/10.1037/0278-7393.31.2.187"
+     ],
+     "subcategory": "",
+     "id": "src-1-1"
+    }
+   ]
+  },
+  {
+   "name": "C. Transfer & interleaving features (+ boundaries)",
+   "sources": [
+    {
+     "name": "Conditional transfer (parent BrainLift: mcat-anki-study-app; Pan & Rickard 2018; Agarwal)",
+     "facts": [
+      "testing→transfer d=0.40 (0.58 with response congruency, 0.28 without, ~0 after bias-correction when moderators absent); far transfer ~0; transfer-appropriate processing (match quiz↔test type)."
+     ],
+     "summary": "transfer isn't free — build the moderators into the card/task type.",
+     "links": [
+      "https://doi.org/10.1037/bul0000151"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Interleaving & contextual interference (Brunmair & Richter 2019; Rohrer 2020; Taylor & Rohrer 2010; Battig; Shea & Morgan)",
+     "facts": [
+      "interleaving g=0.42 overall; paintings .67, math .34, words −0.39, expository ns; works for confusable categories via discriminative contrast; interleaved math d=0.83 / d=1.21; contextual interference helps retention/transfer but hurts acquisition."
+     ],
+     "summary": "concept-aware interleaving for confusable science/quant; NOT words/verbal/expository, not forced before success — and use Rohrer as mechanism, not MCAT magnitude.",
+     "links": [
+      "https://doi.org/10.1037/bul0000209",
+      "http://uweb.cas.usf.edu/~drohrer/"
+     ],
+     "subcategory": "",
+     "id": "src-2-1"
+    },
+    {
+     "name": "CARS (parent BrainLift; AAMC; practitioners)",
+     "facts": [
+      "CARS requires no specific content knowledge (AAMC); practitioners: Anki is the wrong tool for CARS, which needs daily passages + reasoning/error-pattern tracking."
+     ],
+     "summary": "CARS = passage/reasoning module, not content cards.",
+     "links": [
+      "https://jackwestin.com/cars"
+     ],
+     "subcategory": "",
+     "id": "src-2-2"
+    }
+   ]
+  },
+  {
+   "name": "D. Elaboration / self-explanation / dual-coding features",
+   "sources": [
+    {
+     "name": "Self-explanation & worked-example fading (Chi 1989; Bisra 2018; Atkinson/Renkl 2003; Rittle-Johnson 2017; McCarthy et al. 2018 — FIX #2)",
+     "facts": [
+      "good self-explainers"
+     ],
+     "summary": "self-explanation is a top candidate only if scaffolded (principle-directed prompts + examples + fading + feedback).",
+     "links": [
+      "https://doi.org/10.1207/s15516709cog1302_1",
+      "https://doi.org/10.1007/s10648-018-9434-x",
+      "https://doi.org/10.1037/0022-0663.95.4.774"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Dual coding / multimedia (Paivio; Mayer; Rey 2012; Backhouse; Moro; Styn)",
+     "facts": [
+      "dual coding; multimedia = dual channels / limited capacity / active integration; seductive details −0.30 retention / −0.48 transfer (Rey 2012); drawing histology improved retention; image-SBA > text."
+     ],
+     "summary": "image/drawing justified for spatial/pathway material, not decoration; Image Occlusion already exists → the gap is guided drawing/labeling + image-transfer prompts + coherence checks.",
+     "links": [
+      "https://doi.org/10.1016/j.edurev.2012.05.003"
+     ],
+     "subcategory": "",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "E. Spacing & scheduling features",
+   "sources": [
+    {
+     "name": "Spacing & adaptive scheduling (Cepeda 2008; Donoghue & Hattie 2021; Eglington & Pavlik 2020; Lindsey 2014; Kerfoot 2007/2009/2010)",
+     "facts": [
+      "optimal gap scales with retention horizon; distributed practice d=0.85 / testing d=0.74 (mostly surface outcomes); adaptive item scheduling up to 40% more recalled; personalized review +16.5% / +10%; spaced medical cases d=1.01 + transfer of image-diagnosis + 2-yr retention."
+     ],
+     "summary": "spacing is real but Anki is already strong → the gap is exam-horizon semantics (MCAT date, section priority, DR ramp, case/image/application queues respecting FSRS).",
+     "links": [
+      "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+      "https://doi.org/10.3389/feduc.2021.581216",
+      "https://doi.org/10.1038/s41539-020-00074-4",
+      "https://doi.org/10.1177/0956797613504302",
+      "https://pubmed.ncbi.nlm.nih.gov/?term=Kerfoot+spaced+education"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Exam-date scheduling reality (Anki forums; FSRS tutorial)",
+     "facts": [
+      "exam-date/deadline = a common forum request with NO native feature (workarounds: filtered decks / max-interval); DR >90% workload rises fast, >97% overwhelming; Hard-misuse corrupts FSRS; scheduler↔scorer feedback loop (parent)."
+     ],
+     "summary": "the right request is an exam-date-aware FSRS policy + workload caps, NOT a naive cram override.",
+     "links": [
+      "https://forums.ankiweb.net/"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    }
+   ]
+  },
+  {
+   "name": "F. Metacognition & feedback features",
+   "sources": [
+    {
+     "name": "Metacognition (Nelson & Narens 1990; Koriat 1997; Lee 2025 [preprint, thin]; Butler 2008)",
+     "facts": [
+      "object/meta levels; JOLs discount repetition/duration vs actual recall; practice impairs calibration (underconfidence) but improves resolution; AI calibration RCT +8.9% learning / +4.1% calibration (Lee 2025) [thin — down-weighted, not load-bearing]; feedback corrects memory + metacognitive errors."
+     ],
+     "summary": "confidence capture is valuable only as calibration training + feedback / high-confidence-wrong routing, not a scheduling oracle or a vanity dashboard.",
+     "links": [
+      "https://doi.org/10.1037/0096-3445.126.4.349"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    }
+   ]
+  },
+  {
+   "name": "G. Motivation / gamification (mostly cautionary)",
+   "sources": [
+    {
+     "name": "Motivation primaries (Deci 1999; Almeida 2023; Huang 2024; Waterloo 2026; + net-positive metas: Sailer & Homner 2020; Huang 2020; Frontiers 2023 [critique-sourced])",
+     "facts": [
+      "expected tangible rewards undermine intrinsic motivation (engagement −0.40 / completion −0.36 / performance −0.28), positive verbal feedback +0.31/+0.33 (Deci 1999); 87 negative-gamification papers, esp. badges/leaderboards/competition/points (Almeida 2023); Levels+Badges+Leaderboards negative + shames low performers (Huang 2024); streak-anxiety / \"not losing the streak\" → avoid hard lessons; BUT gamification net-positive on average (Sailer & Homner g≈0.49; Huang 2020 g≈.464; Frontiers 2023 g≈.82)."
+     ],
+     "summary": "safest motivation = mastery/coverage/verbal encouragement/load-relief; the net-positive metas are the named contested point for SPOV 8 (they measure engagement, not error-confrontation).",
+     "links": [
+      "https://doi.org/10.1037/0033-2909.125.6.627",
+      "https://selfdeterminationtheory.org/",
+      "https://doi.org/10.1007/s10648-019-09498-w"
+     ],
+     "subcategory": "",
+     "id": "src-6-0"
+    },
+    {
+     "name": "Cognitive-load & overload (Mayer; Anki leech/backlog docs; choice-overload lit [mixed])",
+     "facts": [
+      "choice overload reduces action under complexity/anxiety; Anki reviews compound (leeches/backlog); over-atomization violates the Minimum Information Principle."
+     ],
+     "summary": "feature bloat isn't neutral → ship guided workflows, not a cockpit of knobs.",
+     "links": [
+      "https://docs.ankiweb.net/leeches.html"
+     ],
+     "subcategory": "",
+     "id": "src-6-1"
+    }
+   ]
+  },
+  {
+   "name": "H. AI-assisted study features",
+   "sources": [
+    {
+     "name": "Pro-AI evidence [preprint] (Chen 2026; LearnLM/Eedi 2025; SmartFlash; existing AI add-ons)",
+     "facts": [
+      "LLM open-ended self-explanation +11.9pp transfer-explanation (MC accuracy ns; ¼ as many problems) [preprint]; LearnLM/Eedi expert-supervised drafts 76.4% minimal edits, +5.5pp novel problems [preprint]; SmartFlash users want editable/transparent AI (cognitive ownership); existing add-ons (MyAnswerChecker semantic answer-checking, AnkiAIUtils failure-triggered elaboration, Anki AI Explainer, Course Tutor MCP)."
+     ],
+     "summary": "AI's defensible lane = retrieval/elaboration scaffold + severe-test generation, NOT silent score-bearing authoring or final grading.",
+     "links": [
+      "https://arxiv.org/abs/2512.23633"
+     ],
+     "subcategory": "",
+     "id": "src-7-0"
+    },
+    {
+     "name": "Anti-AI / risk evidence (BMC review 2024; Bastani et al. 2024 PNAS; pseudo-vignettes 2024; vendor claims)",
+     "facts": [
+      "BMC review found LLM medical items \"all faulty\"; \"faster completion, less learning\" — GPT-4 +48% assisted / −17% UNASSISTED (Bastani et al. 2024) [critique-sourced]; UWorld UAsk / RemNote / AnkiHub Smart Search = vendor claims, not outcomes."
+     ],
+     "summary": "efficacy is thin and risks are asymmetric → quarantine AI content from grading unless grounded/editable/reviewed/validated; kill any assisted-up/unassisted-down scaffold.",
+     "links": [
+      "https://doi.org/10.1186/s12909-024-05601-0",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4895486"
+     ],
+     "subcategory": "",
+     "id": "src-7-1"
+    }
+   ]
+  },
+  {
+   "name": "I. The Anki↔exam evidence base (OBSERVATIONAL)",
+   "sources": [
+    {
+     "name": "Observational Anki↔exam studies (Frappa et al. 2026 — FIX #1; Deng 2015; Gilbert 2023; Winter 2025; Wothe et al. — FIX #4)",
+     "facts": [
+      "Frappa et al. 2026 review: 11 studies, NONE randomized (Lu: users 241.1 vs 235.5, p=0.012); Deng 2015: unique cards predict Step 1 (B=5.9e-4, ~1pt/1,700 cards); Gilbert 2023: +6.4–12.9% (CBSE +12.9%, MCAT-adjusted); Winter 2025: ≥9,390 mature cards → 71.56% vs 60.05%; Wothe et al. Step-2-CK null (252.5 vs 247.0, p=0.440)."
+     ],
+     "summary": "strong ASSOCIATION, not causation → building better MCAT features is a plausible bet, but \"flashcards cause reasoning gains\" must be tested (the applied/Step-2 evidence is mixed/null and non-randomized) — this is the domain ceiling under every transfer SPOV.",
+     "links": [
+      "https://link.springer.com/journal/40670",
+      "https://doi.org/10.1007/s40037-015-0220-x"
+     ],
+     "subcategory": "",
+     "id": "src-8-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "The highest-leverage bet is not AI card generation; it is a student-driven miss-review + authoring scaffold that makes e",
+   "text": "The highest-leverage bet is not AI card generation; it is a student-driven miss-review + authoring scaffold that makes explanations hard to vary. The tool perturbs the surface, prompts the underlying principle, flags traps, and asks for a conjecture-first card whose load-bearing field is a DISCONFIRMER (\"what one fact would flip this answer?\"); the student still produces the card (automating the body forfeits the generation advantage and collapses into the faulty AI card-gen the corpus rejects). Strongest version adds a boundary case against the student's stated principle. Rests on: Pan 2023 (d=0.45/0.29); Bertsch 2007 (~.40) + a 2023 text-generation meta (g≈0.41); Rowland 2014; BMC \"all faulty\"; parent transfer moderators + parent SPOV 11 WEAK; cogsci hard-to-vary/disconfirmer.",
+   "tags": [],
+   "restsOn": "Pan 2023 (d=0.45/0.29); Bertsch 2007 (~.40) + a 2023 text-generation meta (g≈0.41); Rowland 2014; BMC \"all faulty\"; parent transfer moderators + parent SPOV 11 WEAK; cogsci hard-to-vary/disconfirmer.",
+   "spovRefs": [
+    11
+   ],
+   "sourceRefs": [
+    "src-1-0",
+    "src-2-0",
+    "src-2-2"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "\"More reviews\" is a false lever only for APPLICATION/transfer, not for memory",
+   "text": "\"More reviews\" is a false lever only for APPLICATION/transfer, not for memory. Volume/spacing/adaptive scheduling DO move surface memory (don't pretend FSRS is broken); the feature-layer delta is narrower — exam-horizon desired-retention ramps, application queues, failure-triggered remediation layered over FSRS. True queue re-ranking for concept/application priority is fork-only; Anki custom scheduling re-weights a per-card next interval, it cannot reorder the queue from semantic context. Rests on: Donoghue & Hattie d=0.85/0.74; Eglington & Pavlik +40%; Lindsey +16.5%/+10%; FSRS Helper/FSRS-6/per-deck DR; custom-scheduler context {deck_name, seed} + per-card re-weight limit; parent Insight 7. ### Transfer has to be engineered, narrowly",
+   "tags": [
+    "BUILDABILITY-CONSTRAINT / TESTABLE-HYPOTHESIS"
+   ],
+   "restsOn": "Donoghue & Hattie d=0.85/0.74; Eglington & Pavlik +40%; Lindsey +16.5%/+10%; FSRS Helper/FSRS-6/per-deck DR; custom-scheduler context {deck_name, seed} + per-card re-weight limit; parent Insight 7. ### Transfer has to be engineered, narrowly",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-0",
+    "src-0-0",
+    "src-0-1",
+    "src-4-1",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Application cards are only a testable transfer hypothesis if they preserve deep structure while perturbing surface cues ",
+   "text": "Application cards are only a testable transfer hypothesis if they preserve deep structure while perturbing surface cues AND THEN verify representation shift. Near discrimination among confusable science concepts is defensible; passage-level reasoning transfer is contested. Pair surface-varied minivignettes with a deep-structure sort probe (\"which two share a principle?\"); perturbed-item accuracy alone is insufficient (students learn incidental shortcuts). Rests on: parent transfer d=0.40 + moderators / far ~0; parent SPOV 11 WEAK (words −0.39, expository ns); Agarwal transfer-appropriate processing; Koriat/Bjork cue-dependency; Williams/Lombrozo shortcut risk [critique-sourced].",
+   "tags": [],
+   "restsOn": "parent transfer d=0.40 + moderators / far ~0; parent SPOV 11 WEAK (words −0.39, expository ns); Agarwal transfer-appropriate processing; Koriat/Bjork cue-dependency; Williams/Lombrozo shortcut risk [critique-sourced].",
+   "spovRefs": [
+    11
+   ],
+   "sourceRefs": [
+    "src-2-0",
+    "src-1-1",
+    "src-2-2",
+    "src-6-0",
+    "src-5-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "The strongest novel feature is CURATED discrimination drills for known MCAT confusions, not generic interleaving",
+   "text": "The strongest novel feature is CURATED discrimination drills for known MCAT confusions, not generic interleaving. Use human-reviewed confusable sets / a curated concept graph (NOT auto-tagging, which re-imports faulty-AI risk), generated after baseline competence; each drill forces naming the discriminating mechanism + a falsifiable consequence. Mechanism plausibly transfers to confusable science clusters; magnitude untested for MCAT (don't import Rohrer math d=0.83 as the expected effect). Rests on: Brunmair & Richter (math +, words −0.39, expository ns); Rohrer/Taylor as mechanism not MCAT magnitude; learner blocking preference; Anki lacks semantic-topic interleaving; engineer: review-interleaving is fork-only (desktop-prepare drill gen + cross-platform review).",
+   "tags": [],
+   "restsOn": "Brunmair & Richter (math +, words −0.39, expository ns); Rohrer/Taylor as mechanism not MCAT magnitude; learner blocking preference; Anki lacks semantic-topic interleaving; engineer: review-interleaving is fork-only (desktop-prepare drill gen + cross-platform review).",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-1",
+    "src-7-1",
+    "src-0-0",
+    "src-8-0",
+    "src-6-1"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "CARS forces the product to decide whether it is a flashcard fork or a broader MCAT practice system",
+   "text": "CARS forces the product to decide whether it is a flashcard fork or a broader MCAT practice system. Recall offers no diagnostic signal for the reasoning/timing/tone/argument failures that limit CARS; the real feature decision is build a separate passage/reasoning module (with error-pattern tracking) vs explicitly leave CARS to integrations (Jack Westin) and keep the fork science-content-focused. Rests on: parent CARS no-content + section-aware; practitioner consensus; Pan far-transfer boundaries. ### Difficulty & feedback",
+   "tags": [],
+   "restsOn": "parent CARS no-content + section-aware; practitioner consensus; Pan far-transfer boundaries. ### Difficulty & feedback",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-2",
+    "src-1-1",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Difficulty should FADE SUPPORT inside validated concept families, not globally escalate to \"hard mode.\" For problem-solv",
+   "text": "Difficulty should FADE SUPPORT inside validated concept families, not globally escalate to \"hard mode.\" For problem-solving / high-element-interactivity content, fade only after ≥2 unaided successes + 1 transfer item within a family; fade toward explaining the rejected alternatives / counterfactual branches. Needs the same per-concept expertise estimator as Insight 4; weak fit for declarative recall. Rests on: Tetzlaff 2025 (d=0.505 / −0.428); Sweller/Chen/Kalyuga; Atkinson/Renkl fading + principle prompts; Karpicke 2025; cogsci counterfactual/rules-out.",
+   "tags": [],
+   "restsOn": "Tetzlaff 2025 (d=0.505 / −0.428); Sweller/Chen/Kalyuga; Atkinson/Renkl fading + principle prompts; Karpicke 2025; cogsci counterfactual/rules-out.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0",
+    "src-2-0",
+    "src-1-1",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Multiple-choice practice can be net-NEGATIVE without distractor-level feedback + remediation",
+   "text": "Multiple-choice practice can be net-NEGATIVE without distractor-level feedback + remediation. Not \"every card needs an explanation\" (unscaffolded self-explanation is null/harmful); the distinctive feature = feedback that forces error-classification + rewrite/remediation with source-backed distractor rationales (why the lure was tempting, what model it exposes, what replacement drill follows) — while managing load (over-atomized remediation = review debt). Rests on: Butler & Roediger lures; Butler/Karpicke/Roediger feedback; Rowland g=0.03 ≤50%; McCarthy/iSTART null/detrimental; Kluger & DeNisi (~⅓ hurt) [critique-sourced]; med-ed vignette critiques. ### Calibration & motivation (design constraints, not dashboards)",
+   "tags": [],
+   "restsOn": "Butler & Roediger lures; Butler/Karpicke/Roediger feedback; Rowland g=0.03 ≤50%; McCarthy/iSTART null/detrimental; Kluger & DeNisi (~⅓ hurt) [critique-sourced]; med-ed vignette critiques. ### Calibration & motivation (design constraints, not dashboards)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-1",
+    "src-1-0",
+    "src-6-0",
+    "src-3-0",
+    "src-5-0"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Calibration is valuable only when it captures committed-answer mismatches and routes high-confidence-wrong to misconcept",
+   "text": "Calibration is valuable only when it captures committed-answer mismatches and routes high-confidence-wrong to misconception remediation. Score confidence ONLY after a committed answer (don't reward hedging — Goodhart guard); record which false model drove the high-confidence error; the jewel = high-confidence-wrong → source-backed misconception drill; never use confidence alone to change FSRS intervals. The mismatch-routing taxonomy is an untested operational hypothesis. Rests on: Nelson & Narens; Koriat JOL biases; Lee 2025 +8.9%/+4.1% [thin — not load-bearing alone]; Butler feedback; parent score-honesty separation; cogsci Goodhart guard.",
+   "tags": [],
+   "restsOn": "Nelson & Narens; Koriat JOL biases; Lee 2025 +8.9%/+4.1% [thin — not load-bearing alone]; Butler feedback; parent score-honesty separation; cogsci Goodhart guard.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-1-1",
+    "src-2-0",
+    "src-0-1",
+    "src-4-1"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "The problem with gamification is MECHANISM DISTORTION, not \"gamification is bad.\" Net-positive gamification metas mean d",
+   "text": "The problem with gamification is MECHANISM DISTORTION, not \"gamification is bad.\" Net-positive gamification metas mean don't reject the class; the narrow claim: engagement/competition/streak-optimizing mechanics can punish the behaviors MCAT gains require (confronting errors, hard reviews, admitting low confidence, remediation time) — and net-positive metas don't rebut it (they measure engagement/short-term/surface, not error-confrontation/transfer). Use non-distorting gamification (private mastery/coverage, recovery streaks, effort-credit for hard items, verbal encouragement); no public ranking / streak-loss penalty. Rests on: Sailer & Homner 2020 g≈0.49 / Huang 2020 g≈.464 / Frontiers 2023 g≈.82 [critique-sourced]; Deci 1999 (tangible-reward caveat, NOT all gamification); Almeida 2023; Huang 2024 LBL-negative; streak-anxiety. ### AI's safe lane is scaffolding, not authority",
+   "tags": [
+    "TESTABLE-HYPOTHESIS"
+   ],
+   "restsOn": "Sailer & Homner 2020 g≈0.49 / Huang 2020 g≈.464 / Frontiers 2023 g≈.82 [critique-sourced]; Deci 1999 (tangible-reward caveat, NOT all gamification); Almeida 2023; Huang 2024 LBL-negative; streak-anxiety. ### AI's safe lane is scaffolding, not authority",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-6-0",
+    "src-2-0",
+    "src-2-1"
+   ]
+  },
+  {
+   "id": "i10",
+   "num": 10,
+   "title": "AI should GENERATE severe tests against a human-authored key, not CERTIFY understanding",
+   "text": "AI should GENERATE severe tests against a human-authored key, not CERTIFY understanding. AI can produce counterexamples/boundary cases/contradiction checks/disconfirmer prompts, but must NOT grade explanation quality as authoritative (resemblance-to-key is Goodhartable). Test the AI lane against the crutch effect: if assisted performance rises while unassisted MCAT-style performance falls, the feature fails even if students like it (the MCAT is taken unassisted). Pro-AI evidence is thin/preprint. Rests on: Chen 2026 +11.9pp (MC ns) [preprint]; LearnLM/Eedi +5.5pp / 76.4% [preprint]; BMC \"all faulty\"; GPT-4 +48% assisted / −17% unassisted (Bastani et al. 2024, PNAS) [critique-sourced]; SmartFlash editability; parent AI-lane separation. ### Metrics & architecture (make the theory falsifiable; obey the substrate)",
+   "tags": [],
+   "restsOn": "Chen 2026 +11.9pp (MC ns) [preprint]; LearnLM/Eedi +5.5pp / 76.4% [preprint]; BMC \"all faulty\"; GPT-4 +48% assisted / −17% unassisted (Bastani et al. 2024, PNAS) [critique-sourced]; SmartFlash editability; parent AI-lane separation. ### Metrics & architecture (make the theory falsifiable; obey the substrate)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-7-0",
+    "src-7-1",
+    "src-5-0",
+    "src-6-0",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i11",
+   "num": 11,
+   "title": "The fork should make its own theory of learning falsifiable with discrimination + Preparation-for-Future-Learning metric",
+   "text": "The fork should make its own theory of learning falsifiable with discrimination + Preparation-for-Future-Learning metrics. Perturbed-item accuracy is too weak a KPI (gameable by surface shortcuts; capped at sequestered problem-solving); better transfer KPIs = empirical item discrimination, boundary/competing-principle item performance, and a PFL proxy (\"after remediation, fewer trials to acquire the next concept in the cluster\"). This is what stops \"learning-science features\" from being unfalsifiable UX decoration. Rests on: Bransford & Schwartz PFL [critique-sourced]; Williams/Lombrozo explanation→overgeneralization [critique-sourced]; parent transfer boundaries; Insight 3 deep-structure probe; Insight 4 clusters.",
+   "tags": [],
+   "restsOn": "Bransford & Schwartz PFL [critique-sourced]; Williams/Lombrozo explanation→overgeneralization [critique-sourced]; parent transfer boundaries; Insight 3 deep-structure probe; Insight 4 clusters.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-6-0",
+    "src-0-0",
+    "src-2-2"
+   ]
+  },
+  {
+   "id": "i12",
+   "num": 12,
+   "title": "Buildability forces a TWO-TIER architecture — desktop \"prepare,\" cross-platform \"review.\" The desktop prepare tier (Pyth",
+   "text": "Buildability forces a TWO-TIER architecture — desktop \"prepare,\" cross-platform \"review.\" The desktop prepare tier (Python/Rust, sees the whole collection) emits small syncable artifacts (tags / a companion store); the review tier is card-template JavaScript that works on AnkiMobile + AnkiDroid. Mandatory because: customData <100 bytes / 8-byte keys; custom scheduling sees only {deck_name, seed} + re-weights a per-card next interval (NOT a queue re-rank); AnkiMobile no add-ons / AnkiDroid no Python. True concept-interleaving + semantic queue re-ranking are fork-only; front-side incremental cloze is a template problem (Anki-Cloze-Interactive), not a scheduler feature. Rests on: engineer code-verified Anki constraints (scheduler.proto, rslib/data.rs, v3 FAQ). ---",
+   "tags": [],
+   "restsOn": "engineer code-verified Anki constraints (scheduler.proto, rslib/data.rs, v3 FAQ). ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0",
+    "src-4-1",
+    "src-7-0",
+    "src-4-0",
+    "src-0-1"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Validated",
+   "assertion": "Every concept-aware feature must be two-tier (desktop \"prepare\" → cross-platform \"review\"), because live on-device semantic queue re-ranking through stock Anki is code-verified impossible. A desktop \"prepare\" tier (Python/Rust, sees the whole collection) emits small syncable artifacts; the \"review\" tier is card-template JavaScript that runs on AnkiMobile + AnkiDroid. Any \"your phone reorders your study queue by concept in real time\" promise is vaporware — stock Anki/AnkiMobile custom-scheduling JS can re-weight a single card's next interval, but it cannot reorder the due queue by semantic concept cluster.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "This is the architecture spine under SPOVs 2, 3, 10 and 11 — it dictates where every smart-sequencing feature physically runs. The substrate is fixed and code-verified: custom scheduling is global JavaScript that sees only SchedulingContext{deck_name, seed}, runs at answer-time on the current card's states, and cannot reach the queue the backend already built; customData is ≤100 bytes / 8-byte keys; the v3 scheduler cannot be monkey-patched; AnkiMobile allows no add-ons and AnkiDroid allows no Python (JS only); per-card desired retention is \"unaccessible to custom scheduling… only via an add-on\" (Anki forum). Therefore true concept-interleaving and semantic re-ranking are fork-only and must be desktop-prepared, while front-side incremental cloze is a template problem (Anki-Cloze-Interactive / Closet), not a scheduler feature. This is non-redundant by construction — AnKing (content), UWorld (QBank), and Jack Westin (CARS) are content/practice layers and say nothing about the fork's engine reality; it is a buildability truth a fork must internalize before it over-promises. Expert tension: aligns with Damien Elmes + Jarrett Ye/Expertium on what the engine actually exposes; disagrees with any marketing implying live on-device semantic re-ranking.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Buildability, checkable now (re-verify by 2026-12-31): no working build exists in which live AnkiMobile custom-scheduling JS REORDERS the due queue by semantic concept cluster (not merely re-weights one card's next interval) using only {deck_name, seed} + customData ≤100 bytes with no desktop-prepared artifact. Non-retreatable: re-weighting a single interval, or a front-side cloze via template JS, does NOT count as a queue re-rank. If such a build exists, \"two-tier is mandatory\" is false.",
+   "howToResolve": "Already resolved by primary source — re-runnable today, no experiment needed. Read Anki's scheduler.proto (SchedulingContext exposes only {deck_name, seed}), rslib/data.rs (customData ≤100 bytes / 8-byte keys), and the v3-scheduler FAQ (the due queue is built backend-side; custom JS runs only at answer-time on the current card). Confirm per-card DR is reachable only via an add-on (Anki forum). The crux is settled by the engine itself.",
+   "validation": "Test 1 — cold models disputed (GPT 5/dispute, Claude dispute) → PASS. Test 2 — crux PASS, retreat-resistance PASS (scoped to stock Anki/AnkiMobile custom-scheduling JS alone, not \"any SRS fork\"), reach PASS (any cross-platform SRS fork wanting on-device semantic re-ranking). Test 3 — HOLDS-ESTABLISHED against Anki source (scheduler.proto + rslib/data.rs + v3 FAQ + forum). This is the jackpot: a true-but-not-widely-known buildability fact, established by primary source, that the rest of the menu builds on. ---",
+   "testing": {
+    "test1": "cold models disputed (GPT 5/dispute, Claude dispute) → PASS",
+    "test2": "crux PASS, retreat-resistance PASS (scoped to stock Anki/AnkiMobile custom-scheduling JS alone, not \"any SRS fork\"), reach PASS (any cross-platform SRS fork wanting on-device seman",
+    "test3": "HOLDS-ESTABLISHED against Anki source (scheduler"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "An \"application card\" earns the name only if the student passes a held-out deep-structure SORT; ship the sort as the GATE that unlocks \"transfer-trained\" status. Perturbed-item accuracy alone certifies a pattern-match, not transfer. Pair surface-varied minivignettes with a deep-structure sort probe (\"which two share the principle?\" / \"which doesn't belong?\") and only mark a concept \"transfer-trained\" once the learner passes the sort on held-out items.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The concrete feature is a sort gate: after a student drills surface-varied application cards on a concept, the fork serves a held-out sort task whose items the student never studied; passing it (not just high perturbed accuracy) flips the concept's status flag. On Anki's substrate this is a desktop-prepared artifact (the sort sets and the held-out split are generated where the whole collection is visible) surfaced through review-tier template JS — exactly the two-tier pattern SPOV 4 makes mandatory. It is non-redundant: UWorld gives post-hoc rationales, AnKing gives cloze recall, Jack Westin gives passages, but none gate a \"you have actually trained the principle\" status on a held-out principle-sort. Evidence: Chi's expert/novice deep-vs-surface categorization + transfer-appropriate processing say transfer is a representation shift, and Pan & Rickard show recall→transfer is conditional (d=0.40; ~0 without moderators) — so accuracy on studied perturbations can be an incidental shortcut. Expert tension: extends Chi + Pan; disagrees with heatmap/streak culture and AI-minivignette vendors that treat more questions as more transfer.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-09-01, on unseen MCAT-style passages, students who passed the held-out deep-structure sort beat students matched on time, baseline ability, and perturbed-item accuracy but not sort-verified by ≥0.3 d. Non-retreatable: if the two matched groups are equal on unseen transfer, the sort gate adds nothing (\"feels deeper\" doesn't count).",
+   "howToResolve": "A pre-registered volume-matched study with the sort items held out, baseline ability + perturbed accuracy matched across arms; outcome = unseen MCAT-style passage application.",
+   "validation": "Test 1 — disputed (GPT 6/dispute, Claude dispute) → PASS. Test 2 — crux PASS, retreat-resistance PASS, reach PASS (a chess/coding-pattern trainer: a held-out principle-sort predicts transfer better than studied-item accuracy). Test 3 — HOLDS-PENDING: Chi deep-structure + transfer-appropriate processing are established; the ≥0.3 d incremental-prediction delta pends held-out data. ---",
+   "testing": {
+    "test1": "disputed (GPT 6/dispute, Claude dispute) → PASS",
+    "test2": "crux PASS, retreat-resistance PASS, reach PASS (a chess/coding-pattern trainer: a held-out principle-sort predicts transfer better than studied-item accuracy)",
+    "test3": "HOLDS-PENDING: Chi deep-structure + transfer-appropriate processing are established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Build a curated library of human-reviewed discrimination drills for known MCAT confusable sets, NOT a generic interleave toggle. Target the specific confusions that sink MCAT students (acids/bases vs buffers; competitive / non-competitive / uncompetitive inhibition; SN1/SN2), each drill forcing the discriminating mechanism + a differing consequence — not the category label, not auto-tagged, and not for CARS/verbal.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The feature is a curated concept-discrimination engine, not Anki's syntactic randomization. A human-reviewed confusable-set library (or a curated concept graph) is built after baseline competence; each drill makes the student name why this case is X-not-Y (the mechanism) and what observable consequence differs. On the substrate this is desktop-prepare (the drill generation + concept graph live where the collection is visible) → cross-platform review (template JS), again per SPOV 4; auto-tagging is rejected because it re-imports faulty-AI risk. Non-redundant: AnKing tags don't force the discriminating mechanism, UWorld questions aren't curated confusable-pair drills, and Jack Westin is CARS-focused. Evidence: interleaving helps most for confusable, similar categories via discriminative contrast (Brunmair & Richter g=0.42 overall; math 0.34; words −0.39, expository ns) and Rohrer/Taylor show the mechanism (do not import math d=0.83 as the expected MCAT magnitude). Expert tension: disagrees with Anki-forum generic-interleaving and auto-tagging vendors; extends Brunmair & Richter + Rohrer/Taylor.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A volume-matched RCT by 2027-09-01: curated mechanism-discrimination drills beat both a high-quality random interleave on the same concept graph and a blocked arm on unseen confusable-pair science items by ≥0.3 d, AND show ≈0 advantage on expository/verbal (consistent with words −0.39). Non-retreatable: if high-quality random interleave matches at equal volume, \"curation beats shuffle\" fails; if the drills help CARS/verbal, the science-only scoping was wrong.",
+   "howToResolve": "A 3-arm volume-matched RCT (curated drills vs high-quality random interleave on the same concept graph vs blocked), outcome = unseen confusable-pair items + an expository/verbal control set.",
+   "validation": "Test 1 — disputed (GPT 6/split, Claude dispute) → PASS. Test 2 — crux PASS, retreat-resistance PASS (compared against high-quality random interleave, not a straw shuffle), reach PASS (radiology/derm confusable-lesion-pair drills). Test 3 — HOLDS-PENDING: discriminative-contrast + \"interleaving helps most for confusable similar categories\" established; the 3-arm delta and the contested verbal boundary pend. ---",
+   "testing": {
+    "test1": "disputed (GPT 6/split, Claude dispute) → PASS",
+    "test2": "crux PASS, retreat-resistance PASS (compared against high-quality random interleave, not a straw shuffle), reach PASS (radiology/derm confusable-lesion-pair drills)",
+    "test3": "HOLDS-PENDING: discriminative-contrast + \"interleaving helps most for confusable similar categories\" established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s10",
+   "num": 10,
+   "tier": "Strong",
+   "assertion": "Difficulty must FADE SUPPORT within a per-concept-family expertise estimate, NOT offer a global \"hard mode,\" and NOT apply to declarative recall. Fade scaffolds only after ≥2 unaided successes + 1 transfer item in a family, fading toward explaining the rejected alternative; escalating difficulty on novices or on rote facts backfires (expertise reversal).",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The feature is a support-fading ladder per concept-family (worked example → partial completion → open prediction → passage discrimination), driven by the same per-family expertise estimator SPOV 3 needs. It deliberately refuses a global difficulty slider and refuses to touch declarative recall (amino-acid properties, psych terms). On the substrate, the expertise estimate + fade thresholds are desktop-prepared state; the review tier reveals the next rung. Non-redundant: none of AnKing/UWorld/Jack Westin fade scaffolds per concept-family by a demonstrated-mastery estimate; they offer fixed cards or global question difficulty. Evidence (the best-grounded of the Strong tier): the expertise-reversal effect is verbatim (Tetzlaff 2025 d=0.505 for low-prior-knowledge / −0.428 for high — 176 effect sizes), with Sweller/Chen/Kalyuga (high element interactivity) and Atkinson/Renkl (fading + principle prompts → transfer at no extra time). Expert tension: disagrees with \"hard mode\"/global-difficulty designs; extends Sweller/Kalyuga + Atkinson/Renkl.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Volume-matched by 2027-09-01: per-family support-fading beats both a global-hard-mode arm and a no-fading arm on unseen high-element-interactivity items by ≥0.3 d, AND shows ≈0/negative on declarative-recall families. Non-retreatable: if global hard-mode matches per-family fading on unseen high-element items, \"fade don't escalate\" fails; if fading also helps declarative recall, the high-element scoping was wrong.",
+   "howToResolve": "A volume-matched RCT (per-family fading vs global hard-mode vs no-fading) on high-element-interactivity items, with a declarative-recall control family to test the scoping boundary.",
+   "validation": "Test 1 — disputed (GPT 7/split, Claude split) → PASS. Test 2 — crux PASS (names the winning condition and its scoping disconfirmer), retreat-resistance PASS, reach PASS (math tutoring: per-skill fading > global slider; nothing for arithmetic fluency). Test 3 — HOLDS-PENDING (best-grounded): expertise reversal is established verbatim; the MCAT fading-vs-hard-mode delta pends, and ERE is \"less clear\" for humanities/verbal. ---",
+   "testing": {
+    "test1": "disputed (GPT 7/split, Claude split) → PASS",
+    "test2": "crux PASS (names the winning condition and its scoping disconfirmer), retreat-resistance PASS, reach PASS (math tutoring: per-skill fading > global slider",
+    "test3": "HOLDS-PENDING (best-grounded): expertise reversal is established verbatim"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Weak",
+   "assertion": "The flagship card feature is a student-authored \"miss → card\" scaffold whose load-bearing required field is a DISCONFIRMER (\"what one fact would flip this answer?\") — NOT AI card-generation. The tool perturbs the surface, prompts the underlying principle, flags traps, and requires a conjecture-first card with a disconfirmer field; it must not auto-generate the card body, because automation forfeits the generation effect and ships faulty LLM items.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "On a missed AAMC/UWorld item, the scaffold walks the student to author a card that preserves the principle, varies the surface, and records what one fact would flip the answer (the disconfirmer / boundary case) — the student still produces the card. On the substrate this is a card-template + desktop-prepare authoring flow (no engine fork needed beyond storing the extra field). Non-redundant: AnKing/UWorld are premade decks/QBanks and Jack Westin doesn't turn your miss into a disconfirmer-bearing card. Evidence (Test-3 wording FIX applied — mechanism cites several primaries, not one): user-generated > premade (Pan 2023, d=0.45 memory / 0.29 application), the generation effect broadly (Bertsch 2007 d≈0.40; a 2023 text-generation meta g≈0.41 [meta-analysis]), and \"all faulty\" LLM medical items (BMC review) — automating the body would both lose generation and import faulty items. Expert tension: disagrees with Jarrett Ye-style LLM card-gen and UWorld UAsk / RemNote / AnkiHub Smart Search; extends Jack Westin's miss-review workflow + Pan/Agarwal.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A volume- and time-matched study by 2027-09-01 isolating the field: a student-authored + disconfirmer arm beats (a) student-authored + ordinary explanation, (b) AI-draft + student-edit, and (c) premade cloze on unseen MCAT-style transfer items by d≥0.3, AND the AI-auto arm shows ≥10% more faulty cards on blind audit. Non-retreatable: if disconfirmer-authoring doesn't beat student-authored-with-ordinary-explanation at equal time, the disconfirmer field (not just \"authoring\") earns nothing (\"liked it\"/\"made more cards\" doesn't count).",
+   "howToResolve": "The 4-arm equal-time study above (isolating the disconfirmer field from generic authoring and from AI drafting), outcome = unseen transfer items + a blind faulty-card audit.",
+   "validation": "Test 1 — disputed (GPT 7/split, Claude dispute/split; spike = anti-AI + the disconfirmer requirement) → PASS. Test 2 — crux WEAK→fixed by isolating disconfirmer vs ordinary-explanation vs AI-draft-edit vs premade at equal time; reach PASS (USMLE Step 1 / bar prep). Test 3 — HOLDS-PENDING: the generation effect is established; the disconfirmer-specific delta is untested and generation>premade is load-moderated (can reverse under high load). ---",
+   "testing": {
+    "test1": "disputed (GPT 7/split, Claude dispute/split",
+    "test2": "crux WEAK→fixed by isolating disconfirmer vs ordinary-explanation vs AI-draft-edit vs premade at equal time",
+    "test3": "HOLDS-PENDING: the generation effect is established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "Instrument the fork's own learning theory with item DISCRIMINATION + a Preparation-for-Future-Learning proxy, and REFUSE perturbed-accuracy / streaks / deck-completion % as EVIDENCE OF LEARNING. Build empirical item discrimination (point-biserial) + a PFL proxy (\"after remediation, fewer trials to acquire the NEXT concept in the cluster\") into the product, and refuse to report perturbed-item accuracy, streaks, or completion % as proof a feature worked (they remain fine as ordinary UX/ops metrics).",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "This is the falsifiability layer that stops \"learning-science features\" from being unfalsifiable UX decoration: the fork computes whether \"transfer-trained\" items actually discriminate better than plain recall clozes, and whether remediation buys faster acquisition of the next concept. On the substrate, discrimination + PFL are desktop-prepared analytics over synced review logs. Non-redundant: none of AnKing/UWorld/Jack Westin instrument their own theory — they report % correct and streaks. Evidence: PFL is canonical (Bransford & Schwartz), and the precise mechanism (Test-3 FIX) is Williams/Lombrozo: explanation can drive overgeneralization / illusory patterns — i.e. rising accuracy can reflect a surface shortcut, so accuracy is the wrong sole KPI. Expert tension: extends Bransford & Schwartz + Williams/Lombrozo; disagrees with heatmap/streak culture.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-09-01, \"transfer-trained\" items show Δ point-biserial ≥0.1 over plain recall clozes AND remediated clusters show fewer trials-to-next-concept than matched non-remediated clusters; AND discrimination + PFL predict unseen transfer (or detect a deliberately broken feature) better than perturbed-accuracy, streaks, or completion %. Non-retreatable: if \"transfer-trained\" items discriminate no better than recall clozes, the transfer theory is falsified by its own metric (rising accuracy/streaks don't rescue it).",
+   "howToResolve": "Compute point-biserial discrimination + the trials-to-next-concept PFL proxy on held-out data; run a planted-broken-feature detection test comparing these metrics against accuracy/streaks/completion.",
+   "validation": "Test 1 — disputed (GPT 7/split, Claude split) → PASS. Test 2 — crux WEAK→fixed by scoping \"refuse as evidence of learning\" (still allow as UX/ops); reach PASS (corporate-compliance / coding-bootcamp LMS claiming \"deep learning\"). Test 3 — HOLDS-PENDING: PFL canonical and the explanation→overgeneralization mechanism supported (looser mapping than \"accuracy is gameable\"); the comparative predictive claim pends. ---",
+   "testing": {
+    "test1": "disputed (GPT 7/split, Claude split) → PASS",
+    "test2": "crux WEAK→fixed by scoping \"refuse as evidence of learning\" (still allow as UX/ops)",
+    "test3": "HOLDS-PENDING: PFL canonical and the explanation→overgeneralization mechanism supported (looser mapping than \"accuracy is gameable\")"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "MC/application cards are unreliable and false-knowledge-prone UNLESS wrapped in a feedback + error-classification engine; the engine is the feature, not more questions. Gate every MC/application card behind: commit an answer → classify the error (content / reasoning / trap / timing) against source-backed distractor rationales → queue one targeted remediation card. The buildable value is the engine; bare MC encodes lures and the alternative-accessibility problem.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The feature is a distractor-feedback + forced-error-classification loop that ends in one (load-managed, not over-atomized) remediation card scheduled into FSRS. On the substrate this is a card-template interaction (commit-then-reveal + a classification step) plus a desktop-prepare remediation generator. Non-redundant: UWorld shows rationales but doesn't force error-classification and doesn't queue one targeted remediation card into your SRS; AnKing has neither. Evidence: MC creates false knowledge via lures, and feedback reduces lure intrusions / doubles low-confidence-correct retention (Butler & Roediger 2008); retrieval is near-zero without feedback at ≤50% accuracy (Rowland 2014, g≈0.03; verified k=17, CI spans 0). Expert tension: disagrees with \"just do more UWorld\"/screenshot cards; extends Butler & Roediger + Jack Westin's error taxonomy.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A volume-matched RCT by 2027-09-01: MC without distractor feedback + forced error-classification produces ≤0 gain on unseen items vs no-MC practice (for low-accuracy/no-feedback regimes); the same cards with the engine produce ≥0.3 d. Non-retreatable: if bare MC matches engine-wrapped MC at equal volume, \"the engine is the feature\" fails (\"did more questions\" doesn't count).",
+   "howToResolve": "A volume-matched RCT (no-MC vs bare-MC vs engine-wrapped MC), outcome = unseen MCAT-style items; report the engine's incremental lift.",
+   "validation": "Test 1 — disputed (GPT 6/dispute, Claude dispute; spike = \"unreliable unless wrapped\") → PASS. Test 2 — crux WEAK→fixed by softening \"net-negative\" → \"unreliable/false-knowledge-prone unless wrapped\" and leading with the engine's incremental lift; reach PASS (bar / NCLEX MC trainer). Test 3 — HOLDS-PENDING: Butler & Roediger lures + Rowland g≈0.03 (no-feedback ≤50%) both verified (\"≤0 without feedback\" holds for low-accuracy/no-feedback, not universally); the engine's ≥0.3 d pends. ---",
+   "testing": {
+    "test1": "disputed (GPT 6/dispute, Claude dispute",
+    "test2": "crux WEAK→fixed by softening \"net-negative\" → \"unreliable/false-knowledge-prone unless wrapped\" and leading with the engine's incremental lift",
+    "test3": "HOLDS-PENDING: Butler & Roediger lures + Rowland g≈0"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "Capture confidence ONLY after a committed answer and use it ONLY to route HIGH-CONFIDENCE-WRONG to a misconception drill; refuse a vanity confidence dashboard and a confidence-only FSRS interval change. Record which false model drove the high-confidence error and route it to a source-backed misconception drill. Do not show confidence as a dashboard metric, and do not feed confidence into FSRS intervals unless doing so beats routing on unassisted items — both are Goodhart traps.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The single defensible use of confidence is the high-confidence-wrong → misconception-drill router (capturing the false model). On the substrate, confidence is captured at answer-time (template JS) and routing/drill-generation is desktop-prepared. Non-redundant: none of AnKing/UWorld/Jack Westin capture committed-answer confidence and route the dangerous quadrant to targeted remediation. Evidence: JOLs are biased (foresight bias; cue-dependency — Koriat & Bjork 2005), so a confidence dashboard invites illusion-of-competence and hedging. Test-3 FIX: the Lee 2025 \"calibration training +8.9%/+4.1%\" result is thin/unverified-this-pass and is explicitly NOT load-bearing here. Expert tension: disagrees with calibration-dashboard / predict-your-score products; extends Nelson & Narens / Koriat + the parent's \"scheduler ≠ scorer\" separation.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-09-01, routing high-confidence-wrong → targeted drills reduces repeat high-confidence-wrong errors on unseen same-family items by ≥20% vs capture-but-don't-route; AND a confidence-driven-FSRS variant shows no recall benefit (and a confidence dashboard yields no unassisted gain). Non-retreatable: if routing doesn't beat capture-only on unassisted items, confidence earns no place; if a confidence feature does beat routing on unassisted items, the \"no dashboard / no FSRS input\" rule is falsified there.",
+   "howToResolve": "An RCT (capture-only vs capture+route vs confidence-driven-FSRS vs confidence-dashboard), outcome = unassisted unseen same-family error rate + recall.",
+   "validation": "Test 1 — disputed (GPT 5/dispute, Claude dispute) → PASS. Test 2 — crux WEAK→fixed by scoping to \"no vanity dashboard + no confidence-only interval change unless it beats routing on unassisted items\"; reach PASS (pilot-training / medical-CME high-confidence-error tool). Test 3 — HOLDS-PENDING: JOL-bias / foresight-bias established; the \"beyond-routing fails\" claim is largely untested. ---",
+   "testing": {
+    "test1": "disputed (GPT 5/dispute, Claude dispute) → PASS",
+    "test2": "crux WEAK→fixed by scoping to \"no vanity dashboard + no confidence-only interval change unless it beats routing on unassisted items\"",
+    "test3": "HOLDS-PENDING: JOL-bias / foresight-bias established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Weak",
+   "assertion": "Ship only NON-DISTORTING motivation; categorically exclude the SPECIFIC mechanics that depress error-confrontation (public leaderboards/ranking, loss-framed streaks) — even though gamification metas are net-positive on average. Allow private mastery/coverage, recovery streaks that reward returning after a lapse, and effort-credit for hard/low-confidence items; ban the specific mechanics that measurably reduce hard-card attempts, low-confidence admissions, or remediation time.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The rule is mechanism-level, not class-level: the fork keeps motivation that rewards the exact behaviors MCAT gains require (confronting errors, doing hard reviews) and bans the ones that punish them. On the substrate this is pure product/UX layered over the engine. Non-redundant: generic study apps bolt on streaks/leaderboards; this is the explicit decision to exclude the distorting subset. Evidence + the named contested point: the leaderboard-negative direction is real (UMN quasi-experiment; Deci's overjustification for tangible rewards), but gamification is net-positive on engagement on average (Sailer & Homner 2020 g≈0.49) — so the magnitude of the honesty cost is genuinely disputed, and the ≥15% figure is untested. Expert tension: disagrees with streak/leaderboard apps and with citing net-positive metas as a blanket defense; extends Deci + Huang 2024.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-09-01, an A/B where a public leaderboard + loss-streak increases daily engagement but decreases a behavioral-honesty metric (attempting flagged-hard cards, low-confidence admissions, time-in-remediation) by ≥15% and does not improve unseen-item performance vs private mastery/recovery. Non-retreatable: if those mechanics raise engagement without depressing the honesty metrics, the distortion claim fails.",
+   "howToResolve": "An A/B isolating the specific mechanics (public ranking + loss-framed streak) vs non-distorting mechanics, measuring engagement, the behavioral-honesty metrics, and unseen-item performance.",
+   "validation": "Test 1 — split (GPT 8/split, Claude split) → PASS. Test 2 — crux WEAK→fixed by banning specific measurable mechanics, not all public comparison by definition; reach PASS (language-app loss-streak: more logins, fewer hard lessons). Test 3 — PARTLY-SUPPORTED / CONTESTED: leaderboard-negative direction supported (UMN; Deci), but gamification net-positive on average (Sailer & Homner g≈0.49) contests the magnitude; the ≥15% honesty figure is untested (the named contested point). ---",
+   "testing": {
+    "test1": "split (GPT 8/split, Claude split) → PASS",
+    "test2": "crux WEAK→fixed by banning specific measurable mechanics, not all public comparison by definition",
+    "test3": "PARTLY-SUPPORTED / CONTESTED: leaderboard-negative direction supported (UMN"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "The AI lane is restricted to GENERATING severe tests against a human-authored key — never acting as the FINAL authoritative grader — and any AI scaffold that raises ASSISTED but lowers UNASSISTED performance must be killed. AI may produce counterexamples, boundary cases, disconfirmer prompts, and contradiction checks; source-cited rubric critique is allowed only if it beats a generate-only arm on unassisted gains. The exam is taken unassisted, so the crutch signature is fatal.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The feature is an AI severe-test generator (adversarial items against a human key) plus a hard kill-switch keyed to unassisted performance. On the substrate, AI runs in the desktop-prepare tier (generation + provenance), never silently in the score/grade path. Non-redundant: vendors (UWorld UAsk, AnkiHub Chatbot, RemNote AI, Jarrett Ye-style gen) push AI toward authoring/grading; this restricts it to falsification-style generation with a measured anti-crutch gate. Evidence: LLM medical items are \"all faulty\" (BMC review), and the crutch effect is verified — Bastani et al. 2024 (PNAS): GPT-4 tutoring raised assisted but cut UNASSISTED performance ~−17% (analog: HS math, not grading-specific). Expert tension: disagrees with AI-grader / AI-card-gen vendors; extends the BMC \"all faulty\" + the −17% unassisted finding.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-09-01, ≥1 popular AI scaffold (explanation-grader or card-gen) shows the crutch signature on a held-out test (assisted up, unassisted flat/down ≥5 pp vs no-AI / generate-only). Non-retreatable: if AI explanation-grading raises unassisted unseen performance over a generate-only arm at equal time, the \"never final-grade\" restriction is falsified (satisfaction / assisted accuracy doesn't count).",
+   "howToResolve": "A held-out test with an assisted phase + an unassisted phase, comparing AI-grader / AI-card-gen vs generate-only vs no-AI; the load-bearing outcome is unassisted unseen performance.",
+   "validation": "Test 1 — disputed (GPT 6/split, Claude split) → PASS. Test 2 — crux WEAK→fixed by forbidding AI as FINAL authoritative grader while allowing source-cited rubric critique only if it beats generate-only on unassisted gains (with \"AI grading\" defined pre-trial); reach PASS (AI coding tutor: in-IDE up, whiteboard down). Test 3 — HOLDS-PENDING: the crutch effect is verified (Bastani PNAS −17% unassisted) but on HS math (analog, not grading-specific); the grading head-to-head pends. ---",
+   "testing": {
+    "test1": "disputed (GPT 6/split, Claude split) → PASS",
+    "test2": "crux WEAK→fixed by forbidding AI as FINAL authoritative grader while allowing source-cited rubric critique only if it beats generate-only on unassisted gains (with \"AI grading\" def",
+    "test3": "HOLDS-PENDING: the crutch effect is verified (Bastani PNAS −17% unassisted) but on HS math (analog, not grading-specific)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s11",
+   "num": 11,
+   "tier": "Weak",
+   "assertion": "Build an exam-date-aware desired-retention RAMP layered OVER FSRS via a desktop-prepared per-card target — NOT a naive cram override that corrupts FSRS. Raise per-deck/per-card DR smoothly toward test day (high-yield/weak concepts first, capped below the >97% workload cliff), storing the per-card target via deck buckets / a card field / tiny customData and reading it through the exposed custom-scheduling surface — not via max-interval hacks or filtered-deck pileups.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The feature is a DR ramp, not a cram button: a desktop \"prepare\" pass computes a per-card desired-retention target as a function of days-to-exam + yield/weakness; the review tier applies it through the exposed decay/DR surface. On the substrate, the buildability is via workaround, not one native path: PR #4880 (merged 2026-06-08) exposes decay/DR to custom scheduling and per-deck DR shipped in 25.09, but a native per-card-DR write is still an unmerged PR, so the per-card target rides in deck buckets / a card field / tiny customData (per SPOV 4's two-tier rule). Non-redundant: Anki has no native exam-date feature (it is the #1 forum request) and AnKing/UWorld/Jack Westin don't touch the scheduler. Expert tension: extends Anki-forum deadline requests + FSRS Helper; disagrees with filtered-deck cram and \"cramming is less effective\" dismissals.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Buildability (by 2026-12-31): a per-card DR ramp toward a date IS implementable via the exposed custom-scheduling surface + a desktop-prepared per-card target without forking rslib or corrupting FSRS. Empirical (2027-09-01): the DR-ramp cohort reaches test day with higher true retention on prioritized (high-yield/weak) concepts at a bounded extra-review budget (or after reallocating low-yield reviews) vs fixed-90%-DR, while a cram-override arm shows corrupted intervals. Non-retreatable: if the ramp requires an rslib fork, \"layer over FSRS\" fails; if a cram override matches without corruption, \"not a cram override\" fails.",
+   "howToResolve": "Implement the ramp on the exposed surface (buildability check), then run a cohort comparison (DR-ramp vs fixed-DR vs cram-override) measuring true retention on prioritized concepts at a matched review budget + interval-corruption audit.",
+   "validation": "Test 1 — WEAK (GPT 8/nod-along, Claude borderline; close to SR consensus — spike rests on \"not a cram override\" + buildability). Test 2 — crux WEAK→fixed by specifying the per-card target storage/read path + a bounded-budget empirical claim; reach PASS (bar / language-proficiency SRS exam-date ramp). Test 3 — HOLDS-PENDING: buildability primitives established (PR #4880 exposes decay/DR; per-deck DR 25.09; syncable customData) but native per-card-DR write is unmerged → feasible via workaround, not one native path; the empirical half pends. ---",
+   "testing": {
+    "test1": "WEAK (GPT 8/nod-along, Claude borderline",
+    "test2": "crux WEAK→fixed by specifying the per-card target storage/read path + a bounded-budget empirical claim",
+    "test3": "HOLDS-PENDING: buildability primitives established (PR #4880 exposes decay/DR"
+   },
+   "insightRefs": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "s12",
+   "num": 12,
+   "tier": "Weak",
+   "assertion": "Do NOT ship CARS as a PRIMARY flashcard deck or use CARS card-accuracy as a KPI; build a separate timed-passage + reasoning/error-pattern module (or integrate Jack Westin). Recall is near-blind to the reasoning/timing/tone/scope failures that limit CARS, so the fork should make an explicit product decision: a daily-passage + error-pattern module (inference / tone / scope / timing) — or deliberately leave CARS to an integration — with at most optional vocab/taxonomy micro-cards. (The absolutist \"NEVER a deck / ZERO signal\" version was dropped at the gate.)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The feature decision is to treat CARS as a different construct: a timed-passage engine with reasoning/error-pattern analytics, not content cards. On the substrate this is a separate module (passages + analytics), not a deck type. Non-redundant: it counters \"CARS deck\" culture and, where it integrates, aligns with Jack Westin — but as an explicit product decision rather than a deck. Evidence: AAMC states CARS requires no specific content knowledge, a strong prior that recall yields little diagnostic signal for CARS; Pan far-transfer boundaries reinforce it. Expert tension: agree-extends Jack Westin + 520-scorer consensus; disagrees with \"CARS deck\" culture.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-09-01, a \"CARS content deck\" arm shows ≈0 improvement on unseen CARS passages vs no-CARS-cards, while a daily-timed-passage + error-pattern module shows a positive gain, AND CARS card-accuracy correlates only weakly (r<0.2) with unseen-passage CARS performance. Non-retreatable: if a CARS content deck does improve unseen CARS scores, or card-accuracy correlates strongly with passage performance, the \"not a primary deck / not the KPI\" scoping is falsified.",
+   "howToResolve": "An RCT (CARS content deck vs timed-passage + error-pattern module vs no-CARS-cards) on unseen CARS passages, plus a correlation of CARS card-accuracy with unseen-passage performance.",
+   "validation": "Test 1 — WEAK (GPT 8/nod-along, Claude borderline; most MCAT educators agree CARS ≠ flashcards — spike rested on the absolutist version). Test 2 — absolutist crux FAILED→fixed by dropping \"NEVER a deck / ZERO signal\" and scoping to \"not a PRIMARY flashcard deck / not the KPI; use timed passages + error-pattern analytics; optional vocab/taxonomy micro-cards\"; reach WEAK. Test 3 — HOLDS-PENDING: AAMC CARS-no-content establishes a strong prior for low correlation; the magnitude (scoped version) pends. ---",
+   "testing": {
+    "test1": "WEAK (GPT 8/nod-along, Claude borderline",
+    "test2": "absolutist crux FAILED→fixed by dropping \"NEVER a deck / ZERO signal\" and scoping to \"not a PRIMARY flashcard deck / not the KPI",
+    "test3": "HOLDS-PENDING: AAMC CARS-no-content establishes a strong prior for low correlation"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Steven C. Pan",
+   "who": "",
+   "focus": "transfer of test-enhanced learning; generation effect; congruency/elaboration moderators",
+   "whyFollow": "Pan & Rickard (transfer conditional, d=0.40) + user-generated > premade (d=0.45/0.29) are the spine of SPOVs 1, 2, 5",
+   "where": "https://sc-pan.github.io/"
+  },
+  {
+   "name": "Robert & Elizabeth Bjork",
+   "who": "",
+   "focus": "desirable difficulties; interleaving/spacing; learning vs current performance",
+   "whyFollow": "\"current performance is an unreliable index of long-term learning\" underwrites the deep-structure sort gate and the support-fading logic (SPOVs 2, 10)",
+   "where": "https://bjorklab.psych.ucla.edu/"
+  },
+  {
+   "name": "John Dunlosky",
+   "who": "",
+   "focus": "which study techniques actually have utility",
+   "whyFollow": "the canonical map of high- vs low-utility techniques tells the fork what to build vs avoid",
+   "where": "https://www.kent.edu/psychology/profile/john-dunlosky"
+  },
+  {
+   "name": "Doug Rohrer",
+   "who": "",
+   "focus": "interleaving & discrimination in quantitative learning",
+   "whyFollow": "the mechanism (discriminative contrast) behind curated discrimination drills — used as mechanism, not MCAT magnitude (SPOV 3)",
+   "where": "http://uweb.cas.usf.edu/~drohrer/"
+  },
+  {
+   "name": "Michelene Chi",
+   "who": "",
+   "focus": "deep- vs surface-structure categorization; self-explanation",
+   "whyFollow": "experts categorize by principle, novices by surface — the conceptual basis for the deep-structure sort gate (SPOV 2)",
+   "where": "https://education.asu.edu/about/people/michelene-chi"
+  },
+  {
+   "name": "Jeffrey Karpicke & Pooja Agarwal",
+   "who": "",
+   "focus": "retrieval practice (research + translation)",
+   "whyFollow": "establish the retrieval base rate the memory layer rests on and the transfer-appropriate-processing rule the application cards must honor",
+   "where": "https://learninglab.psych.purdue.edu/"
+  },
+  {
+   "name": "John Sweller & Slava Kalyuga",
+   "who": "",
+   "focus": "cognitive load theory; the expertise-reversal effect",
+   "whyFollow": "the load-bearing evidence (with Tetzlaff 2025) that escalating difficulty on novices/rote facts backfires — SPOV 10's core",
+   "where": "https://education.unsw.edu.au/"
+  },
+  {
+   "name": "Edward Deci & Richard Ryan",
+   "who": "",
+   "focus": "self-determination theory; over-justification",
+   "whyFollow": "the basis for shipping only non-distorting motivation and excluding tangible-reward/leaderboard mechanics (SPOV 8)",
+   "where": "https://selfdeterminationtheory.org/"
+  },
+  {
+   "name": "Asher Koriat",
+   "who": "",
+   "focus": "metacognition; judgments of learning; cue-utilization",
+   "whyFollow": "JOL biases / foresight bias explain why a confidence dashboard is an illusion-of-competence trap (SPOV 7)",
+   "where": "https://psy.hevra.haifa.ac.il/~akoriat/"
+  },
+  {
+   "name": "John Bransford & Daniel Schwartz",
+   "who": "",
+   "focus": "Preparation for Future Learning (transfer reconceived)",
+   "whyFollow": "PFL is the proxy that makes the fork's transfer theory falsifiable rather than UX decoration (SPOV 5)",
+   "where": "https://aaalab.stanford.edu/"
+  },
+  {
+   "name": "Damien Elmes (\"dae\")",
+   "who": "",
+   "focus": "Anki creator; the Rust rslib/scheduler substrate",
+   "whyFollow": "the source of truth on what the engine actually exposes — the foundation of the Validated two-tier SPOV 4",
+   "where": "https://github.com/ankitects/anki"
+  },
+  {
+   "name": "Jarrett Ye (\"L-M-Sherlock\") & Expertium",
+   "who": "",
+   "focus": "FSRS author + the FSRS benchmark",
+   "whyFollow": "defines the scheduler the fork must layer over (don't reimplement FSRS) and the decay/DR surface SPOV 11 rides on",
+   "where": "https://github.com/l-m-sherlock"
+  },
+  {
+   "name": "glutanimate",
+   "who": "",
+   "focus": "prolific Anki add-on engineering",
+   "whyFollow": "practical proof of what the add-on/template surface can and can't do — shapes which features are template vs desktop-prepare vs fork-only",
+   "where": "https://glutanimate.com/"
+  },
+  {
+   "name": "The AnKing (Nick Flint et al.)",
+   "who": "",
+   "focus": "the dominant medical/MCAT Anki deck + AnkiHub ecosystem",
+   "whyFollow": "the incumbent the fork must be non-redundant against (content vs the missing learning layer)",
+   "where": "https://www.theanking.com/"
+  },
+  {
+   "name": "Jack Westin",
+   "who": "",
+   "focus": "CARS strategy + passage reasoning; \"recognition ≠ application.\"",
+   "whyFollow": "the practitioner articulation of why Anki \"feels good but fails in passages\" and why CARS is a passage problem (SPOVs 2, 3, 12)",
+   "where": "https://jackwestin.com/"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "Which concrete, learning-science-grounded features and engine changes should be built into a fork of Anki to materially improve MCAT preparation — pushing past recognition-level recall toward exam-style application, reasoning, and transfer — and which proposed features are likely to backfire or be cargo-cult?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Scheduling & spacing AS FEATURES",
+   "detail": "FSRS desired-retention tuning (per-topic/high-yield weighting), load balancing, expanding vs uniform spacing, advance/postpone, same-day re-review, exam-date-aware scheduling. Implementation: FSRS params, Anki custom scheduling, fsrs-rs hooks."
+  },
+  {
+   "component": "Retrieval-practice variants AS CARD/FEATURE TYPES",
+   "detail": "cued vs free recall, generative/production cards, typed/short-answer, application prompts vs recognition cloze, \"explain-why\" cards, test-potentiated new learning."
+  },
+  {
+   "component": "Transfer & desirable difficulties AS FEATURES",
+   "detail": "interleaving/mixing across topics & subjects, contextual interference, surface-form variability, worked-example→problem fading, concept-discrimination drills (+ boundary conditions: interleaving heterogeneity, expertise reversal)."
+  },
+  {
+   "component": "CARS / reading-reasoning FEATURES",
+   "detail": "passage-attached practice, daily-passage mode, no-content reasoning drills, timed passage sets, \"reasoning beyond the text.\""
+  },
+  {
+   "component": "Elaboration, dual coding, self-explanation FEATURES",
+   "detail": "image occlusion, diagram/labeled cards, self-explanation/elaborative-interrogation prompts, concept maps, teach-back."
+  },
+  {
+   "component": "Metacognition & calibration FEATURES",
+   "detail": "confidence/JOL ratings, predicted-vs-actual feedback, calibration dashboards, \"are you ready\" check-ins (feature-level; the parent owns the honesty/score architecture)."
+  },
+  {
+   "component": "Error-driven & feedback FEATURES",
+   "detail": "mine missed QBank/passage items into cards, error-type tagging, targeted resurfacing of weak concepts, \"lapse → reformulate\" prompts."
+  },
+  {
+   "component": "Motivation, habit & cognitive-load FEATURES",
+   "detail": "session structuring, daily load caps, streaks/gamification (with cautions), card atomicity/limits, overload prevention, notifications."
+  },
+  {
+   "component": "The Anki implementation substrate",
+   "detail": "note types & card templates, cloze, custom scheduling (JS/Rust), the add-on API, the EXISTING add-on landscape (Image Occlusion, Cloze-Overlapper, \"mix\"/interleaving add-ons, Review Heatmap, FSRS Helper, Speed Focus, Pop-up Dictionary, etc.), AnkiDroid/iOS parity, AGPL — so features are built on what exists, not reinvented."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Anki manual / source / v3 scheduler FAQ",
+    "category": "A. Anki implementation substrate & \"already-built-in vs genuine-gap\" map",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "FSRS Helper / releases / fsrs-rs / PR #4880",
+    "category": "A. Anki implementation substrate & \"already-built-in vs genuine-gap\" map",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Generation & retrieval primaries (Slamecka & Graf 1978; Bertsch 2007; Roediger & Karpicke 2006/2008; Rowland 2014; Pan 2023)",
+    "category": "B. Retrieval / generation card-design features",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "MC lures, feedback, JOLs (Butler & Roediger 2008; Butler/Karpicke/Roediger 2008; Koriat & Bjork 2005; med-ed critiques 2023/2026)",
+    "category": "B. Retrieval / generation card-design features",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Conditional transfer (parent BrainLift: mcat-anki-study-app; Pan & Rickard 2018; Agarwal)",
+    "category": "C. Transfer & interleaving features (+ boundaries)",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Interleaving & contextual interference (Brunmair & Richter 2019; Rohrer 2020; Taylor & Rohrer 2010; Battig; Shea & Morgan)",
+    "category": "C. Transfer & interleaving features (+ boundaries)",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-2",
+    "type": "source",
+    "tier": 1,
+    "label": "CARS (parent BrainLift; AAMC; practitioners)",
+    "category": "C. Transfer & interleaving features (+ boundaries)",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Self-explanation & worked-example fading (Chi 1989; Bisra 2018; Atkinson/Renkl 2003; Rittle-Johnson 2017; McCarthy et al. 2018 — FIX #2)",
+    "category": "D. Elaboration / self-explanation / dual-coding features",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Dual coding / multimedia (Paivio; Mayer; Rey 2012; Backhouse; Moro; Styn)",
+    "category": "D. Elaboration / self-explanation / dual-coding features",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Spacing & adaptive scheduling (Cepeda 2008; Donoghue & Hattie 2021; Eglington & Pavlik 2020; Lindsey 2014; Kerfoot 2007/2009/2010)",
+    "category": "E. Spacing & scheduling features",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Exam-date scheduling reality (Anki forums; FSRS tutorial)",
+    "category": "E. Spacing & scheduling features",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Metacognition (Nelson & Narens 1990; Koriat 1997; Lee 2025 [preprint, thin]; Butler 2008)",
+    "category": "F. Metacognition & feedback features",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Motivation primaries (Deci 1999; Almeida 2023; Huang 2024; Waterloo 2026; + net-positive metas: Sailer & Homner 2020; Huang 2020; Frontiers 2023 [critique-sourced])",
+    "category": "G. Motivation / gamification (mostly cautionary)",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Cognitive-load & overload (Mayer; Anki leech/backlog docs; choice-overload lit [mixed])",
+    "category": "G. Motivation / gamification (mostly cautionary)",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Pro-AI evidence [preprint] (Chen 2026; LearnLM/Eedi 2025; SmartFlash; existing AI add-ons)",
+    "category": "H. AI-assisted study features",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Anti-AI / risk evidence (BMC review 2024; Bastani et al. 2024 PNAS; pseudo-vignettes 2024; vendor claims)",
+    "category": "H. AI-assisted study features",
+    "factCount": 1
+   },
+   {
+    "id": "src-8-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Observational Anki↔exam studies (Frappa et al. 2026 — FIX #1; Deng 2015; Gilbert 2023; Winter 2025; Wothe et al. — FIX #4)",
+    "category": "I. The Anki↔exam evidence base (OBSERVATIONAL)",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "The highest-leverage bet is not AI card generation; it is a student-driven miss-review + authoring scaffold that makes e",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"More reviews\" is a false lever only for APPLICATION/transfer, not for memory",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Application cards are only a testable transfer hypothesis if they preserve deep structure while perturbing surface cues ",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "The strongest novel feature is CURATED discrimination drills for known MCAT confusions, not generic interleaving",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "CARS forces the product to decide whether it is a flashcard fork or a broader MCAT practice system",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Difficulty should FADE SUPPORT inside validated concept families, not globally escalate to \"hard mode.\" For problem-solv",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Multiple-choice practice can be net-NEGATIVE without distractor-level feedback + remediation",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Calibration is valuable only when it captures committed-answer mismatches and routes high-confidence-wrong to misconcept",
+    "num": 8
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "The problem with gamification is MECHANISM DISTORTION, not \"gamification is bad.\" Net-positive gamification metas mean d",
+    "num": 9
+   },
+   {
+    "id": "i10",
+    "type": "insight",
+    "tier": 2,
+    "label": "AI should GENERATE severe tests against a human-authored key, not CERTIFY understanding",
+    "num": 10
+   },
+   {
+    "id": "i11",
+    "type": "insight",
+    "tier": 2,
+    "label": "The fork should make its own theory of learning falsifiable with discrimination + Preparation-for-Future-Learning metric",
+    "num": 11
+   },
+   {
+    "id": "i12",
+    "type": "insight",
+    "tier": 2,
+    "label": "Buildability forces a TWO-TIER architecture — desktop \"prepare,\" cross-platform \"review.\" The desktop prepare tier (Pyth",
+    "num": 12
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Every concept-aware feature must be two-tier (desktop \"prepare\" → cross-platform \"review\")",
+    "num": 4,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "An \"application card\" earns the name only if the student passes a held-out deep-structure ",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Build a curated library of human-reviewed discrimination drills for known MCAT confusable ",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s10",
+    "type": "spov",
+    "tier": 3,
+    "label": "Difficulty must FADE SUPPORT within a per-concept-family expertise estimate, NOT offer a g",
+    "num": 10,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "The flagship card feature is a student-authored \"miss → card\" scaffold whose load-bearing ",
+    "num": 1,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Instrument the fork's own learning theory with item DISCRIMINATION + a Preparation-for-Fut",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "MC/application cards are unreliable and false-knowledge-prone UNLESS wrapped in a feedback",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Capture confidence ONLY after a committed answer and use it ONLY to route HIGH-CONFIDENCE-",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "Ship only NON-DISTORTING motivation; categorically exclude the SPECIFIC mechanics that dep",
+    "num": 8,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "The AI lane is restricted to GENERATING severe tests against a human-authored key — never ",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s11",
+    "type": "spov",
+    "tier": 3,
+    "label": "Build an exam-date-aware desired-retention RAMP layered OVER FSRS via a desktop-prepared p",
+    "num": 11,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s12",
+    "type": "spov",
+    "tier": 3,
+    "label": "Do NOT ship CARS as a PRIMARY flashcard deck or use CARS card-accuracy as a KPI; build a s",
+    "num": 12,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Which concrete, learning-science-grounded features and engine changes should be built into a fork of Anki to materially improve MCAT preparation — pushing past recognition-level recall toward exam-style application, reasoning, and transfer — and which proposed features are likely to backfire or be cargo-cult?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-1-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-2-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-2-2",
+    "to": "i3"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-7-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-2-2",
+    "to": "i5"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i9"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i9"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-7-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-7-1",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-2-2",
+    "to": "i11"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i12"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i12"
+   },
+   {
+    "from": "src-7-0",
+    "to": "i12"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i12"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i12"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i12",
+    "to": "s4"
+   },
+   {
+    "from": "i2",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "i12",
+    "to": "s2"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "i11",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i12",
+    "to": "s3"
+   },
+   {
+    "from": "i5",
+    "to": "s3"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "s10",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s10"
+   },
+   {
+    "from": "i10",
+    "to": "s10"
+   },
+   {
+    "from": "i5",
+    "to": "s10"
+   },
+   {
+    "from": "i3",
+    "to": "s10"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i10",
+    "to": "s1"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "i11",
+    "to": "s1"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i11",
+    "to": "s5"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "i3",
+    "to": "s5"
+   },
+   {
+    "from": "i9",
+    "to": "s5"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s6"
+   },
+   {
+    "from": "i8",
+    "to": "s6"
+   },
+   {
+    "from": "i2",
+    "to": "s6"
+   },
+   {
+    "from": "i5",
+    "to": "s6"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i8",
+    "to": "s7"
+   },
+   {
+    "from": "i3",
+    "to": "s7"
+   },
+   {
+    "from": "i7",
+    "to": "s7"
+   },
+   {
+    "from": "i2",
+    "to": "s7"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i9",
+    "to": "s8"
+   },
+   {
+    "from": "i8",
+    "to": "s8"
+   },
+   {
+    "from": "i5",
+    "to": "s8"
+   },
+   {
+    "from": "i4",
+    "to": "s8"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i10",
+    "to": "s9"
+   },
+   {
+    "from": "i1",
+    "to": "s9"
+   },
+   {
+    "from": "i4",
+    "to": "s9"
+   },
+   {
+    "from": "i9",
+    "to": "s9"
+   },
+   {
+    "from": "i1",
+    "to": "s11"
+   },
+   {
+    "from": "i3",
+    "to": "s11"
+   },
+   {
+    "from": "s11",
+    "to": "apex"
+   },
+   {
+    "from": "s12",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s12"
+   },
+   {
+    "from": "i10",
+    "to": "s12"
+   },
+   {
+    "from": "i11",
+    "to": "s12"
+   },
+   {
+    "from": "i6",
+    "to": "s12"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 17,
+  "facts": 17,
+  "insights": 12,
+  "spovs": 12,
+  "experts": 15,
+  "tiers": {
+   "Validated": 1,
+   "Strong": 3,
+   "Weak": 8
+  }
+ },
+ "children": [],
+ "parent": null
+}

@@ -1,0 +1,3154 @@
+{
+ "slug": "ecca-immediate-conversion-marketing-deep",
+ "folder": "ecca-immediate-conversion-marketing-deep",
+ "title": "ECCA Immediate-Conversion Marketing (Deep)",
+ "headline": "Let declared tax facts set the ask—not a universal $1,700 default.",
+ "owners": "Autonomous multi-agent BrainLift system — deep mode. Cross-family panel: researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge (GPT-5.6 Terra, Composer 2.5, Grok 4.5, Claude Opus 4.8); citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor (Composer 2.5). Artifacts: 01-experts-and-facts.md, 02b-insights-validated.md, 04-spov-validation.md.",
+ "purpose": {
+  "northStar": "This BrainLift answers what campaign architecture, offer framing, channel mix, timing, and contribution flow can maximize the incremental count of campaign-qualified, first-time, processor-succeeded Section 25F (Federal Scholarship Tax Credit) cash contributions completed within 24 hours per fixed total campaign budget, for a national or multi-State Scholarship Granting Organization (SGO) growth leader preparing a 2027 launch—while preserving legally material comprehension and voluntary choice. Processor success is provisional; it is not settlement, finality, legal qualification, reconciliation, or claim realization. Because no live §25F conversion cohort exists before 2027 (C-F037), the deliverable is a depth-gated menu of five candidate-valid Spiky Points of View (SPOVs)—two Strong, three Weak—each with a falsifiable 2027 experiment, plus an Established Conversion Playbook of proven mainstream tactics that remain operationally valuable even when not spiky.",
+  "inScope": [
+   "Immediate-conversion architecture for first-time §25F cash gifts within 24 hours under fixed total resources.",
+   "Amount routing, Stage-2 wallet routing, recovery policy, relational-channel restraint, and companion playbook tactics.",
+   "Transfer evidence from charitable giving, tax salience, checkout, channels, reminders, and State-program analogues—always bounded.",
+   "Preregistered experiment standards: fixed quiz before amount/match/wallet cues; ITT analysis; processor-success endpoint with later reconciliation."
+  ],
+  "outOfScope": [
+   "Whether school-choice tax credits are desirable policy.",
+   "Payroll/W-4 funding rails, universal zero-cost claims, $3,400 MFJ headlines, fake urgency, or webhook-as-settlement.",
+   "Parent-product duplicates already gated in ecca-universal-tax-redirection and ecca-tax-redirection-campaign.",
+   "Live §25F CAC, claim-realization, or retention forecasts presented as proven."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Category: Legal offer and household economics",
+   "sources": [
+    {
+     "name": "Bhargava & Manoli, 2015",
+     "facts": [
+      "Fact F-F005. In an IRS-linked California experiment with 35,050 EITC-eligible nonclaimants, 31% receiving a notice with a clearly stated expected benefit claimed versus 14% receiving the complex-mailing control; simplified-language notices yielded 23%; stigma-reduction language had no effect (22%). (Bhargava & Manoli, 2015 — SR-005; DOI 10.1257/aer.20121493) [Val 79 | rel3 src3 aud2 xdom2 corr2 rec1]",
+      "Fact F-F006. The intervention involved taxpayers who had not responded to an earlier reminder; 22% of all recipients of the follow-up mailing claimed, totaling roughly $4 million in EITC claims. (Bhargava & Manoli, 2015 — SR-005) [Val 72 | rel3 src3 aud2 xdom1 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1257/aer.20121493",
+     "links": [
+      "https://doi.org/10.1257/aer.20121493"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-0"
+    },
+    {
+     "name": "CRS R48724, 2025",
+     "facts": [
+      "Fact D-F023. P.L. 119-21 / CRS: federal scholarship contribution credit is reduced by the value of any state tax credit awarded for the same contribution. (CRS R48724 — SR-027) [Val 95 | rel3 src3 aud3 xdom1 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://www.everycrsreport.com/reports/R48724.html",
+     "links": [
+      "https://www.everycrsreport.com/reports/R48724.html"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-1"
+    },
+    {
+     "name": "IRS FSTC page, 2026",
+     "facts": [
+      "Fact C-F027. IRS FSTC page: beginning Jan. 1, 2027, individuals may claim FSTC for certain cash contributions; the credit is capped at $1,700 per taxpayer per taxable year (contributions may exceed $1,700); state must elect to participate and list SGOs before a donor can claim the credit. Page last reviewed 07-Jul-2026. (SR-041) [Val 95 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "Fact C-F028. IRS lists advance-electing participating states for 2027 as of July 6, 2026: 29 states (AL, AK, AR, CO, FL, GA, ID, IN, IA, KS, LA, MS, MO, MT, NE, NV, NH, ND, NC, OH, OK, SC, SD, TN, TX, UT, VA, WV, WY); DC not listed. (SR-041) [Val 90 | rel3 src3 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-2"
+    },
+    {
+     "name": "IRS IR-2025-121, 2025",
+     "facts": [
+      "Fact C-F029. IRS IR-2025-121: Rev. Proc. 2026-6 allows Advance Election via Form 15714 for CY2027; credit is nonrefundable; limited to $1,700; SGO must be on covered state's list. (SR-043) [Val 92 | rel3 src3 aud3 xdom1 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill",
+     "links": [
+      "https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Notice 2025-70, 2025",
+     "facts": [
+      "Fact C-F030. Notice 2025-70: §25F credit equals aggregate qualified contributions, limited by $1,700 and reduced by any state credit for same contributions; unused amounts carry forward up to five years (FIFO). (SR-044) [Val 92 | rel3 src3 aud3 xdom1 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://www.irs.gov/irb/2025-50_IRB",
+     "links": [
+      "https://www.irs.gov/irb/2025-50_IRB"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-4"
+    },
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact FR-F010. Treasury preview (June 2026): a §25F claim requires donor retention of SGO written acknowledgment with unique donor number, proof of state-list status, and proof of cash payment; donor number is reported to IRS for return-matching. Claim form not yet published as of EFTC guide 2026-07-10. (EFTC CPA guide — SR-054) [practitioner guidance citing Treasury preview] [Val 79 | rel3 src2 aud3 xdom0 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-5"
+    },
+    {
+     "name": "Notice 2025-70, 2025",
+     "facts": [
+      "Fact FR-F004. The credit is nonrefundable, cannot exceed liability, has no carryback, carries forward up to 5 years (FIFO); a taxpayer owing $0 receives no benefit. (Notice 2025-70 — SR-044; CRS R48724 — SR-027) [official] [Val 95 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "Fact FR-F005. A §25F gift cannot also be deducted under §170, and where a state credit applies to the same gift, the federal credit is reduced dollar-for-dollar by the state credit. (Notice 2025-70 — SR-044; CRS R48724 — SR-027) [Val 92 | rel3 src3 aud3 xdom1 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://www.irs.gov/irb/2025-50_IRB",
+     "links": [
+      "https://www.irs.gov/irb/2025-50_IRB"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-6"
+    },
+    {
+     "name": "Bhargava & Manoli, 2015",
+     "facts": [
+      "Fact C-F016. Bhargava & Manoli PDF reports overall response to the experimental mailing of 0.22, with average disbursed benefit $511; relative to initial CP notice response of 0.41, treatments augmented response by 32% by their stated formula. (SR-005/S14) [Val 82 | rel3 src3 aud2 xdom3 corr2 rec1]",
+      "Fact C-F017. Same PDF: simplification raised take-up from 0.14 (complex-mailing control) to 0.23. (SR-005) [Val 82 | rel3 src3 aud2 xdom3 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1257/aer.20121493",
+     "links": [
+      "https://doi.org/10.1257/aer.20121493"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-7"
+    },
+    {
+     "name": "CRS R48724, 2025",
+     "facts": [
+      "Fact D-F024. CRS: no similar federal program existed before P.L. 119-21; program effective January 1, 2027. (SR-027) [Val 92 | rel3 src3 aud3 xdom0 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://www.everycrsreport.com/reports/R48724.html",
+     "links": [
+      "https://www.everycrsreport.com/reports/R48724.html"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-8"
+    },
+    {
+     "name": "Chalkbeat, 2026",
+     "facts": [
+      "Fact FR-F045. Chalkbeat frames the core behavioral obstacle: even informed donors \"will be wary of handing an SGO what amounts to an interest-free loan,\" because cash is given in 2027 but the credit is recovered on the 2027 return filed in 2028. (Chalkbeat — SR-053) [journalism] [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/",
+     "links": [
+      "https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-9"
+    },
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact FR-F046. Advocates/CPAs counter the timing objection by reframing as \"turning what would have been a tax payment into a scholarship,\" leaning on 5-year carryforward, and screening low-liability donors. (EFTC CPA guide — SR-054) [practitioner-opinion] [Val 79 | rel3 src2 aud3 xdom1 corr2 rec2]",
+      "Fact E-F007. EFTC's CPA guide stated the joint-return cap is unsettled and advised planning at $1,700 per return pending Treasury rules. (SR-054, 2026-07-10) [Val 69 | rel3 src1 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-10"
+    },
+    {
+     "name": "Notice 2025-70, 2025",
+     "facts": [
+      "Fact FR-F016. §25F(d)(1)(B): SGO must spend not less than 90% of income on scholarships (~10% ceiling on non-scholarship uses of income, including staff, technology, audits, legal, verification, and donor acquisition). Chalkbeat illustrates $170 admin budget on a $1,700 gift. (26 U.S.C. §25F; Chalkbeat — SR-053) [Val 92 | rel3 src3 aud3 xdom1 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://www.irs.gov/irb/2025-50_IRB",
+     "links": [
+      "https://www.irs.gov/irb/2025-50_IRB"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-11"
+    },
+    {
+     "name": "Chalkbeat, 2026",
+     "facts": [
+      "Fact FR-F013. AFC staff estimate it \"could cost $300 or more in marketing to persuade each taxpayer to donate,\" per three school-choice supporters describing internal estimate. (Chalkbeat — SR-053) [estimate][journalism] — not observed §25F CAC. [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]",
+      "Fact FR-F014. AFC spokesman Brian Jodice targets \"industry standards of $1 in spending to generate $5 in donations\" (~$340 on $1,700 gift) while stating \"too early to pinpoint donor acquisition costs.\" (SR-053) [estimate][journalism] [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]",
+      "Fact FR-F015. AFC has raised over $10 million for a national awareness campaign and recently started its own SGO. (SR-053) [self-reported] [Val 87 | rel3 src2 aud3 xdom1 corr3 rec3]",
+      "Fact FR-F018. Jim Blew estimates acquisition \"closer to $100 in marketing per donor\" — 3× disagreement with AFC $300 estimate. (SR-053) [estimate][journalism] [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/",
+     "links": [
+      "https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-12"
+    },
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact FR-F020. eftccredit thesis: SGOs acquiring through channels they do not have to buy — school community, congregation, alumni, partner nonprofit list — start closer to viable because those donors arrive at little or no acquisition cost. (SR-054) [practitioner-opinion] — not measured §25F CAC. [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-13"
+    },
+    {
+     "name": "IRS FSTC page, 2026",
+     "facts": [
+      "Fact C-F037. No live federal §25F campaign conversion, CPA, claim, or retention outcomes exist before credit year 2027. (Run config + official source absence) [structural null] [Val 95 | rel3 src3 aud3 xdom1 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "Subcategory: Legal evidence",
+     "id": "src-0-14"
+    }
+   ]
+  },
+  {
+   "name": "Category: Direct-response offer design",
+   "sources": [
+    {
+     "name": "Duquette, 2016",
+     "facts": [
+      "Fact A-F008. Duquette's U.S. analysis evaluates whether tax incentives affect charitable contributions using public-charity revenue data. (Duquette, 2016 — SR-017) [Val 72 | rel3 src3 aud1 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1016/j.jpubeco.2015.12.005",
+     "links": [
+      "https://doi.org/10.1016/j.jpubeco.2015.12.005"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Fack & Landais, 2010",
+     "facts": [
+      "Fact A-F007. Fack and Landais estimate charitable-giving responses to changes in the tax price of giving using French tax reform data. (Fack & Landais, 2010 — SR-016) Transfer: conditional net-cost framing only. [Val 77 | rel3 src3 aud1 xdom2 corr3 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1257/pol.2.2.117",
+     "links": [
+      "https://doi.org/10.1257/pol.2.2.117"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Falk, 2007",
+     "facts": [
+      "Fact F-F002. In a randomized Swiss direct-mail experiment of 9,846 household addresses, a small unconditional gift increased donation frequency 17% and a larger unconditional gift increased it 75% relative to no gift. (Falk, 2007 — SR-003) [Val 56 | rel2 src3 aud1 xdom2 corr1 rec0]"
+     ],
+     "summary": "Link to source: https://www.ifo.de/DocDL/cesifo1_wp1218.pdf",
+     "links": [
+      "https://www.ifo.de/DocDL/cesifo1_wp1218.pdf"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-2"
+    },
+    {
+     "name": "Gneezy et al., 2014",
+     "facts": [
+      "Fact D-F015. Overhead-free framing (~$10k grant covers overhead) yielded 8.55% response vs 3.36% control and $23,120 vs $8,040 total donations in field mail to ~40,000 prior donors. (Gneezy et al., 2014 — SR-023) [Val 72 | rel2 src3 aud2 xdom2 corr2 rec1]",
+      "Fact D-F016. When 50% overhead was shown as funded by the donor's own gift, 49.4% chose charity:water; when the same overhead was pre-funded by another donor, 71.4% chose it. (Gneezy et al., 2014 — SR-023 lab arm, N=449) [Val 67 | rel2 src3 aud2 xdom2 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1126/science.1253932",
+     "links": [
+      "https://doi.org/10.1126/science.1253932"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-3"
+    },
+    {
+     "name": "Huck & Rasul, 2011",
+     "facts": [
+      "Fact A-F004. Huck and Rasul report field-experimental evidence that matching mechanisms affect charitable fundraising, with design details affecting outcomes rather than a universal \"larger match is better\" result. (Huck & Rasul, 2011 — SR-014) [Val 77 | rel3 src3 aud1 xdom2 corr3 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1016/j.jpubeco.2011.03.005",
+     "links": [
+      "https://doi.org/10.1016/j.jpubeco.2011.03.005"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-4"
+    },
+    {
+     "name": "Karlan & List, 2007",
+     "facts": [
+      "Fact F-F001. In direct-mail solicitations to more than 50,000 prior nonprofit donors, announcing any matching grant increased revenue per solicitation by 19% and donation probability by 22% versus no-match control. Match ratios of 2:1 and 3:1 produced no additional effect relative to 1:1. (Karlan & List, 2007 — SR-001; DOI 10.1257/aer.97.5.1774) [primary natural field experiment] Transfer: completed gifts among incumbent donors; not §25F eligibility or 24-hour timing. [Val 69 | rel3 src3 aud1 xdom2 corr2 rec0]",
+      "Fact A-F002. The Karlan–List experiment's outcome was actual donations and revenue per solicitation, not stated intention or engagement. (Karlan & List, 2007 — SR-001) Design: randomized field experiment. Transfer: high for endpoint choice. [Val 90 | rel3 src3 aud3 xdom1 corr3 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1257/aer.97.5.1774",
+     "links": [
+      "https://doi.org/10.1257/aer.97.5.1774"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-5"
+    },
+    {
+     "name": "Rondeau & List, 2008",
+     "facts": [
+      "Fact F-F016. In a Sierra Club direct-mail experiment (Rondeau & List, 2008 — SR-011), challenge/leadership-gift announcement increased participation 23% and total contributions 18%; estimates for a 1:1 match were imprecise. [Val 51 | rel2 src2 aud1 xdom2 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1016/j.jpubeco.2008.03.012",
+     "links": [
+      "https://doi.org/10.1016/j.jpubeco.2008.03.012"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-6"
+    },
+    {
+     "name": "List & Lucking-Reiley, 2002",
+     "facts": [
+      "Fact F-F003. List & Lucking-Reiley reported that increasing announced seed money from 10% to 67% produced a +560% (nearly sixfold) increase in total contributions; adding a refund policy increased donations by roughly 20%. (List & Lucking-Reiley, 2002 — SR-002; DOI 10.1086/324392) Transfer: university capital campaign; 3,000 households. [Val 56 | rel2 src3 aud1 xdom2 corr1 rec0]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1086/324392",
+     "links": [
+      "https://doi.org/10.1086/324392"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-7"
+    },
+    {
+     "name": "Becker, 2019",
+     "facts": [
+      "Fact F-F015. In a public-television fundraising experiment involving more than 10,000 members, changing a suggested amount from $100 to $95 reduced gifts of at least $90 by more than 30%; increasing the whole suggested-gift vector 20–40% reduced giving probability by about 15% with little average-gift increase. (Becker/Round Giving, 2019 — SR-010) [Val 64 | rel3 src2 aud1 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1111/ecin.12742",
+     "links": [
+      "https://doi.org/10.1111/ecin.12742"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-8"
+    },
+    {
+     "name": "Lu et al., 2026",
+     "facts": [
+      "Fact D-F042. Price-of-giving meta-analysis (Lu et al., VOLUNTAS, online 2026-01-01 — SR-019): 52 studies, 386 effects; pooled price elasticity ≈ −0.70 (95% CI −0.73 to −0.67); donors are price-sensitive. [meta-analysis] Transfer: charitable price analogue, not §25F. [Val 82 | rel3 src3 aud2 xdom2 corr2 rec2]",
+      "Fact A-F012. Gate-cleared meta-analysis (Lu et al., VOLUNTAS, online 2026-01-01 — SR-019) pools 52 studies and 386 effects on price of giving. [meta-analysis] [Val 72 | rel3 src3 aud1 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://www.cambridge.org/core/journals/voluntas/article/are-donors-sensitive-to-the-price-of-giving-a-metaanalytical-assessment/6565C6DED0D9204C6047E8C955C25C47",
+     "links": [
+      "https://www.cambridge.org/core/journals/voluntas/article/are-donors-sensitive-to-the-price-of-giving-a-metaanalytical-assessment/6565C6DED0D9204C6047E8C955C25C47"
+     ],
+     "subcategory": "Subcategory: Direct-response evidence",
+     "id": "src-1-9"
+    }
+   ]
+  },
+  {
+   "name": "Category: Charitable-giving conversion science",
+   "sources": [
+    {
+     "name": "Adena, Huck & Neyse, 2025",
+     "facts": [
+      "Fact F-F010. Adena, Huck & Neyse: \"thank you in advance\" and handwritten thank-you cards did not significantly affect donor contributions in two preregistered field studies (N=10,000 German opera house). (SR-007) [Val 67 | rel2 src3 aud1 xdom2 corr2 rec2]",
+      "Fact F-F011. Same study: response rates 1.6% control vs 1.8% \"thank you in advance\"; zero estimate precisely estimated. (SR-007) [Val 67 | rel2 src3 aud1 xdom2 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1017/eec.2025.10033",
+     "links": [
+      "https://doi.org/10.1017/eec.2025.10033"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Hornsey et al., 2026",
+     "facts": [
+      "Fact F-F012. Hornsey meta-analysis (N≈74,797): effectiveness–giving r=.34 overall; empathy–giving r=.25; measured perceived effectiveness alone r=.42. (Nat Commun 2026 — SR-008; DOI 10.1038/s41467-026-70230-8) [Val 69 | rel2 src3 aud1 xdom2 corr2 rec3]",
+      "Fact F-F013. Same meta-analysis: experimentally manipulating effectiveness had weak non-significant mean effect r=.03 (95% CI [−.10, .17]); measured perceived effectiveness r=.42. (SR-008) [Val 77 | rel3 src3 aud1 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1038/s41467-026-70230-8",
+     "links": [
+      "https://doi.org/10.1038/s41467-026-70230-8"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-1"
+    },
+    {
+     "name": "Saeri et al., 2022",
+     "facts": [
+      "Fact F-F017. Saeri et al. (2022) meta-review: pooled effect on donation behavior r=.08 (95% CI [.03, .12]); incidence r=.15 across four meta-analyses. (SR-012; DOI 10.1007/s11266-022-00499-y) [Val 79 | rel3 src3 aud1 xdom2 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1007/s11266-022-00499-y",
+     "links": [
+      "https://doi.org/10.1007/s11266-022-00499-y"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-2"
+    },
+    {
+     "name": "Bekkers et al., 2026",
+     "facts": [
+      "Fact D-F005. Bekkers et al. (2026) OSF replication screen: about 60% of replications yield similar conclusions as preceding studies. (SR-021; https://osf.io/5thj9) [replication-screen-preprint][preprint-unreviewed] [Val 77 | rel3 src2 aud2 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://osf.io/5thj9",
+     "links": [
+      "https://osf.io/5thj9",
+      "https://osf.io/5thj9"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-3"
+    },
+    {
+     "name": "Lesner & Rasmussen, 2014",
+     "facts": [
+      "Fact D-F013. Lesner & Rasmussen direct-mail field experiment (25,797 prior donors): letter focusing on one identifiable victim did not produce significantly larger donations than statistical-victim letter. (SR-022; DOI 10.1080/00036846.2014.962226) [null-result] — null ≠ proof IVE absent in all contexts. [Val 77 | rel3 src3 aud2 xdom1 corr2 rec1]",
+      "Fact D-F014. Same study: some crowding out of payments to other concurrent/future campaigns; no differential crowding by IVE vs statistical letter. (SR-022) [Val 77 | rel3 src3 aud2 xdom1 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1080/00036846.2014.962226",
+     "links": [
+      "https://doi.org/10.1080/00036846.2014.962226"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-4"
+    },
+    {
+     "name": "Social Norms meta-analysis, 2025",
+     "facts": [
+      "Fact D-F026. Social-norms meta-analysis: effects \"only found in published research and non-preregistered studies.\" (SR-029) [Val 77 | rel3 src3 aud2 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://pubmed.ncbi.nlm.nih.gov/41230884/",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/41230884/"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-5"
+    },
+    {
+     "name": "Frontiers conservation study, 2025",
+     "facts": [
+      "Fact D-F033. Zoo conservation bracelet-sales field test (2025): identifiable-victim vs group animal appeals — donations did not differ significantly (Mann–Whitney p=.55). (SR-034; DOI 10.3389/fcosc.2025.1701972) [null field test][transfer-analogue] [Val 62 | rel2 src3 aud1 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://doi.org/10.3389/fcosc.2025.1701972",
+     "links": [
+      "https://doi.org/10.3389/fcosc.2025.1701972"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-6"
+    },
+    {
+     "name": "Damgaard & Gravert, 2018",
+     "facts": [
+      "Fact A-F010. Damgaard & Gravert: reminder messages raise donations but impose costs through unsubscribes and recipient welfare effects. (SR-018) [Val 85 | rel3 src3 aud2 xdom2 corr3 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1016/j.jpubeco.2018.01.003",
+     "links": [
+      "https://doi.org/10.1016/j.jpubeco.2018.01.003"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-7"
+    },
+    {
+     "name": "Landry et al., 2006",
+     "facts": [
+      "Fact A-F005. Landry et al.: social matching between solicitor and household (race/gender) changes observed giving — not generic social proof. (SR-009; QJE 2006) [Val 72 | rel3 src3 aud1 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1162/qjec.121.2.747",
+     "links": [
+      "https://doi.org/10.1162/qjec.121.2.747"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-8"
+    },
+    {
+     "name": "Alpízar, Martinsson & Veronesi, 2026",
+     "facts": [
+      "Fact D-F020. Alpízar et al. national park experiment: suggested-donation and social-information strategies differ significantly by monetary amounts shown (not uniformly upward). (SR-025) [Val 62 | rel2 src3 aud1 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1111/ecin.70060",
+     "links": [
+      "https://doi.org/10.1111/ecin.70060"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-9"
+    },
+    {
+     "name": "Bekkers et al., 2026",
+     "facts": [
+      "Fact D-F038. Bekkers OSF (2026): findings on material costs and solicitation are more likely to replicate; material benefits and social rewards less likely. (SR-021) [replication-screen-preprint][survivor-tactics-provisional] [Val 74 | rel3 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://osf.io/5thj9",
+     "links": [
+      "https://osf.io/5thj9"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-10"
+    },
+    {
+     "name": "Small & Loewenstein, 2003/2007",
+     "facts": [
+      "Fact C-F038. Small & Loewenstein (2003; DOI 10.1023/A:1026430323551): larger donations when victim already determined/identified than undetermined. Small, Loewenstein & Slovic (2007; DOI 10.1016/j.obhdp.2006.01.005): adding statistics to identified appeal can reduce giving vs identified-only. (SR-065) [RCT/lab+field analogue] [Val 82 | rel3 src3 aud2 xdom3 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1023/A:1026430323551",
+     "links": [
+      "https://doi.org/10.1023/A:1026430323551"
+     ],
+     "subcategory": "Subcategory: Charitable-giving evidence",
+     "id": "src-2-11"
+    }
+   ]
+  },
+  {
+   "name": "Category: Education tax-credit and programme analogues",
+   "sources": [
+    {
+     "name": "Arizona DOR STO FY2024 report, 2025",
+     "facts": [
+      "Fact C-F006. ADOR FY2024 (p. 12): 75,722 original-individual donations totaling $68,271,730 through 50 STOs under Arizona's Original Individual STO credit. Urban Institute (Blagg 2025) miscites 75,772 — use ADOR primary. (SR-045; SR-050) [Val 95 | rel3 src3 aud3 xdom2 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://azdor.gov/sites/default/files/document/REPORTS_CREDITS_2025_fy2024-private-school-tuition-org-credit-report.pdf",
+     "links": [
+      "https://azdor.gov/sites/default/files/document/REPORTS_CREDITS_2025_fy2024-private-school-tuition-org-credit-report.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Georgia GOAL, 2026",
+     "facts": [
+      "Fact FR-F023. Georgia GOAL states program is oversubscribed; applicants historically approved/prorated for ~50% of amount requested; anticipates ~70% for 2027 after $30M/year cap increase. (SR-055) [Val 74 | rel3 src2 aud2 xdom1 corr2 rec3]",
+      "Fact FR-F024. Georgia GOAL process: \"apply before end of 2026 … contribution due by mid-March 2027\"; eligibility requires Georgia taxpayer with Georgia income tax liability. (SR-055) [Val 74 | rel3 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://goalscholarship.org/for_donors/",
+     "links": [
+      "https://goalscholarship.org/for_donors/"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-1"
+    },
+    {
+     "name": "GOAL audited FS, 2025",
+     "facts": [
+      "Fact GF-S001. For the year ended Dec 31, 2024, GOAL audited financials state contributions $60,832,990 and fundraising expense $244,638. (GOAL audited FS — SR-068; https://www.goalscholarship.org/docLib/20250502_2024GOALAuditedFinancialStatements.pdf) [audited financials] Transfer: aggregate fundraising intensity 244,638 ÷ 60,832,990 = 0.402% — not per-donor CAC or channel mix. [Val 85 | rel3 src3 aud2 xdom2 corr2 rec3]",
+      "Fact GF-S003. GOAL audit Note 6 for 2024 lists Marketing $81,198 (allocated to program in the functional table) and total fundraising $244,638. (SR-068) [audited financials] Transfer: marketing line exists; not paid-media CAC. [Val 77 | rel3 src3 aud2 xdom1 corr1 rec3]",
+      "Fact GF-S004. The audit states GOAL \"does not rely extensively on volunteers who directly provide services… in promoting the state income tax credit opportunity,\" but \"indirectly benefits from the development, admissions and financial aid services rendered by staff at the private schools participating,\" and that there were no donated services recorded for 2024 and 2023. (SR-068) [audited financials] Transfer: institution-attached promotion externalized to school staff — school labor is not free on system P&L. [Val 87 | rel3 src3 aud3 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://www.goalscholarship.org/docLib/20250502_2024GOALAuditedFinancialStatements.pdf",
+     "links": [
+      "https://www.goalscholarship.org/docLib/20250502_2024GOALAuditedFinancialStatements.pdf",
+      "https://www.goalscholarship.org/docLib/20250502_2024GOALAuditedFinancialStatements.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-2"
+    },
+    {
+     "name": "GOAL Form 990, 2026",
+     "facts": [
+      "Fact GF-S006. GOAL's 2024 Form 990 reports total fundraising expenses (Part IX, column (D), line 25) $244,638 and professional fundraising fees $0. (SR-069; https://www.goalscholarship.org/docLib/20260324_2024Form990.pdf ; ProPublica EIN 65-1280229) [Form 990 / ProPublica extract] Transfer: school-SSO model with no paid professional-fundraiser line. [Val 90 | rel3 src3 aud2 xdom2 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://www.goalscholarship.org/docLib/20260324_2024Form990.pdf",
+     "links": [
+      "https://www.goalscholarship.org/docLib/20260324_2024Form990.pdf",
+      "https://www.goalscholarship.org/docLib/20260324_2024Form990.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-3"
+    },
+    {
+     "name": "GOAL Services, 2026",
+     "facts": [
+      "Fact GF-S007. GOAL's services page states it provides an annual \"GOALTenders Playbook\" with strategies, correspondence, materials, and a timeline for fundraising; annual meetings on fundraising techniques; consulting on marketing materials; help cultivating business-owner contributions; and lunchtime/breakfast seminars for CPAs that qualify for CE credits. (SR-070; https://www.goalscholarship.org/participating_schools/page/goal-services) [operator site] Transfer: documents school + CPA channel existence; no conversion rates or $/donor. [Val 82 | rel3 src2 aud3 xdom2 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://www.goalscholarship.org/participating_schools/page/goal-services",
+     "links": [
+      "https://www.goalscholarship.org/participating_schools/page/goal-services",
+      "https://www.goalscholarship.org/participating_schools/page/goal-services"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-4"
+    },
+    {
+     "name": "GOAL conference post, 2025",
+     "facts": [
+      "Fact GF-S008. In an Aug 28, 2025 GOAL post, President/CEO Ben Saylor is quoted: partner schools \"take on the hard work of fundraising to make this program thrive\"; the conference hosted >270 private school leaders and a breakout on \"Maximizing the GOAL with Business Owners and CPAs.\" (SR-071; https://www.goalscholarship.org/blog/detail/goal-conference-advancing-school-choice-and-sharing-best-practices) [operator post] Transfer: institution-attached fundraising as stated operating model. [Val 82 | rel3 src2 aud3 xdom2 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://www.goalscholarship.org/blog/detail/goal-conference-advancing-school-choice-and-sharing-best-practices",
+     "links": [
+      "https://www.goalscholarship.org/blog/detail/goal-conference-advancing-school-choice-and-sharing-best-practices",
+      "https://www.goalscholarship.org/blog/detail/goal-conference-advancing-school-choice-and-sharing-best-practices"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-5"
+    },
+    {
+     "name": "Arizona DOR STO FY2024 report, 2025",
+     "facts": [
+      "Fact C-F019. Arizona DOR FY2024: total donations across four STO programs $238,401,199 (Original Ind. $68,271,730; Switcher $45,454,356; Low-Income Corp. $118,675,112; Disabled/Displaced Corp. $6,000,000). (SR-045) [Val 95 | rel3 src3 aud3 xdom2 corr3 rec2]",
+      "Fact D-F021. In 2024, Arizona reported 188,787 public-school tax-credit donations vs 75,722 Original Individual STO donations (~2.5:1; ~71% of these paired donation counts went to the public-school credit). ADOR counts donation transactions, not unique taxpayers. (ADOR public-school report + SR-045; Teach Coalition — SR-026) [Val 72 | rel3 src2 aud2 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://azdor.gov/sites/default/files/document/REPORTS_CREDITS_2025_fy2024-private-school-tuition-org-credit-report.pdf",
+     "links": [
+      "https://azdor.gov/sites/default/files/document/REPORTS_CREDITS_2025_fy2024-private-school-tuition-org-credit-report.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-6"
+    },
+    {
+     "name": "Teach Coalition, 2026",
+     "facts": [
+      "Fact D-F022. Arizona case study: donor-choice structure creates potential for reallocation rather than expansion when multiple credits coexist. (SR-026) [Val 72 | rel3 src2 aud2 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://teachcoalition.org/research/lessons-from-arizonas-tax-credit-scholarship-experience/",
+     "links": [
+      "https://teachcoalition.org/research/lessons-from-arizonas-tax-credit-scholarship-experience/"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-7"
+    },
+    {
+     "name": "Georgia DOR QEE Credit Cap, 2026",
+     "facts": [
+      "Fact C-F024. Georgia DOR: 2026 QEE Credit Cap is $120 million; $120,000,000 preapproved; $0 remaining as of January 3, 2026. (SR-046) [Val 92 | rel3 src3 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://dor.georgia.gov/2026-qualified-education-expense-credit-cap",
+     "links": [
+      "https://dor.georgia.gov/2026-qualified-education-expense-credit-cap"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-8"
+    },
+    {
+     "name": "Georgia Dept. of Audits, 2025",
+     "facts": [
+      "Fact FR-F022. Georgia official audit (report #33160): >90% of QEE credits claimed by taxpayers who donated more than once; >25% donated in all six years studied. (SR-060 — PDF gate) [Val 74 | rel3 src3 aud2 xdom1 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://audits.ga.gov/ReportSearch/download/33160",
+     "links": [
+      "https://audits.ga.gov/ReportSearch/download/33160"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-9"
+    },
+    {
+     "name": "AAA Scholarship Foundation, 2026",
+     "facts": [
+      "Fact FR-F026. Arizona corporate low-income STO cap $135,000,000 and disabled/displaced $6,000,000 for 2026–27 cap year; first-come-first-served with 20 days to fund after DOR pre-approval. (AAA — SR-056) [Val 74 | rel3 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://aaascholarships.org/donors/arizona/",
+     "links": [
+      "https://aaascholarships.org/donors/arizona/"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-10"
+    },
+    {
+     "name": "Urban Institute (Blagg), 2025",
+     "facts": [
+      "Fact C-F025. Urban Institute estimates after ramp-up 2.7–3.6 million filers may take federal credit, diverting $2.7–$6.1B annually; JCT estimates $0.5B FY2027 rising to $4.4B FY2034. (SR-050) [policy-estimate] [Val 77 | rel3 src2 aud3 xdom2 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://www.urban.org/sites/default/files/2025-09/Final_What_Comes_Next_for_Federal_Tax_Credit_Scholarships.pdf",
+     "links": [
+      "https://www.urban.org/sites/default/files/2025-09/Final_What_Comes_Next_for_Federal_Tax_Credit_Scholarships.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-11"
+    },
+    {
+     "name": "GOAL audited FS, 2025",
+     "facts": [
+      "Fact GF-S002. For the year ended Dec 31, 2023, the same audit states contributions $66,670,147 and fundraising expense $188,608. (SR-068) [audited financials] Transfer: 188,608 ÷ 66,670,147 = 0.283% — efficiency ratio only. [Val 82 | rel3 src3 aud2 xdom2 corr2 rec2]",
+      "Fact GF-S005. The audit states the Board approved administrative fees of approximately 3% for 2024 and 2023, below the allowable legal limit. (SR-068) [audited financials] Transfer: overhead ceiling context; not acquisition CAC. [Val 74 | rel2 src3 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://www.goalscholarship.org/docLib/20250502_2024GOALAuditedFinancialStatements.pdf",
+     "links": [
+      "https://www.goalscholarship.org/docLib/20250502_2024GOALAuditedFinancialStatements.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-12"
+    },
+    {
+     "name": "ALF ProPublica, 2024",
+     "facts": [
+      "Fact GF-S009. For fiscal year ending June 2024, ProPublica's extract of Arizona Leadership Foundation's Form 990 lists Contributions $47,682,000 and Professional Fundraising Fees $1,920,085. (SR-072; https://projects.propublica.org/nonprofits/organizations/451227523) [Form 990 extract] Transfer: corporate AZ STO paid-fundraiser intensity 1,920,085 ÷ 47,682,000 = 4.03% — not individual §25F CAC; not school/parish channel share. [Val 85 | rel3 src3 aud2 xdom2 corr2 rec3]",
+      "Fact GF-S010. For fiscal year ending June 2023, the same extract lists Contributions $48,830,200 and Professional Fundraising Fees $1,855,388. (SR-072) [Form 990 extract] Transfer: 1,855,388 ÷ 48,830,200 = 3.80% — same transfer limits as GF-S009. [Val 82 | rel3 src3 aud2 xdom2 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://projects.propublica.org/nonprofits/organizations/451227523",
+     "links": [
+      "https://projects.propublica.org/nonprofits/organizations/451227523",
+      "https://projects.propublica.org/nonprofits/organizations/451227523"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-13"
+    },
+    {
+     "name": "Tucson / Howard Center, 2026",
+     "facts": [
+      "Fact GF-S011. Per Howard Center/Cronkite review of STO Form 990s cited in Tucson.com, largest AZ STOs paid outside vendors about $5 million for services in fiscal 2023; over 60% of that total — $3.17 million — was paid by ALF to Muth Strategy Group and Ocotillo Processing. (SR-073; https://tucson.com/news/state-regional/education/article_36801c37-4cce-40cb-8828-8e9d7bd06464.html) [journalism citing 990s] Transfer: paid vendor scale for corporate STO; vendor payments via journalism, not primary 990 tables in this gate pass. [Val 77 | rel3 src2 aud2 xdom2 corr2 rec3]",
+      "Fact GF-S012. Per the same article citing ALF 990s, Muth Strategy Group raised 100% of ALF's annual donations from corporations in several years, including 2023 when ALF scholarships exceeded $47 million. (SR-073) [journalism citing 990s] Transfer: external paid fundraiser as sole corporate acquisition channel — corporate evidence; weak transfer to individual §25F. [Val 77 | rel3 src2 aud2 xdom2 corr2 rec3]",
+      "Fact GF-S013. The article states ALF paid 6.5% of revenue for application processing, scholarship administration, strategic communications and fundraising versus ACSTO 2.6% for a broader bundled service set (per 990-derived reporting). (SR-073) [journalism citing 990s] Transfer: comparative non-scholarship cost intensity — not CAC. [Val 72 | rel3 src2 aud2 xdom2 corr1 rec3]",
+      "Fact GF-S014. The article states Academic Opportunity of Arizona paid Desertsun Fundraising LLC $73,875 in FY2022 \"for fundraising half a million dollars\" and $98,500 for \"strategic planning services\" in 2023 (990 disclosures per article). (SR-073) [journalism citing 990s] Transfer: implied vendor take 73,875 ÷ 500,000 = 14.8% on cited engagement — vendor fee ratio, not per-donor CAC. [Val 69 | rel3 src2 aud2 xdom2 corr1 rec2]",
+      "Fact GF-S015. The article states Arizona Tuition Connection holds school sessions encouraging parent/community solicitation and customized child-photo brochures; ATC paid board president Tim Kuhn $100,000/year for advertising, 2018–2023, plus other payments per 990s. (SR-073) [journalism citing 990s + reporting] Transfer: warm parent ask + paid advertising coexist; no channel dollar split. [Val 79 | rel3 src2 aud3 xdom2 corr1 rec3]",
+      "Fact GF-S016. The article states ADOR aggregates scholarship/donation amounts and \"there does not appear to be any monitoring of vendor selection, compensation or business transactions with related parties\" (per ADOR communications quoted). (SR-073) [journalism quoting ADOR comms] Transfer: explains public null on acquisition-channel regulation — bounded to ADOR reporting scope described. [Val 62 | rel2 src2 aud2 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://tucson.com/news/state-regional/education/article_36801c37-4cce-40cb-8828-8e9d7bd06464.html",
+     "links": [
+      "https://tucson.com/news/state-regional/education/article_36801c37-4cce-40cb-8828-8e9d7bd06464.html",
+      "https://tucson.com/news/state-regional/education/article_36801c37-4cce-40cb-8828-8e9d7bd06464.html"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-14"
+    },
+    {
+     "name": "Step Up FL 990, 2024",
+     "facts": [
+      "Fact GF-S017. Step Up For Students–Florida Inc FY 2023–24 Form 990 states total fundraising expenses (Part IX, column (D), line 25) $2,016,679 and professional fundraising fees $0; ProPublica lists Contributions $881,567,760 for FYE June 2024. (SR-074/075; https://www.stepupforstudents.org/wp-content/uploads/2023-2024-990-Form-1.pdf) [Form 990] Transfer: 2,016,679 ÷ 881,567,760 = 0.229% — mixed FL contribution streams; not warm-network or paid-social CAC. [Val 82 | rel3 src3 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://www.stepupforstudents.org/wp-content/uploads/2023-2024-990-Form-1.pdf",
+     "links": [
+      "https://www.stepupforstudents.org/wp-content/uploads/2023-2024-990-Form-1.pdf",
+      "https://www.stepupforstudents.org/wp-content/uploads/2023-2024-990-Form-1.pdf"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-15"
+    },
+    {
+     "name": "Arizona Tuition Connection, 2026",
+     "facts": [
+      "Fact GF-S018. Arizona Tuition Connection publishes a tax-professionals resource page (page modified 2026-04-18) explaining individual/corporate credit mechanics and directing CPAs/EAs to related tools; it does not publish referral counts, conversion rates, or cost per referred donor. (SR-076; https://arizonatuitionconnection.com/tax-professionals/) [operator site] Transfer: CPA channel exists; performance not disclosed. [Val 77 | rel3 src2 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://arizonatuitionconnection.com/tax-professionals/",
+     "links": [
+      "https://arizonatuitionconnection.com/tax-professionals/",
+      "https://arizonatuitionconnection.com/tax-professionals/"
+     ],
+     "subcategory": "Subcategory: Education evidence",
+     "id": "src-3-16"
+    }
+   ]
+  },
+  {
+   "name": "Category: Friction, checkout, and payment completion",
+   "sources": [
+    {
+     "name": "M+R Benchmarks, 2026",
+     "facts": [
+      "Fact C-F007. M+R Website Performance: among all website visitors, 1.6% made a donation, averaging $1.33 revenue per visitor. (SR-048) [sector panel] [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]",
+      "Fact C-F008. M+R: 11% of desktop users who landed on a primary donation page completed a gift vs 8% for mobile; small nonprofits' mobile conversion 4%. (SR-048) [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]",
+      "Fact C-F009. M+R: mobile = 52% of visits but 43% of donation transactions and 28% of revenue; average gift desktop $168 vs mobile $88. (SR-048) [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]",
+      "Fact C-F010. M+R: alternative-payment availability among participating nonprofits — PayPal 79%, Google Pay 58%, Apple Pay 57%, Venmo 44% (prevalence, not causal lift). (SR-048) [Val 69 | rel2 src2 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://mrbenchmarks.com/website-performance/",
+     "links": [
+      "https://mrbenchmarks.com/website-performance/"
+     ],
+     "subcategory": "Subcategory: Friction evidence",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Baymard, 2026",
+     "facts": [
+      "Fact C-F013. Baymard ecommerce meta-analysis central estimate ~70% cart abandonment (snapshots: 70.19% from 49 studies vs 70.22% from 50+ studies). (SR-052) [meta-analysis][ecommerce analogue] [Val 64 | rel2 src2 aud2 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://baymard.com/lists/cart-abandonment-rate",
+     "links": [
+      "https://baymard.com/lists/cart-abandonment-rate"
+     ],
+     "subcategory": "Subcategory: Friction evidence",
+     "id": "src-4-1"
+    },
+    {
+     "name": "Andreoni & Serra-Garcia, 2021",
+     "facts": [
+      "Fact F-F004. Andreoni & Serra-Garcia Experiment 1: donation incidence was 31% for \"give now\" vs 45% for \"decide now, give one week later\" (50% relative increase; χ² p<.01). (SR-004) Transfer: conflicts with 24-hour cash objective. [Val 51 | rel2 src2 aud1 xdom2 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://econweb.ucsd.edu/~jandreon/Publications/JPPUBE20AndSerraGarciaTICCG.pdf",
+     "links": [
+      "https://econweb.ucsd.edu/~jandreon/Publications/JPPUBE20AndSerraGarciaTICCG.pdf"
+     ],
+     "subcategory": "Subcategory: Friction evidence",
+     "id": "src-4-2"
+    },
+    {
+     "name": "Altmann et al., 2014",
+     "facts": [
+      "Fact GF-C001. On betterplace.org (Germany), a natural field experiment randomized 683,910 website sessions across 12 cells (4×3: donation defaults €0/€10/€20/€50 × codonation defaults 5%/10%/15%) over 11 months (2012-06-08 to 2013-04-19). 22,792 completed donations (3.3% rate); €1.17m to charities. Default amounts shifted individual gift distributions (modal gift = default), but aggregate charitable donations did not change (countervailing intensive/extensive-margin effects); higher codonation defaults raised platform add-on revenue monotonically. (Altmann, Falk, Heidhues & Jayaraman, IZA DP 8680, 2014 — SR-066b; https://docs.iza.org/dp8680.pdf) [primary natural field experiment] Transfer: completed online settled gifts + amount-default UI only; not first-time, ~$1,700, 24-hour, wallets, express checkout, or amount-first-vs-details-first. Median gift ~€20. [Val 64 | rel2 src3 aud2 xdom2 corr1 rec0]"
+     ],
+     "summary": "Link to source: https://docs.iza.org/dp8680.pdf",
+     "links": [
+      "https://docs.iza.org/dp8680.pdf",
+      "https://docs.iza.org/dp8680.pdf"
+     ],
+     "subcategory": "Subcategory: Friction evidence",
+     "id": "src-4-3"
+    },
+    {
+     "name": "Stripe, 2025",
+     "facts": [
+      "Fact F-F007. In Stripe's holdback experiment, dynamically surfacing at least one additional relevant payment method beyond cards raised aggregate conversion 7.4% and revenue 12% among Stripe commerce merchants. (Stripe, 2025 — SR-006) [provider holdback experiment] Transfer: e-commerce checkout analogue; requires SGO processor A/B. [Val 74 | rel3 src2 aud2 xdom2 corr2 rec2]",
+      "Fact F-F008. Among eligible checkouts, offering Apple Pay increased conversion 22.3% and revenue 22.5% on average; separate Stripe studies reported about 2× conversion when Apple Pay was shown earlier via Express Checkout. (SR-006) [provider holdback + vendor documentation] [Val 74 | rel3 src2 aud2 xdom2 corr2 rec2]",
+      "Fact F-F009. Stripe reported US ACH Direct Debit had neutral average conversion impact while some debit methods produced incremental volume. (SR-006) [Val 62 | rel2 src2 aud2 xdom2 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://stripe.com/blog/testing-the-conversion-impact-of-50-plus-global-payment-methods",
+     "links": [
+      "https://stripe.com/blog/testing-the-conversion-impact-of-50-plus-global-payment-methods"
+     ],
+     "subcategory": "Subcategory: Friction evidence",
+     "id": "src-4-4"
+    }
+   ]
+  },
+  {
+   "name": "Category: Channels, messengers, and distribution",
+   "sources": [
+    {
+     "name": "PA DCED OSTC, current",
+     "facts": [
+      "Fact GF-S019. Across opened ADOR-facing reporting (GF-S016), PA DCED OSTC public materials, GOAL/ALF/Step Up Form 990 structures, and July 2026 gap-fill passes, no official or audited public table was found that attributes scholarship-tax-credit contributions to acquisition sources (school/parish/alumni vs paid search/social vs CPA referral) with donor counts enabling cost-per-acquired-donor. (multi-source — SR-077) [structural public-data null — multi-source] Transfer: C01 cannot be settled on observed CAC from public filings alone. [Val 87 | rel3 src2 aud3 xdom1 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://dced.pa.gov/programs/opportunity-scholarship-tax-credit-program-ostc/",
+     "links": [
+      "https://dced.pa.gov/programs/opportunity-scholarship-tax-credit-program-ostc/"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-0"
+    },
+    {
+     "name": "Häger & Adena, 2024",
+     "facts": [
+      "Fact D-F002. Germany geo-RCT (~8,000 postal codes): Save the Children Facebook video ads increased focal-charity revenue and frequency for 5+ weeks and were profitable, but showed some crowding out of donations to other similar charities. (Häger & Adena — SR-020) [Val 82 | rel3 src3 aud2 xdom2 corr2 rec2]",
+      "Fact D-F003. Same study: authors state click data may be an inappropriate proxy for donations and recommend experimental designs on donation outcomes. (SR-020) [Val 90 | rel3 src3 aud3 xdom2 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://www.gotriple.eu/documents/34JgAkzLmHQWAN6SUhjZv",
+     "links": [
+      "https://www.gotriple.eu/documents/34JgAkzLmHQWAN6SUhjZv"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-1"
+    },
+    {
+     "name": "M+R Direct Mail, 2026",
+     "facts": [
+      "Fact FR-F038. M+R Direct Mail 2026: avg gift $120 (small orgs $163); acquisition/prospecting ROI $0.41 per $1, lapsed $0.90, active donors $4.51; cost per gift $21 (active) / $69 (lapsed); 41% of mail budget to active donors, 38% to prospects. (SR-049) [Val 79 | rel3 src2 aud2 xdom1 corr3 rec3]",
+      "Fact FR-F039. Cross-channel new-donor CAC planning ranges (aggregators): all-channel ~$50–150; digital ~$30–100; email automation ~$25–45; paid search ~$58–75; Meta $100–800 cold; direct-mail acquisition ~$30–120. [estimate][aggregator ranges] — not incrementality-adjusted. [Val 74 | rel3 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://mrbenchmarks.com/direct-mail/",
+     "links": [
+      "https://mrbenchmarks.com/direct-mail/"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-2"
+    },
+    {
+     "name": "AFP / FEP Q4 2025, 2026",
+     "facts": [
+      "Fact FR-F040. FEP Q4 2025: overall retention 43.1%→43.3%; new-donor retention essentially flat. First-year new-donor retention ~19–20% from FEP Q4 2024 commentary/secondary citing FEP (not Q4 2025 headline). Ortto cites ~60% first-time lapse → $30–90 lost per $50–150 CAC. (SR-047 + secondary) [Val 77 | rel3 src2 aud2 xdom1 corr3 rec2]"
+     ],
+     "summary": "Link to source: https://afpglobal.org/news/fundraising-effectiveness-project-reports-strongest-revenue-growth-five-years-even-fewer",
+     "links": [
+      "https://afpglobal.org/news/fundraising-effectiveness-project-reports-strongest-revenue-growth-five-years-even-fewer"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-3"
+    },
+    {
+     "name": "M+R Benchmarks, 2026",
+     "facts": [
+      "Fact FR-F041. M+R Email Messaging 2026: fundraising-email CTR 0.59%; $54 revenue per 1,000 fundraising emails. (SR-048) [Val 72 | rel2 src2 aud2 xdom1 corr3 rec3]",
+      "Fact C-F012. M+R Email 2026 primary (SR-048): fundraising-email CTR 0.59% — supersedes stale 0.48% secondary summaries. [Val 67 | rel3 src1 aud3 xdom1 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://mrbenchmarks.com/website-performance/",
+     "links": [
+      "https://mrbenchmarks.com/website-performance/"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-4"
+    },
+    {
+     "name": "Castillo, Petrie & Wardell, 2014",
+     "facts": [
+      "Fact D-F017. GlobalGiving field experiment: only 7% posted Facebook wall asks; 2% sent direct messages; 1.2% of messages produced any donation. (Castillo et al. — SR-024) [Val 77 | rel3 src3 aud2 xdom1 corr2 rec1]",
+      "Fact D-F030. P2P JustGiving sample (>35,000 pages): moving from 10th to 50th percentile in Facebook-friend count associated with ~15% smaller average donation. (Scharf & Smith via CEPR — SR-024 cluster) [Val 56 | rel2 src3 aud1 xdom1 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://cepr.org/voxeu/columns/peer-peer-fundraising-and-relational-altruism-charitable-giving",
+     "links": [
+      "https://cepr.org/voxeu/columns/peer-peer-fundraising-and-relational-altruism-charitable-giving"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-5"
+    },
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact FR-F049. In bounded public search through Jul 2026, no quantified CPA-referred STO donation volume, tax-software point-of-filing donation-prompt conversion, or STO×tax-software partnership performance case study was found. (TurboTax/ACTEC — gap fact) [Val 64 | rel3 src1 aud2 xdom1 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-6"
+    },
+    {
+     "name": "NonProfit PRO / M+R summary, 2026",
+     "facts": [
+      "Fact E-F017. M+R reported organic search remained 39% of nonprofit website visits but declined month by month in 2025, linked to AI overviews and zero-click behavior. (SR-062) [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://www.nonprofitpro.com/article/mr-benchmarks-2026-what-online-giving-growth-means-for-your-donor-file/",
+     "links": [
+      "https://www.nonprofitpro.com/article/mr-benchmarks-2026-what-online-giving-growth-means-for-your-donor-file/"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-7"
+    },
+    {
+     "name": "AFP / FEP Q4 2025, 2026",
+     "facts": [
+      "Fact C-F004. AFP/FEP Q4 2025: estimated charitable dollars raised grew 5.0% (±0.5%) in 2025 vs 2024, while donor counts fell 3.6% (±0.5%). (SR-047) [Val 90 | rel3 src3 aud3 xdom1 corr2 rec3]",
+      "Fact C-F005. Same FEP release: overall donor retention edged from 43.1% to 43.3%; new-donor retention remained essentially flat. (SR-047) [Val 90 | rel3 src3 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://afpglobal.org/news/fundraising-effectiveness-project-reports-strongest-revenue-growth-five-years-even-fewer",
+     "links": [
+      "https://afpglobal.org/news/fundraising-effectiveness-project-reports-strongest-revenue-growth-five-years-even-fewer"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-8"
+    },
+    {
+     "name": "Chalkbeat, 2026",
+     "facts": [
+      "Fact GF-S020. Sonar month-recency pass on AFC plus re-open of Chalkbeat found no AFC Form 990, annual report, creative library, or funnel conversion metrics published after June 30, 2026 beyond existing Chalkbeat estimates (>$10M campaign; $100–$300+/donor estimates; Jodice \"too early to pinpoint\"). (SR-053; Chalkbeat 2026-06-30) [search null + journalism] Transfer: federal paid-acquisition CAC remains estimate-only — complements FR-F013/014/018. [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/",
+     "links": [
+      "https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-9"
+    },
+    {
+     "name": "Education Freedom Alabama, 2025",
+     "facts": [
+      "Fact GF-S021. Gap-fill pass found no ProPublica-indexed Form 990 under the trade name \"Alabama Opportunity Scholarship Fund\"; successor/legal filer Education Freedom Alabama (EIN 86-1722407, SR-078) has indexed FYE June 2023–2025 990s with ProPublica extract showing Professional Fundraising Fees $0 and no donor-source/channel/CAC fields. [retrieval null — entity-name resolution] Transfer: AL cannot supply C01 channel/CAC numerics from open sources in this pass. [Val 67 | rel2 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://projects.propublica.org/nonprofits/organizations/861722407",
+     "links": [
+      "https://projects.propublica.org/nonprofits/organizations/861722407"
+     ],
+     "subcategory": "Subcategory: Channels evidence",
+     "id": "src-5-10"
+    }
+   ]
+  },
+  {
+   "name": "Category: Timing, urgency, and follow-up",
+   "sources": [
+    {
+     "name": "Damgaard & Gravert, 2016",
+     "facts": [
+      "Fact F-F018. Damgaard & Gravert (DOI 10.1016/j.socec.2016.04.013 — SR-013): reminders increased donation likelihood and amount; deadline length did not change donation incidence; gifts cluster in first 2–3 days under \"now-or-never\" framing. [Val 51 | rel2 src2 aud1 xdom2 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1016/j.socec.2016.04.013",
+     "links": [
+      "https://doi.org/10.1016/j.socec.2016.04.013"
+     ],
+     "subcategory": "Subcategory: Timing evidence",
+     "id": "src-6-0"
+    },
+    {
+     "name": "Fundraise Up, 2026",
+     "facts": [
+      "Fact D-F031. Fundraise Up vendor A/B: moving first abandonment reminder from day 1 to within first hour raised overall donation conversions 5.7% and mobile 7–8%. (SR-032) [practitioner-ab-test][vendor] [Val 49 | rel2 src1 aud2 xdom1 corr0 rec3]"
+     ],
+     "summary": "Link to source: https://fundraiseup.com/blog/donation-abandonment/",
+     "links": [
+      "https://fundraiseup.com/blog/donation-abandonment/"
+     ],
+     "subcategory": "Subcategory: Timing evidence",
+     "id": "src-6-1"
+    },
+    {
+     "name": "Homonoff, 2018",
+     "facts": [
+      "Fact D-F032. Homonoff: 5-cent tax (loss frame) on bags reduced use ~40 pp; equivalent 5-cent bonus (gain frame) had no significant effect. (SR-033) Transfer: not charitable tax framing. [Val 59 | rel1 src3 aud1 xdom3 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1086/694640",
+     "links": [
+      "https://doi.org/10.1086/694640"
+     ],
+     "subcategory": "Subcategory: Timing evidence",
+     "id": "src-6-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: Segmentation and personalization",
+   "sources": [
+    {
+     "name": "AI chatbot study, 2024",
+     "facts": [
+      "Fact D-F039. AI chatbot study: abstract/high-level AI messages reduce credibility and donation intention vs human; effect attenuated with anthropomorphic cues. (SR-038; DOI 10.3390/jtaer20040341) [lab experiment series] [Val 64 | rel2 src3 aud2 xdom2 corr0 rec2]"
+     ],
+     "summary": "Link to source: https://doi.org/10.3390/jtaer20040341",
+     "links": [
+      "https://doi.org/10.3390/jtaer20040341"
+     ],
+     "subcategory": "Subcategory: Segmentation evidence",
+     "id": "src-7-0"
+    },
+    {
+     "name": "Virtuous & Fundraising.AI, 2026",
+     "facts": [
+      "Fact E-F018. Virtuous/Fundraising.AI survey (346 nonprofits): 92% used AI in some capacity; 7% reported major organizational-capability improvement; outcome tracking rare. (SR-063) [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]",
+      "Fact E-F019. Same survey: privacy/security concerns for 32% of regular AI users; nearly half reported no formal AI policy. (SR-063) [Val 85 | rel3 src2 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://www.nonprofitpro.com/article/nonprofit-ai-adoption-hits-92-but-only-7-see-major-impact/",
+     "links": [
+      "https://www.nonprofitpro.com/article/nonprofit-ai-adoption-hits-92-but-only-7-see-major-impact/"
+     ],
+     "subcategory": "Subcategory: Segmentation evidence",
+     "id": "src-7-1"
+    }
+   ]
+  },
+  {
+   "name": "Category: Trust, risk, and political meaning",
+   "sources": [
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact FR-F048. Politicians deploy prohibited framings: CT's Ryan Fazio called §25F \"literally free money\"; CO's Polis called opting in a \"no-brainer … leave money on the table.\" (eftccredit — SR-054) [Val 67 | rel2 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Trust evidence",
+     "id": "src-8-0"
+    },
+    {
+     "name": "Donorbox, 2025",
+     "facts": [
+      "Fact D-F034. Nonprofits face card-testing attacks using clusters of ≤$5 transactions; mitigation includes pausing forms and raising minimums. (SR-035) [Val 69 | rel3 src1 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://donorbox.org/nonprofit-blog/how-to-overcome-credit-card-testing-attacks",
+     "links": [
+      "https://donorbox.org/nonprofit-blog/how-to-overcome-credit-card-testing-attacks"
+     ],
+     "subcategory": "Subcategory: Trust evidence",
+     "id": "src-8-1"
+    },
+    {
+     "name": "DellaVigna, List & Malmendier, 2012",
+     "facts": [
+      "Fact D-F019. DellaVigna, List & Malmendier door-to-door: advance opt-out flyer reduced opening 9–25%; Do-Not-Disturb opt-out reduced giving 28–42% (concentrated in <$10 gifts); structural social-pressure cost ≈$3.80 in-state / $1.40 out-of-state. (SR-015; DOI 10.1093/qje/qjr050) [Val 92 | rel3 src3 aud3 xdom2 corr3 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1093/qje/qjr050",
+     "links": [
+      "https://doi.org/10.1093/qje/qjr050"
+     ],
+     "subcategory": "Subcategory: Trust evidence",
+     "id": "src-8-2"
+    },
+    {
+     "name": "Reyniers & Bhalla, 2013",
+     "facts": [
+      "Fact D-F029. Reyniers & Bhalla (2013) peer-pressure experiment: paired donors gave more but reported being significantly less happy controlling for amount (\"reluctant altruism\"). (SR-031; JDM PDF) [Val 67 | rel2 src3 aud2 xdom2 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://journal.sjdm.org/12/12115/jdm12115.pdf",
+     "links": [
+      "https://journal.sjdm.org/12/12115/jdm12115.pdf"
+     ],
+     "subcategory": "Subcategory: Trust evidence",
+     "id": "src-8-3"
+    },
+    {
+     "name": "The Conversation, 2025",
+     "facts": [
+      "Fact D-F035. The Conversation: fraudulent/stolen-fund donations are not eligible for deductions and may require return of funds; good-faith recipient defenses are narrow. (SR-036) [expert journalism] [Val 74 | rel3 src2 aud3 xdom1 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://theconversation.com/before-celebrating-big-gifts-charities-must-watch-out-for-fake-donors-262470",
+     "links": [
+      "https://theconversation.com/before-celebrating-big-gifts-charities-must-watch-out-for-fake-donors-262470"
+     ],
+     "subcategory": "Subcategory: Trust evidence",
+     "id": "src-8-4"
+    },
+    {
+     "name": "Victorian Dept of Education, 2025",
+     "facts": [
+      "Fact D-F036. Victorian parent-payment policy: contributions must be voluntary, without coercion; students must not be refused instruction if parents do not pay. (SR-037) [Val 67 | rel2 src3 aud2 xdom1 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://www2.education.vic.gov.au/pal/parent-payment/policy",
+     "links": [
+      "https://www2.education.vic.gov.au/pal/parent-payment/policy"
+     ],
+     "subcategory": "Subcategory: Trust evidence",
+     "id": "src-8-5"
+    }
+   ]
+  },
+  {
+   "name": "Category: Measurement, causality, and unit economics",
+   "sources": [
+    {
+     "name": "Brodersen et al., 2015",
+     "facts": [
+      "Fact GF-M003. CausalImpact constructs a synthetic counterfactual for a treated region from donor control time series when randomized geo holdout is unavailable. (Brodersen et al., 2015 — SR-067; https://doi.org/10.1214/14-AOAS788) [peer-reviewed primary] Transfer: fallback when too few clusters for RCT; weaker causal ID than randomization. [Val 72 | rel2 src3 aud2 xdom2 corr2 rec1]",
+      "Fact GF-M004. CausalImpact is quasi-experimental; validity depends on pre-period fit, donor-pool quality, and stable treated–control relationship — not randomized assignment. (Brodersen et al., 2015 — SR-067) [peer-reviewed primary] Transfer: synthetic control unsuitable as primary budget allocator without RCT calibration. [Val 72 | rel3 src2 aud2 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1214/14-AOAS788",
+     "links": [
+      "https://doi.org/10.1214/14-AOAS788",
+      "https://doi.org/10.1214/14-AOAS788"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-0"
+    },
+    {
+     "name": "Johnson, Lewis & Nubbemeyer, 2017",
+     "facts": [
+      "Fact GF-M012. Ghost/predicted-ghost ads require ad-platform implementation of simulated auctions and logging; an advertiser buying through standard self-serve Meta/Google cannot deploy auction-level ghost bidding without platform Conversion/Lift products. (Johnson et al. 2017 + Google Think — SR-083/SR-084) [peer-reviewed primary + platform doc] Transfer: forces reliance on platform lift studies or geo holdout for paid channels. [Val 79 | rel3 src2 aud3 xdom1 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1509/jmr.15.0297",
+     "links": [
+      "https://doi.org/10.1509/jmr.15.0297"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-1"
+    },
+    {
+     "name": "Johari et al., 2017",
+     "facts": [
+      "Fact GF-M024. Johari et al. (KDD 2017): continuous monitoring of standard fixed-horizon tests at nominal α=0.05 can inflate realized false-positive rates by ~5–10× (e.g., well above 30% under realistic peeking); approaches 100% if peeking continues indefinitely under the null. (SR-091; DOI 10.1145/3097983.3097992) [peer-reviewed primary] Transfer: fixed-budget launch tests must pre-register looks or use α-spending. [Val 87 | rel3 src3 aud3 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1145/3097983.3097992",
+     "links": [
+      "https://doi.org/10.1145/3097983.3097992"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-2"
+    },
+    {
+     "name": "Kohavi et al., 2008",
+     "facts": [
+      "Fact F-F019. Randomized holdout compares exposed vs withheld completed-contribution rates; causal incremental rate is treatment minus control when randomization and exposure isolation hold. (Kohavi et al., Data Mining and Knowledge Discovery — DOI 10.1007/s10618-008-0114-1; replaces SR-064) [Val 92 | rel3 src3 aud3 xdom2 corr3 rec1]",
+      "Fact F-F020. Last-touch or platform-attributed conversions cannot alone identify campaign-caused contributions; holdout/control design estimates counterfactual. (Kohavi et al. — replaces SR-064) [Val 92 | rel3 src3 aud3 xdom2 corr3 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1007/s10618-008-0114-1",
+     "links": [
+      "https://doi.org/10.1007/s10618-008-0114-1"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-3"
+    },
+    {
+     "name": "Lilly Family School, 2026",
+     "facts": [
+      "Fact D-F025. Lilly School OBBB projection: net −$5.69B/year total giving vs prior law while +~8 million households may give. (SR-028) [Val 72 | rel2 src3 aud2 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://philanthropy.indianapolis.iu.edu/news-events/news/_news/2026/less-charitable-giving-more-givers-likely-with-obbb-tax-changes-compared-to-previous-law-study-finds.html",
+     "links": [
+      "https://philanthropy.indianapolis.iu.edu/news-events/news/_news/2026/less-charitable-giving-more-givers-likely-with-obbb-tax-changes-compared-to-previous-law-study-finds.html"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-4"
+    },
+    {
+     "name": "Saeri et al., 2022",
+     "facts": [
+      "Fact D-F037. Saeri et al. (2022) meta-review warns that low certainty in pooled intervention effects reflects limitations in included reviews, including neglected publication bias — not that preregistration inconsistency was quantified as a driver. (SR-012; DOI 10.1007/s11266-022-00499-y) [Val 77 | rel3 src3 aud2 xdom1 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1007/s11266-022-00499-y",
+     "links": [
+      "https://doi.org/10.1007/s11266-022-00499-y"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-5"
+    },
+    {
+     "name": "NonProfit PRO / M+R summary, 2026",
+     "facts": [
+      "Fact E-F015. M+R 2026 benchmark (180 nonprofits): average online revenue rose 15% in 2025; December contributed 37% of annual online revenue. (SR-062) [Val 90 | rel3 src2 aud3 xdom2 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://www.nonprofitpro.com/article/mr-benchmarks-2026-what-online-giving-growth-means-for-your-donor-file/",
+     "links": [
+      "https://www.nonprofitpro.com/article/mr-benchmarks-2026-what-online-giving-growth-means-for-your-donor-file/"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-6"
+    },
+    {
+     "name": "Giving USA 2026",
+     "facts": [
+      "Fact C-F001. Giving USA 2026: total U.S. charitable giving in 2025 estimated $617.20 billion (+5.7% current / +3.0% real). (SR-040) [Val 79 | rel2 src3 aud2 xdom1 corr3 rec3]",
+      "Fact C-F003. Giving USA 2026: 2025 giving to education recipients $92.01B (+11.7% current / +8.9% real). (SR-040) [Val 82 | rel3 src3 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://philanthropy.indianapolis.iu.edu/news-events/news/_news/2026/giving-usa-report-2026.html",
+     "links": [
+      "https://philanthropy.indianapolis.iu.edu/news-events/news/_news/2026/giving-usa-report-2026.html"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-7"
+    },
+    {
+     "name": "Landry et al., 2006",
+     "facts": [
+      "Fact F-F014. Landry et al. NBER page confirms bibliographic provenance of QJE charitable solicitation field experiment but not precise effect estimate on stub page. (SR-009 NBER) Citation-gate: retrieve full paper before effect-size use. [Val 54 | rel2 src3 aud1 xdom1 corr1 rec0]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1162/qjec.121.2.747",
+     "links": [
+      "https://doi.org/10.1162/qjec.121.2.747"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-8"
+    },
+    {
+     "name": "GeoCUTS (Eckles et al.), 2019",
+     "facts": [
+      "Fact GF-M005. Geo-experiment failure mode: users or query traffic crossing geo boundaries creates interference that violates independence between treatment and control geos (SUTVA violation). (Eckles, Karrer & Ugander / GeoCUTS — SR-079; https://dl.acm.org/doi/10.1145/3292500.3330778) [peer-reviewed primary] Transfer: SGO must audit impression logs by ZIP/DMA during geo tests. [Val 82 | rel3 src2 aud3 xdom2 corr2 rec2]"
+     ],
+     "summary": "Link to source: https://dl.acm.org/doi/10.1145/3292500.3330778",
+     "links": [
+      "https://dl.acm.org/doi/10.1145/3292500.3330778",
+      "https://dl.acm.org/doi/10.1145/3292500.3330778"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-9"
+    },
+    {
+     "name": "Geo-holdout playbook, 2026",
+     "facts": [
+      "Fact GF-M007. Practitioner guidance aligned with cluster-trial math: avoid holdout geos with fewer than ~30 conversions per week; run ~2–4 weeks minimum for stable geo-lift detection. (Geo-holdout practitioner literature — SR-080) [estimate][practitioner guidance] Transfer: pre-2027 power planning for verified ≤24h gifts by geo. [Val 72 | rel3 src1 aud3 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://boomingventure.com/incrementality-testing-geo-holdout-playbook/",
+     "links": [
+      "https://boomingventure.com/incrementality-testing-geo-holdout-playbook/"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-10"
+    },
+    {
+     "name": "Lewis & Reiley, 2016",
+     "facts": [
+      "Fact GF-M009. Lewis & Reiley randomized display RCT: control group received unrelated PSA/charity ads at the same inventory slots and impression volume as treatment retail ads. (Lewis & Reiley, Marketing Science 2016 — SR-081; DOI 10.1287/mksc.2016.0998) [peer-reviewed primary] Transfer: PSA control pattern applicable when platform offers lift study with neutral creative arm. [Val 79 | rel3 src3 aud2 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1287/mksc.2016.0998",
+     "links": [
+      "https://doi.org/10.1287/mksc.2016.0998"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-11"
+    },
+    {
+     "name": "Lewis & Reiley, 2014",
+     "facts": [
+      "Fact GF-M010. Lewis & Reiley measured incremental household-level purchases (mostly offline/brick-and-mortar) in a randomized Yahoo display experiment; 93% of measured lift was offline sales at matched households. (Lewis & Reiley, QME 2014 — SR-082; DOI 10.1007/s11129-014-9146-6) [peer-reviewed primary] Transfer: outcome analogue is verified completed gift, not click/intent. [Val 72 | rel2 src3 aud2 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1007/s11129-014-9146-6",
+     "links": [
+      "https://doi.org/10.1007/s11129-014-9146-6"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-12"
+    },
+    {
+     "name": "Johnson, Lewis & Nubbemeyer, 2017",
+     "facts": [
+      "Fact GF-M011. Predicted ghost ads run a simulated auction including the focal ad for both treatment and control users to tag would-have-been exposure; platform logs counterfactual impressions. (Johnson, Lewis & Nubbemeyer, JMR 2017 — SR-083; DOI 10.1509/jmr.15.0297) [peer-reviewed primary] Transfer: auction-time simulated-auction mechanism; not self-deployable by SGO without platform lift infrastructure. [Val 72 | rel2 src3 aud2 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1509/jmr.15.0297",
+     "links": [
+      "https://doi.org/10.1509/jmr.15.0297"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-13"
+    },
+    {
+     "name": "Gordon et al., 2019",
+     "facts": [
+      "Fact GF-M013. Gordon et al. find observational ad-effectiveness estimates often fail to match RCT benchmarks and generally overestimate effectiveness versus randomized Facebook experiments (with exceptions where observational methods underestimate). (Gordon et al., Marketing Science 2019 — SR-085; DOI 10.1287/mksc.2018.1135) [peer-reviewed primary] Transfer: observational matchback/clean-room joins cannot replace holdouts for budget allocation. [Val 87 | rel3 src3 aud3 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.1287/mksc.2018.1135",
+     "links": [
+      "https://doi.org/10.1287/mksc.2018.1135"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-14"
+    },
+    {
+     "name": "Blake et al., 2015",
+     "facts": [
+      "Fact GF-M014. Blake et al. eBay paid-search holdout: brand-keyword ads show no measurable short-term incremental sales; platform-attributed returns can exceed causal lift. (Blake, Nosko & Tadelis, Econometrica 2015 — SR-086; DOI 10.3982/ECTA12423) [peer-reviewed primary] Transfer: platform-attributed ROAS can overstate causal lift (brand/search analogue to SGO name recognition). [Val 72 | rel2 src3 aud2 xdom2 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://doi.org/10.3982/ECTA12423",
+     "links": [
+      "https://doi.org/10.3982/ECTA12423"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-15"
+    },
+    {
+     "name": "Google ADH privacy checks, 2026",
+     "facts": [
+      "Fact GF-M015. Google ADH aggregation thresholds: ~20 unique users/row (default noise-injection mode), ~50/row (legacy difference-check mode), ~10/row (click+conversion-only queries); rows below threshold are filtered; policy prohibits disaggregating filtered rows. (Google ADH privacy checks — SR-087; https://developers.google.com/ads-data-hub/marketers/guides/privacy-checks) [platform technical doc] Transfer: donor-level or small-segment cross-channel matchback suppressed. [Val 95 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "Fact GF-M016. ADH static checks block queries exporting user identifiers or applying disallowed functions to user-level fields. (SR-087) [platform technical doc] Transfer: clean room cannot output person-level crosswalk for incrementality proof. [Val 74 | rel2 src3 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://developers.google.com/ads-data-hub/marketers/guides/privacy-checks",
+     "links": [
+      "https://developers.google.com/ads-data-hub/marketers/guides/privacy-checks",
+      "https://developers.google.com/ads-data-hub/marketers/guides/privacy-checks"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-16"
+    },
+    {
+     "name": "LiveRamp clean room, 2026",
+     "facts": [
+      "Fact GF-M017. LiveRamp clean rooms enforce k-minimization (crowd size) on outputs; for individual-level data with free-form partner queries, vendor cites ~100 unique users as high industry-standard threshold (e.g., Amazon Marketing Cloud); input aggregation-threshold rules preferred over output k-min when partners author queries. (LiveRamp — SR-088; https://docs.liveramp.com/connect/en/understanding-liveramp-clean-room-privacy-and-governance-controls.html) [vendor methodology] Transfer: cross-channel dedup in clean rooms is reporting-layer only; sub-100-user donor segments suppressed. [Val 74 | rel3 src2 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://docs.liveramp.com/connect/en/understanding-liveramp-clean-room-privacy-and-governance-controls.html",
+     "links": [
+      "https://docs.liveramp.com/connect/en/understanding-liveramp-clean-room-privacy-and-governance-controls.html",
+      "https://docs.liveramp.com/connect/en/understanding-liveramp-clean-room-privacy-and-governance-controls.html"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-17"
+    },
+    {
+     "name": "Meta AMM Terms (Segwise), 2025",
+     "facts": [
+      "Fact GF-M018. Meta Advanced Mobile Measurement (AMM) Terms (effective June 17, 2025 per secondary summary): external sharing permitted only as aggregated, anonymous statistics that cannot reasonably identify an individual. (Segwise summary — SR-089; https://segwise.ai/blog/meta-advanced-mobile-measurement-terms-2025-guide) [platform terms via secondary guide] Transfer: agency/coalition reporting must stay aggregate. [Val 69 | rel3 src1 aud3 xdom1 corr1 rec3]",
+      "Fact GF-M019. Meta AMM Terms prohibit using measurement data for audience creation, retargeting, cross-context behavioral advertising, or cross-platform user profiling (per secondary summary). (SR-089) [platform terms via secondary guide] Transfer: building cross-platform donor propensity models from AMM data risks ToS breach. [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://segwise.ai/blog/meta-advanced-mobile-measurement-terms-2025-guide",
+     "links": [
+      "https://segwise.ai/blog/meta-advanced-mobile-measurement-terms-2025-guide",
+      "https://segwise.ai/blog/meta-advanced-mobile-measurement-terms-2025-guide"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-18"
+    },
+    {
+     "name": "Meta CAPI deduplication, 2026",
+     "facts": [
+      "Fact GF-M020. Meta Pixel↔CAPI deduplication discards duplicate events when eventID/event_id and event/event_name match within the same Pixel ID within 48 hours. (Meta developer docs — SR-090; https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events) [platform technical doc] Transfer: intra-Meta dedup only. [Val 95 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "Fact GF-M021. Meta documentation states Pixel↔CAPI deduplication applies to redundant browser↔server events within Meta; it does not document cross-platform deduplication (Meta↔Google). (SR-090) [platform technical doc] Transfer: summing Meta + Google conversion counts overstates portfolio lift — [platform constraint], not established cross-vendor fact. [Val 97 | rel3 src3 aud3 xdom2 corr3 rec3]"
+     ],
+     "summary": "Link to source: https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+     "links": [
+      "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-19"
+    },
+    {
+     "name": "MetricGate Pocock, 2026",
+     "facts": [
+      "Fact GF-M025. Pocock-type group-sequential designs inflate maximum required sample size by roughly ~16% (K=2 looks), ~21% (K=4), and ~24% (K=5) versus a single-look fixed-horizon test at the same overall α and power (clinical-style one-sided α=0.025, 90% power context on secondary source). (MetricGate — SR-092; https://metricgate.com/docs/sample-size-pocock-group-sequential/) [secondary citing standard formula] Transfer: fixed §25F acquisition budget pays sample-size penalty for interim monitoring. [Val 69 | rel2 src2 aud2 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://metricgate.com/docs/sample-size-pocock-group-sequential/",
+     "links": [
+      "https://metricgate.com/docs/sample-size-pocock-group-sequential/",
+      "https://metricgate.com/docs/sample-size-pocock-group-sequential/"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-20"
+    },
+    {
+     "name": "Bergemann et al., 2026",
+     "facts": [
+      "Fact GF-M026. Bergemann et al. (2026 preprint): under stated asymptotic conditions, Lan–DeMets α-spending preserves Type I error across interim looks for win-ratio U-statistics. (SR-093; https://arxiv.org/abs/2601.22525) [preprint-unreviewed] Transfer: legitimate interim looks under fixed budget if pre-registered. [Val 56 | rel2 src2 aud1 xdom2 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://arxiv.org/abs/2601.22525",
+     "links": [
+      "https://arxiv.org/abs/2601.22525",
+      "https://arxiv.org/abs/2601.22525"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-21"
+    },
+    {
+     "name": "Google Think incrementality, 2023",
+     "facts": [
+      "Fact GF-M031. Google documents Conversion Lift in user-based tests (smaller budgets) and geography-based tests using first-party conversion data without relying on cookies. (Google Think — SR-084; https://business.google.com/ca-en/think/measurement/incrementality-testing/) [platform practitioner doc] Transfer: user lift viable on owned lists; geo lift for cookieless national paid media. [Val 79 | rel3 src2 aud3 xdom2 corr2 rec1]",
+      "Fact GF-M032. Google states geo-based Conversion Lift uses methods including Trimmed Match and time-based regression. (SR-084) [platform practitioner doc] Transfer: vendor-implemented geo lift; SGO cannot replicate internals. [Val 59 | rel2 src2 aud2 xdom2 corr1 rec1]",
+      "Fact GF-M033. Google Think incrementality article labels users exposed to the campaign as \"control\" and users withheld from ads as \"treatment\" — inverted vs. standard RCT terminology. (SR-084) [platform practitioner doc][documentation error] Transfer: pre-register arm definitions explicitly. [Val 64 | rel2 src2 aud3 xdom1 corr1 rec1]"
+     ],
+     "summary": "Link to source: https://business.google.com/ca-en/think/measurement/incrementality-testing/",
+     "links": [
+      "https://business.google.com/ca-en/think/measurement/incrementality-testing/",
+      "https://business.google.com/ca-en/think/measurement/incrementality-testing/"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-22"
+    },
+    {
+     "name": "Stripe A/B testing docs, 2026",
+     "facts": [
+      "Fact GF-M027. Stripe payment-method A/B tests are Dashboard-only (no API); one experiment per payment-method configuration at a time. (Stripe — SR-094; https://docs.stripe.com/payments/a-b-testing) [platform technical doc] Transfer: limits programmatic experiment orchestration. [Val 90 | rel3 src3 aud3 xdom1 corr2 rec3]",
+      "Fact GF-M028. Stripe states ~80,000 sessions needed for 80% power to detect a 1% (100 basis-point) conversion-rate change at 5% significance with a 50/50 treatment/control split. (SR-094) [platform technical doc] Transfer: wallet/payment-method tests need large N; distinct from channel incrementality holdouts. [Val 92 | rel3 src3 aud3 xdom2 corr2 rec3]",
+      "Fact GF-M029. Stripe native A/B scope is payment-method mix on Payment Element/Checkout — not arbitrary donation-form copy, §25F disclosure UX, or landing-page creative. (SR-094) [platform technical doc] Transfer: checkout UX experiments require separate stack. [Val 90 | rel3 src3 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://docs.stripe.com/payments/a-b-testing",
+     "links": [
+      "https://docs.stripe.com/payments/a-b-testing",
+      "https://docs.stripe.com/payments/a-b-testing"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-23"
+    },
+    {
+     "name": "Stripe webhooks, 2026",
+     "facts": [
+      "Fact GF-M030. Stripe webhooks deliver server-side payment events (e.g., checkout.session.completed, payment_intent.succeeded) so integrations can automatically trigger reactions; Stripe warns to verify webhook signatures before acting on events. (Stripe webhooks — SR-095; https://docs.stripe.com/webhooks) [platform technical doc] Transfer: server-side payment signal pattern for verified gift logging. [Val 92 | rel3 src3 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://docs.stripe.com/webhooks",
+     "links": [
+      "https://docs.stripe.com/webhooks",
+      "https://docs.stripe.com/webhooks"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-24"
+    },
+    {
+     "name": "Stripe A/B testing docs, 2026",
+     "facts": [
+      "Fact GF-M034. Stripe randomizes payment A/B sessions on UserAgent + IP address + date; converted_transaction_count can exceed 1 if the same customer purchases multiple times in one day. (SR-094) [platform technical doc] Transfer: session-level randomization ≠ donor-level identity. [Val 74 | rel2 src3 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://docs.stripe.com/payments/a-b-testing",
+     "links": [
+      "https://docs.stripe.com/payments/a-b-testing"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-25"
+    },
+    {
+     "name": "Vaver & Koehler, 2011",
+     "facts": [
+      "Fact GF-M001. Geo experiments randomly assign non-overlapping geographic units to treatment and control and estimate causal lift from geo-targeted ad spend versus a response metric (typically via regression on pre/post geo aggregates). (Vaver & Koehler, 2011 — SR-066; https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/38355.pdf) [peer-reviewed primary] Transfer: e-commerce geo-lift methods transfer to national SGO paid-social holdouts when outcome is gifts by geo. [Val 82 | rel3 src3 aud2 xdom3 corr2 rec1]"
+     ],
+     "summary": "Link to source: https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/38355.pdf",
+     "links": [
+      "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/38355.pdf",
+      "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/38355.pdf"
+     ],
+     "subcategory": "Subcategory: Measurement evidence",
+     "id": "src-9-26"
+    }
+   ]
+  },
+  {
+   "name": "Category: Current market and emerging tools",
+   "sources": [
+    {
+     "name": "NonProfit PRO / Donorbox, 2025",
+     "facts": [
+      "Fact E-F020. Donorbox 2025 platform data: cards 82.89% of volume; Stripe Link 63.19% of digital-wallet donations. (Donorbox, 2026-04-08) [vendor-data] [Val 69 | rel3 src1 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://www.nonprofitpro.com/article/donorbox-launches-omnigive-donation-form-giving-nonprofits-fundraising-flexibility/",
+     "links": [
+      "https://www.nonprofitpro.com/article/donorbox-launches-omnigive-donation-form-giving-nonprofits-fundraising-flexibility/"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-0"
+    },
+    {
+     "name": "Georgia GOAL, 2026",
+     "facts": [
+      "Fact FR-F030. Georgia GOAL launched \"American GOAL Scholarship Program\" for federal §25F while retaining state program. (SR-055) [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://goalscholarship.org/for_donors/",
+     "links": [
+      "https://goalscholarship.org/for_donors/"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-1"
+    },
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact FR-F029. Step Up For Students launched the Step Up, Step Further Scholarship Fund as its dedicated Florida §25F SGO vehicle (operator announcement Jan 28, 2026); site live at stepupstepfurther.org. Separate 501(c)(3) status is operator-described, not independently verified in IRS EO BMF in this gate pass. (SR-054; stepupstepfurther.org) [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-2"
+    },
+    {
+     "name": "Fundraise Up, 2025",
+     "facts": [
+      "Fact FR-F036. [vendor/commerce secondary] Reported CRO ranges: multistep forms ~22.6% conversion vs ~10–12% single-page; mobile-responsive pages ~34% better; Shop Pay up to 50% higher than guest checkout — outcome definitions vary; not independent nonprofit RCTs. [Val 59 | rel2 src1 aud2 xdom1 corr2 rec3]",
+      "Fact FR-F037. Fundraise Up claims customers average 28% donation-page conversion vs 12% M+R industry average, up to 3× higher conversion, ~30% larger average gifts, 2.5-minute completion. (SR-058) [vendor-claim] [Val 59 | rel2 src1 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://fundraiseup.com/blog/average-conversion-nonprofit/",
+     "links": [
+      "https://fundraiseup.com/blog/average-conversion-nonprofit/"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-3"
+    },
+    {
+     "name": "NonProfit PRO / Donorbox, 2025",
+     "facts": [
+      "Fact E-F011. Donorbox reported OmniGive processed 1.4 million donations totaling $176 million since 2025 release; digital wallets accounted for 20% of Donorbox donations. (SR-061) [vendor-release] [Val 67 | rel3 src1 aud3 xdom1 corr1 rec2]"
+     ],
+     "summary": "Link to source: https://www.nonprofitpro.com/article/donorbox-launches-omnigive-donation-form-giving-nonprofits-fundraising-flexibility/",
+     "links": [
+      "https://www.nonprofitpro.com/article/donorbox-launches-omnigive-donation-form-giving-nonprofits-fundraising-flexibility/"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-4"
+    },
+    {
+     "name": "Treasury press release, 2026",
+     "facts": [
+      "Fact C-F033. Treasury (June 10, 2026): proposed regulations expected by end of September 2026; states, SGOs, and taxpayers expected to rely on proposed regs for tax year 2027. (SR-042) [Val 90 | rel3 src3 aud3 xdom1 corr2 rec3]"
+     ],
+     "summary": "Link to source: https://home.treasury.gov/news/press-releases/sb0527",
+     "links": [
+      "https://home.treasury.gov/news/press-releases/sb0527"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-5"
+    },
+    {
+     "name": "EFTC CPA guide, 2026",
+     "facts": [
+      "Fact E-F006. As of 2026-07-10 (EFTC CPA guide), no state had opened SGO certification and the credit-claim form had not been published; Treasury proposed regs expected by end-September 2026. (SR-054; SR-042) [Val 69 | rel3 src1 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "Subcategory: Current evidence",
+     "id": "src-10-6"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Computed legal-state routing can raise qualified count relative to an identical noncomputed ladder",
+   "text": "Computed legal-state routing can raise qualified count relative to an identical noncomputed ladder. When every visible element is held constant except the basis for default and option selection, defaults and options chosen from computed declared legal state should increase campaign-qualified 24-hour first-contribution count relative to a simple, compliant noncomputed ladder. The cross-domain bridge joins legal offer and household economics, direct-response offer design, and checkout completion. Support comes from F-F015 (suggested-gift vectors alter participation) and GF-C001 (defaults shift distributions without aggregate lift), while FR-F004, D-F023, FR-F045, and E-F007 establish why a universal cap anchor is incomplete. Opposing evidence: GF-C001 cautions aggregate lift; no §25F routing RCT exists (C-F037). 2027 disconfirmer: computed arm fails to exceed matched noncomputed arm on ITT primary count. Feature implication: Computed Amount Router.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-3",
+    "src-4-4",
+    "src-3-14",
+    "src-1-5"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Express wallets are a conditional payment-route hypothesis, not an all-funnel conversion claim",
+   "text": "Express wallets are a conditional payment-route hypothesis, not an all-funnel conversion claim. Among pre-specified wallet-eligible entrants who pass the fixed quiz before route exposure, express-wallet routing may raise Stage-2 route-ITT campaign-qualified-24h count over an equivalent-disclosure conventional route without violating frozen safety, accessibility, or comprehension bounds. The bridge joins checkout/payment completion, legal comprehension, and fraud controls. F-F007/F-F008 support commerce friction reduction; ES033 and C-F008–C-F009 bound ticket-size and mobile transfer limits. Opposing evidence: no high-ticket nonprofit causal test; commerce/vendor magnitude gap at ~$1,700. 2027 disconfirmer: Stage-2 primary null/negative or any guardrail breach. Feature implication: Conditional Wallet Route.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-4",
+    "src-3-14",
+    "src-10-3",
+    "src-9-23",
+    "src-5-7"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "A governed institution-attached channel can win allocation only by beating a prespecified paid comparator against a comm",
+   "text": "A governed institution-attached channel can win allocation only by beating a prespecified paid comparator against a common baseline. A governed partner channel earns allocation only if treatment-control incremental campaign-qualified-24h count per fully loaded resource dollar exceeds a prespecified paid comparator while passing frozen voluntariness vetoes. The bridge joins channels/distribution, trust/voluntary choice, and causal measurement. GF-S001–GF-S008 and GF-S019 document mechanism and the public CAC null; D-F019, D-F029, and D-F036 supply pressure/voluntariness counterevidence. Opposing evidence: FR-F013–FR-F018 are conflicting estimates only. 2027 disconfirmer: partner treatment fails resource-normalized primary or breaches a veto. Feature implication: Governed Partner Channel Bake-Off (DOK 2/I2—not a surviving DOK 4).",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-14",
+    "src-9-3",
+    "src-9-14",
+    "src-5-9",
+    "src-5-10"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Classification-gated recovery can preserve welfare while remaining noninferior on qualified count",
+   "text": "Classification-gated recovery can preserve welfare while remaining noninferior on qualified count. A classification-gated recovery policy can be noninferior to undifferentiated neutral recovery on campaign-qualified-24h count while superior on a frozen welfare composite and pressure veto. The bridge joins timing/follow-up, checkout failure states, and voluntariness. F-F018, A-F010, D-F031, and ES023 supply opposing directional evidence. Opposing evidence: D-F031 supports faster reminders on count; sparse immutable-failure classes may lack power. 2027 disconfirmer: failure of either conjunct—noninferiority or welfare superiority. Feature implication: Classification-Gated Recovery Policy.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-9-23"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "A post-quiz 1:1 match can justify its subsidy only if it raises qualified count within a nondepleting shared trial cap",
+   "text": "A post-quiz 1:1 match can justify its subsidy only if it raises qualified count within a nondepleting shared trial cap. A fully funded, auditable 1:1 match shown after quiz pass can justify its subsidy only if it raises campaign-qualified-24h count, remains below a frozen marginal total-resource cost threshold, and passes comprehension and pressure vetoes. The bridge joins direct-response offer design, legal comprehension, and fixed-budget allocation. F-F001 supports match mechanism; F-F018 rejects generic deadline length effects. Opposing evidence: F-F001 is prior-donor mail, not cold §25F traffic; C05 DOK 4 failed—insight remains DOK 3 test backlog and Playbook #2. 2027 disconfirmer: any conjunct fails—no count lift, excess marginal resource cost, or veto breach. Feature implication: Post-Quiz Auditable Match Ledger (test backlog).",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-2",
+    "src-9-19",
+    "src-9-10"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Let declared tax facts set the amount ladder—not a $1,700 house default.",
+   "feature": "Computed Amount Router — frozen, versioned rules applied to declared inputs returning provisional zero / partial / full / cannot-estimate amount states.",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current market practice commonly starts with the statutory cap or a generic suggested-amount ladder; selecting provisional defaults from versioned, donor-declared tax facts is plausibly under-adopted (market / mild).",
+   "nonObviousAngle": "The treatment changes the basis selecting checkout defaults—not generic personalization, more options, or better layout.",
+   "elaboration": "Ordinary-charity evidence shows suggested amounts and defaults shift participation and gift distributions (F-F015; Becker/Round Giving, 2019 — https://doi.org/10.1111/ecin.12742), while Betterplace defaults shifted distributions without aggregate donation lift (GF-C001; Altmann et al., IZA DP 8680, 2014 — https://docs.iza.org/dp8680.pdf). Legal facts establish why $1,700 is not universally meaningful: the Section 25F (Federal Scholarship Tax Credit) credit is nonrefundable (Notice 2025-70 — https://www.irs.gov/irb/2025-50_IRB), a same-gift State credit reduces the federal credit dollar-for-dollar (26 U.S.C. §25F(b)(2); CRS R48724), and married-filing-jointly treatment remains unsettled (E-F007). Established evidence covers amount/default sensitivity and legal heterogeneity; the transfer bet is that declared-state routing raises campaign-qualified first gifts on high-ticket, first-time Section 25F traffic (C-F037 structural null: no pre-2027 outcomes).",
+   "whyItWins": "Computation may reduce cap-versus-benefit confusion and avoid inappropriate anchoring without adding options or changing layout—a plausible mechanism, not a proven lift.",
+   "statusQuo": "Show every visitor a cap-led or generic house ladder → let frozen rules based on declared tax facts select the provisional ladder while holding copy, layout, option count, and traffic constant.",
+   "audienceFit": "Controlled directly by the SGO checkout team; converts inherited legal-state rules into a measurable 2027 allocation decision.",
+   "prediction": "By 2027-12-31, in a preregistered two-arm intent-to-treat (ITT) test, the computed arm fails to exceed the matched noncomputed arm on primary campaign-qualified-24h count, or any required comprehension, accessibility, fraud, or pressure veto fails. Average gift, subgroup performance, legal hygiene, or improved comprehension cannot rescue primary failure.",
+   "howToResolve": "Preregistered two-arm ITT: computed declared-state router versus matched noncomputed ladder; frozen superiority/minimum-detectable-effect rule; post-treatment comprehension recheck noninferior; all safety vetoes predeclared.",
+   "validation": "Test 1 PASS (3/3 cold families confirm market gap). Test 2 PASS — falsifiable superiority crux; retreat-resistance holds; zero-room/cannot-estimate reach genuine. Test 3 HOLDS-PENDING — F-F015, GF-C001, Notice 2025-70 premises verified; direct §25F routing effect pending. Contested point: GF-C001 aggregate default null cautions qualified-count lift. Value: 87 [Val 87 | ltv2 use3 nov2 gap2 aud3 dep3] — round(100 × (6+9+2+2+9+6)/39) = 87 ---",
+   "testing": {
+    "test1": "PASS (3/3 cold families confirm market gap)",
+    "test2": "PASS — falsifiable superiority crux",
+    "test3": "HOLDS-PENDING — F-F015, GF-C001, Notice 2025-70 premises verified"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "For wallet-eligible donors who pass the tax quiz, make express pay the default.",
+   "feature": "Conditional Wallet Route — custom persistent assignment among pre-specified wallet-eligible, quiz-pass entrants with equivalent disclosure, accessibility, and fixed fallback rules.",
+   "featureGroup": "",
+   "spikyRelativeTo": "The market commonly promotes wallets at the first available checkout surface and attributes performance funnel-wide; restricting express pay to wallet-eligible, quiz-pass entrants is plausibly under-adopted (market / mild).",
+   "nonObviousAngle": "Payment-friction reduction is sequenced after independent legal comprehension; procedural speed must not conceal cash-and-credit terms.",
+   "elaboration": "Stripe commerce holdback experiments report +7.4% conversion and +22.3% Apple Pay lift among eligible checkouts (F-F007/F-F008; Stripe, 2025 — https://stripe.com/blog/testing-the-conversion-impact-of-50-plus-global-payment-methods). Nonprofit mobile page conversion trails desktop (C-F008/C-F009; M+R Benchmarks, 2026 — https://mrbenchmarks.com/website-performance/). Vendor wallet observations center on gifts far below a $1,700 ask (ES033). Established evidence supports payment-method friction in commerce; the transfer bet is Stage-2 route-ITT lift on high-ticket first-time Section 25F checkout with comprehension bounds intact.",
+   "whyItWins": "Express payment may reduce procedural burden only after the fixed quiz; it must not use speed to truncate reflection on nonrefundable, state-offset, current-cash terms.",
+   "statusQuo": "Offer conventional checkout after the quiz or claim wallet lift funnel-wide → randomize wallet-eligible quiz-pass donors to express versus conventional payment; keep the claim Stage-2 only.",
+   "audienceFit": "Governs a concrete checkout integration while preventing a narrow route effect from being laundered into an all-funnel forecast.",
+   "prediction": "By 2027-12-31, primary Stage-2 route-ITT lift is null or negative, or any frozen comprehension, accessibility, refund, reversal, chargeback, fraud, or complaint bound fails. Overall-funnel, mobile-only, or wallet-native subgroup results cannot rescue.",
+   "howToResolve": "Preregistered Stage-2 route ITT with assignment before route exposure; custom orchestration (not Stripe Dashboard A/B alone); reconciliation on assigned denominator.",
+   "validation": "Test 1 PASS (2P/1W). Test 2 PASS — Stage-2 route ITT crux; prohibited before-quiz comparator absent. Test 3 HOLDS-PENDING — commerce/vendor ceilings acknowledged; direct high-ticket Stage-2 effect pending. Contested point: Stripe +7–22% vs ES033 +2–2.6% transfer gap at ~$1,700; power plan unfrozen (GF-M028 ~80k sessions for 1% effect). Value: 82 [Val 82 | ltv2 use3 nov2 gap2 aud3 dep2] — round(100 × (6+9+2+2+9+4)/39) = 82 ---",
+   "testing": {
+    "test1": "PASS (2P/1W)",
+    "test2": "PASS — Stage-2 route ITT crux",
+    "test3": "HOLDS-PENDING — commerce/vendor ceilings acknowledged"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "Speed payment after the tax quiz; follow up only on confirmed failures.",
+   "feature": "Fast-Pay / Quiet-Recovery configuration — post-quiz express payment; recovery limited to immutable terminal failure or affirmative resume later request only (Configuration B).",
+   "featureGroup": "",
+   "spikyRelativeTo": "Conversion funnels commonly stack procedural acceleration with broader abandonment pursuit; moving payment speed and recovery pressure in opposite directions is plausibly under-adopted (market / mild).",
+   "nonObviousAngle": "Procedural friction and interpersonal follow-up pressure are different mechanisms; the bundled configuration tests whether express payment can replace enough lost recovery volume for a quieter funnel to remain noninferior on qualified count while improving welfare.",
+   "elaboration": "Wallet evidence (F-F007/F-F008) and reminder lift (F-F018; Damgaard & Gravert, 2016 — https://doi.org/10.1016/j.socec.2016.04.013) point in opposite directions; reminder harm is established (A-F010; Damgaard & Gravert, 2018 — https://doi.org/10.1016/j.jpubeco.2018.01.003), and faster vendor recovery cuts against quiet recovery on count (D-F031). Established evidence is analogue and vendor-ceiling; the transfer bet is bundle-level noninferiority on qualified count plus welfare superiority versus conventional payment plus undifferentiated one-message recovery—component attribution requires a powered factorial.",
+   "whyItWins": "Express payment may replace enough lost recovery volume for classification-gated follow-up to preserve qualified count while reducing pressure costs—a configuration hypothesis, not proven bundle interaction.",
+   "statusQuo": "Accelerate payment and intensify follow-up together → accelerate post-quiz payment while limiting recovery to confirmed failures and explicit resume requests.",
+   "audienceFit": "Supplies one coherent immediate-conversion funnel rule for Stage-2 wallet-eligible, quiz-pass traffic rather than optimizing checkout and recovery in isolation.",
+   "prediction": "By 2027-12-31, among all Stage-2 assigned entrants, Fast-Pay / Quiet-Recovery fails qualified-count noninferiority within the frozen margin, fails welfare-composite superiority, or breaches any comprehension, accessibility, fraud, complaint, or pressure veto. Faster completion, fewer messages, or a favorable subgroup cannot rescue failure of any conjunct.",
+   "howToResolve": "Preregistered configuration contrast with frozen noninferiority margin and welfare composite; optional powered 2×2 factorial if component attribution required.",
+   "validation": "Test 1 PASS (2P/1W). Test 2 WEAK — bundle-only attribution; margins/composite unspecified; retreat-resistance holds. Test 3 PARTLY-SUPPORTED/CONTESTED — opposing component primaries; no bundle interaction primary. Contested point: D-F031 cuts against quiet recovery on count. Value: 67 [Val 67 | ltv1 use3 nov2 gap2 aud2 dep2] — round(100 × (3+9+2+2+6+4)/39) = 67 ---",
+   "testing": {
+    "test1": "PASS (2P/1W)",
+    "test2": "WEAK — bundle-only attribution",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — opposing component primaries"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "Recover confirmed failures and explicit resume requests—not every ambiguous exit.",
+   "feature": "Classification-Gated Recovery Policy — contact only after immutable terminal processor/technical failure or affirmative resume later request; no behavioral inference of deliberate exit.",
+   "featureGroup": "",
+   "spikyRelativeTo": "Market recovery tools commonly message every consented abandoner after basic safety exclusions; limiting contact to immutable terminal failures or affirmative resume requests is plausibly under-adopted (market / mild).",
+   "nonObviousAngle": "Reliability engineering supplies immutable failure states; behavioral welfare economics supplies the reason not to infer intent from an ambiguous exit.",
+   "elaboration": "Reminders can increase giving (F-F018) while imposing unsubscribe and welfare costs (A-F010); vendor evidence supports testing prompt recovery, not a universal rule (D-F031). Some exits may reflect deliberate liquidity deliberation (FR-F045; Chalkbeat, 2026 — https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/). Established evidence is charitable/adjacent transfer; the transfer bet is policy-level noninferiority on qualified count plus welfare superiority versus undifferentiated one-message recovery.",
+   "whyItWins": "Withholding contact on ambiguous exits may preserve welfare while immutable-failure and resume-request classes capture genuinely interrupted flows—a policy contrast hypothesis.",
+   "statusQuo": "Message every remaining abandoner → contact confirmed failures and affirmative resume requests only, with identical safety suppression in both arms.",
+   "audienceFit": "Governs a high-ticket 24-hour recovery window where an ambiguous exit may reflect deliberation rather than a technical interruption.",
+   "prediction": "By 2027-12-31, among all consented post-quiz abandoners after shared safety suppression, classification-gated recovery fails ITT qualified-count noninferiority within the frozen margin, fails welfare-composite superiority, or breaches any pressure veto. Gross revenue, lower message volume, or a favorable failure-code subgroup cannot rescue it.",
+   "howToResolve": "Randomized undifferentiated-recovery versus classification-gated policy among consented post-quiz abandoners; frozen noninferiority margin and welfare composite.",
+   "validation": "Test 1 PASS (3/3). Test 2 WEAK — margins/composite unspecified; retreat-resistance holds. Test 3 PARTLY-SUPPORTED/CONTESTED — reminder lift/harm primary-established; classification-gated noninferiority unsupported. Contested point: immutable failure classes may be sparse; D-F031 opposes quiet-recovery count optimism. Value: 64 [Val 64 | ltv1 use2 nov2 gap2 aud2 dep3] — round(100 × (3+6+2+2+6+6)/39) = 64 ---",
+   "testing": {
+    "test1": "PASS (3/3)",
+    "test2": "WEAK — margins/composite unspecified",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — reminder lift/harm primary-established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "On warm channels, remove pressure levers instead of stacking them.",
+   "feature": "Relational-Channel Restraint Profile — provenance-triggered configuration removing the match cue and requiring classification-gated recovery for institution-attached traffic.",
+   "featureGroup": "",
+   "spikyRelativeTo": "Relational channels can combine messenger authority, match cues, and broad abandonment recovery because each appears to increase response; channel-specific restraint is plausibly under-adopted (market / mild).",
+   "nonObviousAngle": "Social-pressure economics joined to channel provenance: the same nudge can have a different qualification effect when delivered through an authority-bearing relationship.",
+   "elaboration": "Door-to-door opt-out mechanisms reduced giving 28–42% while revealing social-pressure costs (D-F019; DellaVigna, List & Malmendier, 2012 — https://doi.org/10.1093/qje/qjr050). Peer visibility can raise giving while lowering happiness (D-F029). Removing match cues may remove lift mechanism (F-F001). Established evidence is analogue-only; the transfer bet is noninferiority on qualified count plus voluntariness-composite superiority versus post-quiz match plus undifferentiated recovery on institution-attached §25F traffic.",
+   "whyItWins": "Removed marginal gifts may disproportionately include pressure-driven, non-qualified conversions while welfare improves—a selection hypothesis, not proven relational §25F noninferiority.",
+   "statusQuo": "Stack match and recovery pressure on relational channels → remove both pressure levers unless the restrained configuration fails its qualified-count test.",
+   "audienceFit": "Governs school, congregation, employer, alumni, and tax-preparer channels most likely to anchor a low-cash-cost launch.",
+   "prediction": "By 2027-12-31, in institution-attached traffic, the restraint profile fails qualified-count noninferiority within the frozen margin, fails voluntariness/pressure/complaint-composite superiority, or breaches any veto versus post-quiz match plus undifferentiated recovery. Gross gifts, opens, or lower unsubscribes alone cannot rescue it.",
+   "howToResolve": "Provenance-frozen relational-channel A/B: restraint profile versus post-quiz match plus undifferentiated recovery.",
+   "validation": "Test 1 PASS (2P/1W). Test 2 WEAK — provenance and component attribution weak; retreat-resistance holds. Test 3 PARTLY-SUPPORTED/CONTESTED — pressure/welfare analogues verified; relational §25F noninferiority unsupported. Contested point: removing two lift levers may fail count noninferiority. Value: 59 [Val 59 | ltv1 use2 nov2 gap2 aud2 dep2] — round(100 × (3+6+2+2+6+4)/39) = 59 ---",
+   "testing": {
+    "test1": "PASS (2P/1W)",
+    "test2": "WEAK — provenance and component attribution weak",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — pressure/welfare analogues verified"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "What evidence-backed campaign architecture, offer framing, channel and messenger mix, timing, and contribution flow will maximize the number of verified first-time Section 25F cash contributions completed within 24 hours under a fixed budget, while preserving legally material comprehension and voluntary choice?",
+ "targetUser": "(per secondary summary). (SR-089) [platform terms via secondary guide] Transfer: building cross-platform donor propensity models from AMM data risks ToS breach. [Val 82 | rel3 src2 aud3 xdom1 corr2 rec3]",
+ "map": [
+  {
+   "component": "Base disciplines",
+   "detail": "Federal tax law, public finance, charitable-contribution law, household cash flow, tax-price elasticity."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Consumer financial decision-making, refund/withholding timing, tax preparation, State tax-credit interaction, compliance communication."
+  },
+  {
+   "component": "Questions",
+   "detail": "Who can use the credit, what cash and timing constraints bind, what can be promised, and which legal states change the offer?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Direct marketing, advertising response, offer architecture, copy testing, response modeling."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Sales promotion, behavioral economics, prospect theory, mental accounting, gain/loss framing, price presentation."
+  },
+  {
+   "component": "Questions",
+   "detail": "Tax-first versus mission-first, concrete benefit versus uncertainty, headline/CTA design, guarantee-like language, and offer sequencing."
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Experimental economics, philanthropic psychology, public-goods theory, warm glow, identifiable-beneficiary effects."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Matching, rebates, seed money, suggested amounts, social norms, overhead aversion, impact proof, donor identity."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which interventions increase completed first gifts, by how much, for whom, and in which channels?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "State scholarship tax-credit programmes, EITC and benefit take-up, tax-credit salience, taxpayer participation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Political fundraising, school fundraising, workplace giving, donor-advised campaigns, public-benefit enrollment."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which programmes have observed donor acquisition, contribution volume, channel, timing, and operational results that plausibly transfer?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Human-computer interaction, conversion-rate optimization, payment systems, form design."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Cognitive load, mobile usability, digital wallets, prefill, error recovery, trust badges, receipt/substantiation workflows."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which concrete flow changes raise same-session completion, and what new legal or comprehension risk do they create?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Media effectiveness, attribution, direct mail, email, search, social, affiliate/referral marketing."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Source credibility, relationship marketing, employer benefits, congregational networks, schools, CPAs and tax preparers."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which channels supply eligible high-intent traffic at the lowest cost, and when does relational trust become pressure?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Deadline effects, present bias, reminders, implementation intentions, temporal landmarks."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Estimated-tax dates, year-end giving, filing season, scarcity, matching deadlines, abandoned-checkout recovery."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which real moments create immediate action, which reminders work, and which urgency claims are unsupported?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Heterogeneous treatment effects, customer segmentation, propensity models, lifecycle marketing."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Tax literacy, liquidity, political identity, mission affinity, prior giving, channel warmth, privacy and algorithmic fairness."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which declared variables predict response and justify message or channel routing without opaque psychographic manipulation?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Credence goods, institutional trust, fraud risk, persuasion knowledge, reactance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Education-policy polarization, nonprofit reputation, endorsements, transparency, beneficiary proof."
+  },
+  {
+   "component": "Questions",
+   "detail": "What evidence closes the trust gap quickly, and which authority cues polarize or reduce voluntary choice?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Randomized experiments, incrementality, marketing attribution, power analysis, causal inference."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Cost per acquisition, contribution margin, lifetime value, fraud/chargeback controls, bandits and sequential tests."
+  },
+  {
+   "component": "Questions",
+   "detail": "How should the SGO rank tactics by incremental 24-hour contribution count under a fixed budget rather than clicks, intentions, or last-touch conversions?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Competitive campaign analysis, current SGO operations, 2026 implementation guidance, fundraising technology."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "AI assistants, voice/chat, creative generation, payment orchestration, tax-software and preparer partnerships."
+  },
+  {
+   "component": "Questions",
+   "detail": "What is being deployed now, what results are actually observed, and where are vendors or advocates making claims without outcome evidence?"
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Bhargava & Manoli, 2015",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "CRS R48724, 2025",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS FSTC page, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS IR-2025-121, 2025",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Notice 2025-70, 2025",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Notice 2025-70, 2025",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Bhargava & Manoli, 2015",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-8",
+    "type": "source",
+    "tier": 1,
+    "label": "CRS R48724, 2025",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Chalkbeat, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-10",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Notice 2025-70, 2025",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-12",
+    "type": "source",
+    "tier": 1,
+    "label": "Chalkbeat, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-13",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-14",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS FSTC page, 2026",
+    "category": "Category: Legal offer and household economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Duquette, 2016",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Fack & Landais, 2010",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Falk, 2007",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Gneezy et al., 2014",
+    "category": "Category: Direct-response offer design",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Huck & Rasul, 2011",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Karlan & List, 2007",
+    "category": "Category: Direct-response offer design",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Rondeau & List, 2008",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-7",
+    "type": "source",
+    "tier": 1,
+    "label": "List & Lucking-Reiley, 2002",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Becker, 2019",
+    "category": "Category: Direct-response offer design",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Lu et al., 2026",
+    "category": "Category: Direct-response offer design",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Adena, Huck & Neyse, 2025",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Hornsey et al., 2026",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Saeri et al., 2022",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Bekkers et al., 2026",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Lesner & Rasmussen, 2014",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Social Norms meta-analysis, 2025",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Frontiers conservation study, 2025",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Damgaard & Gravert, 2018",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Landry et al., 2006",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Alpízar, Martinsson & Veronesi, 2026",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-10",
+    "type": "source",
+    "tier": 1,
+    "label": "Bekkers et al., 2026",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Small & Loewenstein, 2003/2007",
+    "category": "Category: Charitable-giving conversion science",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Arizona DOR STO FY2024 report, 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Georgia GOAL, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-2",
+    "type": "source",
+    "tier": 1,
+    "label": "GOAL audited FS, 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 3
+   },
+   {
+    "id": "src-3-3",
+    "type": "source",
+    "tier": 1,
+    "label": "GOAL Form 990, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-4",
+    "type": "source",
+    "tier": 1,
+    "label": "GOAL Services, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-5",
+    "type": "source",
+    "tier": 1,
+    "label": "GOAL conference post, 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Arizona DOR STO FY2024 report, 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Teach Coalition, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Georgia DOR QEE Credit Cap, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Georgia Dept. of Audits, 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-10",
+    "type": "source",
+    "tier": 1,
+    "label": "AAA Scholarship Foundation, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Urban Institute (Blagg), 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-12",
+    "type": "source",
+    "tier": 1,
+    "label": "GOAL audited FS, 2025",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-13",
+    "type": "source",
+    "tier": 1,
+    "label": "ALF ProPublica, 2024",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-14",
+    "type": "source",
+    "tier": 1,
+    "label": "Tucson / Howard Center, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 6
+   },
+   {
+    "id": "src-3-15",
+    "type": "source",
+    "tier": 1,
+    "label": "Step Up FL 990, 2024",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-16",
+    "type": "source",
+    "tier": 1,
+    "label": "Arizona Tuition Connection, 2026",
+    "category": "Category: Education tax-credit and programme analogues",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "M+R Benchmarks, 2026",
+    "category": "Category: Friction, checkout, and payment completion",
+    "factCount": 4
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Baymard, 2026",
+    "category": "Category: Friction, checkout, and payment completion",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Andreoni & Serra-Garcia, 2021",
+    "category": "Category: Friction, checkout, and payment completion",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Altmann et al., 2014",
+    "category": "Category: Friction, checkout, and payment completion",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Stripe, 2025",
+    "category": "Category: Friction, checkout, and payment completion",
+    "factCount": 3
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "PA DCED OSTC, current",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Häger & Adena, 2024",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-2",
+    "type": "source",
+    "tier": 1,
+    "label": "M+R Direct Mail, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-3",
+    "type": "source",
+    "tier": 1,
+    "label": "AFP / FEP Q4 2025, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-4",
+    "type": "source",
+    "tier": 1,
+    "label": "M+R Benchmarks, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Castillo, Petrie & Wardell, 2014",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-6",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-7",
+    "type": "source",
+    "tier": 1,
+    "label": "NonProfit PRO / M+R summary, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-8",
+    "type": "source",
+    "tier": 1,
+    "label": "AFP / FEP Q4 2025, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Chalkbeat, 2026",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-10",
+    "type": "source",
+    "tier": 1,
+    "label": "Education Freedom Alabama, 2025",
+    "category": "Category: Channels, messengers, and distribution",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Damgaard & Gravert, 2016",
+    "category": "Category: Timing, urgency, and follow-up",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Fundraise Up, 2026",
+    "category": "Category: Timing, urgency, and follow-up",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Homonoff, 2018",
+    "category": "Category: Timing, urgency, and follow-up",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-0",
+    "type": "source",
+    "tier": 1,
+    "label": "AI chatbot study, 2024",
+    "category": "Category: Segmentation and personalization",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Virtuous & Fundraising.AI, 2026",
+    "category": "Category: Segmentation and personalization",
+    "factCount": 2
+   },
+   {
+    "id": "src-8-0",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Trust, risk, and political meaning",
+    "factCount": 1
+   },
+   {
+    "id": "src-8-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Donorbox, 2025",
+    "category": "Category: Trust, risk, and political meaning",
+    "factCount": 1
+   },
+   {
+    "id": "src-8-2",
+    "type": "source",
+    "tier": 1,
+    "label": "DellaVigna, List & Malmendier, 2012",
+    "category": "Category: Trust, risk, and political meaning",
+    "factCount": 1
+   },
+   {
+    "id": "src-8-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Reyniers & Bhalla, 2013",
+    "category": "Category: Trust, risk, and political meaning",
+    "factCount": 1
+   },
+   {
+    "id": "src-8-4",
+    "type": "source",
+    "tier": 1,
+    "label": "The Conversation, 2025",
+    "category": "Category: Trust, risk, and political meaning",
+    "factCount": 1
+   },
+   {
+    "id": "src-8-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Victorian Dept of Education, 2025",
+    "category": "Category: Trust, risk, and political meaning",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Brodersen et al., 2015",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Johnson, Lewis & Nubbemeyer, 2017",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Johari et al., 2017",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Kohavi et al., 2008",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Lilly Family School, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Saeri et al., 2022",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-6",
+    "type": "source",
+    "tier": 1,
+    "label": "NonProfit PRO / M+R summary, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Giving USA 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Landry et al., 2006",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-9",
+    "type": "source",
+    "tier": 1,
+    "label": "GeoCUTS (Eckles et al.), 2019",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-10",
+    "type": "source",
+    "tier": 1,
+    "label": "Geo-holdout playbook, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Lewis & Reiley, 2016",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-12",
+    "type": "source",
+    "tier": 1,
+    "label": "Lewis & Reiley, 2014",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-13",
+    "type": "source",
+    "tier": 1,
+    "label": "Johnson, Lewis & Nubbemeyer, 2017",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-14",
+    "type": "source",
+    "tier": 1,
+    "label": "Gordon et al., 2019",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-15",
+    "type": "source",
+    "tier": 1,
+    "label": "Blake et al., 2015",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-16",
+    "type": "source",
+    "tier": 1,
+    "label": "Google ADH privacy checks, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-17",
+    "type": "source",
+    "tier": 1,
+    "label": "LiveRamp clean room, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-18",
+    "type": "source",
+    "tier": 1,
+    "label": "Meta AMM Terms (Segwise), 2025",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-19",
+    "type": "source",
+    "tier": 1,
+    "label": "Meta CAPI deduplication, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-20",
+    "type": "source",
+    "tier": 1,
+    "label": "MetricGate Pocock, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-21",
+    "type": "source",
+    "tier": 1,
+    "label": "Bergemann et al., 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-22",
+    "type": "source",
+    "tier": 1,
+    "label": "Google Think incrementality, 2023",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 3
+   },
+   {
+    "id": "src-9-23",
+    "type": "source",
+    "tier": 1,
+    "label": "Stripe A/B testing docs, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 3
+   },
+   {
+    "id": "src-9-24",
+    "type": "source",
+    "tier": 1,
+    "label": "Stripe webhooks, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-25",
+    "type": "source",
+    "tier": 1,
+    "label": "Stripe A/B testing docs, 2026",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-9-26",
+    "type": "source",
+    "tier": 1,
+    "label": "Vaver & Koehler, 2011",
+    "category": "Category: Measurement, causality, and unit economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-10-0",
+    "type": "source",
+    "tier": 1,
+    "label": "NonProfit PRO / Donorbox, 2025",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 1
+   },
+   {
+    "id": "src-10-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Georgia GOAL, 2026",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 1
+   },
+   {
+    "id": "src-10-2",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 1
+   },
+   {
+    "id": "src-10-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Fundraise Up, 2025",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 2
+   },
+   {
+    "id": "src-10-4",
+    "type": "source",
+    "tier": 1,
+    "label": "NonProfit PRO / Donorbox, 2025",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 1
+   },
+   {
+    "id": "src-10-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Treasury press release, 2026",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 1
+   },
+   {
+    "id": "src-10-6",
+    "type": "source",
+    "tier": 1,
+    "label": "EFTC CPA guide, 2026",
+    "category": "Category: Current market and emerging tools",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Computed legal-state routing can raise qualified count relative to an identical noncomputed ladder",
+    "num": 1
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Express wallets are a conditional payment-route hypothesis, not an all-funnel conversion claim",
+    "num": 3
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "A governed institution-attached channel can win allocation only by beating a prespecified paid comparator against a comm",
+    "num": 2
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Classification-gated recovery can preserve welfare while remaining noninferior on qualified count",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "A post-quiz 1:1 match can justify its subsidy only if it raises qualified count within a nondepleting shared trial cap",
+    "num": 5
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Let declared tax facts set the amount ladder—not a $1,700 house default.",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "For wallet-eligible donors who pass the tax quiz, make express pay the default.",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Speed payment after the tax quiz; follow up only on confirmed failures.",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Recover confirmed failures and explicit resume requests—not every ambiguous exit.",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "On warm channels, remove pressure levers instead of stacking them.",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "What evidence-backed campaign architecture, offer framing, channel and messenger mix, timing, and contribution flow will maximize the number of verified first-time Section 25F cash contributions completed within 24 hours under a fixed budget, while preserving legally material comprehension and voluntary choice?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-4-3",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-4",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-14",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-5",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-4",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-14",
+    "to": "i3"
+   },
+   {
+    "from": "src-10-3",
+    "to": "i3"
+   },
+   {
+    "from": "src-9-23",
+    "to": "i3"
+   },
+   {
+    "from": "src-5-7",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-14",
+    "to": "i2"
+   },
+   {
+    "from": "src-9-3",
+    "to": "i2"
+   },
+   {
+    "from": "src-9-14",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-9",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-10",
+    "to": "i2"
+   },
+   {
+    "from": "src-9-23",
+    "to": "i4"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i5"
+   },
+   {
+    "from": "src-9-19",
+    "to": "i5"
+   },
+   {
+    "from": "src-9-10",
+    "to": "i5"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "i5",
+    "to": "s2"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "i5",
+    "to": "s3"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "i1",
+    "to": "s4"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "i4",
+    "to": "s5"
+   },
+   {
+    "from": "i2",
+    "to": "s5"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 115,
+  "facts": 162,
+  "insights": 5,
+  "spovs": 5,
+  "experts": 0,
+  "tiers": {
+   "Strong": 2,
+   "Weak": 3
+  }
+ },
+ "children": [],
+ "parent": null
+}

@@ -1,0 +1,1994 @@
+{
+ "slug": "mcat-anki-study-app",
+ "folder": "mcat-anki-study-app",
+ "title": "A Desktop + Mobile Study App Built on a Fork of Anki for the MCAT — Honestly Measuring Memory, Performance, and Readiness",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system. Roster: six cross-family researchers built from a first-principles map (researcher-foundations, -advocate, -adversary, -cartographer, -frontier, -edge), a citation-checker, a synthesizer, a spov-generator, a skeptic-validator, a red-teamer, two domain-expert personas, 2–3 spov-spikiness-testers, and this editor. Heterogeneous, decorrelated lineup (so the panel is not a monoculture): generation ran on Claude Opus; the Test-2 crux/red-team adversary ran on a different family (GPT) than the Opus generator (agent-to-agent, never relayed back for a thumbs-up",
+ "purpose": {
+  "northStar": "Determine the spiky, defensible product / measurement / market positions a team should adopt to honestly bridge memory → exam performance → readiness for one exam, the MCAT — turning Anki's strong recall engine into three separate, range-bearing scores that refuse to manufacture certainty — and to differentiate the tool from the existing prep market not by more content or a confident score predictor, but by being calibration-honest rather than confidently wrong: the tool that shows its evidence, abstains when the evidence is thin, audits its own leakage and calibration, and earns the right to forecast over time.",
+  "inScope": [
+   "MCAT measurement architecture: how the three scores should be defined, separated, gated, and bounded given how the MCAT is actually scored (sectioned, equated, ±2 total / ±1 section bands).",
+   "Modeling & evaluation choices: model class, abstention/uncertainty, leakage-resistant held-out design, the day-1-predictor question, propensity logging.",
+   "Product & study-design positions: section-awareness, the worthy core-engine change, coverage/refusal as a feature, which study feature is worth testing.",
+   "AI's allowed lanes (tutor vs score-bearing) and the competitive/market wedge (two explicitly testable business bets)."
+  ],
+  "outOfScope": [
+   "The fixed project rules themselves (fork Anki; two apps on one Rust engine; three scores with ranges; the honesty/give-up rule; held-out testing; AGPL) — these are givens, not debated here.",
+   "Non-MCAT exams (USMLE, DAT/OAT, bar/CPA appear only as out-of-distribution reach checks, never as targets).",
+   "Final production code, UI design, and pricing strategy — this is reusable decision context, not an implementation."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "A. The MCAT as a Measurement Instrument",
+   "sources": [
+    {
+     "name": "AAMC MCAT Scoring / Score Scale / Score Report",
+     "facts": [
+      "four section scores (118–132) + total (472–528, the sum); equating across forms; total confidence band ±2, section ±1 (501 → 499–503); scores are \"imperfect measures\" affected by fatigue/anxiety/conditions; percentiles updated each May from the most recent three years; mean 501.3 / SD 11.0 (2020–2022)."
+     ],
+     "summary": "the official MCAT is already a sectioned, equated, uncertainty-bearing report — not a single precise number; any app Readiness more precise than ±2 total / ±1 section is less honest than the test maker's own reporting.",
+     "links": [
+      "https://students-residents.aamc.org/about-mcat-exam/how-mcat-scored"
+     ],
+     "subcategory": "A1. Official score scale, sections, and uncertainty",
+     "id": "src-0-0"
+    },
+    {
+     "name": "AAMC What's on the MCAT / SIRS Content Outline",
+     "facts": [
+      "science sections 59 Q / 95 min (10 passage sets of 4–6 + 15 discretes); CARS 53 Q / 90 min (9 sets of 5–7); ~7h30m seated; 10 foundational concepts + 4 Scientific Inquiry & Reasoning Skills; CARS requires no specific content knowledge (comprehension / reasoning within / reasoning beyond)."
+     ],
+     "summary": "MCAT performance is timed, passage-heavy, section-specific reasoning, with CARS structurally detached from memorized science content.",
+     "links": [
+      "https://students-residents.aamc.org/whats-mcat-exam/whats-mcat-exam"
+     ],
+     "subcategory": "A1. Official score scale, sections, and uncertainty",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Standards for Educational and Psychological Testing",
+     "facts": [
+      "validity concerns score interpretations for proposed uses; each use needs separate validation."
+     ],
+     "summary": "Memory/Performance/Readiness are three different uses, each needing its own validity argument.",
+     "links": [
+      "https://www.apa.org/science/programs/testing/standards"
+     ],
+     "subcategory": "A2. Validity and prediction",
+     "id": "src-0-2"
+    },
+    {
+     "name": "AAMC Validity Committee / Busche 2020 / Hanson 2022",
+     "facts": [
+      "10-yr, 17-school study; MCAT strongly predicts preclerkship/clerkship + USMLE Step 1/2 CK; MCAT+UGPA > either alone (preclerkship medians ~0.59; +UGPA 0.66–0.69; Step 1 0.58–0.59); comparable across sociodemographic groups (<0.2 effect)."
+     ],
+     "summary": "the official MCAT is a meaningful criterion, but this does NOT validate flashcard telemetry as a readiness score.",
+     "links": [
+      "https://www.aamc.org/services/mcat-admissions-officers/mcat-validity-research"
+     ],
+     "subcategory": "A2. Validity and prediction",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Chen & Corridon (2020/2021, n=19) [small-n caveat]",
+     "facts": [
+      "full-length practice predicts MCAT (β=0.74; median r=0.92; recent r=0.79; max 0.60; #exams r=0.24 ns); n=19 → convert to ranges, not certainty."
+     ],
+     "summary": "exam-format practice is the strongest single anchor, but the tiny biased sample forbids point precision.",
+     "links": [
+      "https://journals.sagepub.com/home/jme"
+     ],
+     "subcategory": "A2. Validity and prediction",
+     "id": "src-0-4"
+    },
+    {
+     "name": "A2. Validity and prediction",
+     "facts": [
+      "even AAMC FLs MAE ~2 pts (70–80% within ±3, >90% within ±5); AAMC practice ~44% of variance, Kaplan/PR ~30%; mcat.tools SE ±3.3 (n=3,560)."
+     ],
+     "summary": "readiness is a probabilistic forecast with known error, not a progress meter.",
+     "links": [
+      "https://mcat.tools/"
+     ],
+     "subcategory": "A2. Validity and prediction",
+     "id": "src-0-5"
+    }
+   ]
+  },
+  {
+   "name": "B. Memory and Spaced Repetition",
+   "sources": [
+    {
+     "name": "FSRS / Anki docs",
+     "facts": [
+      "D/S/R model; R=exp(−t/S); Stability = days for recall to fall 100%→90%; default since Anki 23.10; user picks desired retention."
+     ],
+     "summary": "great for a Memory score; does not estimate passage reasoning or MCAT score.",
+     "links": [
+      "https://docs.ankiweb.net/"
+     ],
+     "subcategory": "B1. FSRS and memory probability",
+     "id": "src-1-0"
+    },
+    {
+     "name": "FSRS benchmark / Expertium / KaChiKa [simulation caveat]",
+     "facts": [
+      "9,999 collections / 349,923,850 reviews; FSRS-6 99.6% log-loss superiority over SM-2; \"20–30% fewer reviews\" is SIMULATION, not RCT; SM-2 not designed to predict probabilities."
+     ],
+     "summary": "a credible probability-of-recall engine; the evidence is log-loss, not MCAT improvement.",
+     "links": [
+      "https://expertium.github.io/Benchmark.html"
+     ],
+     "subcategory": "B1. FSRS and memory probability",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Anki 26.05 / fsrs-rs v6.0.0",
+     "facts": [
+      "memory-state batching; exposed decay + desired retention to custom scheduler; per-card desired retention; cost-conditioned desired-retention policy."
+     ],
+     "summary": "the Rust engine can make memory scheduling responsive to exam value / weakness / time.",
+     "links": [
+      "https://github.com/open-spaced-repetition/fsrs-rs"
+     ],
+     "subcategory": "B1. FSRS and memory probability",
+     "id": "src-1-2"
+    },
+    {
+     "name": "Karpicke / Rowland / Roediger / Latimier / Cepeda",
+     "facts": [
+      "retrieval g=0.50 (159 effect sizes / 61 studies; 81% favor); spaced retrieval g=0.74; expanding ≈ uniform (g=0.034); spacing depends on ISI×RI; restudy-after-learning ≈ 0 on delayed recall; learner confidence uncorrelated with performance."
+     ],
+     "summary": "expose model-estimated recall, not self-feeling.",
+     "links": [
+      "https://doi.org/10.1037/a0037559"
+     ],
+     "subcategory": "B2. Retrieval, spacing, adaptive scheduling",
+     "id": "src-1-3"
+    },
+    {
+     "name": "Eglington & Pavlik 2020",
+     "facts": [
+      "adaptive item scheduling up to 40% more recalled; existing recommendations ignore time costs/individual differences."
+     ],
+     "summary": "schedule by item-level recall under time constraints — and note this is the lever that biases the score log.",
+     "links": [
+      "https://doi.org/10.1038/s41539-020-00074-4"
+     ],
+     "subcategory": "B2. Retrieval, spacing, adaptive scheduling",
+     "id": "src-1-4"
+    },
+    {
+     "name": "Anki stats / FSRS Helper / leech docs (FIX #4 applied)",
+     "facts": [
+      "both default stats AND True Retention count Hard/Good/Easy as Pass (only Again=Fail); True Retention = pass-rate on ≥1-day cards; Hard-misuse (pressing Hard when you forgot) inflates intervals; leech after 8 lapses; forum: leech thresholds can incentivize dishonest Hard."
+     ],
+     "summary": "the Memory score can be corrupted at input; \"honest-by-default\" needs semantics distinguishing \"recalled-with-effort\" from \"failed-but-embarrassed.\"",
+     "links": [
+      "https://docs.ankiweb.net/studying.html"
+     ],
+     "subcategory": "B3. Anki honesty failure modes",
+     "id": "src-1-5"
+    }
+   ]
+  },
+  {
+   "name": "C. Transfer: Memory → Performance",
+   "sources": [
+    {
+     "name": "Pan & Rickard 2018",
+     "facts": [
+      "192 ES / 122 exp / N≈10,382; testing→transfer d=0.40 [0.31,0.50]; weakest for rearranged S-R / worked examples; moderators = response congruency, elaborated retrieval, initial performance; no congruency d=0.28, congruency d=0.58; bias-corrected intercept often ~0 without moderators; transfer < direct testing effect."
+     ],
+     "summary": "a Performance score cannot simply copy the Memory score.",
+     "links": [
+      "https://doi.org/10.1037/bul0000151"
+     ],
+     "subcategory": "C1. Conditional transfer",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Barnett & Ceci / Soderstrom & Bjork / Chi",
+     "facts": [
+      "far transfer spans 9 dimensions; current performance is an unreliable index of long-term learning; experts categorize by principle, novices by surface."
+     ],
+     "summary": "measure re-identification of principles under new surface forms.",
+     "links": [
+      "https://doi.org/10.1177/1745691615569000"
+     ],
+     "subcategory": "C1. Conditional transfer",
+     "id": "src-2-1"
+    },
+    {
+     "name": "Sala & Gobet / Sala 2019 / Melby-Lervåg",
+     "facts": [
+      "effect sizes inversely related to design quality; far transfer → ~0 after placebo+bias control (\"true variance equaled zero\"); WM training no far transfer."
+     ],
+     "summary": "assume far transfer is scarce; engineer + measure it through MCAT-like tasks.",
+     "links": [
+      "https://doi.org/10.1177/0963721417712760"
+     ],
+     "subcategory": "C2. Limits of far transfer & desirable difficulty",
+     "id": "src-2-2"
+    },
+    {
+     "name": "Brunmair & Richter / Chen 2021 / Kalyuga",
+     "facts": [
+      "interleaving g=0.42 (paintings 0.67, math 0.34, words −0.39, expository ns); works via discriminative contrast; difficulty can become undesirable under high element interactivity / expertise reversal."
+     ],
+     "summary": "target interleaving/difficulty by skill, item type, learner level — the heterogeneity that makes SPOV 11 contested for passages.",
+     "links": [
+      "https://doi.org/10.1037/bul0000209"
+     ],
+     "subcategory": "C2. Limits of far transfer & desirable difficulty",
+     "id": "src-2-3"
+    },
+    {
+     "name": "Jack Westin / ResidencyAdvisor / Memm [practitioner framework / self-reported]",
+     "facts": [
+      "\"feel good in Anki but bad in passages\" = recognition-based cards; Anki good at definitions, bad at applying (split ~30–40% Anki / 30–40% passages / 20–30% review); plateaus are reasoning/timing/application disguised as content; decks over-rely on cloze/pattern recognition."
+     ],
+     "summary": "improvement needs passage application + error diagnosis, not more fluent recognition.",
+     "links": [
+      "https://jackwestin.com/blog"
+     ],
+     "subcategory": "C2. Limits of far transfer & desirable difficulty",
+     "id": "src-2-4"
+    }
+   ]
+  },
+  {
+   "name": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+   "sources": [
+    {
+     "name": "Lord IRT / Corbett BKT / KT surveys",
+     "facts": [
+      "IRT gives ability, difficulty, test information, SEs, adaptive testing; BKT per-skill mastery; PFA success/failure; AKT integrates Rasch."
+     ],
+     "summary": "the natural family for honest readiness is psychometric/skill-based.",
+     "links": [
+      "https://doi.org/10.1007/BF02295640"
+     ],
+     "subcategory": "D1. Interpretable psychometrics vs deep KT",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Khajah/Mozer; Wilson/Knewton; Baker; Gervet 2020",
+     "facts": [
+      "enhanced BKT ≈ DKT (\"representation discovery is not at the core of DKT's success\"); IRT matched/outperformed DKT; \"proper accounting for duplicate data negates the claimed [DKT] gains\" (duplicates originally found by Xiong et al., 23.6%); DKVMN cold-start edge was mostly the first prediction; BUT Gervet 2020: \"given enough data, DKT takes the lead.\""
+     ],
+     "summary": "deep KT's edge is fragile/evaluation-dependent at small data but can win at scale; favor simple inspectable models unless a leakage-proof held-out eval proves otherwise.",
+     "links": [
+      "https://arxiv.org/abs/1604.02416",
+      "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/401"
+     ],
+     "subcategory": "D1. Interpretable psychometrics vs deep KT",
+     "id": "src-3-1"
+    },
+    {
+     "name": "Edge KT preprints [preprint-unreviewed]",
+     "facts": [
+      "specialized KT beats LLMs + 600–12,000× cheaper (Bhattacharyya 2026); selective KT abstaining on top-20% uncertain → +2.3–3.0 pp acc, deferred 1.45–1.60× error (Mitton 2025)."
+     ],
+     "summary": "abstention measurably improves accepted-prediction quality.",
+     "links": [
+      "https://arxiv.org/abs/2603.02830",
+      "https://arxiv.org/abs/2509.21514"
+     ],
+     "subcategory": "D1. Interpretable psychometrics vs deep KT",
+     "id": "src-3-2"
+    },
+    {
+     "name": "Gneiting / Brier / reliability diagrams",
+     "facts": [
+      "calibration = forecasts match observed frequencies; Brier decomposes reliability/resolution/uncertainty; interval score rewards sharpness, penalizes miscoverage."
+     ],
+     "summary": "\"how sure\" needs reliability diagrams, interval coverage, Brier, past accuracy.",
+     "links": [
+      "https://doi.org/10.1198/016214506000001437"
+     ],
+     "subcategory": "D2. Calibration, conformal, reject options",
+     "id": "src-3-3"
+    },
+    {
+     "name": "Conformal (Shafer-Vovk; Angelopoulos-Bates; Romano)",
+     "facts": [
+      "distribution-free finite-sample prediction sets at target coverage (e.g., 90%); adaptive sets size to difficulty."
+     ],
+     "summary": "readiness ranges as calibrated intervals with explicit assumptions; under shift, show assumptions or abstain.",
+     "links": [
+      "https://arxiv.org/abs/2107.07511"
+     ],
+     "subcategory": "D2. Calibration, conformal, reject options",
+     "id": "src-3-4"
+    },
+    {
+     "name": "Chow / Geifman-El-Yaniv / SelectiveNet",
+     "facts": [
+      "reject option trades error for abstention; selective classifier (f,g); evaluate by coverage + selective risk."
+     ],
+     "summary": "the give-up rule has a mature foundation; define coverage thresholds + accepted-prediction risk.",
+     "links": [
+      "https://arxiv.org/abs/1901.09192"
+     ],
+     "subcategory": "D2. Calibration, conformal, reject options",
+     "id": "src-3-5"
+    },
+    {
+     "name": "Ovadia / Tomani / Riley / Barker / Recht / Kapoor-Narayanan",
+     "facts": [
+      "post-hoc calibration falls short under shift; robustness-to-shift trades off with in-distribution; shrinkage unreliable at small n; regression-to-mean from imperfect correlation; process-matched test sets still drop 11–14%; leakage → overoptimism, erases complex-model edge (294 papers/17 fields → 648/30)."
+     ],
+     "summary": "projecting MCAT score from app logs is the danger zone; held-out eval + abstention are load-bearing requirements.",
+     "links": [
+      "https://arxiv.org/abs/1906.02530",
+      "https://doi.org/10.1016/j.patter.2023.100804"
+     ],
+     "subcategory": "D3. Shift, small samples, leakage",
+     "id": "src-3-6"
+    }
+   ]
+  },
+  {
+   "name": "E. Learning-Science Study Features",
+   "sources": [
+    {
+     "name": "Testing/feedback/metacognition (Rivers; Zhang; Lee)",
+     "facts": [
+      "practice tests → higher finals + better metacognitive accuracy; overestimating pretest judgment → less prep (b=−9.1); AI calibration training improved overconfident students +4.1%."
+     ],
+     "summary": "confront calibrated predicted-vs-observed discrepancies, then route to corrective practice.",
+     "links": [
+      "https://doi.org/10.1111/bjep.12546"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Jack Westin taxonomy [practitioner framework]",
+     "facts": [
+      "wrong answers = content gap / reasoning error / execution error / timing; FL ≪ passage practice → anxiety."
+     ],
+     "summary": "decompose Performance into cause categories; % correct alone hides the next action.",
+     "links": [
+      "https://jackwestin.com/blog"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    },
+    {
+     "name": "CARS section-awareness (AAMC / Jack Westin)",
+     "facts": [
+      "CARS no content; 30/30/40 skill split; needs dedicated instruction (3,044+ passages)."
+     ],
+     "summary": "CARS readiness must come from passage signals, not FSRS recall.",
+     "links": [
+      "https://jackwestin.com/cars"
+     ],
+     "subcategory": "",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "F. MCAT Prep Market",
+   "sources": [
+    {
+     "name": "AAMC Official Prep",
+     "facts": [
+      "7 practice exams (2 free; 2–6 $35); scaled score + percentile; Section Banks $45; bundle $323.70; desktop-browser-bound."
+     ],
+     "summary": "owns the highest-validity readiness anchor, but not a continuous engine.",
+     "links": [
+      "https://students-residents.aamc.org/prepare-mcat-exam/prepare-mcat-exam"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    },
+    {
+     "name": "UWorld / Jack Westin / Blueprint / Kaplan / PR / Memm / Sketchy [vendor self-reported]",
+     "facts": [
+      "UWorld 3,000+ Q + analytics + AI tutor ($339); Jack Westin free QBank + daily CARS (JW+ $29.99/mo); Blueprint 5,000+ Q + score predictor + courses $1,199–$3,599, \"+15\" internal/self-reported/not-vs-official + 2024 NAD ruling to discontinue +15/+13; Kaplan/PR guarantees; Memm ~2,000–2,600 curated cards [self-reported], \"supplement with practice.\""
+     ],
+     "summary": "rich in content/QBank/analytics/AI/guarantees; POOR in transparent, independently calibrated uncertainty.",
+     "links": [
+      "https://bbbprograms.org/media-center/dd/blueprint-mcat-score-increase"
+     ],
+     "subcategory": "",
+     "id": "src-5-1"
+    },
+    {
+     "name": "Anki ecosystem / AnkiHub [estimate / secondary]",
+     "facts": [
+      "AnKing from MileDown/Abdullah/Coffin/MrPankow; counts AnKing ~6,200–6,300, JackSparrow ~7,100, MileDown ~2,800, Bouras ~13,000 [estimate]; tagged to KA/Kaplan/Pixorize/UWorld QIDs; AnkiHub ~$5/mo optional."
+     ],
+     "summary": "deck coverage is abundant + cheap; differentiate via scoring/validation/passage-linkage/honest next-step, not more cards.",
+     "links": [
+      "https://www.ankihub.net"
+     ],
+     "subcategory": "",
+     "id": "src-5-2"
+    }
+   ]
+  },
+  {
+   "name": "G. AI Card Generation and Checking",
+   "sources": [
+    {
+     "name": "Medical AIG / LLM item-gen",
+     "facts": [
+      "BMC review: all 8 studies had faulty questions (\"unacceptable for MCQs\"); human items discriminate better than LLM (.36 vs .24); medical hallucinations look valid + hard for non-experts to detect; 2025 family-med study no hallucinations (recommends RAG/verification); 2026 AIG 97.5% usable but 47% needed expert revision."
+     ],
+     "summary": "review + psychometric checks are not polish; they are the difference between a study aid and hidden false learning.",
+     "links": [
+      "https://doi.org/10.1186/s12909-024-05601-0"
+     ],
+     "subcategory": "",
+     "id": "src-6-0"
+    },
+    {
+     "name": "LLM uncertainty/security (Kalai; Zhou; Kapoor; Wen; PoisonedRAG)",
+     "facts": [
+      "binary grading rewards guessing over abstaining; only 53% of certain generations correct; out-of-box LLM uncertainty unreliable; indirect prompt injection (5 docs → 90% attack success)."
+     ],
+     "summary": "force LLM output through retrieval + citation + review + held-out eval before it affects scores; provenance + injection defense for imported material.",
+     "links": [
+      "https://arxiv.org/abs/2509.04664",
+      "https://www.usenix.org/conference/usenixsecurity25"
+     ],
+     "subcategory": "",
+     "id": "src-6-1"
+    }
+   ]
+  },
+  {
+   "name": "H. Anki Engineering Substrate and License",
+   "sources": [
+    {
+     "name": "Architecture / backend / license",
+     "facts": [
+      "most logic in Rust rslib; Python via rsbridge; Protobuf; PyQt GUI / Svelte frontend; AnkiDroid reuses desktop logic via JNI; AGPL-3.0-or-later + BSD-3/MIT/Apache/CC-BY parts."
+     ],
+     "summary": "a shared Rust engine matches Anki's architecture; core scoring belongs beside scheduling + syncable review state; AGPL shapes distribution/commercial strategy.",
+     "links": [
+      "https://github.com/ankitects/anki"
+     ],
+     "subcategory": "",
+     "id": "src-7-0"
+    },
+    {
+     "name": "Market/governance (\"Anki's Growing Up,\" dae, Feb 4 2026; FIX #2 applied)",
+     "facts": [
+      "desktop + sync free; AnkiMobile $25 one-time; AnkiHub = Nick Flint + Andrew Sanchez, no outside investors (AnkiHub initially reached out to Elmes; Elmes then proposed the broader stewardship transition); AnkiDroid free/OSS; FSRS native in AnkiMobile 25.07."
+     ],
+     "summary": "inherit the open-core + paid-layer pattern; avoid generic-Anki-compatibility confusion if scoring semantics diverge.",
+     "links": [
+      "https://github.com/ankitects/anki"
+     ],
+     "subcategory": "",
+     "id": "src-7-1"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "The three-score design only becomes honest if Memory, Performance, and Readiness are treated as different constructs wit",
+   "text": "The three-score design only becomes honest if Memory, Performance, and Readiness are treated as different constructs with separate evidence gates, and the Memory→Performance bridge is a difficulty-controlled surface-perturbation test, not a fuzzy paraphrase proxy. FSRS estimates card recall well, but transfer is conditional and often weak; the bridge must ask whether a learner preserves the concept as surface distance increases — scoring the degradation slope, weighting low-congruency transfer most, reporting concept-tag reliability (κ), enforcing a min-n floor, and running a deterministic leakage detector. Still an untested operational hypothesis: if it cannot distinguish principle-transfer from memorized surface cues, it must not feed Performance. Rests on: FSRS D/S/R + benchmark; the Standards; Pan & Rickard moderators (d=0.40; 0.58/0.28; ~0 without); AAMC passage/SIRS; Chi expert/novice; Mirzadeh 2024 GSM-Symbolic (no-op perturbations dropped accuracy up to ~65%); Popperian severity.",
+   "tags": [],
+   "restsOn": "FSRS D/S/R + benchmark; the Standards; Pan & Rickard moderators (d=0.40; 0.58/0.28; ~0 without); AAMC passage/SIRS; Chi expert/novice; Mirzadeh 2024 GSM-Symbolic (no-op perturbations dropped accuracy up to ~65%); Popperian severity.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-0-0",
+    "src-0-2",
+    "src-4-2",
+    "src-1-1"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Readiness should launch as a tiered, exam-anchored range system — not a deck→score predictor and not a binary abstain sw",
+   "text": "Readiness should launch as a tiered, exam-anchored range system — not a deck→score predictor and not a binary abstain switch. At launch, relay the user's AAMC-style scaled full-length score with its published error band, then classify any added estimate into No Score / Weak Estimate / Anchored Range / High-Confidence Range, always paired with a next action. Binary abstain risks churn + algorithm aversion; a fitted score regression at n=19 is worse (fake precision from noisy anchors). Honest bands will be commercially wide; readiness should reward convergence across decorrelated signal types, not proximity to one full-length. Rests on: Chen & Corridon (n=19); ResidencyAdvisor/StudentDoc; mcat.tools (±3.3); UWorld caveats; AAMC equating/bands; Dietvorst 2015 algorithm aversion; Tibshirani 2019 conformal-under-shift.",
+   "tags": [],
+   "restsOn": "Chen & Corridon (n=19); ResidencyAdvisor/StudentDoc; mcat.tools (±3.3); UWorld caveats; AAMC equating/bands; Dietvorst 2015 algorithm aversion; Tibshirani 2019 conformal-under-shift.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0",
+    "src-0-4",
+    "src-5-2",
+    "src-5-1",
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Calibrated uncertainty is REQUIRED for validity (measurement claim, strong), but \"honesty wins the market\" is only a TES",
+   "text": "Calibrated uncertainty is REQUIRED for validity (measurement claim, strong), but \"honesty wins the market\" is only a TESTABLE business hypothesis. (a) Measurement: readiness validity requires calibrated uncertainty, missingness, evidence quality, and a give-up rule that fires when the model does not REACH the case (assumption violation / OOD), not merely when an interval is wide; do NOT reuse AAMC's aleatory ±2/±1 measurement-band grammar for epistemic/model uncertainty (risk vs Knightian uncertainty). (b) [TESTABLE-HYPOTHESIS] Market: honesty MAY be an advantage, but revealed preference often favors confident dashboards/guarantees — test by showing users historical calibration and measuring whether they still prefer the honest range. Rests on: AAMC bands; calibration metrics; Chow/selective prediction; Mitton; mcat.tools; Blueprint/NAD; the Knightian distinction; Dietvorst 2015. ### Modeling & Evaluation",
+   "tags": [],
+   "restsOn": "AAMC bands; calibration metrics; Chow/selective prediction; Mitton; mcat.tools; Blueprint/NAD; the Knightian distinction; Dietvorst 2015. ### Modeling & Evaluation",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-5",
+    "src-0-3",
+    "src-5-1",
+    "src-0-0",
+    "src-6-1"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Interpretable, multidimensional psychometrics should GOVERN the score-bearing readiness model; deep/LLM systems may supp",
+   "text": "Interpretable, multidimensional psychometrics should GOVERN the score-bearing readiness model; deep/LLM systems may support tutoring/diagnosis/candidate-generation only after beating the baseline on leakage-proof, section-specific calibration. Simple KT/IRT often ties deep KT on accuracy while winning on interpretability/cost/auditability/cold-start honesty. Highest-leverage launch model: Bayesian hierarchical / partial-pooling IRT — unknown item difficulties + abilities shrink to priors, producing wide posteriors that narrow as data arrives, enabling continuous abstention via posterior-width thresholds (where conformal can't, with no calibration set). Deep KT can win with enough sequential data, but duplicate-data handling erases the edge. Rests on: Lord; Corbett; KT surveys; Khajah/Mozer; Wilson/Knewton; DKT review; Bhattacharyya; Mitton; Gervet 2020 (\"given enough data, DKT takes the lead\"); Beck & Chang / Doroudi & Brunskill 2017 (BKT degeneracy → Dirichlet priors); IRT min-n ~250–500.",
+   "tags": [],
+   "restsOn": "Lord; Corbett; KT surveys; Khajah/Mozer; Wilson/Knewton; DKT review; Bhattacharyya; Mitton; Gervet 2020 (\"given enough data, DKT takes the lead\"); Beck & Chang / Doroudi & Brunskill 2017 (BKT degeneracy → Dirichlet priors); IRT min-n ~250–500.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-3-0",
+    "src-3-4",
+    "src-3-2",
+    "src-3-6"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "The binding evaluation constraint is not split design but LABEL SCARCITY and LABEL BIAS",
+   "text": "The binding evaluation constraint is not split design but LABEL SCARCITY and LABEL BIAS. Official MCAT scores are ~one delayed, self-reported, selection-biased label per user, so random splits and many \"held-out\" app metrics overstate validity. Stage claims: MVP = coverage + weak estimates, NO official readiness claim, \"held-out\" = predict the user's NEXT practice full-length (self-consistency); Beta = vendor/source/time/passage holdouts vs AAMC-style FLs; Validated = post-hoc vs official scores + bands + selection-bias correction. Every metric needs CIs + a leakage audit (hash stems/keys, report overlap). Add a separate INTERVENTIONAL tier: only matched-control/staggered rollout shows the \"single best next thing\" CAUSES gains (predictor ≠ recommender). Rests on: Ovadia/Tomani; Recht; Kapoor & Narayanan; AAMC equating; AnKing tags; scale-change; Chen & Corridon; Pearl interventional.",
+   "tags": [],
+   "restsOn": "Ovadia/Tomani; Recht; Kapoor & Narayanan; AAMC equating; AnKing tags; scale-change; Chen & Corridon; Pearl interventional.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-6",
+    "src-0-0",
+    "src-5-1",
+    "src-0-4",
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i11",
+   "num": 11,
+   "title": "At launch every score is label-starved and feedback-coupled, so the honest, defensible product is an ABSTAINING SCAFFOLD",
+   "text": "At launch every score is label-starved and feedback-coupled, so the honest, defensible product is an ABSTAINING SCAFFOLD + the data plumbing that EARNS forecasts later. A day-1 fitted deck→score predictor is the category's core dishonesty (scarce labels, real cold-start uncertainty, adaptive scheduling changing the distribution, leakage manufacturing apparent predictive power). The valuable launch product is the scaffold that abstains, relays strong anchors, logs propensities, audits leakage, records trust/provenance, and accumulates calibration history. UI humility is easy to copy; the eventual moat (if one forms) is the verified calibration + feedback-correction substrate. Rests on: Riley/small-n + cold-start; Kapoor & Narayanan leakage; Ovadia/Tomani shift; Bottou 2013 off-policy; the FSRS/adaptive-scheduling feedback loop. (This insight is the spine of lead SPOV 3.) ### Product & Study Design",
+   "tags": [],
+   "restsOn": "Riley/small-n + cold-start; Kapoor & Narayanan leakage; Ovadia/Tomani shift; Bottou 2013 off-policy; the FSRS/adaptive-scheduling feedback loop. (This insight is the spine of lead SPOV 3.) ### Product & Study Design",
+   "spovRefs": [
+    3
+   ],
+   "sourceRefs": [
+    "src-3-6",
+    "src-6-1",
+    "src-0-0",
+    "src-4-0",
+    "src-3-3"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "A single blended readiness number is actively HARMFUL because it hides the binding section deficit — and CARS is the pro",
+   "text": "A single blended readiness number is actively HARMFUL because it hides the binding section deficit — and CARS is the proof case. CARS requires no content knowledge, so a memory/recall signal is in-principle BLIND to a major source of MCAT performance; a blended score can make a student feel \"ready\" while masking a CARS/timing/reasoning collapse — worse than no score. Keep section-level submodels; move from error classification to counterfactual ATTRIBUTION by varying one factor at a time (timing / surface form / content-dependence / reasoning demand on the same concept). Rests on: AAMC sections/SIRS; CARS no-content; FSRS memory construct; Jack Westin content/reasoning/execution/timing taxonomy [practitioner framework].",
+   "tags": [],
+   "restsOn": "AAMC sections/SIRS; CARS no-content; FSRS memory construct; Jack Westin content/reasoning/execution/timing taxonomy [practitioner framework].",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-1",
+    "src-2-4",
+    "src-0-1",
+    "src-4-2",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "The scheduler must not quietly become the scorer — adaptive scheduling creates a feedback loop that biases every score c",
+   "text": "The scheduler must not quietly become the scorer — adaptive scheduling creates a feedback loop that biases every score computed from the review log. Keep FSRS optimizing RECALL; express exam-value/uncertainty as a transparent priority multiplier / due-queue RE-RANKER above the stock scheduler (not core-rslib surgery). Promoting weak/bridge cards oversamples weaknesses, so LOG PROPENSITIES (P(card shown)) per review for inverse-propensity/off-policy correction. \"Optimize readiness gain\" is unestimable at launch (no review→readiness credit-assignment model); Hard-misuse corrupts the Memory score AND any cost-conditioned policy. Rests on: fsrs-rs/Anki 26.05; Eglington & Pavlik (up to 40% recall); Pan & Rickard; AAMC concepts/SIRS; Bottou 2013 off-policy; Anki Hard-misuse/leech.",
+   "tags": [],
+   "restsOn": "fsrs-rs/Anki 26.05; Eglington & Pavlik (up to 40% recall); Pan & Rickard; AAMC concepts/SIRS; Bottou 2013 off-policy; Anki Hard-misuse/leech.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-5",
+    "src-1-4",
+    "src-1-2",
+    "src-1-0",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Coverage maps are the most BUILDABLE honesty mechanism — they turn \"not enough evidence to score you\" into a hard, audit",
+   "text": "Coverage maps are the most BUILDABLE honesty mechanism — they turn \"not enough evidence to score you\" into a hard, auditable veto. Veto readiness when section coverage, recent timed passages, full-length anchors, source diversity, or transfer severity are too thin. Coverage must be SEVERITY-weighted (ten high-congruency clozes can cover less than three low-congruency transfer items) and defend against intensional Goodhart by auditing the abstention rate itself (is the app flattering itself by abstaining too often/rarely?). Rests on: Goodhart/Campbell; Anki Hard-misuse/leech; deck counts; Blueprint guarantee; AAMC bands; selective prediction; Pan & Rickard congruency. ### AI & Market Position",
+   "tags": [],
+   "restsOn": "Goodhart/Campbell; Anki Hard-misuse/leech; deck counts; Blueprint guarantee; AAMC bands; selective prediction; Pan & Rickard congruency. ### AI & Market Position",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0",
+    "src-1-5",
+    "src-2-0",
+    "src-5-1",
+    "src-0-5"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "AI belongs in SEPARATED LANES — score-bearing content has a different risk profile than tutoring, explanation, or candid",
+   "text": "AI belongs in SEPARATED LANES — score-bearing content has a different risk profile than tutoring, explanation, or candidate generation. Score-bearing AI cards/questions require strict provenance, trust tiering, source grounding, human/community review, and POST-administration psychometric checks (p-value, point-biserial can't be known pre-publication → an NBME-style unscored field-test stage). Don't flatten AI into one risk bucket: tutoring/explanation/Socratic + candidate item-gen can be useful if cited, quarantined from scores, and marked non-score-bearing (AI-tutoring RCTs show real gains). The deepest risk isn't only factual hallucination — high-value distractors require a theory of misconception that surface text lacks (poverty of the stimulus). Rests on: BMC review (\"all faulty\"); Laupichler (.36 vs .24); medical-hallucination detectability; Kalai/Zhou; 2026 AIG (97.5% usable / 47% revised); PoisonedRAG; the 2025 no-hallucination study; AI-tutoring RCTs; NBME field-testing.",
+   "tags": [],
+   "restsOn": "BMC review (\"all faulty\"); Laupichler (.36 vs .24); medical-hallucination detectability; Kalai/Zhou; 2026 AIG (97.5% usable / 47% revised); PoisonedRAG; the 2025 no-hallucination study; AI-tutoring RCTs; NBME field-testing.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-6-1",
+    "src-6-0",
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i10",
+   "num": 10,
+   "title": "[TESTABLE-HYPOTHESIS]",
+   "text": "The market opening is a WEDGE, not a moat — start as an Anki-compatible scoring/study-decision layer, then earn defensibility through calibration history + workflow data. Anki+UWorld+AAMC is already the de-facto trust stack and mcat.tools already publishes a band; the differentiated wedge is INTEGRATION + section-aware abstention across memory/practice/full-length outcomes, beginning with imported decks + user-entered outcomes, forking semantics only when score meaning requires it. Real defensibility (if it emerges) = accumulated leakage-audited calibration history + outcome data + workflow lock-in, not \"humility\" as a static UI stance. Rests on: AAMC Official Prep; Anki architecture/license/ecosystem; UWorld/Blueprint/JW/Memm; mcat.tools; Blueprint NAD; AGPL/Rust; the trust-stack critique. ---",
+   "tags": [],
+   "restsOn": "AAMC Official Prep; Anki architecture/license/ecosystem; UWorld/Blueprint/JW/Memm; mcat.tools; Blueprint NAD; AGPL/Rust; the trust-stack critique. ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0",
+    "src-5-1",
+    "src-7-0",
+    "src-5-0",
+    "src-5-2"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Don't ship a day-1 deck→score predictor; ship the abstaining scaffold + the unglamorous plumbing (lead the menu, best-grounded). A day-1 predictor that turns deck logs into a scaled MCAT score is the category's core dishonesty; the honest v1 is an abstaining scaffold that relays strong anchors and refuses where evidence is thin — plus the unglamorous plumbing (propensity logs, leakage audits, calibration history, trust/provenance records). That plumbing, not the UI range or the predictor, is the only thing that can become a moat.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Labels are brutally scarce and biased — official MCAT scores are ~one delayed, self-reported, selection-biased label per user (Chen & Corridon n=19), cold-start uncertainty is real (Riley small-n shrinkage), distributions shift (Ovadia), and adaptive scheduling changes the data-generating process — so a fitted day-1 predictor manufactures precision (Kapoor & Narayanan: leakage → overoptimism). The asset that compounds is the verified calibration + feedback-correction substrate, which a competitor cannot copy the way it can copy a humble UI range. This synthesizes Insights 2 (exam-anchored, abstaining readiness), 5 (label scarcity is the binding constraint), and 11 (the unifying abstaining-scaffold insight). Market tension: UWorld/Blueprint/Jenova lead with score projection; only mcat.tools publishes a band — this SPOV says the projection-first launch is precisely the dishonest move.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Any day-1 fitted deck-log→scaled-score predictor (without official anchors) will, at its first ≥50 users reaching a real AAMC FL/official score, show 80% interval coverage off by ≥15 pp OR MAE worse than simply relaying the last AAMC FL ± its published band. If a fitted day-1 predictor beats \"relay last FL ± band\" on out-of-sample MAE → disconfirmed. (Abstaining priors + a diagnostic relay are allowed; the target is the fitted scaled-score predictor.)",
+   "howToResolve": "The head-to-head — build both the fitted day-1 predictor and the \"relay last AAMC FL ± band\" baseline, run them on the first ≥50 users who reach a real official/AAMC-FL outcome, and compare out-of-sample MAE + 80% interval coverage.",
+   "validation": "Test 1 — cold models disputed (Claude 4/dispute, GPT 8/split) → PASS. Test 2 — crux PASS, retreat-resistance PASS (narrowed to a day-1 fitted predictor without official anchors), reach PASS (bar-exam/CPA day-1 predictors also beaten by \"relay nearest official anchor + band\"). Test 3 — HOLDS-PENDING (best-grounded): FL-anchor superiority + small-n/leakage unreliability all verified (Chen & Corridon, Riley, Kapoor & Narayanan, AAMC bands); the comparative \"won't beat the baseline\" pends the head-to-head. ---",
+   "testing": {
+    "test1": "cold models disputed (Claude 4/dispute, GPT 8/split) → PASS",
+    "test2": "crux PASS, retreat-resistance PASS (narrowed to a day-1 fitted predictor without official anchors), reach PASS (bar-exam/CPA day-1 predictors also beaten by \"relay nearest official",
+    "test3": "HOLDS-PENDING (best-grounded): FL-anchor superiority + small-n/leakage unreliability all verified (Chen & Corridon, Riley, Kapoor & Narayanan, AAMC bands)"
+   },
+   "insightRefs": [
+    2,
+    11
+   ]
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "If your Memory score can predict your Performance score, your Performance score is fake. Performance must be the degradation slope under difficulty-controlled surface perturbation — whether the learner preserves the underlying concept as surface distance grows — and a Performance number that merely tracks Memory should be deleted, not shipped. (Most tools would celebrate the correlation this rule treats as disconfirmation.)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "FSRS predicts recall extremely well (99.6% log-loss superiority over SM-2 across ~350M reviews), but Pan & Rickard prove recall→transfer is conditional (d=0.40; 0.58 with response congruency, 0.28 without, ~0 after bias-correction when moderators are absent), and Mirzadeh's GSM-Symbolic shows no-op surface perturbations can drop competence up to ~65%. So the only honest Performance signal is the one that survives surface distance; Memory↔Performance redundancy is a failure criterion, not a success. This forges Insights 1 (three constructs, separate gates; the bridge is a leakage-aware transfer assay), 6 (section-aware, error-causal), and 9 (provenance for anything score-bearing). Expert tension: extends Jack Westin / Memm (\"feels good in Anki, bad in passages\" = recognition ≠ application); opposes the AnKing \"more cards\" deck culture.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "On ≥30 users with both signals, regress passage-application Performance on FSRS-recall within difficulty-matched tags on surface-perturbed items. Invalidate Performance when Memory explains a high share of its variance AND it fails to predict external passage/FL outcomes after surface-distance controls (the hardened, non-retreatable form — high shared variance under perturbation is failure, not \"good alignment,\" and cannot be re-spun). Retain incremental predictive variance after those controls → the Performance construct stands.",
+   "howToResolve": "The incremental-validity / perturbation regression on difficulty-matched, surface-perturbed items — does Performance retain predictive variance for passage/FL outcomes after controlling for FSRS retrievability within difficulty-matched tags?",
+   "validation": "Test 1 — disputed (Claude 3/dispute, GPT 7/split) → PASS. Test 2 — crux PASS, retreat-resistance PASS, reach PASS (CARS: any Performance score correlated with a recall feature is leaking, even though the bridge wasn't built on CARS). Test 3 — HOLDS-PENDING: construct separation (recall ≠ transfer) + the incremental-validity requirement are established (Pan & Rickard; Soderstrom & Bjork; the Standards); the app's own incremental-variance result pends held-out data. ---",
+   "testing": {
+    "test1": "disputed (Claude 3/dispute, GPT 7/split) → PASS",
+    "test2": "crux PASS, retreat-resistance PASS, reach PASS (CARS: any Performance score correlated with a recall feature is leaking, even though the bridge wasn't built on CARS)",
+    "test3": "HOLDS-PENDING: construct separation (recall ≠ transfer) + the incremental-validity requirement are established (Pan & Rickard"
+   },
+   "insightRefs": [
+    1
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "The single worthy core-engine change is to make honest grading the default. Anki's own defaults are quietly dishonest (Hard-misuse lets \"I forgot\" pass and inflate retention), so the fork should capture an explicit binary recalled / not-recalled truth signal (distinct from \"how hard\") in syncable review state, plus a True-Retention-native mastery query — not bolt on a points-and-queue gamification gimmick.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Both Anki's default stats and True Retention count Hard/Good/Easy as Pass (only Again = Fail), and pressing Hard when you actually forgot \"inflates all intervals\" (FSRS tutorial) — users do it to dodge the 8-lapse leech. Every Memory score and every cost-conditioned scheduling policy is therefore corrupted at the input. Recording a clean \"did you recall it?\" bit beside scheduling state is engine-level surgery because it must live next to the scheduler and sync. Synthesizes Insights 7 (the scheduler must not silently become the scorer), 8 (coverage/honesty mechanisms), and 1/3a (honest inputs are prerequisite to honest scores). Expert tension: agrees with Jarrett Ye / Anki devs that Hard-misuse corrupts data, but disagrees with leaving Hard-as-default-Pass; opposes gamified points-queue forks.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Instrument both schemes in parallel; over ≥4 weeks, stock True Retention reads ≥3 pp higher than honest binary-recall retention among users exhibiting Hard-misuse. Within <1 pp → disconfirmed. (Conditional hardening: the fix is justified at the rslib layer only if an add-on/UI cannot preserve the binary-recall bit through sync.)",
+   "howToResolve": "Instrument both grading schemes for the same users and measure the True-Retention-vs-binary-recall gap over ≥4 weeks among detected Hard-misusers.",
+   "validation": "Test 1 — split (Claude 6/split, GPT 7/split) → PASS. Test 2 — crux PASS, retreat-resistance PASS, reach PASS (a language-learning fork shows the same inflation, though argued from MCAT/medical decks). Test 3 — HOLDS-PENDING (definitional): Hard=Pass and Hard-misuse inflation are definitional (Anki manual + FSRS tutorial); the ≥3 pp magnitude pends measuring an explicit binary-recall bit. ---",
+   "testing": {
+    "test1": "split (Claude 6/split, GPT 7/split) → PASS",
+    "test2": "crux PASS, retreat-resistance PASS, reach PASS (a language-learning fork shows the same inflation, though argued from MCAT/medical decks)",
+    "test3": "HOLDS-PENDING (definitional): Hard=Pass and Hard-misuse inflation are definitional (Anki manual + FSRS tutorial)"
+   },
+   "insightRefs": [
+    7
+   ]
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Strong",
+   "assertion": "Reporting validity from a random train/test split on a deck is self-deception. Honest held-out partitions by source / passage / surface-form / time / vendor; at launch the only legitimate \"held-out\" is predicting the user's next full-length (self-consistency), not MCAT validity. And leakage is not a rounding error: define pre-registered invalidation thresholds so a detected leak (overlap, or metric movement beyond the reporting band) invalidates the reported score rather than merely docking it.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Kapoor & Narayanan document leakage → overoptimism across 648 papers/30 fields; Recht shows process-matched test sets still drop 11–14%; Ovadia shows uncertainty degrades under shift. MCAT prep is leakage-soaked: AnKing decks are tagged to KA/Kaplan/Pixorize/UWorld QIDs, and vendors silently re-scale (Joel Harris). So stage validity claims — MVP self-consistency → Beta source/time holdouts → Validated post-hoc vs official scores + bands. Synthesizes Insight 5 (label scarcity + staged gates + leakage audit), with 1 and 11. Expert tension: agrees with Kapoor & Narayanan, Recht, Ovadia, Joel Harris; opposes conventional random-CV and vendor \"validated predictor\" marketing.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Same model/data — random-split AUC overstates source-held-out AUC by ≥0.05 (or understates MAE by ≥1 scaled point), and removing leaked items moves the random-split metric toward the held-out metric. Agreement within AUC 0.02 after a real, pre-registered audit → disconfirmed.",
+   "howToResolve": "The leakage-controlled held-out audit — pre-register the partitions (source/passage/surface-form/time/vendor) and invalidation thresholds, hash stems/answer-keys to detect overlap, and compare random-split vs held-out metrics on the same model.",
+   "validation": "Test 1 — split (Claude 6/split, GPT 9/split; the spike is the \"zero/invalidate the score\" absolutism) → PASS. Test 2 — crux PASS, retreat-resistance PASS conditioned on a pre-registered audit, reach PASS (importing a new QBank vendor: cross-vendor held-out falls vs within-vendor). Test 3 — HOLDS-PENDING: leakage → overoptimism + the process-matched drop are established; the ≥0.05 AUC / ≥1 MAE size pends the team's own leakage-controlled audit. ---",
+   "testing": {
+    "test1": "split (Claude 6/split, GPT 9/split",
+    "test2": "crux PASS, retreat-resistance PASS conditioned on a pre-registered audit, reach PASS (importing a new QBank vendor: cross-vendor held-out falls vs within-vendor)",
+    "test3": "HOLDS-PENDING: leakage → overoptimism + the process-matched drop are established"
+   },
+   "insightRefs": [
+    5
+   ]
+  },
+  {
+   "id": "s12",
+   "num": 12,
+   "tier": "Strong",
+   "assertion": "Log scheduling propensities P(card shown) from commit #1, because it's an irreversible data-collection decision. Adaptive scheduling and scoring share one review log, so the scheduler silently biases every score computed from it. Keep FSRS optimizing recall, express exam-value only as a transparent due-queue re-ranker, and log propensities from the first commit — no later cleverness can recover an unbiased estimate from logs that never recorded P(shown).",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Promoting weak/bridge cards oversamples weaknesses, so naive log statistics are confounded; Bottou's off-policy work shows you need logged propensities for inverse-propensity correction. The irreversibility is the spike: propensity is knowable only at the decision moment. \"Optimize readiness gain\" in the scheduler is unestimable at launch (no review→readiness credit-assignment model exists). Synthesizes Insights 7 (re-ranker, not core-scheduler surgery; log propensities) and 11 (the plumbing that earns forecasts), with 5. Hardening adopted: \"propensity\" counts a reconstructible deterministic policy state + seeds + candidate set, and irreversibility is narrowed to early adaptively-collected logs. Expert tension: agrees with Jarrett Ye / Anki devs + Bottou; opposes \"optimize readiness gain in the scheduler\" and deferring telemetry.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A weakness-promoting policy's naive mastery/readiness estimate diverges from the propensity-corrected (IPS) estimate by ≥1 scaled point (or ≥5 pp mastery), unrecoverable for users whose early reviews lack P(shown) (or a reconstructible policy state). Agreement within <0.5 points → disconfirmed; propensity logging optional.",
+   "howToResolve": "Run a weakness-promoting policy, compute naive vs IPS-corrected mastery/readiness on the resulting logs, measure the divergence — and verify whether the deterministic policy state can in fact be reconstructed after the fact.",
+   "validation": "Test 1 — split (Claude 7/split, GPT 8/split) → PASS. Test 2 — crux PASS (given \"reconstructible counts\"), reach PASS (a future next-best-passage recommender biases any score derived from its choices unless it too logged propensities). Test 3 — HOLDS-PENDING (conditional identifiability): off-policy correction needs logged/positive propensities (Bottou); \"unrepairable\" holds for genuinely unlogged stochastic exposure; the ≥1 pt / 5 pp magnitude pends the team's data. ---",
+   "testing": {
+    "test1": "split (Claude 7/split, GPT 8/split) → PASS",
+    "test2": "crux PASS (given \"reconstructible counts\"), reach PASS (a future next-best-passage recommender biases any score derived from its choices unless it too logged propensities)",
+    "test3": "HOLDS-PENDING (conditional identifiability): off-policy correction needs logged/positive propensities (Bottou)"
+   },
+   "insightRefs": [
+    7
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Weak",
+   "assertion": "Shipping one blended MCAT readiness number is malpractice, not UX convenience. CARS proves a recall signal is structurally blind to a whole section, so ship no composite unless every section gate and a weakest-section warning are shown at equal salience — section-gated readiness, or none.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "CARS requires no content knowledge (~25% of the total), so a recall/memory signal is in-principle uninformative there; a blended number can read \"ready\" while masking a CARS/timing/reasoning collapse — worse than no score. AAMC itself reports section bands and \"discourages distinctions between similar scores,\" more humble than Blueprint's \"+15\" (the subject of a 2024 NAD ruling). Source the \"best next thing\" from the binding deficit, never an average. Synthesizes Insights 6 (blended is harmful; CARS as existence proof) and 2 (exam-anchored, sectioned), with 3a. Expert tension: extends AAMC + Jack Westin's taxonomy; opposes Blueprint/Kaplan single-number predictors.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Build a blended model + 4 section submodels on the same data; on held-out users the blended number's MAE on the weakest section exceeds the submodel's by ≥1 scaled point AND in ≥15% of users \"blended ready\" co-occurs with a section \"not ready.\" Match within ±0.5 and never hide a sub-threshold section → disconfirmed.",
+   "howToResolve": "The gated-vs-ungated head-to-head — build both, and measure false-\"ready\" decisions among weak-CARS / weak-timing users.",
+   "validation": "Test 1 — split (Claude 5/split, GPT 8/split) → PASS. Test 2 — retreat-resistance FAIL → fixed by the equal-salience section-gate hardening; reach PASS (a reasoning-weighted USMLE Step would likewise be masked). Test 3 — HOLDS-PENDING: CARS content-free + compensatory-sum masking are established (AAMC); the \"materially more false-ready\" magnitude pends the head-to-head. ---",
+   "testing": {
+    "test1": "split (Claude 5/split, GPT 8/split) → PASS",
+    "test2": "retreat-resistance FAIL → fixed by the equal-salience section-gate hardening",
+    "test3": "HOLDS-PENDING: CARS content-free + compensatory-sum masking are established (AAMC)"
+   },
+   "insightRefs": [
+    6
+   ]
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Weak",
+   "assertion": "The headline feature is the refusal. A severity-weighted coverage veto that says \"not enough evidence to score you\" is the core honesty mechanism — and to keep it honest the app must audit its own abstention rate, because an app that games when it abstains is Goodharting its own humility.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "A coverage veto is the most buildable honesty mechanism (Chow / Geifman selective prediction; Mitton: abstaining on the top-20% uncertain → +2.3–3.0 pp accepted accuracy). Coverage must be severity-weighted — ten high-congruency clozes can cover less than three low-congruency transfer items (Pan & Rickard) — so a deck-completion heatmap is the wrong proxy. Goodhart/Campbell demands auditing the abstain rate itself (too often = useless; too rarely = dishonest). Synthesizes Insight 8 (coverage maps as an auditable veto) with 2 and 3a. Expert tension: extends Mitton, Chow/Geifman, Goodhart/Campbell, AAMC humility; opposes deck-completion heatmaps and confident dashboards.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "On held-out users, scores shown only above the severity-weighted threshold are better-calibrated (accepted interval coverage within 5 pp of nominal) than scoring everyone (misses nominal by ≥10 pp). No calibration gain from gating → disconfirmed. (Hardening: pre-register the severity weights, coverage floors, AND decision-utility/churn metrics; compare against \"score everyone with a wide interval + a next action.\")",
+   "howToResolve": "The held-out calibration comparison — gated (severity-weighted threshold) vs score-everyone-with-a-wide-interval — measuring accepted interval coverage and user decision-utility/churn.",
+   "validation": "Test 1 — disputed (Claude 3/dispute, GPT 8/split; a contrarian product bet) → PASS. Test 2 — retreat-resistance FAIL → fixed by pre-registering weights + a decision-utility metric; reach PASS (a user with 10,000 B/B reviews but zero CARS/timed passages must still be abstained on overall readiness; cf. LSAT). Test 3 — HOLDS-PENDING (half/half): abstention lowering selective risk is established (Chow, Geifman, Mitton); the \"acceptable user decision-utility / no-churn\" half has no primary support → pends a UX experiment (the named contested point). ---",
+   "testing": {
+    "test1": "disputed (Claude 3/dispute, GPT 8/split",
+    "test2": "retreat-resistance FAIL → fixed by pre-registering weights + a decision-utility metric",
+    "test3": "HOLDS-PENDING (half/half): abstention lowering selective risk is established (Chow, Geifman, Mitton)"
+   },
+   "insightRefs": [
+    8
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "A Bayesian-hierarchical IRT baseline must govern every shown score — as the mandatory, audited governor, NOT a model-class ban. Honest posterior width gives continuous abstention for free; a deep-KT or LLM challenger may take over a score only after it beats this IRT baseline on leakage-proof, section-specific calibration by a pre-registered margin. The point is a governor-until-beaten, not \"complex models forbidden.\"",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Wilson/Knewton (IRT matched/outperformed DKT; \"proper accounting for duplicate data negates the claimed gains\"); Khajah/Mozer (enhanced BKT ≈ DKT); a DKT review (88.1% but no interpretability); Bhattacharyya (specialized KT beats LLMs, 600–12,000× cheaper); Mitton (abstain → +2.3–3.0 pp). Hierarchical IRT shrinks unknown item difficulties/abilities to population priors → wide posteriors that narrow with data = native abstention without a calibration set (where conformal needs one). Synthesizes Insights 4 (interpretable psychometrics govern; deep/LLM as shadow challengers) and 11, with 5. Important reframe (this was the Test-1 \"possibly wrong\" flag): the original \"ban deep KT/LLM\" wording overclaimed; it survives only as the baseline-governor form.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "On a leakage-controlled, source/time-held-out MCAT-style eval, a deep KT/LLM readiness model will NOT beat hierarchical IRT on interval score / ECE by a pre-registered ≥10% relative margin after duplicate-data removal. If it does → disconfirmed, and the complex model earns the score (the rule is built to let a challenger win).",
+   "howToResolve": "The leakage-controlled, source/time-held-out bake-off — IRT baseline vs deep-KT/LLM challenger on interval score/ECE after duplicate-data removal, against a pre-registered margin.",
+   "validation": "Test 1 — disputed (Claude 2/dispute, GPT 3/dispute) → PASS-spiky, but both families flagged the exclusivity overclaim as \"likely wrong,\" which the reframe addresses. Test 2 — crux PASS, retreat-resistance PASS, reach WEAK. Test 3 — PARTLY-SUPPORTED / CONTESTED: IRT ≈/≥ DKT at small data + the duplicate-data caveat are established (Wilson, Khajah/Mozer), but Gervet et al. 2020 — \"given enough data, DKT takes the lead\" — is the contested point; the claim survives only in the hedged early-data/baseline-governor form, and MCAT interval-calibration is untested. ---",
+   "testing": {
+    "test1": "disputed (Claude 2/dispute, GPT 3/dispute) → PASS-spiky, but both families flagged the exclusivity overclaim as \"likely wrong,\" which the reframe addresses",
+    "test2": "crux PASS, retreat-resistance PASS, reach WEAK",
+    "test3": "PARTLY-SUPPORTED / CONTESTED: IRT ≈/≥ DKT at small data + the duplicate-data caveat are established (Wilson, Khajah/Mozer), but Gervet et al"
+   },
+   "insightRefs": [
+    4
+   ]
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "Quarantine AI from any score; set it free to tutor. AI-generated evidence stays non-score-bearing until provenance + expert review + post-administration psychometrics clear pre-registered gates (an NBME-style unscored field test behind an immutable trust record) — because a wrong card is worse than no card — but the same AI should be set free to tutor, explain, and propose candidate items off the score path.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "A BMC review found all 8 studied LLM medical-item sets had faulty questions; human items discriminate better (.36 vs .24); medical hallucinations look valid and are undetectable by non-experts; Kalai shows binary grading makes guessing optimal; p-value/point-biserial are unknowable pre-publication → an NBME-style field test + immutable provenance (PoisonedRAG: 5 docs → 90% attack success). Yet AI tutoring works off-score (DeepMind/LearnLM gains). Draw the constitutional line at the scoring chain. Synthesizes Insight 9 (separated AI lanes) with 5 and 3a. Adopted hardening + named counter-case: recent human-in-the-loop evidence is mixed — a 2025 PLOS family-medicine study reported no hallucinations, and 2026 AIG was 97.5% usable but 47% needed expert revision — so the rule is \"non-score-bearing until the gates clear,\" not \"AI items are always worse.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Blind field-test AI items; their point-biserial is materially worse than human (≈.24 vs ≈.36) until ≥40% are expert-revised. Unrevised AI items match human discrimination within 0.05 → relax the rule.",
+   "howToResolve": "An NBME-style blind field test of AI vs human items — comparing point-biserial discrimination + factual-failure rates, with provenance tracked end to end.",
+   "validation": "Test 1 — split (Claude 5/split, GPT 8/split) → PASS. Test 2 — retreat-resistance FAIL → fixed by the \"non-score-bearing until pre-registered gates\" reframe; reach PASS (AI-authored explanations that secretly feed a difficulty estimate are forbidden from silently moving a score). Test 3 — HOLDS-PENDING (one counter-case): unfield-tested-worse-than-vetted is supported (BMC, Laupichler); the PLOS no-hallucination counter-case + HITL \"comparable only after vetting\" (47% revised) is the named contested point. ---",
+   "testing": {
+    "test1": "split (Claude 5/split, GPT 8/split) → PASS",
+    "test2": "retreat-resistance FAIL → fixed by the \"non-score-bearing until pre-registered gates\" reframe",
+    "test3": "HOLDS-PENDING (one counter-case): unfield-tested-worse-than-vetted is supported (BMC, Laupichler)"
+   },
+   "insightRefs": [
+    9
+   ]
+  },
+  {
+   "id": "s11",
+   "num": 11,
+   "tier": "Weak",
+   "assertion": "The one study feature worth A/B-testing is transfer-card / interleaved-discrimination design, not \"more reviews.\" Use a pre-specified card taxonomy + authoring rubric + manipulation check, and hold review volume constant — because the field's headline interventions confound card design with review volume and let volume steal the credit.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Volume of recognition reps is the wrong lever: Pan & Rickard (transfer hinges on congruency/elaboration: 0.58 vs 0.28, ~0 without); Brunmair & Richter (interleaving works via discriminative contrast, but is heterogeneous: g=0.42 overall, ~0 expository, −0.39 words); Sala/Gobet (far transfer ~0 with controls). Test passage-derived transfer cards + interleaved discrimination drills at identical review count/time, randomizing only card type, outcome = unseen passage application. Synthesizes Insights 1 (transfer is the real target) and 6 (section-aware), with 7. The \"hold volume constant\" half is hygiene, not the spike — the spike is \"design > volume.\" Expert tension: extends Pan & Rickard, Brunmair & Richter, Sala/Gobet, Jack Westin/Memm; opposes \"more cards/reviews\" deck culture.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A volume-matched RCT (identical reviews/time, only design varies): the transfer/interleaved-design arm beats the recognition-card arm on unseen passage-application by a pre-registered d ≥ 0.3, while \"more of the same recognition cards\" shows ≈0 transfer gain. No advantage at equal volume → disconfirmed.",
+   "howToResolve": "The volume-matched RCT — identical reviews/time, randomize only card type (from the pre-specified taxonomy), outcome = unseen passage application, with a manipulation check.",
+   "validation": "Test 1 — WEAK (Claude 7/split, GPT 8/nod-along) — borderline truism, because \"hold volume constant\" is hygiene; it survives on the contrarian \"design > volume\" half. Test 2 — retreat-resistance FAIL → fixed by pre-specifying the taxonomy + rubric + minimum effect size; reach PASS (CARS). Test 3 — PARTLY-SUPPORTED / CONTESTED: d ≥ 0.3 holds for similar-category discrimination with moderators (Brunmair & Richter, Pan & Rickard), but is contradicted for expository/verbal/far-transfer (words g=−0.39, expository ns, far-transfer ~0) — exactly the regime MCAT passages occupy (the central contested point). ---",
+   "testing": {
+    "test1": "WEAK (Claude 7/split, GPT 8/nod-along) — borderline truism, because \"hold volume constant\" is hygiene",
+    "test2": "retreat-resistance FAIL → fixed by pre-specifying the taxonomy + rubric + minimum effect size",
+    "test3": "PARTLY-SUPPORTED / CONTESTED: d ≥ 0"
+   },
+   "insightRefs": [
+    1
+   ]
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Promising",
+   "assertion": "Add zero new flagship cards; wedge in as an honest scoring/decision layer over imported decks + user-entered outcomes. Fork engine semantics only where score meaning demands it. We are betting (not asserting) that integration + section-aware abstention — not content — is the wedge; this requires a market experiment to confirm.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "[TESTABLE business hypothesis] Anki + UWorld + AAMC is the de-facto trust stack; decks are abundant and free (AnKing ~6,200, JackSparrow ~7,100, Bouras ~13,000; ~86% of US med students use Anki), and mcat.tools already publishes a band. The gap is integration + section-aware abstention, not more cards. Risk to test: algorithm aversion / revealed preference (Dietvorst) may mean users actually want more content + confident numbers — so A/B it, don't assume. Synthesizes Insight 10 (wedge, not moat) with 3b and 11. Expert tension: disagree-with-tension vs Dietvorst; extends mcat.tools; opposes AnKing/Memm \"content is the differentiator.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Head-to-head, a cohort given the scoring/decision layer over existing imported decks shows ≥10% relative higher 8-week retention + willingness-to-pay than a cohort given a new first-party deck with the same scoring layer. New-deck cohort retains/pays as well or better → falsified (a null kills it). (Hardening: predefine deck-quality / onboarding / channel / price parity.)",
+   "howToResolve": "A parity-controlled market A/B — scoring-layer-over-imported-decks vs a new first-party deck (same scoring) — measuring 8-week retention + WTP, with a DAT/OAT fork as the out-of-distribution reach check.",
+   "validation": "Test 1 — disputed (Claude 2/dispute, GPT 5/dispute; both flag it as a \"weak strategy\" — i.e., it is a bet) → PASS-spiky. Test 2 — crux PASS, retreat-resistance PASS, reach PASS (DAT/OAT). Test 3 — HOLDS-PENDING (well-formed bet): falsifiable + parity-controlled, the mechanism (algorithm aversion, Dietvorst 2015) is real; the ≥10% effect pends the market A/B. ---",
+   "testing": {
+    "test1": "disputed (Claude 2/dispute, GPT 5/dispute",
+    "test2": "crux PASS, retreat-resistance PASS, reach PASS (DAT/OAT)",
+    "test3": "HOLDS-PENDING (well-formed bet): falsifiable + parity-controlled, the mechanism (algorithm aversion, Dietvorst 2015) is real"
+   },
+   "insightRefs": [
+    10
+   ]
+  },
+  {
+   "id": "s10",
+   "num": 10,
+   "tier": "Promising",
+   "assertion": "Calibrated honesty wins retention only AFTER a user has personally watched the honest range come true. We're betting that calibrated honesty + one concrete next action beats confident analytics/guarantees on long-run retention — but the load-bearing feature is \"show the user their own historical calibration,\" not the range itself. This needs an RCT.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "[TESTABLE business hypothesis] Revealed preference cuts against naive honesty (Dietvorst algorithm aversion; guarantees sell). The bet, drawn from calibration-training RCTs (+4.1% for overconfident students; Rivers/Zhang/Lee): honesty's advantage is earned — a static humble UI loses to a confident one, but once a user sees a reliability diagram of their own past predictions coming true, trust/retention flips. Surface personal calibration history from day one. Synthesizes Insight 3b (the market half, explicitly a hypothesis) with 10 and 8. Expert tension: disagree-with-tension vs Dietvorst and vs \"honesty obviously wins\"; extends the calibration-training RCTs + mcat.tools.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A/B — the honest-range arm does NOT beat the confident-number arm on 8-week retention until the calibration-history view is shown; once shown, the honest arm beats by ≥10% relative among users with ≥3 logged outcomes. Honest arm with visible history still loses → falsified.",
+   "howToResolve": "The RCT randomizing calibration-history visibility (at eligibility) — honest-range vs confident-number arms — measuring 8-week retention, analyzed ITT + threshold-qualified (≥3 logged outcomes), with the falsifier pre-registered.",
+   "validation": "Test 1 — split (Claude 4/split, GPT 7/split; conditional and hard to test) → PASS. Test 2 — crux PASS (if pre-registered), retreat-resistance PASS, reach PASS (a fitness-readiness app: honesty loses without a track record, wins with one). Test 3 — HOLDS-PENDING (well-formed bet): the mechanisms are real (Dietvorst 2015/2016; Lee 2025 calibration-training), but mechanism → retention is an untested inferential leap → pends the RCT (the named contested point). ---",
+   "testing": {
+    "test1": "split (Claude 4/split, GPT 7/split",
+    "test2": "crux PASS (if pre-registered), retreat-resistance PASS, reach PASS (a fitness-readiness app: honesty loses without a track record, wins with one)",
+    "test3": "HOLDS-PENDING (well-formed bet): the mechanisms are real (Dietvorst 2015/2016"
+   },
+   "insightRefs": [
+    3
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "Steven C. Pan",
+   "who": "",
+   "focus": "transfer of test-enhanced learning (the memory→performance bridge; congruency/elaboration moderators)",
+   "whyFollow": "Pan & Rickard is the load-bearing evidence that recall→transfer is conditional — the spine of SPOVs 1 and 11",
+   "where": "https://sc-pan.github.io/"
+  },
+  {
+   "name": "Jeffrey Karpicke",
+   "who": "",
+   "focus": "retrieval/test-enhanced learning",
+   "whyFollow": "establishes the retrieval-practice base rate (g≈0.50) the Memory score rests on while bounding its transfer reach",
+   "where": "https://www.purdue.edu/hhs/psy/directory/faculty/karpicke_jeffrey.html"
+  },
+  {
+   "name": "Robert & Elizabeth Bjork",
+   "who": "",
+   "focus": "desirable difficulties; learning vs current performance; spacing/interleaving",
+   "whyFollow": "\"current performance is an unreliable index of long-term learning\" underwrites the construct-separation and section-design positions",
+   "where": "https://bjorklab.psych.ucla.edu/"
+  },
+  {
+   "name": "Giovanni Sala & Fernand Gobet",
+   "who": "",
+   "focus": "far-transfer skepticism",
+   "whyFollow": "the \"far transfer ≈ 0 under controls\" evidence is the contested point that keeps SPOV 11 honest about the MCAT-passage regime",
+   "where": "https://www.gobet.eu/"
+  },
+  {
+   "name": "Michelene Chi",
+   "who": "",
+   "focus": "expertise, self-explanation, principle- vs surface-categorization",
+   "whyFollow": "experts categorize by principle, novices by surface — the conceptual basis for the surface-perturbation transfer assay (Insight 1)",
+   "where": "https://education.asu.edu/about/people/michelene-chi"
+  },
+  {
+   "name": "Michael Mozer & Robert Lindsey",
+   "who": "",
+   "focus": "knowledge-tracing critique / memory models",
+   "whyFollow": "\"enhanced BKT ≈ DKT; representation discovery is not at the core of DKT's success\" — the empirical heart of the IRT-governor SPOV 4",
+   "where": "https://www.cs.colorado.edu/~mozer/"
+  },
+  {
+   "name": "Sayash Kapoor & Arvind Narayanan",
+   "who": "",
+   "focus": "ML leakage & reproducibility",
+   "whyFollow": "leakage → overoptimism and the erasure of complex-model edges are the load-bearing argument for SPOVs 3 and 7",
+   "where": "https://reproducible.cs.princeton.edu/"
+  },
+  {
+   "name": "Anastasios Angelopoulos, Vladimir Vovk & Glenn Shafer",
+   "who": "",
+   "focus": "conformal prediction / distribution-free intervals",
+   "whyFollow": "the formal grammar for honest ranges with explicit coverage and assumptions (Insight 3a; the give-up rule)",
+   "where": "https://people.eecs.berkeley.edu/~angelopoulos/"
+  },
+  {
+   "name": "Adam Tauman Kalai",
+   "who": "",
+   "focus": "why language models hallucinate; eval incentives",
+   "whyFollow": "binary grading rewards guessing over abstaining — the basis for quarantining AI from the scoring chain (SPOV 6)",
+   "where": "https://arxiv.org/abs/2509.04664"
+  },
+  {
+   "name": "Ewout Steyerberg & Richard Riley",
+   "who": "",
+   "focus": "clinical prediction-model validation; small-n shrinkage instability",
+   "whyFollow": "\"shrinkage is most unreliable exactly when needed\" grounds the cold-start humility behind SPOV 3",
+   "where": "https://www.universiteitleiden.nl/en/staffmembers/ewout-steyerberg"
+  },
+  {
+   "name": "Philip Pavlik Jr.",
+   "who": "",
+   "focus": "adaptive practice scheduling",
+   "whyFollow": "Eglington & Pavlik (adaptive scheduling \"up to 40% more recalled\") is the evidence the scheduler is powerful enough to bias the score log (Insights 7, 12)",
+   "where": "https://www.memphis.edu/icl/people/pavlik.php"
+  },
+  {
+   "name": "AAMC MCAT Validity Committee",
+   "who": "",
+   "focus": "MCAT predictive validity + official scoring/bands",
+   "whyFollow": "the authoritative source for the ±2/±1 bands, equating, and \"imperfect measures\" framing every honesty claim anchors to",
+   "where": "https://www.aamc.org/services/mcat-admissions-officers/mcat-validity-research"
+  },
+  {
+   "name": "Jarrett Ye (L-M-Sherlock), Damien Elmes & Expertium",
+   "who": "",
+   "focus": "FSRS author / Anki creator / FSRS benchmark",
+   "whyFollow": "the source of truth on FSRS, the Rust substrate, and the Hard-misuse failure mode central to SPOVs 5, 7, 12",
+   "where": "https://github.com/l-m-sherlock"
+  },
+  {
+   "name": "Jack Westin",
+   "who": "",
+   "focus": "CARS strategy + free QBank; \"recognition ≠ application.\"",
+   "whyFollow": "the practitioner articulation of why Anki \"feels good but fails in passages\" and why CARS is content-free (SPOVs 1, 2, 11)",
+   "where": "https://jackwestin.com/blog"
+  },
+  {
+   "name": "Joel Harris",
+   "who": "",
+   "focus": "canonical third-party→real-MCAT score conversion",
+   "whyFollow": "documents that vendor scales silently re-scale — direct support for the cross-vendor leakage/held-out argument (SPOV 7)",
+   "where": "https://joel.vg"
+  },
+  {
+   "name": "Nick Flint (The AnKing) & Andrew Sanchez",
+   "who": "",
+   "focus": "AnKing decks / AnkiHub stewardship (Feb 2026)",
+   "whyFollow": "the de-facto deck-content incumbents; the reason the market wedge (SPOV 9) is integration, not content",
+   "where": "https://www.ankihub.net"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "For a team forking Anki to build a two-app (desktop + mobile, one shared Rust engine) MCAT study tool, what should they build, change, and add — especially to honestly bridge memory → exam performance → readiness score — and how should it differ from existing MCAT prep tools, given how the MCAT is actually scored and what actually predicts MCAT success?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "The MCAT as a measurement instrument",
+   "detail": "psychometrics: the 472–528 scale, four section scales (118–132), scaling/equating, reliability & standard error of measurement (SEM), score bands/confidence bands AAMC itself reports, percentile ranks; section structure (Chem/Phys, CARS, Bio/Biochem, Psych/Soc), the content categories & \"foundational concepts\" & the official content outline; predictive validity (MCAT → med-school grades, USMLE Step 1/2, attrition). Adjacent: medical-school admissions / holistic review, what a \"good\" score means by goal school."
+  },
+  {
+   "component": "Memory & spaced repetition (what Anki/FSRS already solves)",
+   "detail": "the spacing effect, the testing/retrieval-practice effect, the forgetting curve, the DSR / FSRS scheduling model, desirable difficulties, calibration of recall probability. Adjacent: consolidation, encoding specificity, interference."
+  },
+  {
+   "component": "Transfer of learning (the memory → performance bridge)",
+   "detail": "near vs. far transfer, why recall of a fact ≠ applying it on a novel passage, schema theory, worked-example & problem-solving research, inference/reading comprehension (CARS has ~no memorizable facts), discrimination/contextual interference. Adjacent: situated cognition, fluid reasoning, analogical transfer."
+  },
+  {
+   "component": "Score prediction & knowledge tracing (the performance → readiness bridge)",
+   "detail": "Item Response Theory (IRT), Bayesian Knowledge Tracing (BKT), Deep Knowledge Tracing (DKT/AKT/SAKT), computerized adaptive testing, predictive modeling from sparse data, calibration (Brier score, log loss, reliability diagrams), uncertainty quantification (credible/prediction intervals, conformal prediction), selective prediction / reject option / abstention, prognostic-model reporting standards (TRIPOD), explainability/feature attribution. Adjacent: distribution/coverage shift, small-n cold-start, Goodhart/overfitting to a deck."
+  },
+  {
+   "component": "Learning-science study features (the ablation candidate)",
+   "detail": "interleaving vs. blocking, spacing, retrieval practice, elaboration/self-explanation, dual coding, metacognition & confidence calibration, desirable difficulties, error-driven/feedback learning, test-potentiated learning. Adjacent: motivation, habit formation, cognitive load theory."
+  },
+  {
+   "component": "The MCAT prep market / competitive landscape",
+   "detail": "Anki community decks (AnKing, MileDown, Pankow, Jacksparrow), AnkiHub, Jack Westin (CARS + question bank), UWorld (MCAT QBank), AAMC official materials & Full-Length practice exams + the score-conversion they publish, Blueprint (formerly Next Step) with its score predictors/analytics, Kaplan, Princeton Review, Memm, Sketchy, MCAT subreddit \"score correlation\" lore (AAMC FL → real MCAT); how each measures/markets \"readiness,\" what analytics they expose, score guarantees; the open-source Anki / AnkiDroid ecosystem & AGPL licensing reality. Adjacent: edtech unit economics, score-guarantee marketing, \"guess in a nice font\" readiness claims."
+  },
+  {
+   "component": "AI card generation & checking",
+   "detail": "retrieval-augmented generation / source-grounding, hallucination rates, automated item generation (AIG) in psychometrics, eval design (held-out sets, baselines to beat, train/test leakage detection), prompt injection in source documents, card-quality rubrics (a wrong card is worse than no card; correct-but-bad-teaching). Adjacent: NLP eval methodology, item difficulty/discrimination."
+  },
+  {
+   "component": "Engineering substrate (informs the Rust change & sync, treated as context not the thesis)",
+   "detail": "Anki's Rust backend (rslib), FSRS in Rust, the protobuf interface & Python/Rust split, AnkiDroid, iOS via Rust FFI (e.g. the AnkiMobile pattern), the sync protocol, conflict resolution / CRDTs / last-writer-wins, offline-first, performance on 50k+ cards. Adjacent: data-integrity/undo, mobile memory limits."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "AAMC MCAT Scoring / Score Scale / Score Report",
+    "category": "A. The MCAT as a Measurement Instrument",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "AAMC What's on the MCAT / SIRS Content Outline",
+    "category": "A. The MCAT as a Measurement Instrument",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Standards for Educational and Psychological Testing",
+    "category": "A. The MCAT as a Measurement Instrument",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "AAMC Validity Committee / Busche 2020 / Hanson 2022",
+    "category": "A. The MCAT as a Measurement Instrument",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Chen & Corridon (2020/2021, n=19) [small-n caveat]",
+    "category": "A. The MCAT as a Measurement Instrument",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "A2. Validity and prediction",
+    "category": "A. The MCAT as a Measurement Instrument",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "FSRS / Anki docs",
+    "category": "B. Memory and Spaced Repetition",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "FSRS benchmark / Expertium / KaChiKa [simulation caveat]",
+    "category": "B. Memory and Spaced Repetition",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Anki 26.05 / fsrs-rs v6.0.0",
+    "category": "B. Memory and Spaced Repetition",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Karpicke / Rowland / Roediger / Latimier / Cepeda",
+    "category": "B. Memory and Spaced Repetition",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Eglington & Pavlik 2020",
+    "category": "B. Memory and Spaced Repetition",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Anki stats / FSRS Helper / leech docs (FIX #4 applied)",
+    "category": "B. Memory and Spaced Repetition",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Pan & Rickard 2018",
+    "category": "C. Transfer: Memory → Performance",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Barnett & Ceci / Soderstrom & Bjork / Chi",
+    "category": "C. Transfer: Memory → Performance",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Sala & Gobet / Sala 2019 / Melby-Lervåg",
+    "category": "C. Transfer: Memory → Performance",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Brunmair & Richter / Chen 2021 / Kalyuga",
+    "category": "C. Transfer: Memory → Performance",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Jack Westin / ResidencyAdvisor / Memm [practitioner framework / self-reported]",
+    "category": "C. Transfer: Memory → Performance",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Lord IRT / Corbett BKT / KT surveys",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Khajah/Mozer; Wilson/Knewton; Baker; Gervet 2020",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Edge KT preprints [preprint-unreviewed]",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Gneiting / Brier / reliability diagrams",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Conformal (Shafer-Vovk; Angelopoulos-Bates; Romano)",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Chow / Geifman-El-Yaniv / SelectiveNet",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Ovadia / Tomani / Riley / Barker / Recht / Kapoor-Narayanan",
+    "category": "D. Score Prediction, Knowledge Tracing, Calibration, Abstention",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Testing/feedback/metacognition (Rivers; Zhang; Lee)",
+    "category": "E. Learning-Science Study Features",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Jack Westin taxonomy [practitioner framework]",
+    "category": "E. Learning-Science Study Features",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "CARS section-awareness (AAMC / Jack Westin)",
+    "category": "E. Learning-Science Study Features",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "AAMC Official Prep",
+    "category": "F. MCAT Prep Market",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "UWorld / Jack Westin / Blueprint / Kaplan / PR / Memm / Sketchy [vendor self-reported]",
+    "category": "F. MCAT Prep Market",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Anki ecosystem / AnkiHub [estimate / secondary]",
+    "category": "F. MCAT Prep Market",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Medical AIG / LLM item-gen",
+    "category": "G. AI Card Generation and Checking",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-1",
+    "type": "source",
+    "tier": 1,
+    "label": "LLM uncertainty/security (Kalai; Zhou; Kapoor; Wen; PoisonedRAG)",
+    "category": "G. AI Card Generation and Checking",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Architecture / backend / license",
+    "category": "H. Anki Engineering Substrate and License",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Market/governance (\"Anki's Growing Up,\" dae, Feb 4 2026; FIX #2 applied)",
+    "category": "H. Anki Engineering Substrate and License",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "The three-score design only becomes honest if Memory, Performance, and Readiness are treated as different constructs wit",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Readiness should launch as a tiered, exam-anchored range system — not a deck→score predictor and not a binary abstain sw",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Calibrated uncertainty is REQUIRED for validity (measurement claim, strong), but \"honesty wins the market\" is only a TES",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Interpretable, multidimensional psychometrics should GOVERN the score-bearing readiness model; deep/LLM systems may supp",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "The binding evaluation constraint is not split design but LABEL SCARCITY and LABEL BIAS",
+    "num": 5
+   },
+   {
+    "id": "i11",
+    "type": "insight",
+    "tier": 2,
+    "label": "At launch every score is label-starved and feedback-coupled, so the honest, defensible product is an ABSTAINING SCAFFOLD",
+    "num": 11
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "A single blended readiness number is actively HARMFUL because it hides the binding section deficit — and CARS is the pro",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "The scheduler must not quietly become the scorer — adaptive scheduling creates a feedback loop that biases every score c",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Coverage maps are the most BUILDABLE honesty mechanism — they turn \"not enough evidence to score you\" into a hard, audit",
+    "num": 8
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "AI belongs in SEPARATED LANES — score-bearing content has a different risk profile than tutoring, explanation, or candid",
+    "num": 9
+   },
+   {
+    "id": "i10",
+    "type": "insight",
+    "tier": 2,
+    "label": "[TESTABLE-HYPOTHESIS]",
+    "num": 10
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Don't ship a day-1 deck→score predictor; ship the abstaining scaffold + the unglamorous pl",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "If your Memory score can predict your Performance score, your Performance score is fake. P",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "The single worthy core-engine change is to make honest grading the default. Anki's own def",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Reporting validity from a random train/test split on a deck is self-deception. Honest held",
+    "num": 7,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s12",
+    "type": "spov",
+    "tier": 3,
+    "label": "Log scheduling propensities P(card shown) from commit #1, because it's an irreversible dat",
+    "num": 12,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Shipping one blended MCAT readiness number is malpractice, not UX convenience. CARS proves",
+    "num": 2,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "The headline feature is the refusal. A severity-weighted coverage veto that says \"not enou",
+    "num": 8,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "A Bayesian-hierarchical IRT baseline must govern every shown score — as the mandatory, aud",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Quarantine AI from any score; set it free to tutor. AI-generated evidence stays non-score-",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s11",
+    "type": "spov",
+    "tier": 3,
+    "label": "The one study feature worth A/B-testing is transfer-card / interleaved-discrimination desi",
+    "num": 11,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "Add zero new flagship cards; wedge in as an honest scoring/decision layer over imported de",
+    "num": 9,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s10",
+    "type": "spov",
+    "tier": 3,
+    "label": "Calibrated honesty wins retention only AFTER a user has personally watched the honest rang",
+    "num": 10,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "For a team forking Anki to build a two-app (desktop + mobile, one shared Rust engine) MCAT study tool, what should they build, change, and add — especially to honestly bridge memory → exam performance → readiness score — and how should it differ from existing MCAT prep tools, given how the MCAT is actually scored and what actually predicts MCAT success?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-2-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i3"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-4",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-6",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-6",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i5"
+   },
+   {
+    "from": "src-3-6",
+    "to": "i11"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i11"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-3-3",
+    "to": "i11"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-2-4",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-4-2",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-5",
+    "to": "i7"
+   },
+   {
+    "from": "src-1-4",
+    "to": "i7"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i7"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-1-5",
+    "to": "i8"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i8"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i10"
+   },
+   {
+    "from": "src-7-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i10"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "i11",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s12"
+   },
+   {
+    "from": "s12",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i8",
+    "to": "s8"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i9",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s11"
+   },
+   {
+    "from": "s11",
+    "to": "apex"
+   },
+   {
+    "from": "i10",
+    "to": "s9"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s10"
+   },
+   {
+    "from": "s10",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 34,
+  "facts": 34,
+  "insights": 11,
+  "spovs": 12,
+  "experts": 16,
+  "tiers": {
+   "Strong": 5,
+   "Weak": 5,
+   "Promising": 2
+  }
+ },
+ "children": [],
+ "parent": null
+}

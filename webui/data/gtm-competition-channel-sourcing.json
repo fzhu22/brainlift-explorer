@@ -1,0 +1,1073 @@
+{
+ "slug": "gtm-competition-channel-sourcing",
+ "folder": "gtm-competition-channel-sourcing",
+ "title": "Sourcing the Top ~10,000 U.S. 3rd-6th Graders Through Competitions and Talent Organizations: A Go-to-Market BrainLift",
+ "headline": "Give trophies, don't take lists: source gifted kids through competitions, then convert families on a tryout you can actually prove.",
+ "owners": "Autonomous multi-agent BrainLift system (fast mode). Produced end-to-end by a cross-family panel: six Sonar-backed researchers (foundations / advocate / adversary / cartographer / frontier / edge), a citation gate, a synthesizer, an isolated four-critic round (skeptic + red-teamer + two domain experts), a spov-generator, cold spikiness-testers on two families with two blind decoys, a red-teamer crux round, and a citation-checker crux verification. Humans set the panel and conventions only. Frame: market, intensity moderate. All artifacts and the reject log accompany this file.",
+ "purpose": {
+  "northStar": "Find the most cost-effective go-to-market motion to source roughly the top ~10,000 U.S. 3rd-6th graders by working through existing academic competitions and talent organizations, screen them with a custom above-level assessment, and convert the ones who qualify into applicants for a paid gifted online afterschool accelerator. \"Cost-effective\" is measured on the honest denominator - cost per retained, qualified, paying enrollee - not cost per lead.",
+  "inScope": [
+   "The channel strategy (which competitions/orgs, and the deal shape); the legal data-and-consent architecture (COPPA/FERPA/state design codes); the assessment as both selection instrument and credibility asset; the conversion mechanics from recognition to application to paid enrollment; incentive and claims design; and financing as a conversion layer."
+  ],
+  "outOfScope": [
+   "Program design and pedagogy; the validity of Alpha's own outcome numbers (treated as self-reported); post-enrollment retention beyond the paying-dosage threshold; non-U.S. populations."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Category: The working analog and conversion evidence",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Partner schools use existing universal assessment data to flag roughly the top 2% of grade 2-3 math students; National Math Stars ships free award packets and each award letter carries family application instructions.",
+      "The school channel is designed to need no data-sharing agreements: the organization receives only the number of students recognized, not student PII.",
+      "The applicant funnel is a light family form (interest, demographics, existing scores) -> a 1-2 hour online problem-solving admissions exam -> finalist proctored exam plus family interview; it targets ~1-in-1,000 ability."
+     ],
+     "summary": "Link to source: https://nationalmathstars.org/awards/",
+     "links": [
+      "https://nationalmathstars.org/awards/"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Iowa invited 785 students (the top 2% of grade-3 state-assessment math scores) to apply; 569 (over 71%) applied, spanning 291 schools across 151 districts.",
+      "The state education department publicly co-marketed the private talent program to families."
+     ],
+     "summary": "Link to source: https://educate.iowa.gov/headline-story/2026-06-22/nearly-800-iowa-elementary-students-invited-apply-national-math-stars",
+     "links": [
+      "https://educate.iowa.gov/headline-story/2026-06-22/nearly-800-iowa-elementary-students-invited-apply-national-math-stars"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    }
+   ]
+  },
+  {
+   "name": "Category: The data-and-consent wall",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "A school may authorize the collection of a child's personal information only for the use and benefit of the school, \"and for no other commercial purpose.\"",
+      "Verifiable parental consent is required before collecting a child's personal information, with separate consent for third-party disclosure."
+     ],
+     "summary": "Link to source: https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+     "links": [
+      "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Test scores are education records, not directory information, and cannot be re-disclosed or used for marketing without prior written parental consent.",
+      "Building consent into the registration process when a parent signs the child up for an organization's services is the recommended compliant path."
+     ],
+     "summary": "Link to source: https://studentprivacy.ed.gov/faq/prior-written-consent-parent-or-eligible-student-required-disclose-information-community-based",
+     "links": [
+      "https://studentprivacy.ed.gov/faq/prior-written-consent-parent-or-eligible-student-required-disclose-information-community-based"
+     ],
+     "subcategory": "",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "MATHCOUNTS states under-13 personal information is never distributed to third-party entities or commercial sponsors; its marks require prior written permission to imply sponsorship or affiliation.",
+      "Science Olympiad and Math Kangaroo state they do not sell, rent, or trade personal data; the MAA sells participant information only with opt-in consent."
+     ],
+     "summary": "Link to source: https://www.mathcounts.org/about/privacy-policy",
+     "links": [
+      "https://www.mathcounts.org/about/privacy-policy"
+     ],
+     "subcategory": "",
+     "id": "src-1-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: Pool size, skew, and the base rate",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "U.S. public grades 3-6 enrollment is approximately 14.2-14.4 million; the top 10,000 is therefore about 0.07% of that cohort."
+     ],
+     "summary": "Link to source: https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp",
+     "links": [
+      "https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "MATHCOUNTS competitors were about 61% male and 34% Asian, with Black (3.4%) and Hispanic (7.2%) students far below national population shares.",
+      "The AMC 8 draws roughly 80,000 students a year, so its entire top 1% is only about 800 children."
+     ],
+     "summary": "Link to source: https://www.mathcounts.org/sites/default/files/u1706/Westat%20final%20report.pdf",
+     "links": [
+      "https://www.mathcounts.org/sites/default/files/u1706/Westat%20final%20report.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-2-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Universal in-school screening substantially raised identification of disadvantaged, Black, and Hispanic gifted students at unchanged eligibility standards, recovering talent the referral/contest path missed."
+     ],
+     "summary": "Link to source: https://doi.org/10.1073/pnas.1605043113",
+     "links": [
+      "https://doi.org/10.1073/pnas.1605043113"
+     ],
+     "subcategory": "",
+     "id": "src-2-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: Assessment validity and score stability",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Validity attaches to the interpretation for a specific use, not to a test in the abstract; an admissions interpretation requires its own evidence and a representative norm group."
+     ],
+     "summary": "Link to source: https://www.testingstandards.net/uploads/7/6/6/4/76643089/standards_2014edition.pdf",
+     "links": [
+      "https://www.testingstandards.net/uploads/7/6/6/4/76643089/standards_2014edition.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Of children high in general cognitive ability at age 7, only ~16% remained high at 16; the age-7-to-12 correlation was about .45.",
+      "WISC-V Full Scale IQ retest correlation was .86, yet ~8.7% of scores moved more than 15 points."
+     ],
+     "summary": "Link to source: https://icajournal.scholasticahq.com/article/144062-developmental-changes-in-high-cognitive-ability-children-the-role-of-nature-and-nurture",
+     "links": [
+      "https://icajournal.scholasticahq.com/article/144062-developmental-changes-in-high-cognitive-ability-children-the-role-of-nature-and-nurture"
+     ],
+     "subcategory": "",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "Category: Incentives, claims, and turnkey operators",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Tangible performance/engagement-contingent rewards reduced intrinsic motivation (d = -0.28 to -0.40), and the effect was worse for children.",
+      "No part of a 501(c)(3)'s earnings may inure to insiders, constraining per-head payments to nonprofit coordinators."
+     ],
+     "summary": "Link to source: https://doi.org/10.1037/0033-2909.125.6.627",
+     "links": [
+      "https://doi.org/10.1037/0033-2909.125.6.627"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Objective outcome claims require a reasonable basis held before dissemination; lacking one is a deceptive act under Section 5."
+     ],
+     "summary": "Link to source: https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation",
+     "links": [
+      "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "ICS designs and operates custom sponsored K-12 competitions on its platform; Stride/K12 runs a national challenge through it as a funnel.",
+      "Future Engineers administers sponsored national challenges (e.g., NASA), free to students, and deliberately keeps PII out of submissions (\"do not include your face or name\")."
+     ],
+     "summary": "Link to source: https://www.futureengineers.org/Home/About",
+     "links": [
+      "https://www.futureengineers.org/Home/About"
+     ],
+     "subcategory": "",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: Grade-fit channel map and financing",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Native grades 3-5 coverage sits with Math Kangaroo (K-12; ~60,000 participants; ~$18/student), Noetic (grades 2-8; 65,000+), MOEMS Division E (grades 4-6), and WordMasters (grades 3-8; 125,000+).",
+      "The marquee math contests barely cover the target: MATHCOUNTS is grades 6-8 and the AMC 8 is designed for middle school."
+     ],
+     "summary": "Link to source: https://mathkangaroo.org/mks/registration/",
+     "links": [
+      "https://mathkangaroo.org/mks/registration/"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "AoPS operates as an approved vendor for ~75 homeschool-charter networks (institutional funds, for-credit) and is expanding into state-ESA/virtual-charter reimbursement.",
+      "Alabama's CHOOSE Act provides refundable education savings accounts ($7,000 school / $2,000 home) via approved providers; a federal Scholarship Tax Credit was previewed in 2026."
+     ],
+     "summary": "Link to source: https://www.revenue.alabama.gov/tax-policy/the-choose-act/",
+     "links": [
+      "https://www.revenue.alabama.gov/tax-policy/the-choose-act/"
+     ],
+     "subcategory": "",
+     "id": "src-5-1"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "The privacy constraint is the channel design, and it is a two-track decision, not a blanket \"recognition only.\" School-h",
+   "text": "The privacy constraint is the channel design, and it is a two-track decision, not a blanket \"recognition only.\" School-held under-13 scores cannot lawfully become marketing leads (COPPA's school-consent limit; FERPA's treatment of scores as non-directory education records), but a parent's own informed opt-in at a privately run contest is lawful - so the channel splits into a no-PII recognition track and a parental-opt-in track. This bridges children's-privacy law, B2B2C channel strategy, and consent UX. [FTC COPPA FAQ; PTAC/FERPA; National Math Stars; ED consent-in-registration] Value: 88",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-1",
+    "src-0-0",
+    "src-1-2"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "The custom assessment is Alpha's public interpretive claim - a credence-good product - not a lead filter, so it must pub",
+   "text": "The custom assessment is Alpha's public interpretive claim - a credence-good product - not a lead filter, so it must publish its construct, report uncertainty, retest the borderline, and be sold as a testable fit partnership (a trial with a guaranteed exit) rather than a verdict. This bridges measurement epistemics, credence-good marketing, and child-development stability evidence. [AERA/APA/NCME Standards; Blanch/Colom; Nelson/Darby-Karni; SMPY] Value: 90",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Competitions are high-yield but biased seeds, not a national selection frame, and they are structurally incapable of yie",
+   "text": "Competitions are high-yield but biased seeds, not a national selection frame, and they are structurally incapable of yielding a representative national top-10,000 - which makes a non-competition universal-screening layer a requirement, not an add-on. This bridges sampling/representativeness, channel economics, and equity/access. [Westat; AMC 8 vs NCES base rate; Card & Giuliano] Value: 92",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-2"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "A new entrant should rent an already-validated above-level instrument from a talent-search organization before forging i",
+   "text": "A new entrant should rent an already-validated above-level instrument from a talent-search organization before forging its own, because a borrowed, credible yardstick does the credibility job the market demands while a cold proprietary test does not. This bridges talent-search infrastructure, credence-good credibility, and channel portfolio design. [Davidson-CTD; CTY; Brody & Stanley] Value: 82",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Trust must be Alpha-owned and centralized: the partner distributes the artifact, but Alpha owns every step that requires",
+   "text": "Trust must be Alpha-owned and centralized: the partner distributes the artifact, but Alpha owns every step that requires trust, explanation, or money, and the reinforcement that is actually evidenced is institutional co-endorsement (a state department of education or school system), not a volunteer coordinator \"loop\" with no owner. This bridges diffusion/social epistemology, production-systems reliability, and channel operations. [Centola (directional); Iowa DOE; MATHCOUNTS/MAA gatekeeper terms] Value: 84",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Recognition is the incentive compatible with a no-PII, consent-first channel; adults are paid flat fair-market fees for ",
+   "text": "Recognition is the incentive compatible with a no-PII, consent-first channel; adults are paid flat fair-market fees for real services (never per-head, which triggers nonprofit inurement), and cash belongs only in need-based scholarships, never child bounties. This bridges self-determination psychology, nonprofit governance, and partner economics. [Deci/Koestner/Ryan; IRS inurement; National Math Stars] Value: 78",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "The admissions bar is a policy choice - seats times tolerated failure rate, recalibrated on outcomes - not a discovery o",
+   "text": "The admissions bar is a policy choice - seats times tolerated failure rate, recalibrated on outcomes - not a discovery of who is \"gifted,\" and \"top 10,000\" / \"MIT-level by 8th grade\" are unsubstantiable claims that should be replaced with a dated, falsifiable benchmark bundle. This bridges population base rates, psychometric uncertainty, and claims substantiation. [NCES; AERA/APA/NCME; FTC substantiation] Value: 84",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s0",
+   "num": 0,
+   "tier": "Candidate",
+   "assertion": "The competitor list is a legal dead end - so build the channel on trophies the family carries, not data the partner hands over.",
+   "feature": "a two-track \"recognition kit\" - a co-branded award (PDF/QR) that routes to an Alpha-owned page with zero PII transfer, plus, where lawful, a private-contest registration opt-in that forwards only consented parent leads; instrumented on qualified-applicant cost, consent rate, and complaints.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, where sponsors expect a roster of names and scores in return for funding.",
+   "nonObviousAngle": "it overlaps children's-privacy law with channel design. Under COPPA a school can consent on a child's behalf only for the school's own benefit, \"for no other commercial purpose,\" and under FERPA a child's scores are education records, not directory information, so a partner cannot lawfully hand them to a private recruiter for marketing. The design implication is a two-track rule: in school/public-data contexts the partner recognizes qualifying children with no data transfer and the parent self-initiates the application; in privately run contests the partner may collect an explicit parental opt-in at registration and refer only consented leads. The constraint is not a tax to minimize - it is the blueprint, and it doubles as a trust signal.",
+   "elaboration": "the model already works in the wild (National Math Stars needs \"no data sharing agreements\" because schools flag and award students without sending PII, and families apply themselves), and the alternative is not merely risky but largely unlawful for school-held under-13 records.",
+   "whyItWins": "the model already works in the wild (National Math Stars needs \"no data sharing agreements\" because schools flag and award students without sending PII, and families apply themselves), and the alternative is not merely risky but largely unlawful for school-held under-13 records.",
+   "statusQuo": "acquire the child's data then market, replaced by distribute recognition and let the parent walk through the door.",
+   "audienceFit": "strong - a partner can say yes without a data-sharing agreement, and privacy-anxious parents trust a program that never trafficked their child's data.",
+   "prediction": "a consent-first flow reaches qualified applicants at a lower fully-loaded cost than any school-list route (whose realized cost is effectively infinite because it is unavailable at scale). Disconfirmer: a competitor demonstrably scales paid enrollment from school-held under-13 scores without parental consent and without regulatory action.",
+   "howToResolve": "verified above - the legal crux HOLDS-ESTABLISHED (FTC COPPA FAQ; FERPA/PTAC); the only open question is the relative conversion efficiency of the two lawful tracks, which a channel A/B settles.",
+   "validation": "Test 1 mainstream (compliance, not spiky); Test 2 PASS (crux + retreat + reach); Test 3 HOLDS-ESTABLISHED. Carried as the platform, not a crowned spike. Value: 80",
+   "testing": {
+    "test1": "",
+    "test2": "PASS (crux + retreat + reach)",
+    "test3": "HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Contest winners are a lead list, not a national ranking - so never let a competition define your top 10,000.",
+   "feature": "pair the contest channel with a National-Math-Stars-style universal-screening route - partner with schools and state education departments to flag the top few percent from assessments they already run, with no PII transfer - to fill the tail contests structurally miss.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, where enrichment brands treat contest-winner pedigree as proof of national rank.",
+   "nonObviousAngle": "it overlaps sampling theory with equity economics. Competition pools are tiny and self-selected (the AMC 8's entire top 1% is roughly 800 children out of ~80,000 takers, against ~14.4 million 3rd-6th graders) and demonstrably skewed (a third-party evaluation of MATHCOUNTS found participants about 61% male and 34% Asian, with Black and Hispanic students far below their population shares). A biased seed cannot be a national frame; only universal in-school screening recovers the disadvantaged tail that referral and contests miss (Card & Giuliano). So competitions are a high-yield seed, and reaching a representative pool requires a non-competition screening layer.",
+   "elaboration": "the pool math, the demographic skew, and the universal-screening recovery are all established on primary evidence, so a contest-only \"top 10,000\" is provably unrepresentative.",
+   "whyItWins": "the pool math, the demographic skew, and the universal-screening recovery are all established on primary evidence, so a contest-only \"top 10,000\" is provably unrepresentative.",
+   "statusQuo": "infer a national percentile from a biased contest pool, replaced by treat contests as seeds and add a universal-screening frame for reach and representativeness.",
+   "audienceFit": "strong - it serves the equity outcome that schools, states, and many parents actually care about, and reaches families with no competition culture.",
+   "prediction": "through 2028, any \"top 10,000\" assembled purely from named grades 3-6 competitions over-represents Asian/White and male students versus national shares by more than 15 points. Disconfirmer: competitions alone yield a demographically representative qualified pool without a universal-screening layer.",
+   "howToResolve": "compare the demographic composition and cost-per-qualified of a contest-only cohort versus a contest-plus-universal-screening cohort against pre-registered tolerances.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS; Test 3 HOLDS-ESTABLISHED (structural skew), with the operational fill path (school participation) the contested part. Lead of the menu. Value: 88",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS",
+    "test3": "HOLDS-ESTABLISHED (structural skew), with the operational fill path (school participation) the contested part"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Sell a tryout with a money-back exit, not a \"you're in.\"",
+   "feature": "a \"testable fit\" admissions product - publish the construct measured (above-grade novel reasoning, not \"IQ\" or \"rank\"), report a confidence band rather than a point score, require a second measure or retest for the borderline ~15-25%, and offer a paid trial module with a guaranteed refund/exit if it is a misfit.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, where selective programs sell the acceptance (\"you passed our screen - now enroll\").",
+   "nonObviousAngle": "it overlaps credence-good economics with child-development measurement. Education quality is a credence good a parent cannot verify even after buying, and a single online score at ages 8-12 is a noisy conjecture (ability measured at 7 correlates only about .45 with ability at 12). Both point the same way: the honest, higher-converting offer is not a verdict but a test the family runs - a time-boxed, low-cost trial cohort with a guaranteed exit, where the trial itself is the evidence and the reinforcement a high-trust decision needs.",
+   "elaboration": "for a credence good bought by skeptical parents, direct experience converts where claims cannot, and a guaranteed exit removes the risk that blocks a high-ticket commitment.",
+   "whyItWins": "for a credence good bought by skeptical parents, direct experience converts where claims cannot, and a guaranteed exit removes the risk that blocks a high-ticket commitment.",
+   "statusQuo": "an opaque one-shot pass/fail used as a lead filter, replaced by a transparent, falsifiable admissions product whose call to action is \"join a trial cohort; leave free if we are wrong.\"",
+   "audienceFit": "strong - education-invested, skeptical parents will pay to test the claim long before they will trust a verdict.",
+   "prediction": "by 2028-06-30, a guaranteed-exit trial converts qualified applicants to paid enrollment at at least 1.5x a flat \"you passed, enroll\" offer at equal-or-lower refund-adjusted cost, in a matched A/B with pre-registered qualification, price, refund window and cost basis. Disconfirmer: the trial converts at or below the flat offer on a refund-adjusted basis.",
+   "howToResolve": "run that A/B; note this rests on the channel's unproven paid-conversion rate, so instrument paid conversion explicitly and prove it on one beachhead before scaling.",
+   "validation": "Test 1 PASS (mild)/PASS; Test 2 PASS (retreat + reach) if pre-registered; Test 3 HOLDS-PENDING (mechanism established; magnitude pends the A/B). Value: 85",
+   "testing": {
+    "test1": "PASS (mild)/PASS",
+    "test2": "PASS (retreat + reach) if pre-registered",
+    "test3": "HOLDS-PENDING (mechanism established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Stop promising \"MIT-level by 8th grade\" - promise a dated number you can be held to.",
+   "feature": "replace the lead hook with a pre-registered, annually-published benchmark bundle (for example, defined external benchmarks reached by the end of grade 8), and report individual results as \"meets / borderline / does not meet the current threshold.\"",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice (and Alpha's own founder-media style), which leads with aspirational outcome claims like \"top 1%,\" \"2x,\" or \"MIT-level.\"",
+   "nonObviousAngle": "it overlaps advertising-substantiation law with the psychology of skeptical buyers. Parents systematically discount unverifiable, subjective claims, and the FTC requires a reasonable basis held before an objective outcome claim is disseminated - so \"MIT-level by 8th grade\" is simultaneously the least believable hook and the most legally exposed. The counterintuitive move is that a dated, externally-checkable benchmark converts better with this audience precisely because it can be falsified.",
+   "elaboration": "credential-savvy parents reward provable specificity and punish hype, and a substantiated claim is the one you are legally allowed to make.",
+   "whyItWins": "credential-savvy parents reward provable specificity and punish hype, and a substantiated claim is the one you are legally allowed to make.",
+   "statusQuo": "an unfalsifiable prestige slogan, replaced by a dated, substantiated, checkable promise used as the differentiator.",
+   "audienceFit": "strong - the competition-parent segment is exactly the skeptical, verification-minded buyer this favors.",
+   "prediction": "by 2028-06-30, a benchmark-bundle hook out-converts an \"MIT-level by 8th grade\" hook among competition parents in a matched A/B. Disconfirmer: the aspirational hook out-converts the falsifiable one.",
+   "howToResolve": "run the A/B; the substantiation-risk and skepticism mechanisms are established, so the only open question is the conversion delta.",
+   "validation": "Test 1 PASS/PASS (large gap); Test 2 PASS; Test 3 HOLDS-PENDING (mechanism + legal risk established; conversion delta pends the A/B). Value: 84",
+   "testing": {
+    "test1": "PASS/PASS (large gap)",
+    "test2": "PASS",
+    "test3": "HOLDS-PENDING (mechanism + legal risk established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "Rent a trusted yardstick before you forge your own. Accept and co-brand an established above-level assessment (Northwestern CTD's grades 3-5 above-level test at about $100, the CTY talent-search battery, or Belin-Blank) as the day-one credibility layer while a bespoke instrument is validated in parallel, rather than launching an unvalidated proprietary screen cold. Above-level testing validity is established; the rent-versus-build economics (access, co-brand rights, trust transfer) are business-specific and pend a 2027 test. Prediction: a rented/co-branded intake reaches the first 500 qualified applicants cheaper and faster than a comparably credible proprietary build. Value: 72",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "Recruit the fastest learners, not the most-coached kids. Because the program supplies the instruction, prior achievement is largely a proxy for coaching and access - so add a short \"teach-then-test\" (dynamic-assessment) module that scores learning rate on a novel concept, not just accumulated medals. The construct logic is sound and the contamination risk is real, but dynamic-assessment's incremental predictive validity is established mainly in other populations (learning-disabled/reading/RtI), not high-ability grades 3-6 predicting grade-8 outcomes; one primary gifted-math study favored a static pre-test. Prediction: among enrolled students, a learning-rate signal out-predicts static prior achievement for grade-8 benchmark attainment. Value: 66",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "Run your own contest first - a partner is an amplifier, not the on-switch. Stand up an Alpha-run national challenge through a turnkey operator (Institute of Competition Sciences or Future Engineers) with PII-out submissions and an under-13 parent gate, live as the day-one sourcing engine, and add competition partners as they sign rather than gating launch on them. Operator feasibility is established (both run compliant national challenges today, and Stride/K12 already runs one as a funnel); the qualified-and-paid pre-partner pipeline is unproven. Prediction: an Alpha-run challenge sources qualified applicants before any partner signs, most via Alpha-owned entry. Value: 72",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Shelved stances and hard anti-patterns (own-the-conversion-loop as an operational principle; recognition-not-cash governance; the \"seating chart\" cut-score reframe; ESA-first sequencing; the paid-proof guard; and the two rejected decoys - per-head coordinator commissions and generic multi-touch nurture) are recorded in brainlift-additional-spovs.md and rejected.md.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Ilana Walder-Biesanz",
+   "who": "Founder and CEO of National Math Stars",
+   "focus": "identifying \"1-in-1,000\" math talent at grades 2-3 through school, district, and state-education-department partnerships, with a decade of wrap-around support",
+   "whyFollow": "National Math Stars is the near-exact working analog of this entire go-to-market, including the no-PII recognition-to-application funnel",
+   "where": "https://nationalmathstars.org/team"
+  },
+  {
+   "name": "April Pforts",
+   "who": "Mathematics Education Consultant, Iowa Department of Education",
+   "focus": "operationalizing a talent-org partnership at state scale",
+   "whyFollow": "she is proof that a state education department will publicly co-market a talent program to families (Iowa's 785-invited/569-applied result)",
+   "where": "https://educate.iowa.gov"
+  },
+  {
+   "name": "David Lubinski & Camilla Benbow",
+   "who": "co-directors of the Study of Mathematically Precocious Youth, Vanderbilt",
+   "focus": "above-level identification of the extreme tail and its longitudinal outcomes",
+   "whyFollow": "the empirical backbone for why above-level testing works - and, at young ages, its limits",
+   "where": "https://my.vanderbilt.edu/smpy/"
+  },
+  {
+   "name": "Richard Rusczyk",
+   "who": "Founder and CEO of Art of Problem Solving",
+   "focus": "rigorous problem-solving enrichment at scale and the approved-provider/ESA channel",
+   "whyFollow": "AoPS's approved-charter-vendor footprint and 2025 push into state-ESA reimbursement map the financing-as-conversion path (stance inferred from org actions, not a dated personal quote)",
+   "where": "https://artofproblemsolving.com"
+  },
+  {
+   "name": "Joshua Neubert",
+   "who": "CEO, Institute of Competition Sciences",
+   "focus": "designing and operating custom sponsored STEM competitions",
+   "whyFollow": "the turnkey operator a company would pay to run its own compliant challenge",
+   "where": "https://www.competitionsciences.org/"
+  },
+  {
+   "name": "Susan Corwith",
+   "who": "Director, Northwestern Center for Talent Development",
+   "focus": "talent identification and strengths-based talent development",
+   "whyFollow": "the above-level-assessment credibility layer a new entrant can rent rather than build",
+   "where": "https://www.ctd.northwestern.edu/"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "What is the most cost-effective go-to-market strategy to source roughly the top ~10,000 U.S. 3rd-6th graders by partnering with existing talent organizations and academic competitions (MATHCOUNTS, Science Olympiad, Math Kangaroo, AMC 8, Spelling/Geo bees, AoPS, gifted associations, etc.), screen them with a custom Alpha-built above-level assessment, and convert those who pass into applicants for a gifted online afterschool accelerator (targeting MIT-level outcomes by 8th grade)?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Channel & partnership strategy",
+   "detail": "B2B2C, borrowed/affinity trust, co-branding, channel economics; nonprofit sponsorship/inurement law; what competition orgs actually offer (sponsorship vs custom-operation vs approved-provider) and their data/consent posture."
+  },
+  {
+   "component": "Talent identification / psychometrics",
+   "detail": "above-level testing validity at the tail; competition pools as high-yield but SES/gender-skewed seeds (not a fair frame); score instability at ages 8-12; custom-assessment validity + norming; coaching/exposure contamination."
+  },
+  {
+   "component": "Acquisition & conversion economics",
+   "detail": "credence good; parent decision; kid pull; logistics/financing as CAC; the correct denominator (retained, qualified, dosage-hitter); referral/WoM inside dense competition communities."
+  },
+  {
+   "component": "Motivation / behavioral",
+   "detail": "competition self-selection as a feature (pre-selected motivation) vs overjustification; identity/possible-self; deferral of binding selection."
+  },
+  {
+   "component": "Legal / compliance",
+   "detail": "COPPA (under-13), FERPA (school/org-held records), contest law, FTC/CARU child-marketing, partner data-sharing + consent mechanics."
+  },
+  {
+   "component": "Market / competitive",
+   "detail": "how CTY, Davidson, RSM, AoPS, Duke-TIP-successors recruit through/with competitions; incumbent weaknesses a spiky POV can aim at."
+  }
+ ],
+ "obviousBaseline": [
+  "1. Sponsor MATHCOUNTS or AMC 8, obtain competitor contact details, and invite high scorers to Alpha. 2. Treat competition participation or a single custom-test score as proof that a child is among the national top 10,000. 3. Use cash rewards or per-enrollment coordinator referral fees to accelerate sign-ups."
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The working analog and conversion evidence",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The working analog and conversion evidence",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The data-and-consent wall",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The data-and-consent wall",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The data-and-consent wall",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Pool size, skew, and the base rate",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Pool size, skew, and the base rate",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Pool size, skew, and the base rate",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Assessment validity and score stability",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Assessment validity and score stability",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Incentives, claims, and turnkey operators",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Incentives, claims, and turnkey operators",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Incentives, claims, and turnkey operators",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Grade-fit channel map and financing",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Grade-fit channel map and financing",
+    "factCount": 2
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "The privacy constraint is the channel design, and it is a two-track decision, not a blanket \"recognition only.\" School-h",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "The custom assessment is Alpha's public interpretive claim - a credence-good product - not a lead filter, so it must pub",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Competitions are high-yield but biased seeds, not a national selection frame, and they are structurally incapable of yie",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "A new entrant should rent an already-validated above-level instrument from a talent-search organization before forging i",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Trust must be Alpha-owned and centralized: the partner distributes the artifact, but Alpha owns every step that requires",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Recognition is the incentive compatible with a no-PII, consent-first channel; adults are paid flat fair-market fees for ",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "The admissions bar is a policy choice - seats times tolerated failure rate, recalibrated on outcomes - not a discovery o",
+    "num": 7
+   },
+   {
+    "id": "s0",
+    "type": "spov",
+    "tier": 3,
+    "label": "The competitor list is a legal dead end - so build the channel on trophies the family carr",
+    "num": 0,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Contest winners are a lead list, not a national ranking - so never let a competition defin",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell a tryout with a money-back exit, not a \"you're in.\"",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Stop promising \"MIT-level by 8th grade\" - promise a dated number you can be held to.",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Rent a trusted yardstick before you forge your own. Accept and co-brand an established abo",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Recruit the fastest learners, not the most-coached kids. Because the program supplies the ",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Run your own contest first - a partner is an amplifier, not the on-switch. Stand up an Alp",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "What is the most cost-effective go-to-market strategy to source roughly the top ~10,000 U.S. 3rd-6th graders by partnering with existing talent organizations and academic competitions (MATHCOUNTS, Science Olympiad, Math Kangaroo, AMC 8, Spelling/Geo bees, AoPS, gifted associations, etc.), screen them with a custom Alpha-built above-level assessment, and convert those who pass into applicants for a gifted online afterschool accelerator (targeting MIT-level outcomes by 8th grade)?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-1-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-4-2",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i7"
+   },
+   {
+    "from": "s0",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s0"
+   },
+   {
+    "from": "i6",
+    "to": "s0"
+   },
+   {
+    "from": "i5",
+    "to": "s0"
+   },
+   {
+    "from": "i4",
+    "to": "s0"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "i2",
+    "to": "s4"
+   },
+   {
+    "from": "i6",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s5"
+   },
+   {
+    "from": "i3",
+    "to": "s5"
+   },
+   {
+    "from": "i6",
+    "to": "s5"
+   },
+   {
+    "from": "i4",
+    "to": "s5"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s6"
+   },
+   {
+    "from": "i5",
+    "to": "s6"
+   },
+   {
+    "from": "i1",
+    "to": "s6"
+   },
+   {
+    "from": "i3",
+    "to": "s6"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 15,
+  "facts": 27,
+  "insights": 7,
+  "spovs": 7,
+  "experts": 6,
+  "tiers": {
+   "Candidate": 1,
+   "Strong": 3,
+   "Weak": 3
+  }
+ },
+ "children": [],
+ "parent": null
+}

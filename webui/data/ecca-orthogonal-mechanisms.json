@@ -1,0 +1,1330 @@
+{
+ "slug": "ecca-orthogonal-mechanisms",
+ "folder": "ecca-orthogonal-mechanisms",
+ "title": "ECCA Market Entry and SGO Structure — Orthogonal Mechanisms",
+ "headline": "A State is covered only when a family completes the path—not when an SGO claims it.",
+ "owners": "Autonomous multi-agent BrainLift system. Role roster: researcher-foundations · researcher-advocate · researcher-adversary · researcher-cartographer · researcher-frontier · researcher-edge · citation-checker · synthesizer · spov-generator · skeptic-validator · red-teamer · domain-expert-cogsci · domain-expert-mas · spov-spikiness-tester · editor.",
+ "purpose": {
+  "northStar": "This BrainLift helps a school-network founder or strategy leader decide where and how to enter the Educational Choice for Children Act (ECCA) market for a 2027 Section 25F launch. It answers which participating-State markets to prioritize using verified opt-in status and estimated income-eligible families (not total population), and when to partner with an existing covering Scholarship Granting Organization (SGO) rather than form a network-owned multi-school SGO. The deliverable is a depth-gated menu of four candidate-valid Spiky Points of View (SPOVs)—worth human testing, not proven winners—plus a transparent State demand ranking and a source-backed partner-versus-build decision architecture that does not recycle prior ECCA BrainLift mechanisms.",
+  "inScope": [
+   "Official IRS advance-election status for calendar year 2027 (29 States as of 2026-07-06) and the legal distinction between advance election, perfected State SGO list, and listed-SGO capacity.",
+   "Donor geography versus scholarship-use geography; student residence as partially open pending final regulations.",
+   "Area-screened eligible-family demand ranking (AREA-BIN-ACS2024_5YR×HUD-FY26-MFI) for all 29 IRS roster States, with uncertainty bounds and readiness facts separated from rank.",
+   "Partner versus build decision architecture grounded in lawful operational-rights gaps, not speed or ownership preference.",
+   "Four validated cross-domain insights (V1–V4) and four gate-surviving SPOVs (C05, C07, C01-R, C03).",
+   "Expert signals and practitioner readiness chronology, tagged by evidence quality."
+  ],
+  "outOfScope": [
+   "Tax-redirection framing, universal $1,700/$3,400 benefit claims, usable-credit denominators, checkout/wallet/payment routing, W-4 or liquidity synchronization, donor-acquisition channels, growth loops, throughput governors, eligibility calculators, and generic State-onboarding ledgers (prior ECCA runs).",
+   "Investment-grade market sizing, statutory eligible-student counts, or treatment of derived family estimates as official counts.",
+   "Claims that approximately 30 States are operational, that Kentucky is on the IRS roster, that donors must reside in covered States, that student residence is settled in enacted law, or that any operator's national footprint proves 2027 §25F listing or coverage.",
+   "First-State ranking/sequencing rules that failed the SPOV gate (deadline-first lapse default, spendability-first beachhead selector)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Public Law 119-21 / 26 U.S.C. §25F (definitions and SGO requirements)",
+     "facts": [
+      "L-F001. Section 25F(c)(1) defines a \"covered State\" as a State or the District of Columbia that, for a calendar year, voluntarily elects to participate and identifies SGOs in the State under §25F(g). (Public Law 119-21 / 26 U.S.C. §25F — https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F002. Section 25F(c)(2) defines an eligible student as a member of a household whose income for the calendar year before the scholarship application does not exceed 300% of area median gross income as used in IRC §42, and who is eligible to enroll in a public elementary or secondary school. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F003. The enacted §25F(c)(2) eligible-student definition does not expressly require the student to reside in a participating State; however, IRS Notice 2025-70's anticipated single-State SGO certification content would require certifying that scholarships go to eligible students who reside in that State (nonfinal). (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F; Notice 2025-70 §3.03(4)(d) — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [primary-law; IRS-notice anticipated] [Val 89 | rel3 src3 aud3 xdom2 corr2 rec2]",
+      "L-F004. Section 25F(c)(3) defines a qualified contribution as cash to an SGO that uses it to fund scholarships for eligible students solely within the State in which that organization is listed under §25F(g). (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F005. Section 25F(a) allows the credit to an individual who is a U.S. citizen or resident and makes qualified contributions; it does not state that the donor must reside in the covered State or the SGO's listed State. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 89 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "L-F006. An SGO must be a §501(c)(3) organization exempt under §501(a), not a private foundation, maintain one or more separate accounts exclusively for qualified contributions, satisfy §25F(d), and appear on the applicable covered State's list for the applicable year. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F007. Section 25F(d)(1)(A) requires an SGO to provide scholarships to at least 10 students who do not all attend the same school. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 83 | rel3 src3 aud2 xdom1 corr3 rec3]",
+      "L-F008. Section 25F(d)(1)(B) requires an SGO to spend not less than 90% of its income on scholarships for eligible students. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 89 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "L-F009. An SGO may not earmark or set aside contributions for a particular student; it must verify applicants' annual household income and family size and limit awards to students meeting the income test. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F010. An SGO must prioritize previous-year recipients and then eligible students with a sibling awarded a scholarship by that SGO. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 86 | rel3 src3 aud3 xdom1 corr2 rec3]",
+      "L-F011. A participating State must provide the Secretary a list of SGOs meeting §25F(c)(5) that are located in the State, generally no later than January 1 of each calendar year; the first-year list may be filed \"as early as practicable.\" (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F012. The State election is made by the Governor or an individual, agency, or entity designated under State law for federal-tax-benefit elections; each submitted list requires a certification of that authority. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 89 | rel3 src3 aud2 xdom2 corr3 rec3]",
+      "L-F013. Section 25F(h) directs the Secretary to issue regulations or guidance on enforcement of SGO and State-list requirements and on recordkeeping or information reporting. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 86 | rel3 src3 aud2 xdom2 corr2 rec3]",
+      "L-F014. Section 25F requires an SGO's inclusion on each applicable covered State's list and requires that listed SGOs be \"located in the State,\" but does not expressly state whether one legal entity may be listed in multiple States, nor prescribe State-specific entities, accounts, governance, or reporting partitions. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law; statutory silence] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F024. The §25F credit is reduced by the amount of any State tax credit the taxpayer claims on the same qualified contributions. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 81 | rel2 src3 aud3 xdom2 corr2 rec2]",
+      "L-F025. An SGO may not award a scholarship to any disqualified person (rules similar to §4946). (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 72 | rel2 src3 aud2 xdom2 corr1 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://law.cornell.edu/uscode/text/26/25F"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Rev. Proc. 2026-6 (advance election and list perfection)",
+     "facts": [
+      "L-F015. Rev. Proc. 2026-6 states that the advance election is the exclusive procedure to elect before identifying SGOs; a covered State both elects and identifies SGOs under §25F(g). (Rev. Proc. 2026-6 — https://www.irs.gov/pub/irs-drop/rp-26-06.pdf) [primary-administrative] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F016. Rev. Proc. 2026-6 states that a State making an advance election must perfect it by submitting its State SGO list with required information and certifications under future guidance. (Rev. Proc. 2026-6 — https://www.irs.gov/pub/irs-drop/rp-26-06.pdf) [primary-administrative] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "L-F017. Rev. Proc. 2026-6 states that failing to submit the State SGO list by the future deadline will not meet the statutory requirements and that no organization in that State would qualify as an SGO under §25F for calendar year 2027. (Rev. Proc. 2026-6 — https://www.irs.gov/pub/irs-drop/rp-26-06.pdf) [primary-administrative] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Form 15714 (advance election mechanics)",
+     "facts": [
+      "L-F018. Form 15714 Part V confirms that an advance election contains no SGO-list attachments; any SGO list submitted with Form 15714 will not be processed. (Form 15714 — https://www.irs.gov/pub/irs-pdf/f15714.pdf) [primary-administrative] [Val 89 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "L-F019. Form 15714 instructions state IRS will acknowledge receipt of an advance-election submission; that is distinct from a perfected State election, State SGO list, or qualified SGO status. (Form 15714 — https://www.irs.gov/pub/irs-pdf/f15714.pdf) [primary-administrative] [Val 89 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "L-F020. Form 15714 states an advance election is effective only for calendar year 2027 and must be perfected by the later due date and form specified in future guidance. (Form 15714 — https://www.irs.gov/pub/irs-pdf/f15714.pdf) [primary-administrative] [Val 89 | rel3 src3 aud2 xdom2 corr3 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/f15714.pdf",
+      "https://www.irs.gov/pub/irs-pdf/f15714.pdf",
+      "https://www.irs.gov/pub/irs-pdf/f15714.pdf",
+      "https://www.irs.gov/pub/irs-pdf/f15714.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "IRS Notice 2025-70 (anticipated procedures)",
+     "facts": [
+      "L-F021. IRS Notice 2025-70 states that a contribution is a qualified contribution only if the State has both voluntarily elected under §25F and identified the SGO on the State list for the applicable calendar year. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 83 | rel3 src3 aud3 xdom1 corr2 rec2]",
+      "L-F022. Notice 2025-70 repeats that qualified contributions must fund scholarships \"solely within the State in which the organization is listed.\" (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 78 | rel3 src3 aud2 xdom1 corr2 rec2]",
+      "L-F023. Notice 2025-70 anticipates proposed regulations requiring each electing State to submit its SGO list by a specified date before January 1, 2027 along with certification. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 81 | rel3 src3 aud3 xdom1 corr1 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "IRS Federal Scholarship Tax Credit page and related official status",
+     "facts": [
+      "S-F001. As of July 6, 2026, the IRS lists 29 States that have made an advance election for 2027: Alabama, Alaska, Arkansas, Colorado, Florida, Georgia, Idaho, Indiana, Iowa, Kansas, Louisiana, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Dakota, North Carolina, Ohio, Oklahoma, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, West Virginia, Wyoming. (IRS FSTC — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc) [official-IRS] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "S-F002. The IRS page characterizes that list as States that \"have made an advance election to participate under Section 25F for 2027,\" not as a published final SGO roster. (IRS FSTC — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc) [official-IRS] [Val 92 | rel3 src3 aud3 xdom2 corr2 rec3]",
+      "S-F003. Kentucky authorized participation by General Assembly veto override on 2026-03-17 (HB 1 / 26RS Ch. 4), designating the Secretary of State to notify Treasury and submit annual SGO lists; Kentucky is not on the IRS advance-election roster of 29 States as of 2026-07-06. (KY Acts 26RS Ch. 4 — https://apps.legislature.ky.gov/law/acts/26RS/documents/0004.pdf; IRS FSTC — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc) [official-state-law; official-IRS roster] [Val 83 | rel3 src2 aud3 xdom2 corr2 rec3]",
+      "S-F004. New York's governor announced intent to opt in (2026-05-08) but New York is not on the IRS July 6 advance-election roster. (eftccredit states — https://eftccredit.com/states) [practitioner-tracker] [Val 61 | rel2 src2 aud2 xdom1 corr1 rec3]",
+      "S-F005. Arizona and Wisconsin opt-in bills were vetoed; Arizona, California, Connecticut, Delaware, Hawaii, Illinois, Kentucky (IRS roster gap), Maine, Maryland, Massachusetts, Michigan, Minnesota, New Jersey, New Mexico, New York, Oregon, Pennsylvania, Rhode Island, Vermont, Washington, Wisconsin, and DC are not on the IRS July 6 roster. (IRS FSTC — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc) [official-IRS] [Val 92 | rel3 src3 aud3 xdom2 corr2 rec3]",
+      "S-F006. Rev. Proc. 2026-6 / IR-2025-121 allow States to make an Advance Election for calendar year 2027 before submitting the State SGO list. (IR-2025-121 — https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill) [official-IRS] [Val 83 | rel3 src3 aud3 xdom1 corr2 rec2]",
+      "S-F007. As of early July 2026, no State had opened SGO certification; practitioner reporting ties the wait to pending Treasury proposed regulations expected by end of September 2026. (eftccredit — https://eftccredit.com/news/no-state-opened-sgo-certification-waiting-september-nprm-july-2026) [practitioner-tracker] [Val 75 | rel3 src2 aud3 xdom1 corr1 rec3]",
+      "S-F008. Alabama's Department of Revenue published state-side SGO certification criteria and is awaiting additional Treasury guidance. (eftccredit — https://eftccredit.com/news/no-state-opened-sgo-certification-waiting-september-nprm-july-2026) [practitioner-tracker] [Val 61 | rel2 src2 aud2 xdom1 corr1 rec3]",
+      "S-F009. Indiana Gov. Mike Braun's official release (2026-01-22) names five Indiana-based SGOs that have indicated they plan to participate in 2027; this is intent, not a certified IRS list. (events.in.gov — https://events.in.gov/event/gov-braun-opts-in-to-new-federal-tax-credit-for-school-choice-scholarships) [official-state] [Val 86 | rel3 src3 aud3 xdom1 corr2 rec3]",
+      "S-F010. Kansas appeared on the IRS roster by 2026-07-06 after an earlier state override path. (IRS FSTC — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc) [official-IRS] [Val 72 | rel2 src3 aud2 xdom1 corr2 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://apps.legislature.ky.gov/law/acts/26RS/documents/0004.pdf",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://eftccredit.com/states",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill",
+      "https://eftccredit.com/news/no-state-opened-sgo-certification-waiting-september-nprm-july-2026",
+      "https://eftccredit.com/news/no-state-opened-sgo-certification-waiting-september-nprm-july-2026",
+      "https://events.in.gov/event/gov-braun-opts-in-to-new-federal-tax-credit-for-school-choice-scholarships",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Statute and policy analysis on donor and scholarship geography",
+     "facts": [
+      "R-F010. NCPE states taxpayers in all States and DC may use the credit, but contributions must be made to an SGO located in a State that has opted in; opt-in is annual. (NCPE memo — https://static1.squarespace.com/static/582f7c15f7e0ab3a3c7fb141/t/68b74289b2b90c5dfbd85812/1756840585978/OBBB+NCPE+Memo+9.3.pdf) [policy-analysis-citing-statute] [Val 72 | rel3 src2 aud3 xdom1 corr2 rec1]"
+     ],
+     "summary": "",
+     "links": [
+      "https://static1.squarespace.com/static/582f7c15f7e0ab3a3c7fb141/t/68b74289b2b90c5dfbd85812/1756840585978/OBBB+NCPE+Memo+9.3.pdf",
+      "https://static1.squarespace.com/static/582f7c15f7e0ab3a3c7fb141/t/68b74289b2b90c5dfbd85812/1756840585978/OBBB+NCPE+Memo+9.3.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-5"
+    },
+    {
+     "name": "Emerging guidance on donor geography (nonfinal)",
+     "facts": [
+      "E-F005. Current Federal Tax Developments, reporting Treasury's June 10, 2026 release, states the credit is available to \"citizens or residents of participating states who make qualified cash contributions\" — conflicting with statute/no-residency donor language. (currentfederaltaxdevelopments.com — https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit) [emerging-guidance; secondary] [Val 83 | rel3 src2 aud3 xdom2 corr2 rec3]",
+      "E-F011. EdChoice reported that any taxpayer may donate to an SGO in a participating State, while students may receive scholarships only if their own State participates. (EdChoice — https://www.edchoice.org/2026-what-the-federal-tax-credit-for-scholarships-means-for-families/) [public-post] [Val 78 | rel3 src1 aud3 xdom2 corr3 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit",
+      "https://www.edchoice.org/2026-what-the-federal-tax-credit-for-scholarships-means-for-families/",
+      "https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit"
+     ],
+     "subcategory": "",
+     "id": "src-0-6"
+    },
+    {
+     "name": "EdChoice eligibility income limits analysis",
+     "facts": [
+      "M-F001. EdChoice states scholarship income eligibility is computed as 300% of area median gross income as used in section 42, using HUD income-limits data. (EdChoice — https://www.edchoice.org/2026-updated-eligibility-income-limits/) [advocacy-research] [Val 83 | rel3 src2 aud2 xdom3 corr2 rec3]",
+      "M-F002. EdChoice's 2026 update states HUD PD&R released FY 2026 income limits including median income by area for illustrating FTCS eligibility cutoffs. (EdChoice — https://www.edchoice.org/2026-updated-eligibility-income-limits/) [advocacy-research] [Val 67 | rel2 src2 aud2 xdom2 corr1 rec3]",
+      "M-F004. EdChoice reports FY 2026 examples of 300% AGMI: $107,100 in Oglala Lakota County, SD; $116,100 in Starr County, TX; $117,000 in Wolfe County, KY; and $616,500 in Santa Clara County, CA. (EdChoice — https://www.edchoice.org/2026-updated-eligibility-income-limits/) [dataset-analysis] [Val 69 | rel2 src2 aud2 xdom2 corr2 rec3]",
+      "M-F005. EdChoice warns that portions of counties in Maine, Massachusetts, New Hampshire, and Rhode Island have different income limits than its interactive map displays. (EdChoice — https://www.edchoice.org/2026-updated-eligibility-income-limits/) [dataset-analysis] [Val 78 | rel3 src2 aud3 xdom2 corr0 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.edchoice.org/2026-updated-eligibility-income-limits/",
+      "https://www.edchoice.org/2026-updated-eligibility-income-limits/",
+      "https://www.edchoice.org/2026-updated-eligibility-income-limits/",
+      "https://www.edchoice.org/2026-updated-eligibility-income-limits/",
+      "https://www.edchoice.org/2026-updated-eligibility-income-limits/"
+     ],
+     "subcategory": "",
+     "id": "src-0-7"
+    },
+    {
+     "name": "Census ACS B19131 and PUMS documentation",
+     "facts": [
+      "M-F006. ACS table B19131 is labeled as family income in the past 12 months by presence of own children of the householder under 18 years, with income brackets from \"Less than $10,000\" through \"$200,000 or more.\" (Census — https://api.census.gov/data/2024/acs/acs5/groups/B19131.json) [official-statistical] [Val 92 | rel3 src3 aud2 xdom3 corr2 rec3]",
+      "M-F016. The area-bin family denominator is ACS \"families with own children under 18,\" which is not identical to the statutory unit \"eligible students.\" (derived method — 01-market-ranking.md) [derived-official-inputs] [Val 92 | rel3 src3 aud3 xdom2 corr2 rec3]",
+      "M-F017. Census publishes 2024 ACS PUMS user guides, data dictionaries, and accuracy documentation covering sample design, estimation methodology, and correct use of weights. (Census — https://www.census.gov/programs-surveys/acs/microdata/documentation.2024.html) [official-statistical] [Val 81 | rel3 src3 aud2 xdom2 corr1 rec2]",
+      "M-F018. Census cautions that PUMS estimates may differ from estimates for the same characteristics published on data.census.gov. (Census — https://www.census.gov/programs-surveys/acs/microdata/documentation.2024.html) [official-statistical] [Val 81 | rel3 src3 aud2 xdom2 corr1 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://api.census.gov/data/2024/acs/acs5/groups/B19131.json",
+      "https://www.census.gov/programs-surveys/acs/microdata/documentation.2024.html",
+      "https://www.census.gov/programs-surveys/acs/microdata/documentation.2024.html",
+      "https://api.census.gov/data/2024/acs/acs5/groups/B19131.json"
+     ],
+     "subcategory": "",
+     "id": "src-0-8"
+    },
+    {
+     "name": "HUD FY2026 income limits workbook",
+     "facts": [
+      "M-F007. HUD FY2026 Section 8 workbook field median2026 is defined as \"2026 HUD Area Median Family Income.\" (HUD — https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx) [official-dataset] [Val 92 | rel3 src3 aud2 xdom3 corr2 rec3]",
+      "M-F008. HUD defines fips as concatenation of 2-digit State FIPS, 3-digit county FIPS, and 5-digit county subdivision FIPS; county_town_name is town name for New England areas and otherwise county name. (HUD — https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx) [official-dataset] [Val 83 | rel3 src3 aud2 xdom2 corr1 rec3]",
+      "M-F009. Among IRS Class A States, only New Hampshire counties Hillsborough (33011) and Rockingham (33015) show multiple distinct median2026 values across town rows in the FY2026 HUD file. (derived from HUD file) [derived-official-inputs] [Val 89 | rel3 src3 aud3 xdom2 corr1 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx",
+      "https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx",
+      "https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx"
+     ],
+     "subcategory": "",
+     "id": "src-0-9"
+    },
+    {
+     "name": "Derived area-bin ranking outputs (01-market-ranking.md)",
+     "facts": [
+      "M-F010. Targeted 2026 search did not surface a published, methodology-transparent State-by-State count of income-eligible families under ≤300% area AMI covering the IRS advance-election roster. (negative finding) [negative-finding] [Val 75 | rel3 src2 aud3 xdom1 corr1 rec3]",
+      "M-F011. Under method AREA-BIN-ACS2024_5YR×HUD-FY26-MFI, Texas central estimated income-eligible families with own children under 18 is about 3,046,725 (interval ≈ 2,814,455–3,385,313). (01-market-ranking.md) [derived-official-inputs] [Val 81 | rel3 src2 aud3 xdom2 corr1 rec3]",
+      "M-F012. Under the same method, Florida central estimate is about 1,844,281 (≈ 1,744,514–2,039,413). (01-market-ranking.md) [derived-official-inputs] [Val 81 | rel3 src2 aud3 xdom2 corr1 rec3]",
+      "M-F013. Under the same method, Georgia's central eligible-family count (≈1,018,170) exceeds North Carolina's (≈1,008,202), reversing the prior uniform-share family ranking. (01-market-ranking.md) [derived-official-inputs] [Val 81 | rel3 src2 aud3 xdom2 corr1 rec3]",
+      "M-F014. Central eligibility shares of the B19131 family-with-kids denominator range from about 87.7% (New Hampshire) to 93.6% (Wyoming) across the 29 Class A States under area-bin method. (01-market-ranking.md) [derived-official-inputs] [Val 81 | rel3 src2 aud3 xdom2 corr1 rec3]",
+      "M-F015. Arkansas and Kansas form the only mid-rank band (17–18) that does not uniquely order under lower/central/upper bounds; all other Class A States keep a single rank. (01-market-ranking.md) [derived-official-inputs] [Val 75 | rel3 src2 aud3 xdom1 corr1 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://api.census.gov/data/2024/acs/acs5/groups/B19131.json",
+      "https://www.huduser.gov/portal/datasets/il/il26/Section8-FY26.xlsx"
+     ],
+     "subcategory": "",
+     "id": "src-0-10"
+    },
+    {
+     "name": "Practitioner and operator readiness signals",
+     "facts": [
+      "P-F008. ACE Scholarships states it is \"uniquely positioned\" through its platform and offers a partnership that lets organizations avoid operational complexities and startup costs of establishing an SGO. (ACE — https://www.acescholarships.org/eftc/) [operator-claim] [Val 83 | rel3 src2 aud3 xdom2 corr2 rec3]",
+      "P-F009. ACE's EFTC page includes \"I want to become a partner school\" intake with a State selector, indicating pre-launch partner-school collection. (ACE — https://www.acescholarships.org/eftc/) [operator-claim] [Val 64 | rel2 src1 aud3 xdom2 corr1 rec3]",
+      "P-F010. No authoritative federal or state document yet identifies any named national SGO as a certified §25F SGO nor specifies its 2027 state coverage. (synthesis — https://eftccredit.com/news/no-state-opened-sgo-certification-waiting-september-nprm-july-2026) [negative-finding] [Val 81 | rel3 src2 aud3 xdom1 corr3 rec3]",
+      "P-F011. Contributions to unlisted organizations do not qualify for the credit regardless of how the SGO otherwise operates, per practitioner legal analysis. (K-12 Legal Insights — https://www.k-12legalinsights.com/2026/04/a-new-federal-framework-for-education-philanthropy-what-tax-exempt-organizations-need-to-know-about-section-25f/) [legal-practitioner] [Val 75 | rel3 src2 aud3 xdom1 corr2 rec2]",
+      "G-F010. Practitioner reporting states Georgia GOAL is creating \"American GOAL\" to administer the federal credit beginning January 1, 2027. (practitioner — https://ggcpaservices.com/a-new-1700-tax-credit-for-school-scholarships-in-2027-section-25f/) [practitioner; unverified-primary] [Val 61 | rel2 src2 aud2 xdom1 corr1 rec3]",
+      "E-F010. ACSI announced \"Every Student. Every State.\" and said it sought to encourage Christian schools to partner with the ACSI Children's Tuition Fund as their SGO. (Newsfile — https://www.newsfilecorp.com/release/282914/Every-Student.-Every-State.-ACSI-Launches-National-Effort-to-Expand-Access-to-ChristCentered-Education-Through-Federal-Tax-Credit-Scholarship) [public-post] [Val 69 | rel3 src1 aud2 xdom2 corr2 rec3]",
+      "E-F012. K-12 Dive reported that as of April 15, 2026, 27 named states had indicated early interest to the IRS; this was an early-interest process, not a formal opt-in process. (K-12 Dive — https://www.k12dive.com/news/27-states-opting-into-federal-school-choice-program-IRS-Congress/818087/) [emerging] [Val 83 | rel3 src2 aud3 xdom2 corr2 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.acescholarships.org/eftc/",
+      "https://www.acescholarships.org/eftc/",
+      "https://eftccredit.com/news/no-state-opened-sgo-certification-waiting-september-nprm-july-2026",
+      "https://www.k-12legalinsights.com/2026/04/a-new-federal-framework-for-education-philanthropy-what-tax-exempt-organizations-need-to-know-about-section-25f/",
+      "https://ggcpaservices.com/a-new-1700-tax-credit-for-school-scholarships-in-2027-section-25f/",
+      "https://www.newsfilecorp.com/release/282914/Every-Student.-Every-State.-ACSI-Launches-National-Effort-to-Expand-Access-to-ChristCentered-Education-Through-Federal-Tax-Credit-Scholarship",
+      "https://www.k12dive.com/news/27-states-opting-into-federal-school-choice-program-IRS-Congress/818087/",
+      "https://www.acescholarships.org/eftc/"
+     ],
+     "subcategory": "",
+     "id": "src-0-11"
+    },
+    {
+     "name": "Practitioner pathway and service-fit analysis",
+     "facts": [
+      "ES-014 (eftccredit, 2026-07-02): eftccredit classified homeschool spendability across States (15 likely qualify; 23 + DC likely do not; 12 gray; 29 pathway-dependent) and reported Treasury preview language that a homeschool would be treated as a school if treated as such under State law. [practitioner-analysis; preview-quote]",
+      "ES-016 (eftccredit, updated 2026-06-18): eftccredit argued public-school families are \"an open, largely untapped opportunity\" because most SGOs fund private tuition by history, not by legal limit. [practitioner-analysis]",
+      "ES-010 (AFC, 2026-06-18): AFC publicly stated the 300% AMGI screen means \"roughly 90% of K-12 students eligible.\" [operator-claim; practitioner-opinion]"
+     ],
+     "summary": "",
+     "links": [
+      "https://eftccredit.com/news/homeschool-25f-eligibility-gap-half-cant-spend-2026"
+     ],
+     "subcategory": "",
+     "id": "src-0-12"
+    },
+    {
+     "name": "Federal statute and practitioner formation guidance",
+     "facts": [
+      "P-F001. Statute permits an organization to qualify as an SGO if it satisfies §25F(c)(5) and (d), including State listing, separate accounts, independence, income verification, scholarship priorities, 10-student/multi-school operation, and the 90% rule; it does not establish that a school itself may form a compliant SGO under every State's law. (26 U.S.C. §25F — https://law.cornell.edu/uscode/text/26/25F) [primary-law] [Val 94 | rel3 src3 aud3 xdom2 corr3 rec3]",
+      "P-F005. Practitioner guide states total government filing fees to reach recognized 501(c)(3) status are roughly $600–$1,500 (typically state incorporation ~$25–$125, IRS Form 1023 user fee $600 or Form 1023-EZ $275, plus variable state charitable-registration fees), and that the full Form 1023 commonly takes about 3–6 months for most real SGOs. (eftccredit — https://eftccredit.com/learn/how-to-start-an-sgo) [practitioner-citing-statute] [Val 78 | rel3 src2 aud3 xdom1 corr2 rec3]",
+      "P-F006. Section 25F(c)(5)(B) requires an SGO to prevent co-mingling of qualified contributions by maintaining one or more separate accounts. (eftccredit citing statute — https://eftccredit.com/learn/how-to-start-an-sgo) [practitioner-citing-statute] [Val 75 | rel3 src2 aud3 xdom1 corr2 rec2]",
+      "P-F007. Roughly 40 States require a charity to register before soliciting, per practitioner guide. (eftccredit — https://eftccredit.com/learn/how-to-start-an-sgo) [practitioner-estimate] [Val 47 | rel2 src1 aud2 xdom1 corr0 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://law.cornell.edu/uscode/text/26/25F",
+      "https://eftccredit.com/learn/how-to-start-an-sgo",
+      "https://eftccredit.com/learn/how-to-start-an-sgo",
+      "https://eftccredit.com/learn/how-to-start-an-sgo",
+      "https://eftccredit.com/learn/how-to-start-an-sgo"
+     ],
+     "subcategory": "",
+     "id": "src-0-13"
+    },
+    {
+     "name": "AICPA fiscal sponsorship overview",
+     "facts": [
+      "P-F002. AICPA describes fiscal sponsorship as an arrangement in which a §501(c)(3) sponsor and a non-exempt party collaborate on a charitable project, with the sponsor responsible for ensuring funds are used for tax-exempt activities. (AICPA — https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits) [professional-guidance] [Val 64 | rel3 src2 aud1 xdom2 corr1 rec1]",
+      "P-F003. AICPA states that, for tax-deductible contributions in its described model, the sponsor retains discretion and control of funds and maintains records substantiating their use for tax-exempt purposes. (AICPA — https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits) [professional-guidance] [Val 69 | rel3 src2 aud2 xdom2 corr1 rec1]",
+      "P-F004. AICPA distinguishes fiscal sponsorship from fiscal agency: the fiscal agent has no variance power over disbursements. (AICPA — https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits) [professional-guidance] [Val 56 | rel2 src2 aud1 xdom2 corr1 rec1]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits",
+      "https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits",
+      "https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits",
+      "https://www.aicpa-cima.com/resources/article/fiscal-sponsorships-an-overview-for-not-for-profits"
+     ],
+     "subcategory": "",
+     "id": "src-0-14"
+    },
+    {
+     "name": "Transaction-cost and network governance research",
+     "facts": [
+      "P-F012. Brouthers et al. (2008) report that adding real-options variables significantly improved transaction-cost entry-mode explanatory power in an international firm sample. (RePEc — https://ideas.repec.org/a/bla/jomstd/v45y2008i5p936-960.html) [peer-reviewed-empirical] [Val 75 | rel3 src3 aud1 xdom2 corr2 rec1]",
+      "P-F013. Provan and Kenis (2008) identify participant-governed, lead-organization-governed, and network-administrative-organization forms as distinct network-governance modes. (DOI — https://doi.org/10.1093/jopart/mum015) [peer-reviewed] [Val 69 | rel3 src3 aud1 xdom2 corr1 rec0]"
+     ],
+     "summary": "",
+     "links": [
+      "https://ideas.repec.org/a/bla/jomstd/v45y2008i5p936-960.html",
+      "https://doi.org/10.1093/jopart/mum015",
+      "https://doi.org/10.1093/jopart/mum015"
+     ],
+     "subcategory": "",
+     "id": "src-0-15"
+    },
+    {
+     "name": "IRS Notice 2025-70 open multistate questions",
+     "facts": [
+      "G-F001. Notice 2025-70 requests comments on whether the 90% spending requirement for multistate organizations should apply in aggregate or state-by-state — the rule is unsettled. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 86 | rel3 src3 aud3 xdom2 corr1 rec2]",
+      "G-F002. Notice 2025-70 requests comments on whether the 10-student / not-all-same-school requirement should apply in aggregate or state-by-state for multistate organizations — unsettled. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 86 | rel3 src3 aud3 xdom2 corr1 rec2]",
+      "G-F003. Notice 2025-70 anticipates proposed regulations requiring multistate organizations to ask donors to designate the State in which the qualified contribution is intended to be used; rules if the donor does not designate are undecided. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 86 | rel3 src3 aud3 xdom2 corr1 rec2]",
+      "G-F004. Notice 2025-70 notes existing \"fundraising organizations\" that raise funds and distribute to other organizations rather than awarding scholarships themselves, and asks whether such structures can satisfy §25F(c)(5) — uncertain. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 69 | rel2 src3 aud2 xdom2 corr0 rec2]",
+      "G-F005. Notice 2025-70 requests comments on start-up costs in an SGO's first year and whether the 90% calculation should be smoothed over multiple years. (Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf) [IRS-notice] [Val 75 | rel2 src3 aud3 xdom2 corr0 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-16"
+    },
+    {
+     "name": "Treasury preview and secondary reporting (nonfinal)",
+     "facts": [
+      "E-F001. Treasury expects to issue proposed regulations by the end of September 2026; States, scholarship-granting organizations, and taxpayers are expected to be able to rely on those proposed regulations for tax year 2027. (Ballotpedia reporting Treasury — https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/) [proposed-rule; secondary] [Val 86 | rel3 src3 aud3 xdom1 corr3 rec3]",
+      "E-F002. Ballotpedia reported the preview contemplated a multistate SGO maintaining separate State-specific donation accounts for the 90-percent spending safe harbor. (Ballotpedia — https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/) [proposed-rule; secondary] [Val 92 | rel3 src2 aud3 xdom3 corr3 rec3]",
+      "E-F003. Ballotpedia reported Treasury proposed defining an SGO as \"located in\" a State when authorized to do business there and compliant with generally applicable State charitable-organization rules. (Ballotpedia — https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/) [proposed-rule; secondary] [Val 89 | rel3 src2 aud3 xdom3 corr2 rec3]",
+      "E-F004. Ballotpedia reported the preview contemplated income verification through pay stubs, tax returns, IRS transcripts, W-2s, crediting agencies, or commercial data sources. (Ballotpedia — https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/) [proposed-rule; secondary] [Val 86 | rel3 src2 aud3 xdom2 corr3 rec3]",
+      "E-F006. Treasury stated that scholarship-granting organizations included on one or more state SGO lists may receive qualified contributions (U.S. Treasury — https://home.treasury.gov/news/press-releases/sb0527) [emerging-guidance]. Practitioner preview reporting states an SGO listed in multiple participating States must maintain a separate §25F account for each State (Current Federal Tax Developments — https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit) [emerging-guidance; secondary] [Val 81 | rel3 src2 aud3 xdom2 corr1 rec3]",
+      "E-F007. Treasury preview states each SGO will be required to obtain an annual financial and programmatic audit by a qualified independent third party furnished to each covered state on whose list it appears. (Current Federal Tax Developments — https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit) [emerging-guidance] [Val 72 | rel2 src3 aud2 xdom1 corr2 rec3]",
+      "E-F008. Treasury preview states SGOs will give each donor a written acknowledgment including a unique donor number generated under an IRS-provided method. (Current Federal Tax Developments — https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit) [emerging-guidance] [Val 72 | rel2 src3 aud2 xdom1 corr2 rec3]",
+      "E-F009. Heartlander reported Treasury preview contemplated State processes to prevent duplicate awards and consideration of an IRS-generated donor number and SGO portal that might not be ready at launch. (Heartlander — https://heartlandernews.com/2026/06/12/federal-guidelines-clear-the-way-for-universal-school-choice-holdout-governors-urged-to-opt-in/) [emerging; secondary] [Val 83 | rel3 src1 aud3 xdom3 corr3 rec3]"
+     ],
+     "summary": "",
+     "links": [
+      "https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/",
+      "https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/",
+      "https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/",
+      "https://news.ballotpedia.org/2026/06/18/u-s-treasury-previews-guidance-for-federal-education-freedom-tax-credit-scholarship-program/",
+      "https://home.treasury.gov/news/press-releases/sb0527",
+      "https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit",
+      "https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit",
+      "https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit",
+      "https://heartlandernews.com/2026/06/12/federal-guidelines-clear-the-way-for-universal-school-choice-holdout-governors-urged-to-opt-in/",
+      "https://home.treasury.gov/news/press-releases/sb0527"
+     ],
+     "subcategory": "",
+     "id": "src-0-17"
+    },
+    {
+     "name": "Arizona STO analogue and federal cost allocability",
+     "facts": [
+      "G-F006. Arizona permits an in-state nonprofit exempt under §501(c)(3) to apply for certification as a school tuition organization; the Arizona Department of Revenue must maintain a public registry of certified STOs. (Arizona ARS 43-1602 — https://www.azleg.gov/ars/43/01602.htm) [primary-statute; analogue] [Val 81 | rel3 src3 aud2 xdom2 corr1 rec2]",
+      "G-F007. Arizona may act against a certified organization that limits scholarships to students of only one school or reserves an award for a particular student based solely on a donor recommendation. (Arizona ARS 43-1602 — https://www.azleg.gov/ars/43/01602.htm) [primary-statute; analogue] [Val 75 | rel3 src3 aud2 xdom1 corr1 rec2]",
+      "G-F008. 2 CFR §200.405 provides that a cost is allocable to a Federal award if it is assignable in accordance with the relative benefits received. (2 CFR — https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200/subpart-E/section-200.405) [primary-regulation; analogue] [Val 78 | rel2 src3 aud2 xdom3 corr1 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.azleg.gov/ars/43/01602.htm",
+      "https://www.azleg.gov/ars/43/01602.htm",
+      "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200/subpart-E/section-200.405",
+      "https://www.azleg.gov/ars/43/01602.htm"
+     ],
+     "subcategory": "",
+     "id": "src-0-18"
+    },
+    {
+     "name": "GAO tax-credit scholarship audit findings",
+     "facts": [
+      "R-F001. GAO found Arizona and Pennsylvania TCS programs allow donors to recommend that funds go to specific schools, which can affect how SGOs solicit donations and award scholarships. (GAO-19-664 — https://www.gao.gov/assets/gao-19-664.pdf) [GAO-audit; analogue] [Val 83 | rel3 src3 aud3 xdom2 corr2 rec0]",
+      "R-F002. GAO reported that in fall 2017 Florida had two SGOs, and one awarded 99 percent of scholarships. (GAO-19-664 — https://www.gao.gov/assets/gao-19-664.pdf) [GAO-audit; analogue] [Val 81 | rel3 src3 aud3 xdom2 corr1 rec0]",
+      "R-F003. GAO reported state agencies have a limited role—or no role—in determining allocation of scholarships among eligible students in Arizona, Florida, and Pennsylvania. (GAO-19-664 — https://www.gao.gov/assets/gao-19-664.pdf) [GAO-audit; analogue] [Val 81 | rel3 src3 aud3 xdom2 corr1 rec0]",
+      "R-F004. GAO reported that for all Arizona programs and one of two Pennsylvania programs, officials generally rely on SGOs to verify that schools receiving scholarship funds meet program requirements. (GAO-19-664 — https://www.gao.gov/assets/gao-19-664.pdf) [GAO-audit; analogue] [Val 81 | rel3 src3 aud3 xdom2 corr1 rec0]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.gao.gov/assets/gao-19-664.pdf",
+      "https://www.gao.gov/assets/gao-19-664.pdf",
+      "https://www.gao.gov/assets/gao-19-664.pdf",
+      "https://www.gao.gov/assets/gao-19-664.pdf",
+      "https://www.gao.gov/assets/gao-19-664.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-19"
+    },
+    {
+     "name": "Practitioner error signals and adjacent-program fraud reporting",
+     "facts": [
+      "R-F005. Arizona Attorney General Kris Mayes announced a 40-count indictment against five people for allegedly defrauding the state ESA program of more than $600,000, including three former education agency employees. (Cronkite News — https://cronkitenews.azpbs.org/2024/03/11/as-arizona-probes-school-choice-fraud-advocates-dismiss-scheme-as-inside-job/) [news-reporting; adjacent-program] [Val 58 | rel2 src2 aud2 xdom2 corr0 rec1]",
+      "R-F006. Mayes stated the Arizona ESA program \"lacks adequate fraud prevention measures.\" (Cronkite News — https://cronkitenews.azpbs.org/2024/03/11/as-arizona-probes-school-choice-fraud-advocates-dismiss-scheme-as-inside-job/) [news-reporting; adjacent-program] [Val 53 | rel2 src2 aud2 xdom1 corr0 rec1]",
+      "R-F007. PFPS research index cites a 2021 League of Women Voters of Florida preliminary report finding Step Up For Students lacked oversight and accountability. (PFPS — https://pfps.org/research/) [research-index-secondary; analogue] [Val 56 | rel2 src1 aud3 xdom2 corr0 rec1]",
+      "R-F008. CLA states \"Only donors in covered states are eligible\" for the §25F credit — this contradicts the statute and IRS Notice 2025-70. (CLA — https://www.claconnect.com/en/resources/blogs/nonprofits/irs-guidance-on-scholarship-granting-organizations-and-the-25f-tax-credit) [practitioner-blog; error-signal] [Val 53 | rel2 src1 aud3 xdom1 corr0 rec2]",
+      "R-F009. CLA states States that fail to submit their SGO list by the deadline will not have any qualifying SGOs for the 2027 calendar year. (CLA — https://www.claconnect.com/en/resources/blogs/nonprofits/irs-guidance-on-scholarship-granting-organizations-and-the-25f-tax-credit) [practitioner-blog] [Val 75 | rel3 src2 aud3 xdom1 corr2 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://cronkitenews.azpbs.org/2024/03/11/as-arizona-probes-school-choice-fraud-advocates-dismiss-scheme-as-inside-job/",
+      "https://cronkitenews.azpbs.org/2024/03/11/as-arizona-probes-school-choice-fraud-advocates-dismiss-scheme-as-inside-job/",
+      "https://pfps.org/research/",
+      "https://www.claconnect.com/en/resources/blogs/nonprofits/irs-guidance-on-scholarship-granting-organizations-and-the-25f-tax-credit",
+      "https://www.claconnect.com/en/resources/blogs/nonprofits/irs-guidance-on-scholarship-granting-organizations-and-the-25f-tax-credit",
+      "https://www.claconnect.com/en/resources/blogs/nonprofits/irs-guidance-on-scholarship-granting-organizations-and-the-25f-tax-credit"
+     ],
+     "subcategory": "",
+     "id": "src-0-20"
+    },
+    {
+     "name": "USDA Food Access Research Atlas methodology",
+     "facts": [
+      "G-F009. USDA's Food Access Research Atlas defines multiple low-access measures by distance to the nearest supermarket and combines low income, distance, and vehicle access rather than treating population alone as access. (USDA ERS — https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/) [primary-methodology; analogue] [Val 92 | rel3 src3 aud2 xdom3 corr3 rec2]",
+      "A-F006. USDA combines an establishment directory with population data, calculates distance from grid cells to the nearest provider, and aggregates to census tracts. (USDA ERS — https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/) [primary-methodology; analogue] [Val 92 | rel3 src3 aud2 xdom3 corr3 rec2]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/",
+      "https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/",
+      "https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/"
+     ],
+     "subcategory": "",
+     "id": "src-0-21"
+    },
+    {
+     "name": "Transaction-cost, real-options, and value-of-information foundations",
+     "facts": [
+      "A-F001. Williamson (1979) treats governance choice as aligning transactions and governance structures; asset specificity, uncertainty, and transaction frequency are central transaction attributes. (DOI — https://doi.org/10.1086/466942) [seminal-peer-reviewed] [Val 75 | rel2 src3 aud1 xdom3 corr3 rec1]",
+      "A-F002. Williamson (1991) describes markets, hierarchies, and hybrid forms as analytically distinct governance structures. (DOI — https://doi.org/10.2307/2393350) [seminal-peer-reviewed] [Val 75 | rel2 src3 aud1 xdom3 corr3 rec1]",
+      "A-F003. David and Han (2004) meta-analysis reports support for transaction-cost explanations of make/buy/ally governance choices across reviewed studies. (DOI — https://doi.org/10.5465/20159573) [meta-analysis] [Val 72 | rel2 src3 aud1 xdom3 corr2 rec1]",
+      "A-F004. Kogut (1991) describes joint ventures as real options preserving the right, but not obligation, to acquire additional capabilities as uncertainty resolves. (DOI — https://doi.org/10.1002/smj.4250120904) [peer-reviewed] [Val 72 | rel2 src3 aud1 xdom3 corr2 rec1]",
+      "A-F005. Howard (1966) formalizes value of information as the expected increase in value from a decision made with additional information rather than without it. (DOI — https://doi.org/10.1109/TSSC.1966.300074) [seminal-decision-analysis] [Val 69 | rel2 src3 aud1 xdom3 corr1 rec1]"
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1086/466942",
+      "https://doi.org/10.2307/2393350",
+      "https://doi.org/10.5465/20159573",
+      "https://doi.org/10.1002/smj.4250120904",
+      "https://doi.org/10.1109/TSSC.1966.300074",
+      "https://doi.org/10.2307/2393350"
+     ],
+     "subcategory": "",
+     "id": "src-0-22"
+    },
+    {
+     "name": "Treasury NPRM timing and official statements",
+     "facts": [
+      "ES-001 (Treasury, 2026-06-10): Scott Bessent stated Treasury is \"committed to providing certainty to states, scholarship-granting organizations, taxpayers, and families alike.\" [official-statement]",
+      "ES-003 (Treasury, 2026-06-10): Treasury expects proposed regulations by end of September 2026 with reliance for tax year 2027. [official-statement]",
+      "ES-004 (Treasury, 2026-06-10): Deputy Assistant Secretary Kevin Salinger outlined key forthcoming guidance at June 10 roundtable. [official-statement]",
+      "ES-005 (NEA, 2025-12-26): NEA Notice 2025-70 comment addressed to IRS Associate Chief Counsel Edward Waters (recipient, not author of NEA positions). [official-record]",
+      "ES-006 (ACE, 2026): Norton Rainey stated the credit delivers opportunity to \"scale that freedom nationwide.\" [operator-claim]",
+      "ES-008 (AFC, 2026-06-18): Ashling Preston stated AFC is \"well-positioned\" with \"established national footprint.\" [operator-claim]"
+     ],
+     "summary": "",
+     "links": [
+      "https://home.treasury.gov/news/press-releases/sb0527"
+     ],
+     "subcategory": "",
+     "id": "src-0-23"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Governance should vary by State: partner where the evidence supports partnership, build only where the rights gap is rea",
+   "text": "Governance should vary by State: partner where the evidence supports partnership, build only where the rights gap is real, and wait where prerequisites are absent.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-15"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Build only to close a documented lawful operational-rights gap—not to gain award control or merely to move faster.",
+   "text": "Build only to close a documented lawful operational-rights gap—not to gain award control or merely to move faster.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-18"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "When income eligibility is broadly similar, coverage means a completed segment pathway—not an SGO logo or an eligibility",
+   "text": "When income eligibility is broadly similar, coverage means a completed segment pathway—not an SGO logo or an eligibility share.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-7",
+    "src-0-9",
+    "src-0-12"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Before rules and partners settle, the network's institutional product should be an evidence-only sidecar that independen",
+   "text": "Before rules and partners settle, the network's institutional product should be an evidence-only sidecar that independent SGOs can accept or reject.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-17"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Promising",
+   "assertion": "A State is \"covered\" only when a real family finishes the whole path — a logo in the State proves nothing.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current ECCA and school-choice market practice / moderate — operators and directories score coverage by state presence, partner badges, and national-footprint marketing, not by a completed application-to-first-use journey for a defined family segment. Value: 79 [ltv1 use3 nov2 gap3 aud3 dep3]",
+   "nonObviousAngle": "",
+   "elaboration": "The Segment Pathway Coverage Test defines coverage per {State × school type × family segment × service type} as PATH-CONFIRMED only when all six dated fields are satisfied—listed-SGO evidence; school/service acceptance; application and verification path; published award-policy and capacity; document-burden record; first-use evidence—and a test applicant with lawful consent completes application → SGO eligibility verification → award → first permitted use. Operator marketing and SGO branding are inadmissible; before lists and outcomes exist, incomplete paths remain UNKNOWN. This transfers USDA Food Access Research Atlas logic (G-F009, A-F006) to scholarship pathways: access means a real person can reach and use a service, not that a provider logo exists in the State. Established law/evidence: no authoritative 2027 SGO directory exists (P-F010); advance election is not operational readiness (L-F016, L-F017, S-F002); analogous programs show concentration and delegated verification risk (R-F002–R-F004). Transfer bet: at least one network-relevant segment will lack a complete path despite listed SGO presence once lists publish—a hypothesis with zero §25F award outcomes as of 2026-07-17. Buildable feature: Segment Pathway Coverage Test — Owner: market research lead and school-operations lead; counsel approves State-law classifications. Artifact: per-segment workbook with six fixed fields and PATH-CONFIRMED / PATH-FAILED / UNKNOWN outcomes. Prohibited scope: no operator marketing as evidence; no composite coverage score; no family-facing \"covered\" claims without path confirmation. Readiness: protocol buildable now; first confirmations await State lists and real applicants (2027).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "After State lists publish, at least one predeclared network-relevant segment lacks a complete application → verification → award → first-use path despite a listed SGO in that State. Disconfirmed if every tested listed SGO provides the complete path for every predeclared segment under the fixed six-field definition in the first 2027 award cycle.",
+   "howToResolve": "Fix segments and the completion definition before list publication; run test applicants with lawful consent through each documented stage to first permitted use; record every failure reason with dated sources. SPOV Testing Protocol: T1 PASS (both families confirmed supported-but-unadopted gap vs logo/presence coverage). T2 PASS — crux: listed SGO presence can coexist with ≥1 incomplete predeclared segment path; retreat PASS (segment, six fields, endpoint fixed pre-test); reach PASS (same State, divergent segments). T3 HOLDS-PENDING — methodology and pre-launch facts support testing; segment failure unobserved. Why not higher: no Validated/Strong without HOLDS-ESTABLISHED crux; zero §25F pathway outcomes on record. ---",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Promising",
+   "assertion": "Your first ECCA product isn't an SGO — it's a packet two independent SGOs can reuse without re-checking it.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current ECCA and school-choice market practice / moderate — the first shippable artifact in market materials is an SGO entity, an exclusive national partner deal, or school-side enrollment operations, not a portable inter-SGO evidence packet tested by two independent reviewers. Value: 67 [ltv1 use3 nov2 gap2 aud2 dep2]",
+   "nonObviousAngle": "",
+   "elaboration": "The SGO-Neutral Evidence Sidecar ships versioned SCHOOL/SERVICE and STATE-STATUS packets (accreditation or eligibility evidence, service catalog, dated State-status documents) with source links, provenance, and a non-decision disclaimer. Hard exclusions: no applicant-eligibility files, family income or identity data, donor data, contribution acceptance, award recommendations, verification outputs, or assumed portability. Success requires two independent listed SGOs to accept the identical packet for initial school/service review without full re-underwriting of any packet field—an interoperability/conformance test from standards engineering, staged as reversible preparation while rules resolve (A-F004, A-F005, ES-003). Established: §25F requires independent SGO qualification, anti-earmarking, and verification (L-F006, L-F009); operators pitch SGO formation or national partnership (ES-007, P-F008). Transfer bet: independent SGOs will accept a common non-decisional schema; no evidence yet proves shared schemas or reduced activation time. Buildable feature: SGO-Neutral Evidence Sidecar — Owner: network operations and compliance lead. Artifact: versioned packet templates with provenance ledger and non-decision disclaimer. Prohibited scope: no applicant/donor/award/fund data; no verification outputs; no award influence. Readiness: buildable pre-NPRM; acceptance test requires two listed SGOs in one State (expected Q4 2026 / CY2027).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Within 90 days after two listed SGOs exist in one State, both accept the identical versioned packet for initial school/service review without full re-underwriting of any packet field. Disconfirmed if either SGO requires full re-underwriting, or if using the packet forces the network to submit applicant-eligibility evidence or influence awards.",
+   "howToResolve": "Submit the identical versioned packet to two independent listed SGOs; record written checklist responses within 90 days of both being listed. SPOV Testing Protocol: T1 PASS (packet-first vs entity/deal-first gap confirmed). T2 PASS — crux: two independent SGOs accept identical bounded packet without re-doc or award-control transfer; retreat PASS (fields and prohibited categories fixed pre-submission); reach PASS (survives if network later forms owned SGO). T3 HOLDS-PENDING — legal boundary coherent; acceptance untested. Why not higher: Test 3 pending; V4 insight grounding was intentionally conservative. ---",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "Use one State-entry test — and expect different answers: partner, build, or wait.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current ECCA and school-choice market practice / moderate — operators sell national scale and one partnership model; no mixed-mode portfolio mandate with a frozen pre-solicitation rubric appears in market materials. Value: 64 [ltv1 use3 nov2 gap1 aud3 dep1]",
+   "nonObviousAngle": "",
+   "elaboration": "Before any formal partner solicitation, the network publishes and signs (board + general counsel) one operational Frozen State-Entry Rubric and applies it to a pre-named cohort through 2027-03-31: Texas, Florida, Ohio, Georgia, North Carolina, and Virginia (six highest area-bin eligible-family demand estimates in this run—[derived-official-inputs]; demand rank is not a rubric input). Dispositions: PARTNER = named listed SGO with written offer meeting every predeclared lawful-rights, service, cost, and segment-path threshold; BUILD = applicable State law permits independent structure and two credible listed offers fail the same lawful threshold; WAIT = list perfection, compliant offer, State-law prerequisite, or confirmed segment path absent by cutoff. Signed-rubric precondition: offer-admissibility rules, State-law opinion standard, thresholds, evidence hierarchy, and ambiguity→WAIT default must attach before solicitation; if unsigned, the 2027-03-31 experiment does not count. Draws on V1 (mixed governance portfolio) and V2/V3 (build and path thresholds in rubric). Established: per-State §25F list architecture; national one-deal operator go-to-market (ES-006–ES-008). Transfer bet: ≥2 dispositions will appear in the cohort once lists and offers exist. Buildable feature: Frozen State-Entry Rubric — Owner: network strategy lead and general counsel; independent governance reviewer signs boundary classification. Artifact: board-adopted rubric + per-State disposition log. Prohibited scope: no post-hoc cohort/threshold/date changes; no composite score; no capital commitment from demand rank alone. Readiness: rubric can be signed now; scoring awaits list/offer evidence through 2027-03-31.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "At least two of PARTNER, BUILD, and WAIT appear across the six States when scored under the signed rubric by 2027-03-31. Disconfirmed if the identical frozen rubric assigns the same disposition to all six States by 2027-03-31.",
+   "howToResolve": "Sign the full rubric pre-solicitation; for each of the six States by 2027-03-31, record (1) official list-perfection status from State/IRS primary sources; (2) any named listed-SGO written offer against thresholds; (3) if BUILD is claimed, two credible listed offers failing the same thresholds plus counsel confirmation of State-law permission; (4) mechanical disposition with no post-hoc changes. Count distinct dispositions. SPOV Testing Protocol: T1 retest WEAK (mixed gap signal). T2 retest WEAK — crux: frozen rubric yields ≥2 modes in TX/FL/OH/GA/NC/VA by 2027-03-31; retreat WEAK until rubric signed pre-solicitation; reach PASS (e.g., Indiana #7 cannot be PARTNER without passing identical rubric). T3 HOLDS-PENDING — premises hold; heterogeneity unobserved. Why not Promising: Test 2 did not PASS; uniform WAIT from certification delay or uniform PARTNER from national platform remain live counterexamples. ---",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "No building an SGO until two real partner bids fail the same written test.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current ECCA and school-choice market practice / moderate — build/own for control or speed is common; partner evaluation is informal, not a fixed dual-bid fail gate with predeclared lawful thresholds. Value: 57 [ltv1 use3 nov1 gap1 aud3 dep1]",
+   "nonObviousAngle": "",
+   "elaboration": "The Two-Conforming-Bid Build Trigger unlocks BUILD-CANDIDATE only after two credible partner offers each fail the identical, predeclared lawful-rights / service-level / cost threshold (e.g., 30-day policy-change notice, auditable State-level reporting, defined transition-assistance commitment), with counsel confirming independent SGO governance and State law permit the structure. Desired award outcomes, donor direction, or student selection may never enter the threshold as a \"right.\" Transports competitive procurement make/buy logic under §25F independence fences (L-F006, L-F009, P-F002–P-F004, A-F001–A-F003). Established: anti-earmarking and independent award discretion; build cost/time figures are practitioner estimates (P-F005), not legal requirements. Transfer bet: two credible listed partner offers will exist to test in a given State; none are on record pre-certification. Buildable feature: Two-Conforming-Bid Build Trigger — Owner: general counsel and strategy lead; independent nonprofit-governance reviewer signs rights classification. Artifact: predeclared threshold document + dual-offer scoring matrix + PARTNER-SUFFICIENT / GAP-UNRESOLVED / BUILD-CANDIDATE output. Prohibited scope: supplier eligibility and thresholds must be published before solicitation; no post-hoc threshold changes; no prohibited \"rights\" in threshold. Readiness: threshold document buildable now; dual-bid test awaits listed SGO offers (2027).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A BUILD-CANDIDATE determination requires two written partner offers that each fail the same predeclared threshold. Disconfirmed if either offer satisfies every predeclared lawful/service/cost requirement and the network still treats ownership preference as a build trigger.",
+   "howToResolve": "Lock supplier eligibility, scoring rubric, and thresholds before solicitation; run dual-bid procurement with a 60-day bid window; record pass/fail against fixed thresholds. SPOV Testing Protocol: T1 WEAK (one family saw ordinary procurement). T2 WEAK — crux: two credible listed partners cannot meet same predeclared lawful requirements at defined threshold; retreat WEAK until supplier eligibility and thresholds locked pre-solicitation; reach PASS (one conforming offer blocks build even in low-demand State). T3 HOLDS-PENDING — independence/anti-earmarking established; dual-offer failure unobserved. Why not Promising: Tests 1–2 weakness; near-domain procurement frame; no partner offers on record. ---",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Kevin Salinger",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Value",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Norton Rainey",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Scott Bessent",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Rebecca Pringle",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "eftccredit.com analysis desk",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Ashling Preston",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "EdChoice (Drew Catt et al.)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Jacqueline M. Nowicki",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Edward Waters",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "A school-network founder or strategy leader deciding where and how to enter the ECCA market for the 2027 launch.",
+ "map": [
+  {
+   "component": "Questions",
+   "detail": "What action constitutes a State opt-in? When is an election effective? What does a State have to submit about SGOs? Must the donor, student, school, and SGO share a State? Can one SGO be listed by multiple States? What legal facts make the “donors anywhere” claim true, false, or conditional?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Federal tax law, administrative law, nonprofit law, statutory interpretation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Interstate commerce, conflict of laws, federalism, program implementation."
+  },
+  {
+   "component": "Questions",
+   "detail": "What is the exact household-income test, geography, time period, and unit of analysis? Which public microdata can estimate qualifying students or families? How should area median income be mapped to American Community Survey microdata? How should uncertainty and missing geography be handled?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Public economics, survey statistics, microsimulation, demography."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Small-area estimation, housing-policy income limits, education data systems."
+  },
+  {
+   "component": "Questions",
+   "detail": "How should opt-in status, eligible-family count, existing SGO supply, private-school capacity, scholarship demand, administrative readiness, and uncertainty be combined without laundering a speculative score into a fact? Which States are large but not actually ready, and which smaller States have unusually high eligible-family density?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Market sizing, decision analysis, operations research."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Real-options theory, epidemiological burden ranking, portfolio allocation, geospatial analysis."
+  },
+  {
+   "component": "Questions",
+   "detail": "What rights, duties, lead times, costs, governance, control limits, data access, service levels, and failure modes distinguish partnering with an existing covering SGO from forming a new multi-school SGO? What evidence-based threshold should trigger a build decision?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Make-buy-partner strategy, transaction-cost economics, nonprofit governance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Fiscal sponsorship, platform governance, franchising, regulated-market entry."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which listed or prospective SGOs cover which schools, student populations, and States? Is “coverage” contractual, geographic, denominational, school-list based, or award-policy based? Where are there eligible families but no practical SGO access?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Industrial organization, market design, nonprofit competition."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Network coverage, provider deserts, two-sided platforms, matching markets."
+  },
+  {
+   "component": "Questions",
+   "detail": "Should a multi-school operator use one entity, State-specific entities, chapters, or service agreements? How should boards, conflicts, accounts, student applications, award rules, school payments, and reporting be partitioned?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Organizational design, accounting controls, nonprofit compliance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Federated systems, modular architecture, shared services, principal-agent theory."
+  },
+  {
+   "component": "Questions",
+   "detail": "How should an SGO reach, verify, prioritize, renew, and serve eligible students without school earmarking or donor capture? How do sibling and renewal priorities interact with expansion?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Education policy, means testing, queueing and allocation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Mechanism design, procedural justice, benefits access, human-centered public services."
+  },
+  {
+   "component": "Questions",
+   "detail": "What identity, duplicate-award, school-status, household-income, related-party, and donor-limit risks arise in partner and owned models? Which controls preserve access rather than merely adding friction?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Fraud analytics, audit, internal controls."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Safety engineering, adversarial risk, privacy-preserving verification."
+  },
+  {
+   "component": "Questions",
+   "detail": "If donor residence is not the constraint, how should an SGO separate national fundraising capacity from State-specific student demand and award capacity? What may donors choose, and what must remain under independent SGO control?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Fund accounting, resource allocation, charitable restriction law."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Inventory pooling, humanitarian logistics, portfolio rebalancing."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can a school start with a reversible partnership, learn demand and operating burden, then form an SGO only after a verified threshold? What contract terms preserve portability without appropriating donor or applicant data?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Real-options theory, staged investment, implementation science."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Pilot design, migration architecture, switching-cost economics."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which languages, disability accommodations, documentation pathways, and assisted-service designs are required to make eligibility real for families rather than nominal?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Public-administration burden, accessibility, civil-rights compliance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Service design, cognitive load, digital inclusion."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Public Law 119-21 / 26 U.S.C. §25F (definitions and SGO requirements)",
+    "category": "Knowledge Tree",
+    "factCount": 16
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Rev. Proc. 2026-6 (advance election and list perfection)",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Form 15714 (advance election mechanics)",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS Notice 2025-70 (anticipated procedures)",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS Federal Scholarship Tax Credit page and related official status",
+    "category": "Knowledge Tree",
+    "factCount": 10
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Statute and policy analysis on donor and scholarship geography",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Emerging guidance on donor geography (nonfinal)",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "EdChoice eligibility income limits analysis",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Census ACS B19131 and PUMS documentation",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-9",
+    "type": "source",
+    "tier": 1,
+    "label": "HUD FY2026 income limits workbook",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-10",
+    "type": "source",
+    "tier": 1,
+    "label": "Derived area-bin ranking outputs (01-market-ranking.md)",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Practitioner and operator readiness signals",
+    "category": "Knowledge Tree",
+    "factCount": 7
+   },
+   {
+    "id": "src-0-12",
+    "type": "source",
+    "tier": 1,
+    "label": "Practitioner pathway and service-fit analysis",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-13",
+    "type": "source",
+    "tier": 1,
+    "label": "Federal statute and practitioner formation guidance",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-14",
+    "type": "source",
+    "tier": 1,
+    "label": "AICPA fiscal sponsorship overview",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-15",
+    "type": "source",
+    "tier": 1,
+    "label": "Transaction-cost and network governance research",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-16",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS Notice 2025-70 open multistate questions",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-17",
+    "type": "source",
+    "tier": 1,
+    "label": "Treasury preview and secondary reporting (nonfinal)",
+    "category": "Knowledge Tree",
+    "factCount": 8
+   },
+   {
+    "id": "src-0-18",
+    "type": "source",
+    "tier": 1,
+    "label": "Arizona STO analogue and federal cost allocability",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-19",
+    "type": "source",
+    "tier": 1,
+    "label": "GAO tax-credit scholarship audit findings",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-20",
+    "type": "source",
+    "tier": 1,
+    "label": "Practitioner error signals and adjacent-program fraud reporting",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-21",
+    "type": "source",
+    "tier": 1,
+    "label": "USDA Food Access Research Atlas methodology",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-22",
+    "type": "source",
+    "tier": 1,
+    "label": "Transaction-cost, real-options, and value-of-information foundations",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-23",
+    "type": "source",
+    "tier": 1,
+    "label": "Treasury NPRM timing and official statements",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Governance should vary by State: partner where the evidence supports partnership, build only where the rights gap is rea",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Build only to close a documented lawful operational-rights gap—not to gain award control or merely to move faster.",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "When income eligibility is broadly similar, coverage means a completed segment pathway—not an SGO logo or an eligibility",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Before rules and partners settle, the network's institutional product should be an evidence-only sidecar that independen",
+    "num": 4
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "A State is \"covered\" only when a real family finishes the whole path — a logo in the State",
+    "num": 1,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Your first ECCA product isn't an SGO — it's a packet two independent SGOs can reuse withou",
+    "num": 2,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Use one State-entry test — and expect different answers: partner, build, or wait.",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "No building an SGO until two real partner bids fail the same written test.",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "ECCA Market Entry and SGO Structure — Orthogonal Mechanisms"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-15",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-18",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-7",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-9",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-12",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-17",
+    "to": "i4"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s3"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s4"
+   },
+   {
+    "from": "i2",
+    "to": "s4"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 24,
+  "facts": 112,
+  "insights": 4,
+  "spovs": 4,
+  "experts": 10,
+  "tiers": {
+   "Promising": 2,
+   "Weak": 2
+  }
+ },
+ "children": [],
+ "parent": null
+}

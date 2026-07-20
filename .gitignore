@@ -1,0 +1,27 @@
+# BrainLift Explorer — publish ONLY the static web UI to GitHub Pages.
+# Everything at the repo root is ignored by default; we then re-include just the
+# site and the Pages workflow, so internal docs (prd/, pilots/, brainlifts/ source,
+# .cursor/, AGENTS.md, PDFs) and secrets are NEVER pushed.
+
+/*
+!/webui/
+!/.github/
+!/.gitignore
+!/README.md
+
+# Defense-in-depth: never publish env / secret files.
+.env
+.env.*
+
+# Local-only "live run" server tooling — GitHub Pages is static, so these are not
+# part of the hosted site.
+webui/serve.py
+webui/launch.py
+webui/progress.py
+webui/healthcheck.py
+webui/start.ps1
+webui/start.bat
+
+# Python caches
+**/__pycache__/
+*.pyc

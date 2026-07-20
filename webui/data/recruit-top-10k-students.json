@@ -1,0 +1,1489 @@
+{
+ "slug": "recruit-top-10k-students",
+ "folder": "recruit-top-10k-students",
+ "title": "Recruiting the Top ~10,000 U.S. 3rd-8th Graders: The Most Cost-Effective Go-to-Market for the Alpha School 2-Hour/Day Acceleration Program",
+ "headline": "Revised edition. The program partner is now Alpha School (\"2 Hour Learning\"), an instruction-supplying engine - which shifts the recruitment target from students who already excel (demonstrated achievement) to students with the highest learning capacity (uncoachable, multi-dimensional, above-level reasoning). See SPOV 6/7 and Insights 10-11; full revision record in 05-aptitude-revision.md.",
+ "owners": "Autonomous multi-agent BrainLift system. This document was produced end-to-end by a panel of cross-family AI agents; humans designed the panel composition and the conventions only - all research, fact-checking, synthesis, debate, validation, and drafting were performed autonomously by the agents below. Revised edition (05-aptitude-revision.md): after the partner was set as Alpha School, a focused round (research -> citation gate -> spov-generator -> 3-test SPOV validation) added the aptitude-over-achievement thesis (SPOV 6/7, Insights 10-11), using the same researcher / citation-checker / spov",
+ "purpose": {
+  "northStar": "The program partner is Alpha School (\"2 Hour Learning\"), and its 2-hour/day model plus MIT-level outcomes (1575 SAT; 5s on AP Calculus BC, Physics C, and English Literature) are fixed givens - they are not what this BrainLift evaluates. The single open question is the go-to-market for talent: what is the most cost-effective way to identify, reach, and convert the top ~10,000 U.S. 3rd-8th graders - roughly the top 0.04%, about 1-in-2,500 of a ~21.2M public grades-3-8 universe - into the program? \"Cost-effective\" is derived, not preset: the right denominator is the lowest cost per retained, qualified, dosage-hitting enrollee, not cost per lead or even cost per signup. Because the partner program supplies the instruction, the identification target shifts from demonstrated achievement to learning capacity - uncoachable, multi-dimensional, above-level reasoning, the capacity to convert supplied instruction into gains - rather than to the students who merely happen to be ahead already (whose lead is largely purchased exposure the program is about to provide for free, above a basic prerequisite-readiness floor). The central finding is that the cheapest defensible engine is a sequential talent search built on a free, multi-dimensional, above-level reasoning challenge - administered universally in schools (the only fair sampling frame) so it surfaces hidden, under-exposed high-capacity talent - with binding selection deferred until signals stabilize and the marginal dollar spent on logistics, not awareness.",
+  "inScope": [
+   "Identification: aptitude / learning-capacity vs. achievement as the selection axis; which instruments (repeated, multi-dimensional, above-level reasoning vs. prior achievement vs. nonverbal-only IQ); what timing (grade windows); and how to keep the sampling frame fair.",
+   "Reach / channels: B2B2C through schools/districts, contest and community ecosystems, paid acquisition, referral/word-of-mouth, founder-as-media.",
+   "Conversion funnel: free challenge -> confirmatory above-level testing -> trial/dosage; the behavioral mechanics of turning a qualified family into an attending student.",
+   "Cost-per-enrollee economics: the CAC ladder, the correct CAC denominator, and where the marginal dollar produces the most retained dosage.",
+   "Equity / representativeness of the sampling frame (because it changes both who is found and the all-in cost)."
+  ],
+  "outOfScope": [
+   "Program design and pedagogy, and the validity of Alpha School's 2-hour/day model or its MIT-level outcome claims (all fixed givens; note Alpha's \"top 1-2% / 2x faster\" figures are internal and not independently verified).",
+   "Tuition/monetization strategy, except where price acts as funnel friction.",
+   "Post-enrollment retention beyond the dosage threshold needed to realize outcomes.",
+   "Non-U.S. populations."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Category: Identification",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Above-level testing avoids ceiling effects and has longitudinal validity at the extreme tail; level predicts magnitude even inside the top 1%."
+     ],
+     "summary": "- Link to source: https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/826/2013/02/Article-JEP-Benbow-1992.pdf",
+     "links": [
+      "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/826/2013/02/Article-JEP-Benbow-1992.pdf"
+     ],
+     "subcategory": "Subcategory: Above-level testing as a high-precision tail signal",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: At the 1-in-10,000 intensity (near this program's target density), above-level identification is real, durable, and already coupled with acceleration."
+     ],
+     "summary": "- Link to source: https://my.vanderbilt.edu/smpy/files/2013/02/Top1in10000.pdf",
+     "links": [
+      "https://my.vanderbilt.edu/smpy/files/2013/02/Top1in10000.pdf"
+     ],
+     "subcategory": "Subcategory: Above-level testing as a high-precision tail signal",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Above-level testing is operationally scalable, but CTY's ~98th-percentile threshold is far broader than this target (top ~0.04%), which sits nearer SMPY-style extreme selection."
+     ],
+     "summary": "- Link to source: https://cty.jhu.edu/testing/eligibility",
+     "links": [
+      "https://cty.jhu.edu/testing/eligibility"
+     ],
+     "subcategory": "Subcategory: Above-level testing as a high-precision tail signal",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: The cheapest-looking ID channel (referral) is cheap partly because it fails to surface large high-ability pools; only universal administration recovers hidden talent - the fair sampling frame."
+     ],
+     "summary": "- Link to source: https://www.pnas.org/doi/10.1073/pnas.1605043113",
+     "links": [
+      "https://www.pnas.org/doi/10.1073/pnas.1605043113"
+     ],
+     "subcategory": "Subcategory: Referral has large false negatives; universal screening is the fair frame",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Identification is more decision-worthy after age 7 (grades 3-8 beat earlier), but any one-shot early screen is a funnel input, not a verdict."
+     ],
+     "summary": "- Link to source: https://osf.io/ajufs/",
+     "links": [
+      "https://osf.io/ajufs/"
+     ],
+     "subcategory": "Subcategory: Early scores are useful but unstable",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Predictive signal strengthens with age - reinforcing a rolling funnel over an early lock-in."
+     ],
+     "summary": "- Link to source: https://www.pnas.org/doi/10.1073/pnas.2426531122",
+     "links": [
+      "https://www.pnas.org/doi/10.1073/pnas.2426531122"
+     ],
+     "subcategory": "Subcategory: Early scores are useful but unstable",
+     "id": "src-0-5"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Scores find academic potential, but elite outcomes are gated by income/exposure/persistence - so the funnel must separate \"high current score\" from \"high upside if reached.\""
+     ],
+     "summary": "- Link to source: https://www.nber.org/papers/w24062",
+     "links": [
+      "https://www.nber.org/papers/w24062"
+     ],
+     "subcategory": "Subcategory: Ability does not fully determine elite outcomes",
+     "id": "src-0-6"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: The high-achiever pool is socioeconomically filtered by early elementary and leaks thereafter; buying access to visible high scorers inherits the achievement trap."
+     ],
+     "summary": "- Link to source: https://www.jkcf.org/wp-content/uploads/2018/06/Achievement_Trap.pdf ; https://cdn.ymaws.com/nagc.org/resource/resmgr/knowledge-center/positionpapers/NAGC_ExcelGaps_May25FINAL.pdf",
+     "links": [
+      "https://www.jkcf.org/wp-content/uploads/2018/06/Achievement_Trap.pdf",
+      "https://cdn.ymaws.com/nagc.org/resource/resmgr/knowledge-center/positionpapers/NAGC_ExcelGaps_May25FINAL.pdf"
+     ],
+     "subcategory": "Subcategory: Ability does not fully determine elite outcomes",
+     "id": "src-0-7"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: A screen's top blends ability, prep, and parental optimization - expect false positives from coached applicants and false negatives from low-exposure students; choose instruments where coaching gains are smallest."
+     ],
+     "summary": "- Link to source: https://www.colorado.edu/education/sites/default/files/attached-files/Briggs_Meta-Analysis.pdf ; https://onlinelibrary.wiley.com/doi/10.1111/j.1468-2397.2011.00812.x",
+     "links": [
+      "https://www.colorado.edu/education/sites/default/files/attached-files/Briggs_Meta-Analysis.pdf",
+      "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-2397.2011.00812.x"
+     ],
+     "subcategory": "Subcategory: Ability does not fully determine elite outcomes",
+     "id": "src-0-8"
+    }
+   ]
+  },
+  {
+   "name": "Category: Reach and Conversion",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Precise targeting makes per-incremental-enrollee cost strikingly low - the model for \"buy conversion, not awareness.\""
+     ],
+     "summary": "- Link to source: https://siepr.stanford.edu/publications/working-paper/expanding-college-opportunities-high-achieving-low-income-students",
+     "links": [
+      "https://siepr.stanford.edu/publications/working-paper/expanding-college-opportunities-high-achieving-low-income-students"
+     ],
+     "subcategory": "Subcategory: Outreach to already-identified high achievers can be extremely cheap",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Conversion often hinges on removing a procedural obstacle (hands-on logistics), not on persuasion or information."
+     ],
+     "summary": "- Link to source: https://scholar.harvard.edu/files/btl/files/bettinger_long_et_al_2012_role_of_application_assistance_and_info_-_qje.pdf",
+     "links": [
+      "https://scholar.harvard.edu/files/btl/files/bettinger_long_et_al_2012_role_of_application_assistance_and_info_-_qje.pdf"
+     ],
+     "subcategory": "Subcategory: Outreach to already-identified high achievers can be extremely cheap",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Cheap nudges work only when they supply missing marginal support - they null out where support already exists."
+     ],
+     "summary": "- Link to source: https://www.sciencedirect.com/science/article/abs/pii/S0167268114003217",
+     "links": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0167268114003217"
+     ],
+     "subcategory": "Subcategory: Outreach to already-identified high achievers can be extremely cheap",
+     "id": "src-1-2"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Qualification, interest, and even application are not attendance - the funnel must be priced to attendance, not intent."
+     ],
+     "summary": "- Link to source: https://www.maearlycollege.com/wp-content/uploads/2021/08/A-Trickle-or-a-Torrent-Understanding-the-Extent-of-Summer-Melt-Among-College-Intending-High-School-Graduates.pdf",
+     "links": [
+      "https://www.maearlycollege.com/wp-content/uploads/2021/08/A-Trickle-or-a-Torrent-Understanding-the-Extent-of-Summer-Melt-Among-College-Intending-High-School-Graduates.pdf"
+     ],
+     "subcategory": "Subcategory: Intent / identification ≠ enrollment",
+     "id": "src-1-3"
+    }
+   ]
+  },
+  {
+   "name": "Category: Base Rates and Existing Talent Pools",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Top 10,000 ≈ top 0.04% ≈ 1-in-2,500 - a national-scale search, but large enough that existing competitions can overlap target density."
+     ],
+     "summary": "- Link to source: https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp",
+     "links": [
+      "https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Low-cost/free ecosystems already aggregate target-sized advanced pools at unusually cheap reach - but they are biased toward aware, motivated, affluent families, so they are high-yield seeds, not a fair national first screen."
+     ],
+     "summary": "- Link to source: https://mathkangaroo.org/mks/about-math-kangaroo/statistics/ ; https://amc-reg.maa.org/reports/GeneralReports.aspx ; https://www.mathcounts.org/about/2024-2025-mathcounts-annual-report ; https://www.davidsongifted.org/gifted-programs/young-scholars/ ; https://www.educationnext.org/serving-math-whiz-kids-private-enrichment-programs-step-up-meet-need/",
+     "links": [
+      "https://mathkangaroo.org/mks/about-math-kangaroo/statistics/",
+      "https://amc-reg.maa.org/reports/GeneralReports.aspx",
+      "https://www.mathcounts.org/about/2024-2025-mathcounts-annual-report",
+      "https://www.davidsongifted.org/gifted-programs/young-scholars/",
+      "https://www.educationnext.org/serving-math-whiz-kids-private-enrichment-programs-step-up-meet-need/"
+     ],
+     "subcategory": "",
+     "id": "src-2-1"
+    }
+   ]
+  },
+  {
+   "name": "Category: Channel Economics",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Paid leads are cheap-ish, but enrolled-student economics get costly fast when sorting a rare target - and the right benchmark is per-enrollee, not per-lead."
+     ],
+     "summary": "- Link to source: https://foundrycro.com/blog/higher-education-marketing-benchmarks-2026/ ; https://firstpagesage.com/reports/average-customer-acquisition-cost-cac-by-industry-b2b-edition-fc/ ; https://tutorbase.com/blog/how-to-get-tutoring-clients",
+     "links": [
+      "https://foundrycro.com/blog/higher-education-marketing-benchmarks-2026/",
+      "https://firstpagesage.com/reports/average-customer-acquisition-cost-cac-by-industry-b2b-edition-fc/",
+      "https://tutorbase.com/blog/how-to-get-tutoring-clients"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Free entry maximizes the pool; high-friction trials inflate conversion percentage by shrinking the denominator - dangerous when the target is rare talent."
+     ],
+     "summary": "- Link to source: https://www.growthunhinged.com/p/free-to-paid-conversion-report ; https://lifecyclearchitect.com/benchmarks/edtech-trial-to-paid-rate-benchmarks/",
+     "links": [
+      "https://www.growthunhinged.com/p/free-to-paid-conversion-report",
+      "https://lifecyclearchitect.com/benchmarks/edtech-trial-to-paid-rate-benchmarks/"
+     ],
+     "subcategory": "",
+     "id": "src-3-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Referral pays off after a credible seed network exists; as a first ID layer it reproduces awareness/income bias."
+     ],
+     "summary": "- Link to source: https://www.extole.com/blog/referral-stats-to-know-in-2026/",
+     "links": [
+      "https://www.extole.com/blog/referral-stats-to-know-in-2026/"
+     ],
+     "subcategory": "",
+     "id": "src-3-2"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Schools are the cheapest measured scale channel and the best dosage driver - but buyer ≠ learner, so motivation/consent still must be solved separately."
+     ],
+     "summary": "- Link to source: https://annualreport.khanacademy.org/",
+     "links": [
+      "https://annualreport.khanacademy.org/"
+     ],
+     "subcategory": "",
+     "id": "src-3-3"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Recruitment cost is meaningless without attendance, persistence, and payer alignment - the denominator must be retained, dosage-hitting students."
+     ],
+     "summary": "- Link to source: https://www.loot-drop.io/deep-dive/edtech ; https://economictimes.indiatimes.com/news/company/corporate-trends/from-22-billion-to-zero-success-not-failure-brought-byju-down/articleshow/131345574.cms",
+     "links": [
+      "https://www.loot-drop.io/deep-dive/edtech",
+      "https://economictimes.indiatimes.com/news/company/corporate-trends/from-22-billion-to-zero-success-not-failure-brought-byju-down/articleshow/131345574.cms"
+     ],
+     "subcategory": "",
+     "id": "src-3-4"
+    }
+   ]
+  },
+  {
+   "name": "Category: Existing Acceleration Analogs / GTM",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Remove early friction, select later - statistically critical when the target is rare."
+     ],
+     "summary": "- Link to source: https://www.coca-colascholarsfoundation.org/apply/ ; https://www.sec.gov/Archives/edgar/data/1857145/000185714526000005/C-AR_Annual_Report-FY-2025.pdf",
+     "links": [
+      "https://www.coca-colascholarsfoundation.org/apply/",
+      "https://www.sec.gov/Archives/edgar/data/1857145/000185714526000005/C-AR_Annual_Report-FY-2025.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Distribution can come via centers, communities, founder media, contest prestige, or public funding; the binding constraint is often teacher supply, credibility, geography, price, or funding access - not raw demand."
+     ],
+     "summary": "- Link to source: https://www.thecrimson.com/article/2025/10/18/russian-math-boston/ ; https://brighterly.com/blog/russian-school-of-math-cost/ ; https://www.franchise.org/2025/02/a-year-in-review-mathnasiums-remarkable-growth-in-2024-with-franchise-expansion-new-leadership-and-global-momentum/ ; https://artofproblemsolving.com/school/catalog ; https://nypost.com/2026/01/30/business/new-65k-private-school-uses-ai-to-teach-students-in-just-two-hours-a-day-in-silicon-valley-bid-to-shake-up-us-education/ ; https://www.gt.school/",
+     "links": [
+      "https://www.thecrimson.com/article/2025/10/18/russian-math-boston/",
+      "https://brighterly.com/blog/russian-school-of-math-cost/",
+      "https://www.franchise.org/2025/02/a-year-in-review-mathnasiums-remarkable-growth-in-2024-with-franchise-expansion-new-leadership-and-global-momentum/",
+      "https://artofproblemsolving.com/school/catalog",
+      "https://nypost.com/2026/01/30/business/new-65k-private-school-uses-ai-to-teach-students-in-just-two-hours-a-day-in-silicon-valley-bid-to-shake-up-us-education/",
+      "https://www.gt.school/"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: A free or prestige top-of-funnel can feed a selective paid offer, but published CAC/inbound figures for these players are unverified and were dropped."
+     ],
+     "summary": "- Link to source: https://en.wikipedia.org/wiki/Crimson_Education ; https://www.janestreet.com/join-jane-street/programs-and-events/amp/",
+     "links": [
+      "https://en.wikipedia.org/wiki/Crimson_Education",
+      "https://www.janestreet.com/join-jane-street/programs-and-events/amp/"
+     ],
+     "subcategory": "",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: Aptitude vs Achievement / Selecting for Learning Capacity (revision)",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Reasoning ability is the best single predictor of learning/trainability - of who converts supplied instruction into gains - which is the relevant criterion when the program supplies the teaching."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1037/0033-2909.124.2.262",
+     "links": [
+      "https://doi.org/10.1037/0033-2909.124.2.262"
+     ],
+     "subcategory": "Subcategory: General / fluid reasoning predicts learning and gains",
+     "id": "src-5-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: Reasoning predicts gains net of baseline, not just static level - direct support for selecting on reasoning when the goal is growth under instruction."
+     ],
+     "summary": "- Link to source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9149944/",
+     "links": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9149944/"
+     ],
+     "subcategory": "Subcategory: General / fluid reasoning predicts learning and gains",
+     "id": "src-5-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: At equal ability, exposure-depressed (lower-achievement) students benefit at least as much from supplied instruction - the empirical core of \"recruit on capacity, not achievement\" - above a prerequisite-readiness floor."
+     ],
+     "summary": "- Link to source: https://www.pnas.org/doi/10.1073/pnas.1605043113 ; https://davidcard.berkeley.edu/papers/card-giuliano-tracking.pdf",
+     "links": [
+      "https://www.pnas.org/doi/10.1073/pnas.1605043113",
+      "https://davidcard.berkeley.edu/papers/card-giuliano-tracking.pdf"
+     ],
+     "subcategory": "Subcategory: Ability screening surfaces under-exposed talent achievement misses (the load-bearing crux)",
+     "id": "src-5-2"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: The pivot is defensible only as supply-conditional and for gains (not levels), via a repeated, multi-dimensional reasoning battery (not nonverbal-only) administered universally - not as a general \"IQ beats achievement\" claim, which the evidence does not support."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1016/j.jsp.2018.10.001 ; https://gwern.net/doc/iq/high/fullerton/2017-mccoach.pdf ; https://edworkingpapers.com/sites/default/files/ai25-1118.pdf",
+     "links": [
+      "https://doi.org/10.1016/j.jsp.2018.10.001",
+      "https://gwern.net/doc/iq/high/fullerton/2017-mccoach.pdf",
+      "https://edworkingpapers.com/sites/default/files/ai25-1118.pdf"
+     ],
+     "subcategory": "Subcategory: The honest bounds (why \"aptitude not achievement\" must be scoped carefully)",
+     "id": "src-5-3"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "DOK 2 - Summary: The partner is a real instruction-supplying engine whose own admissions de-emphasize prior achievement - consistent with the capacity-over-achievement pivot - but whose outcome claims are unverified and should be treated as the program's (given) promise, not established fact."
+     ],
+     "summary": "- Link to source: https://alpha.school/ ; https://en.wikipedia.org/wiki/Alpha_School",
+     "links": [
+      "https://alpha.school/",
+      "https://en.wikipedia.org/wiki/Alpha_School"
+     ],
+     "subcategory": "Subcategory: The program partner",
+     "id": "src-5-4"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "The cheapest defensible GTM backbone is a sequential talent-search funnel, not a contest funnel",
+   "text": "Cast a cheap, broad, low-friction net -> rapid above-level/novel confirmatory testing -> trial/dosage confirmation. Contest and AoPS pools are high-yield seeds, but too small and too SES-skewed to be the national first screen. Rests on: Math Kangaroo / AMC 8 reach only tens of thousands of a ~21.2M universe and skew toward aware, motivated, affluent families; the target is ~top 0.04%; above-level testing has tail validity (Benbow 1992; Lubinski 2001).",
+   "tags": [],
+   "restsOn": "Math Kangaroo / AMC 8 reach only tens of thousands of a ~21.2M universe and skew toward aware, motivated, affluent families; the target is ~top 0.04%; above-level testing has tail validity (Benbow 1992; Lubinski 2001).",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-1",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Schools are the cheapest fair sampling frame, but the wrong owner of private conversion",
+   "text": "Universal in-school discovery is the only cheap + unbiased route to hidden (especially disadvantaged) talent, but an opt-in private-accelerator funnel reintroduces SES bias and triggers district politics. Split the GTM: schools host a free public-good challenge; families/community handle selective conversion. Rests on: Card & Giuliano (+174% disadvantaged / +118% Hispanic / +74% Black under universal screening); referral systematically under-refers less-visible students; district procurement/equity/privatization constraints; any opt-in step re-selects for advantage.",
+   "tags": [],
+   "restsOn": "Card & Giuliano (+174% disadvantaged / +118% Hispanic / +74% Black under universal screening); referral systematically under-refers less-visible students; district procurement/equity/privatization constraints; any opt-in step re-selects for advantage.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Free entry is necessary for national coverage, but a free grade-level screen is still a trap",
+   "text": "At top-0.04%, \"free\" only helps if the instrument can actually see the tail; entry must be free and above-level/novel, then fast effort-gates (timed challenge, retest, short trial). Replace monetary gates with automatic fee waivers plus non-monetary commitment screens. Rests on: the target sits above grade-level ceilings; a ~21.2M universe needs broad access; payment gating cuts signups ~5x and distorts SES coverage; sequential confirmation beats high upfront friction. ### Theme B - What signal to trust (what to measure, and when)",
+   "tags": [],
+   "restsOn": "the target sits above grade-level ceilings; a ~21.2M universe needs broad access; payment gating cuts signups ~5x and distorts SES coverage; sequential confirmation beats high upfront friction. ### Theme B - What signal to trust (what to measure, and when)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Early grades should aggregate noisy signals and prime identity, not make premature admissions decisions",
+   "text": "In grades 3-5, collect repeated low-stakes signals and build a \"this is for kids like me\" identity/habit; weight novelty and above-level reasoning over cumulative achievement when young; raise commitment screens as signals stabilize. Rests on: Lohman & Korb (~35-40% of top-3% 3rd-graders remain by grade 8 even at .98 reliability); averaging repeated measures raises reliability; young achievement is exposure-contaminated; a cold 2-hr/day start needs pre-built habits.",
+   "tags": [],
+   "restsOn": "Lohman & Korb (~35-40% of top-3% 3rd-graders remain by grade 8 even at .98 reliability); averaging repeated measures raises reliability; young achievement is exposure-contaminated; a cold 2-hr/day start needs pre-built habits.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-3"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "The right merit signal is the highest uncoachable, above-level, novel score - not the highest achieved score, and not \"potential instead of score.\"",
+   "text": "Preserve a hard ceiling (level predicts magnitude even within the top 1%) while cutting prior-access contamination via curriculum-light novel-reasoning tasks where coaching effects are smaller. Rests on: SMPY level-predicts-magnitude; a ~200-pt SAT-M gap at 12-13 maps to large later differences; reasoning-test coaching is ~0.15-0.25 SD in math (less in verbal); competition-math achievement is exposure-loaded.",
+   "tags": [],
+   "restsOn": "SMPY level-predicts-magnitude; a ~200-pt SAT-M gap at 12-13 maps to large later differences; reasoning-test coaching is ~0.15-0.25 SD in math (less in verbal); competition-math achievement is exposure-loaded.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "A full-stack MIT-level outcome requires multi-dimensional talent discovery from the first valid stage",
+   "text": "The fixed outcomes include AP-English-Lit-level verbal, so a math-only funnel over-finds math-tilted students and under-finds the rare full-stack profile; abilities decorrelate at the extreme, so top-math and top-verbal are far less interchangeable in the tail than in the general population. Add early non-math wedges (writing/debate/spelling/history bees, above-level reading/Lexile, CTY verbal). Rests on: the fixed outcomes themselves; Wai/Lubinski/Benbow tilt-predicts-domain; SLODR (Blum & Holling, 408 studies); math precocity is typically tilted, not uniformly high. ### Theme C - Conversion economics (how to enroll cheaply, and what to count)",
+   "tags": [],
+   "restsOn": "the fixed outcomes themselves; Wai/Lubinski/Benbow tilt-predicts-domain; SLODR (Blum & Holling, 408 studies); math precocity is typically tilted, not uniformly high. ### Theme C - Conversion economics (how to enroll cheaply, and what to count)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-6"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Conversion spend only works after identification and contactability are solved",
+   "text": "The scalable problem is to diagnose and remove the specific bottleneck for a qualified, reachable family (trusted sender, parent proof, schedule fit, aid clarity, trial, logistics) - not to \"buy awareness.\" Sprayed nudges show precise nulls at national scale. Rests on: the FAFSA-nudge null at ~800k; Oreopoulos & Petronijevic null/limited at ~25k; the cheap $6-7 wins (Hoxby & Turner; Castleman & Page) occurred only in already-known, contactable, under-supported pools, and information-only arms did nothing (Bettinger).",
+   "tags": [],
+   "restsOn": "the FAFSA-nudge null at ~800k; Oreopoulos & Petronijevic null/limited at ~25k; the cheap $6-7 wins (Hoxby & Turner; Castleman & Page) occurred only in already-known, contactable, under-supported pools, and information-only arms did nothing (Bettinger).",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-2"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "The CAC denominator must be retained, qualified, dosage-hitters - and logistics belongs in acquisition cost",
+   "text": "The acquired unit is a qualified student who attends enough to benefit; transportation, scheduling, and parent-coordination are what convert identified talent into dosage, so they should be priced as acquisition, not operations. Caveat: optimizing dosage without safeguards favors families who can already absorb 2 hrs/day, which can undo fair identification. Rests on: after-school gains track attendance (LA's BEST, 100+ days/yr); 2 hrs/day is a major logistics burden; attendance feasibility is SES-loaded; EdTech failure modes where buyer ≠ learner and CAC ≫ retained LTV.",
+   "tags": [],
+   "restsOn": "after-school gains track attendance (LA's BEST, 100+ days/yr); 2 hrs/day is a major logistics burden; attendance feasibility is SES-loaded; EdTech failure modes where buyer ≠ learner and CAC ≫ retained LTV.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-4",
+    "src-3-3",
+    "src-2-1"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "The strongest recruitment wedge is a public challenge, not a private promise",
+   "text": "Don't sell \"MIT-level outcomes\" cold - it is too selective, too unbelievable, and politically loaded. Offer a free, public, genuinely challenging discovery experience that is valuable even to non-enrollees, then follow up selectively with the rare cross-dimensional performers - turning recruitment from persuasion into revealed fit. Rests on: universal discovery improves fairness (Card & Giuliano); private selection triggers skepticism and politics; cheap conversion presupposes trusted contact + valid ID; effort gates/trials reveal commitment better than awareness marketing. ### Theme D - Selecting for learning capacity (the Alpha-School-partnership pivot)",
+   "tags": [],
+   "restsOn": "universal discovery improves fairness (Card & Giuliano); private selection triggers skepticism and politics; cheap conversion presupposes trusted contact + valid ID; effort gates/trials reveal commitment better than awareness marketing. ### Theme D - Selecting for learning capacity (the Alpha-School-partnership pivot)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1"
+   ]
+  },
+  {
+   "id": "i10",
+   "num": 10,
+   "title": "When the program supplies the instruction, recruit for trainable reasoning capacity, not demonstrated achievement",
+   "text": "Normal selective programs use prior achievement because they cannot supply the years of exposure an achiever already absorbed; an instruction-supplying partner (Alpha School) inverts that, so prior achievement becomes largely an income-gated proxy for exposure the program will provide for free, while reasoning ability is what predicts who converts that instruction into gains. This is supply-conditional, not the (refuted) general claim that aptitude out-predicts achievement - and it holds only above a basic prerequisite-readiness floor. Rests on: Card & Giuliano 2016 (AER \"tracking\" ~0.5 SD that \"closes the under-achievement gap\"; PNAS \"screening\" - similar IQ, lower achievement, \"benefited at least as much\"); Schmidt & Hunter (GMA predicts training ~.56-.63); Brandt & Lechner 2022 (fluid intelligence predicts competence gains); bounded by McCoach 2017 (achievement levels) and the g-achievement near-identity (Zaboski 2018).",
+   "tags": [],
+   "restsOn": "Card & Giuliano 2016 (AER \"tracking\" ~0.5 SD that \"closes the under-achievement gap\"; PNAS \"screening\" - similar IQ, lower achievement, \"benefited at least as much\"); Schmidt & Hunter (GMA predicts training ~.56-.63); Brandt & Lechner 2022 (fluid intelligence predicts competence gains); bounded by McCoach 2017 (achievement levels) and the g-achievement near-identity (Zaboski 2018).",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-3",
+    "src-5-2",
+    "src-5-4",
+    "src-5-0",
+    "src-5-1"
+   ]
+  },
+  {
+   "id": "i11",
+   "num": 11,
+   "title": "The selection instrument and the recruiting wedge are the same artifact: a repeated, multi-dimensional, above-level reasoning gauntlet",
+   "text": "A single childhood IQ is too noisy for individual decisions (Breit 2024: rtt=.80 only over age 7), and a nonverbal-only screen neither closes equity gaps (NNAT Black-White d~.63 > achievement d~.57; Dixson et al. 2025) nor matches a full-stack outcome; the fix - repeated + multi-dimensional (verbal + quantitative + nonverbal) + above-level + uncoachable - is also exactly the free public challenge that is the cheapest fair top-of-funnel (Insight 9) and, administered universally, the Card & Giuliano fair frame. Selection instrument and recruiting wedge collapse into one artifact. Rests on: Breit 2024; Dixson/Peters/Plucker/Callahan 2025; CogAT > NNAT (Lohman); SMPY (level predicts magnitude); Card & Giuliano 2016. Validation-stage primary sources (introduced during the critique and SPOV-validation rounds, beyond the original DOK 1 pool): Lohman & Korb (2006), \"Gifted Today but Not Tomorrow?\", Journal for the Education of the Gifted (https://journals.sagepub.com/doi/10.4219/jeg-2006-245); Park, Lubinski, & Benbow (2007), Psychological Science - SAT-M vs SAT-V r ≈ .02 within the top 1%; Wai, Lubinski, & Benbow (2009) and Wai/Lee/Kell (2022, N≈1.6M) - tilt-predicts-domain; Blum & Holling (2017) SLODR meta (408 studies); Murray, Dixon, & Johnson (2013) - SLODR skew-artifact critique; Bird et al. (~800k) and Oreopoulos & Petronijevic - nudge nulls at scale; Afterschool Alliance, America After 3PM (http://afterschoolalliance.org/AA3PM/) - transport/cost as top after-school barriers; LA's BEST evaluations - attendance/dosage drives gains; Warne - above-level testing review. These were verified by the citation-checker in crux mode and are cited above by author/year.",
+   "tags": [],
+   "restsOn": "Breit 2024; Dixson/Peters/Plucker/Callahan 2025; CogAT > NNAT (Lohman); SMPY (level predicts magnitude); Card & Giuliano 2016. Validation-stage primary sources (introduced during the critique and SPOV-validation rounds, beyond the original DOK 1 pool): Lohman & Korb (2006), \"Gifted Today but Not Tomorrow?\", Journal for the Education of the Gifted (https://journals.sagepub.com/doi/10.4219/jeg-2006-245); Park, Lubinski, & Benbow (2007), Psychological Science - SAT-M vs SAT-V r ≈ .02 within the top 1%; Wai, Lubinski, & Benbow (2009) and Wai/Lee/Kell (2022, N≈1.6M) - tilt-predicts-domain; Blum & Holling (2017) SLODR meta (408 studies); Murray, Dixon, & Johnson (2013) - SLODR skew-artifact critique; Bird et al. (~800k) and Oreopoulos & Petronijevic - nudge nulls at scale; Afterschool Alliance, America After 3PM (http://afterschoolalliance.org/AA3PM/) - transport/cost as top after-school barriers; LA's BEST evaluations - attendance/dosage drives gains; Warne - above-level testing review. These were verified by the citation-checker in crux mode and are cited above by author/year.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-3",
+    "src-4-2",
+    "src-0-0",
+    "src-3-3",
+    "src-5-1"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Candidate",
+   "assertion": "Because Alpha's program manufactures the achievement, prior academic achievement is the wrong primary admissions criterion and must be demoted - above a minimum prerequisite-readiness floor - to a tie-breaker beneath uncoachable, multi-dimensional, above-level reasoning (the capacity to convert supplied instruction into gains); selecting on prior achievement just pays a premium for the exposure the program is about to give away for free, and imports the income-gated achievement gap into the cohort.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Overlaps Insight 10 (recruit for trainable reasoning capacity when the program supplies instruction), Insight 4 (the right signal is the highest uncoachable, above-level, novel score), and Insight 8 (multi-dimensional, not a single tilt). Classic talent-search orthodoxy (SMPY, CTY) selects on above-level achievement because, normally, a buyer cannot retroactively supply the years of instruction an achiever already absorbed. This partnership inverts that premise: the program is the supply of instruction, so prior achievement largely double-counts accumulated exposure - which is income-gated (Chetty; JKCF: only 28% of 1st-grade high achievers are lower-income) and is exactly what every admit is about to receive. This is not the (refuted) general claim that aptitude out-predicts achievement - g and achievement are near-identical (r~.77-.80; McCoach 2017 found IQ adds little after age 7 once prior achievement is controlled, for achievement levels). It is strictly supply-conditional: when the buyer supplies the missing instruction, prior achievement loses incremental selection value because its content (accumulated exposure) is the very thing being supplied. Instrument guidance (the folded SPOV 8): use a repeated, multi-dimensional, above-level reasoning gauntlet - not one noisy childhood IQ (Breit 2024: rtt=.80 only over age 7) and not a nonverbal-only screen (which doesn't close gaps and is weaker than CogAT) - and keep reasoning level as a hard ceiling (SMPY: level predicts magnitude).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2029-12-31, among admitted students matched on the repeated multi-dimensional above-level reasoning composite (and above a prerequisite-readiness floor), intake prior-achievement percentile will not positively predict end-of-program outcome attainment (partial correlation ~0 once the reasoning composite and SES are controlled). Disconfirmer: at equal reasoning, higher intake achievement predicts materially larger program gains - meaning prior achievement carries selection signal the program cannot supply, and the achievement screen should be retained.",
+   "howToResolve": "",
+   "validation": "Test 1 - PASS (cold agreement Claude 5 / GPT 7; both \"split,\" off-consensus; the \"achievement is the wrong criterion\" absolutism is what bites). Test 2 (crux) - the GPT red-teamer (different family than the Claude-Opus generator) extracted: \"Above a minimum prerequisite-readiness floor, a repeated multi-dimensional above-level reasoning composite predicts supplied-instruction gains better than prior achievement, which adds little incremental value after reasoning + SES are controlled,\" and hardened it by adding the readiness floor (demote achievement, don't ignore it). Test 3 (vs. primary sources) - PARTLY/CONTESTED, mechanism HOLDS: reasoning predicts gains net of baseline (Brandt & Lechner 2022 latent change-score models; Schmidt & Hunter training validity ~.56-.63), and at equal ability, exposure-depressed achievement does not reduce benefit (Card & Giuliano - AER \"tracking\" ~0.5 SD that \"closes the under-achievement gap\"; PNAS \"screening\" - similar IQ, lower achievement, \"benefited at least as much\"). Contested point named honestly: the \"prior achievement adds little incremental value for gains\" magnitude is not directly tested in an instruction-supplying elite context (McCoach concerns achievement levels - a different criterion that bounds but does not refute), and Card & Giuliano is elementary, not an MIT-level accelerator (context shift). Accepted Weak/qualified, with the readiness floor and the gains-vs-levels distinction stated. ---",
+   "testing": {
+    "test1": "PASS (cold agreement Claude 5 / GPT 7",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    4,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Candidate",
+   "assertion": "The students with the highest return for an instruction-supplying program are precisely the ones a prior-achievement screen rejects - high-reasoning, low-achievement, under-exposed children whose deficit is opportunity, not capacity - so the cheapest source of MIT-level graduates is the gap between who a universal reasoning screen admits and who an achievement screen admits.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Overlaps Insight 10 (capacity over achievement when instruction is supplied), Insight 2 (universal in-school screening is the cheapest fair frame), and Insight 7 (the denominator is retained, qualified, dosage-hitters). An achievement cutoff mechanically imports the income gap (lower-income kids are only ~28% of 1st-grade high achievers, JKCF; 3% FRPL vs 15% non-FRPL at NAEP \"advanced\") and doubles as an income proxy - and those affluent high-achievers are also the most expensively contested leads, already inside AoPS/RSM/talent-search pipelines (the biased seed of Insight 1). The high-reasoning, low-achievement child is invisible to referral (Card & Giuliano: universal screening +174% disadvantaged / +118% Hispanic / +74% Black at unchanged thresholds), uncontested in the market (lower acquisition cost by construction), and \"benefited at least as much\" once instruction was supplied.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, in a universal in-school multi-dimensional reasoning screen, the cohort scoring high on reasoning but below the prior-achievement cutoff will (a) post program gains at least equal to always-identified high-achievers, and (b) cost less per retained, qualified, dosage-hitting enrollee than the contested high-achiever segment. Disconfirmer: at equal reasoning, the below-cutoff admits gain less, or their per-retained-enrollee cost is higher once logistics/dosage support is paid (the conversion gap eats the acquisition savings).",
+   "howToResolve": "",
+   "validation": "Test 1 - PASS (Claude 4 / GPT 4; dispute/split; the \"exactly the highest return / cheapest source\" strong form is what bites). Test 2 (crux) - GPT red-teamer extracted: \"High-reasoning low-achievement students rejected by an achievement screen produce more retained, qualified, dosage-hitting graduates per total recruitment-PLUS-SUPPORT dollar than achievement-screen admits.\" Test 3 - PARTLY/CONTESTED: identification + benefit + cheaper-acquisition HOLD (Card & Giuliano), but the net cost-per-retained-dosage-hitter comparison is unestablished and is pushed against by documented low-SES retention gaps (Grissom/Redding/Bleiberg) and afterschool attrition/transport barriers (ties to SPOV 4) - so the acquisition saving could be eaten by support costs. Honest nuance: Card & Giuliano's gains concentrated in high-ability students whose achievement was depressed by exposure (under-achievers), so a genuinely high-reasoning but near-zero-skill child may gain ~0 near-term - hence SPOV 6's readiness floor. Accepted Weak, with the net-cost comparison named as the contested point. SPOV 6/7 sharpen - and partly supersede - the achievement framing in SPOV 3 (below) and Insight 4: where SPOV 3 says \"screen multi-dimensionally, not math-only,\" SPOV 6 says \"screen on reasoning capacity, not prior achievement at all.\" ---",
+   "testing": {
+    "test1": "PASS (Claude 4 / GPT 4",
+    "test2": "",
+    "test3": "PARTLY/CONTESTED: identification + benefit + cheaper-acquisition HOLD (Card & Giuliano), but the net cost-per-retained-dosage-hitter comparison is unestablished and is pushed again"
+   },
+   "insightRefs": [
+    1,
+    2,
+    4,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Candidate",
+   "assertion": "The cheap, dense, obvious math-competition funnel is actually the highest true-CAC channel for this program. Because the fixed outcomes (1575 SAT and AP English Literature, alongside Calc BC / Physics C) are a conjunction of weakly-correlated tail abilities, the first valid screen must be uncoachable, above-level, and multi-dimensional (math + verbal + persistence). A math-only net buys the wrong children cheaply and the right children expensively.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Overlaps Insight 8 (a full-stack outcome requires multi-dimensional discovery from the first valid stage) and Insight 4 (the right merit signal is the highest uncoachable, above-level, novel score). The decisive fact is that within the top 1%, mathematical and verbal reasoning are nearly independent (Park, Lubinski, & Benbow 2007: r ≈ .02), and ability tilt predicts domain of accomplishment (Wai 2009; Wai/Lee/Kell 2022, N≈1.6M). So the population that a math contest over-samples (math-tilted children) is systematically the wrong population for a deliverable that includes English-Lit-level verbal. The novelty is an inversion of the obvious unit economics: math-only minimizes cost-per-identified but inflates cost-per-full-stack-qualified, because most math-sourced leads will fail the verbal/persistence gates. The fix is to put non-math wedges (above-level reading/Lexile, writing/debate/spelling/history bees, CTY-style verbal) into the first valid stage, scored on novel, coaching-resistant reasoning.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, in a controlled comparison, cohorts identified by a math-only screen clear an above-level verbal/English-Lit-proxy gate at <50% the rate of multi-dimensionally screened cohorts, so true cost-per-full-stack-qualified is higher for math-only despite a lower cost-per-identified. Disconfirmer: math-identified children hit the verbal/persistence bar at parity - in which case multi-dimensional screening is wasted spend.",
+   "howToResolve": "",
+   "validation": "Test 1 (spikiness) - cold models disputed it; agreement Claude 3 / GPT 6 (GPT split, the rest dispute) = PASS. Test 2 (crux) - the GPT red-teamer (different family than the Claude-Opus generator) extracted: \"Math-competition-sourced leads have a higher all-in cost per student clearing joint above-level math+verbal+persistence thresholds than leads from an above-level multidimensional screen.\" Test 3 (vs. primary sources) - PARTLY/CONTESTED, mechanism strong: tilt-predicts-domain HOLDS (Park/Lubinski/Benbow 2007; Wai 2009; Wai/Lee/Kell 2022) and, decisively, the r ≈ .02 independence of SAT-M and SAT-V inside the top 1% HOLDS. Contested point named honestly: the general SLODR rationale carries a skew-artifact debate (Murray, Dixon, & Johnson 2013) and a small effect, so the argument is cited on the directly-measured tail r ≈ .02, not on general SLODR; and the all-in-CAC magnitude is unestablished (it is the prediction above). Strongest of the four. ---",
+   "testing": {
+    "test1": "(spikiness) - cold models disputed it",
+    "test2": "(crux) - the GPT red-teamer (different family than the Claude-Opus generator) extracted: \"Math-competition-sourced leads have a higher all-in cost per student clearing joint above-",
+    "test3": ""
+   },
+   "insightRefs": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Candidate",
+   "assertion": "After identification, the marginal recruitment dollar must go almost entirely to logistics and bottleneck-removal (transport, schedule fit, parent coordination, aid clarity, trial) - not to awareness, ads, or nudges - and that logistics spend must be booked as CAC, not operations. For this population sprayed awareness nulls out, while logistics is simultaneously the real conversion lever and the equity safeguard.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Overlaps Insight 6 (conversion spend only works after identification and contactability are solved) and Insight 7 (the CAC denominator must be retained, qualified, dosage-hitters - and logistics belongs in acquisition cost). The binding constraint for an already-identified family is not \"haven't heard of us\"; it is \"can't physically do 2 hours/day.\" Hands-on bottleneck-removal works where information alone does not (Bettinger H&R Block: +8.1pp with active help, info-only null), transportation and cost are the top after-school barriers and are higher for low-income families (Afterschool Alliance, America After 3PM), and dosage is what drives outcomes (LA's BEST: gains track 100+ attendance days/yr). The novelty is two moves at once: (1) re-classify logistics from a cost center into the acquisition line, and (2) recognize that without paid logistics the dosage requirement silently filters out exactly the disadvantaged identified children that fair identification just surfaced - so logistics is the equity safeguard, not a perk.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, among already-identified, contactable families, a logistics-intervention arm (guaranteed transport / schedule fix) beats an awareness/nudge arm on dosage-retained enrollments per dollar by ≥3x, and broad nudge campaigns show ~null lift on this population. Disconfirmer: awareness/nudge spend yields comparable dosage-retained enrollment per dollar, or logistics shows no lift over information-only.",
+   "howToResolve": "",
+   "validation": "Test 1 - PASS, mild (Claude 7 / GPT 6); it is the absolutism (\"almost entirely,\" \"awareness is the waste\") that bites, not the direction. Test 2 (crux) - GPT red-teamer extracted: \"Among already-identified eligible 3rd-8th graders, randomized logistics support raises enrollment + sustained attendance and narrows low-SES gaps more cost-effectively than randomized awareness/ads/nudges.\" Test 3 - PARTLY/CONTESTED, direction strong: every premise HOLDS - awareness/info nudges null at scale (Bird et al. ~800k; Oreopoulos & Petronijevic ~25k), bottleneck-removal beats info-only (Bettinger), transport/cost are the top after-school barriers and SES-loaded (America After 3PM), dosage drives outcomes (LA's BEST). Contested point named honestly: the ≥3x magnitude, the SES-gap-narrowing, and the in-context (3rd-8th after-school) effect are extrapolated from college-going RCTs and remain unestablished - carried as the dated prediction. ---",
+   "testing": {
+    "test1": "PASS, mild (Claude 7 / GPT 6)",
+    "test2": "",
+    "test3": "PARTLY/CONTESTED, direction strong: every premise HOLDS - awareness/info nudges null at scale (Bird et al"
+   },
+   "insightRefs": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Candidate",
+   "assertion": "Spend the entire top-of-funnel budget marketing a free, public, above-level challenge that is worth doing even if a child never enrolls - and market the acceleration program, its MIT-level outcomes, and \"admission\" exactly zero times - because at the top 0.04% the only cheap, believable wedge is revealed fit, and a persuasive outcome-promise is the single worst lead. Qualification: leading with the challenge does not by itself make the pool representative (a free challenge is still opt-in), so it must sit on top of a universal in-school administration layer to recover hidden, disadvantaged talent.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Overlaps Insight 9 (a public challenge beats a private promise), Insight 5 (free entry is necessary for national coverage, but a free grade-level screen is still a trap - entry must be above-level so it can see the tail), and Insight 1 (a cheap, broad, sequential net rather than a contest funnel). \"We manufacture 1575-SAT kids\" is unbelievable, hyper-selective, politically radioactive, and it self-selects the coached/affluent families that are the wrong seed. A free above-level challenge is the broad net and the first valid instrument; it converts top-of-funnel spend from persuasion into identification. This is also where the salvaged kernel of candidate SPOV 2 lives: universal in-school administration of the challenge is the cheapest fair sampling frame, because only universal administration (not opt-in) recovers the disadvantaged high-ability students that referral and self-selection miss (Card & Giuliano 2016).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, in a head-to-head paid-acquisition test, \"free national above-level challenge\" creative beats \"program -> MIT outcomes\" creative on cost-per-above-level-qualified registrant by ≥2x. Disconfirmer: outcome-led creative matches or beats it on cost-per-qualified. (The original candidate also predicted a better FRL-eligible share; that SES-neutrality clause is cut - representativeness is delivered by the universal-administration layer, not by the challenge framing itself.)",
+   "howToResolve": "",
+   "validation": "Test 1 - PASS (Claude 3 / GPT 4; both dispute). Test 2 (crux) - GPT red-teamer extracted: \"A free public above-level challenge promoted without outcome/admission messaging yields lower cost per enrolled, program-qualified top-0.04% 3rd-8th grader, with no worse SES/contest skew, than an outcome-messaging or awareness-ad funnel,\" and flagged that the challenge is still opt-in, exposing the SES-neutrality clause. Test 3 - PARTLY/CONTESTED: HOLDS - above-level testing is the right tail instrument (SMPY; Warne), broad awareness/info nudges are precise nulls at scale (Bird et al. ~800k; Oreopoulos & Petronijevic), and free low-friction entry scales qualified volume (Coca-Cola Scholars Phase 1; universal screening). Contested point named honestly and REMOVED: the \"no worse SES skew\" rider is refuted - Card & Giuliano (2016, PNAS) show any opt-in/self-pay path under-represents disadvantaged students; only universal administration recovers them. Accepted as WEAK/qualified, with the SES-neutrality clause cut and a universal-administration layer required for representativeness. ---",
+   "testing": {
+    "test1": "PASS (Claude 3 / GPT 4",
+    "test2": "",
+    "test3": "PARTLY/CONTESTED: HOLDS - above-level testing is the right tail instrument (SMPY"
+   },
+   "insightRefs": [
+    1,
+    5,
+    9
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Validated",
+   "assertion": "You must forbid any binding admission decision before roughly grade 5-6, refusing the \"select early to lock in talent\" instinct - because early hard selection mis-assigns the majority of children. Flagged, not yet validated: the paired claim that you must also begin low-stakes, identity-priming recruitment in grades 3-5 (rather than running a cold grade-6 funnel) is presented here as a prediction, not an established result.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Overlaps Insight 3 (early grades should aggregate noisy signals and prime identity, not make premature admissions decisions) and Insight 1 (the sequential funnel). The key move is to decouple recruitment timing from selection timing: it can be correct to make cheap, repeated, low-stakes contact early while making the expensive binding decision late. The deferral half is the load-bearing, validated claim - a single early lock-in mis-ranks most of the eventual target because early rank is unstable (Lohman & Korb 2006: only ~35-40% of top-3% 3rd-graders remain in the top group by grade 8 even at .98 reliability; Breit 2024: the rtt = .80 needed for individual decisions is only reached over age 7). The early-recruitment-necessity half is held separately because the enrollment-nudge evidence actually favors near-decision timing and is null for high-information populations, so \"you must start touching them in grade 3\" is not yet earned.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a single hard grade-3 selection mis-ranks the majority (>60% of children selected at grade 3 fall outside the qualified set by grade 6), so deferring the binding decision to ~grade 5-6 yields higher above-level qualification and dosage retention per dollar than early lock-in. Disconfirmer (deferral half): grade-3 hard selection retains a majority of the eventually-qualified children. Flagged prediction (early-recruitment half, NOT yet validated): grades 3-5 identity-priming touches beat a cold grade-6 funnel on grade-6 enrollment + sustained attendance per retained participant.",
+   "howToResolve": "",
+   "validation": "Test 1 - PASS (Claude 2 / GPT 7; dispute/split). Test 2 (crux) - GPT red-teamer extracted: \"Repeated low-stakes touches in grades 3-5 produce materially higher grade-6 enrollment + sustained attendance at equal/lower cost per retained participant than a grade-6-only funnel,\" and split it: the deferral half is well-supported, the early-recruitment half is under-evidenced. Test 3 - PARTLY/CONTESTED: HOLDS - the deferral/instability half (Lohman & Korb 2006; Breit 2024). Contested point named honestly: the \"early touches are necessary/superior to a cold grade-6 start\" half is unestablished and faces mild disconfirming pressure (enrollment-nudge evidence favors near-decision timing and is null for high-information populations). Accepted as the deferral half only. --- Tested but NOT validated - candidate SPOV 2 (\"Schools sample; families convert - never partner with districts; 100% off-district conversion is both lower-bias and lower-cost\"): it was the most off-consensus at Test 1 (Claude 2 / GPT 3) and produced a crux at Test 2, but it failed Test 3 as stated. Under FERPA, test scores are not directory information, so an independent off-district program cannot receive names + scores without affirmative parental opt-in; the school-official/studies exceptions require district control (i.e., partnering) and forbid using the data to recruit into one's own program; and the opt-in step reintroduces the very SES/race bias universal screening removed while raising cost. So \"100% off-district = lower bias and lower cost\" likely reverses at conversion. Its supported kernel - universal in-school screening is the cheapest fair sampling frame - is retained and folded into SPOV 1's universal-administration layer and SPOV 4's equity safeguard.",
+   "testing": {
+    "test1": "PASS (Claude 2 / GPT 7",
+    "test2": "(crux) - GPT red-teamer extracted: \"Repeated low-stakes touches in grades 3-5 produce materially higher grade-6 enrollment + sustained attendance at equal/lower cost per retained p",
+    "test3": "PARTLY/CONTESTED: HOLDS - the deferral/instability half (Lohman & Korb 2006"
+   },
+   "insightRefs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "David Lubinski",
+   "who": "Co-director, Study of Mathematically Precocious Youth (SMPY), Vanderbilt",
+   "focus": "Above-level identification of profoundly gifted youth and 35+ year longitudinal outcomes",
+   "whyFollow": "SMPY is the empirical backbone for \"above-level testing has predictive validity at the extreme tail\" and \"ability level predicts the magnitude of accomplishment even within the top 1%.\"",
+   "where": "https://my.vanderbilt.edu/smpy/"
+  },
+  {
+   "name": "Camilla Persson Benbow",
+   "who": "Co-director, SMPY; Dean of Education & Human Development, Vanderbilt",
+   "focus": "Mathematical talent, above-level SAT at 12-13, ability tilt",
+   "whyFollow": "Her work grounds both the validity of early above-level testing and the tilt-predicts-domain logic central to the multi-dimensional-screen SPOV",
+   "where": "https://my.vanderbilt.edu/camillabenbow/bio/"
+  },
+  {
+   "name": "David Card",
+   "who": "Nobel laureate economist, UC Berkeley",
+   "focus": "Universal screening and the failure of referral-based gifted identification",
+   "whyFollow": "Card & Giuliano is the single most load-bearing fairness result here - universal in-school screening raised disadvantaged identification +174% at unchanged thresholds",
+   "where": "https://www.nber.org/papers/w21519"
+  },
+  {
+   "name": "Raj Chetty",
+   "who": "Economist, Harvard; Director, Opportunity Insights",
+   "focus": "\"Lost Einsteins,\" innovation, and how early scores relate to elite outcomes",
+   "whyFollow": "Quantifies that early ability \"explains relatively little\" of who reaches elite outcomes - income/exposure gate the funnel, which reframes what recruitment must correct for",
+   "where": "https://www.nber.org/papers/w24062"
+  },
+  {
+   "name": "Caroline Hoxby",
+   "who": "Economist, Stanford",
+   "focus": "Low-cost, precisely-targeted outreach to high-achieving low-income students (the ECO experiment)",
+   "whyFollow": "The ~$6/student ECO result is the archetype for \"buy conversion, not awareness,\" and for why targeting precision drives per-enrollee cost",
+   "where": "https://profiles.stanford.edu/caroline-hoxby"
+  },
+  {
+   "name": "Eric Bettinger",
+   "who": "Economist of education, Stanford",
+   "focus": "Removing procedural barriers (the H&R Block FAFSA experiment)",
+   "whyFollow": "Shows hands-on bottleneck-removal moves enrollment while information alone does nothing - the empirical core of the logistics-is-CAC SPOV",
+   "where": "https://ed.stanford.edu/faculty/bettinger"
+  },
+  {
+   "name": "Benjamin Castleman",
+   "who": "Professor, UVA; behavioral-economics-of-education",
+   "focus": "Nudges, summer melt, and the limits of cheap outreach",
+   "whyFollow": "His texting RCTs (and the saturated-Boston null) define when cheap nudges work and when they do not - exactly the boundary the conversion insights rely on",
+   "where": "https://education.virginia.edu/faculty/benjamin-l-castleman"
+  },
+  {
+   "name": "Jonathan Plucker",
+   "who": "Professor, Johns Hopkins; co-author of Excellence Gaps in Education",
+   "focus": "Persistent \"excellence gaps\" at the high-achieving tail",
+   "whyFollow": "Documents that closing minimum-proficiency gaps does little for the excellence gap - so a recruiter cannot assume the high-achiever pool is representative",
+   "where": "https://hep.gse.harvard.edu/9781612509921/excellence-gaps-in-education/"
+  },
+  {
+   "name": "Moritz Breit & Elliot Tucker-Drob",
+   "who": "Cognitive-development researchers (Univ. Trier / UT Austin)",
+   "focus": "Meta-analytic stability of cognitive ability across childhood",
+   "whyFollow": "Their 205-study meta-analysis sets the age window for trustworthy selection (individual-decision reliability only over age 7), underpinning the \"defer binding selection\" SPOV",
+   "where": "https://osf.io/ajufs/"
+  },
+  {
+   "name": "MacKenzie Price",
+   "who": "Co-founder, Alpha School / \"2 Hour Learning.\"",
+   "focus": "Influencer-led go-to-market for a 2-hour/day acceleration model",
+   "whyFollow": "The closest live practitioner analog to the program in scope (2 hr/day; founder-as-media demand generation; scholarship-blended access)",
+   "where": "https://alpha.school/"
+  },
+  {
+   "name": "Richard Rusczyk",
+   "who": "Founder, Art of Problem Solving (AoPS)",
+   "focus": "Bootstrapped competition-math community as a free top-of-funnel",
+   "whyFollow": "AoPS grew profitably for over a decade off a free 350,000+ community rather than paid acquisition - the reference case for \"free challenge as the wedge.\"",
+   "where": "https://artofproblemsolving.com/"
+  },
+  {
+   "name": "Sal Khan",
+   "who": "Founder, Khan Academy / Khanmigo",
+   "focus": "B2B2C distribution at national scale through districts",
+   "whyFollow": "Khanmigo's district channel (770K U.S. students; learners 8-14x more likely to hit dosage) is the empirical case for schools as the cheapest reach channel - and for why buyer ≠ learner still must be solved",
+   "where": "https://annualreport.khanacademy.org/"
+  },
+  {
+   "name": "Frank L. Schmidt & John E. Hunter",
+   "who": "Personnel-selection psychologists; authors of the landmark validity meta-analyses",
+   "focus": "General mental ability as a predictor of training and learning performance",
+   "whyFollow": "Their training-validity figures (~.56-.63) are the empirical basis for the revised thesis that selecting on reasoning capacity selects for who converts supplied instruction into gains (note the Sackett et al. 2022 downward revision to the job-performance figure)",
+   "where": "https://doi.org/10.1037/0033-2909.124.2.262"
+  },
+  {
+   "name": "Jack A. Naglieri",
+   "who": "Author of the Naglieri Nonverbal Ability Test (NNAT)",
+   "focus": "Nonverbal ability testing to identify high-potential underrepresented students",
+   "whyFollow": "The pro-aptitude, equity-via-ability-testing case - and the instrument behind the load-bearing Card & Giuliano result",
+   "where": "https://www.jacknaglieri.com/"
+  },
+  {
+   "name": "David F. Lohman",
+   "who": "Co-author of the Cognitive Abilities Test (CogAT), Univ. of Iowa",
+   "focus": "Reasoning-based identification and a leading skeptic of nonverbal-only gifted testing",
+   "whyFollow": "The calibrated counter-voice on the aptitude pivot - why \"aptitude\" must mean a multi-dimensional reasoning battery (CogAT > NNAT), not a single nonverbal IQ score, and why ability tests do not by themselves erase SES gaps",
+   "where": "https://education.uiowa.edu/directory/david-lohman"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Identification",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Reach and Conversion",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Reach and Conversion",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Reach and Conversion",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Reach and Conversion",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Base Rates and Existing Talent Pools",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Base Rates and Existing Talent Pools",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Channel Economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Channel Economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Channel Economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Channel Economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Channel Economics",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Existing Acceleration Analogs / GTM",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Existing Acceleration Analogs / GTM",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Existing Acceleration Analogs / GTM",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Aptitude vs Achievement / Selecting for Learning Capacity (revision)",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Aptitude vs Achievement / Selecting for Learning Capacity (revision)",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Aptitude vs Achievement / Selecting for Learning Capacity (revision)",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Aptitude vs Achievement / Selecting for Learning Capacity (revision)",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Aptitude vs Achievement / Selecting for Learning Capacity (revision)",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "The cheapest defensible GTM backbone is a sequential talent-search funnel, not a contest funnel",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Schools are the cheapest fair sampling frame, but the wrong owner of private conversion",
+    "num": 2
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Free entry is necessary for national coverage, but a free grade-level screen is still a trap",
+    "num": 5
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Early grades should aggregate noisy signals and prime identity, not make premature admissions decisions",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "The right merit signal is the highest uncoachable, above-level, novel score - not the highest achieved score, and not \"potential instead of score.\"",
+    "num": 4
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "A full-stack MIT-level outcome requires multi-dimensional talent discovery from the first valid stage",
+    "num": 8
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Conversion spend only works after identification and contactability are solved",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "The CAC denominator must be retained, qualified, dosage-hitters - and logistics belongs in acquisition cost",
+    "num": 7
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "The strongest recruitment wedge is a public challenge, not a private promise",
+    "num": 9
+   },
+   {
+    "id": "i10",
+    "type": "insight",
+    "tier": 2,
+    "label": "When the program supplies the instruction, recruit for trainable reasoning capacity, not demonstrated achievement",
+    "num": 10
+   },
+   {
+    "id": "i11",
+    "type": "insight",
+    "tier": 2,
+    "label": "The selection instrument and the recruiting wedge are the same artifact: a repeated, multi-dimensional, above-level reasoning gauntlet",
+    "num": 11
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Because Alpha's program manufactures the achievement, prior academic achievement is the wr",
+    "num": 6,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "The students with the highest return for an instruction-supplying program are precisely th",
+    "num": 7,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "The cheap, dense, obvious math-competition funnel is actually the highest true-CAC channel",
+    "num": 3,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "After identification, the marginal recruitment dollar must go almost entirely to logistics",
+    "num": 4,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Spend the entire top-of-funnel budget marketing a free, public, above-level challenge that",
+    "num": 1,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "You must forbid any binding admission decision before roughly grade 5-6, refusing the \"sel",
+    "num": 5,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Recruiting the Top ~10,000 U.S. 3rd-8th Graders: The Most Cost-Effective Go-to-Market for the Alpha School 2-Hour/Day Acceleration Program"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-2-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-3",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-6",
+    "to": "i8"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-4",
+    "to": "i7"
+   },
+   {
+    "from": "src-3-3",
+    "to": "i7"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-5-3",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-4",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-3",
+    "to": "i11"
+   },
+   {
+    "from": "src-4-2",
+    "to": "i11"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-3-3",
+    "to": "i11"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i11"
+   },
+   {
+    "from": "i4",
+    "to": "s6"
+   },
+   {
+    "from": "i8",
+    "to": "s6"
+   },
+   {
+    "from": "i10",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s7"
+   },
+   {
+    "from": "i2",
+    "to": "s7"
+   },
+   {
+    "from": "i4",
+    "to": "s7"
+   },
+   {
+    "from": "i7",
+    "to": "s7"
+   },
+   {
+    "from": "i10",
+    "to": "s7"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i8",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "i9",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   },
+   {
+    "from": "i3",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 28,
+  "facts": 28,
+  "insights": 11,
+  "spovs": 6,
+  "experts": 15,
+  "tiers": {
+   "Candidate": 5,
+   "Validated": 1
+  }
+ },
+ "children": [],
+ "parent": null
+}

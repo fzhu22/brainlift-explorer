@@ -1,0 +1,735 @@
+{
+ "slug": "alpha-ai-gtm-deep",
+ "folder": "alpha-ai-gtm-deep",
+ "title": "Alpha AI Go-To-Market (Deep): A Cross-Domain Strategy for Enrolling 10,000 Top-Percentile Families",
+ "headline": "Make one earned result do everything, spread it like a movement rather than an ad, and win on the restraint the rest of the market abandons.",
+ "owners": "Franklin Zhu. Produced by the autonomous multi-agent BrainLift pipeline in maximal-depth mode: an 8-researcher wave spanning base disciplines AND distant fields (evolutionary prestige, network epidemiology, social-movement organizing, ritual/identity-fusion anthropology, behavioral-design/game systems, credence-good economics, gift economies), two consolidated citation gates, and a recursive tree of eight child BrainLifts (six level-1 + two grandchildren), each gated with the three-test SPOV protocol and blind decoys. It reuses the two prior children (alpha-ai-free-but-elite-trust, alpha-ai-ki",
+ "purpose": {
+  "northStar": "A deeper, cross-domain strategy for marketing a free, scholarship-funded, motivation-built-in online afterschool accelerated-learning program to enroll roughly 10,000 top one-to-five-percent US third-through-eighth graders, with parents signing up and children pulling them in. Where the first pass produced a sound but conventional plan, this run deliberately overlapped distant fields to surface non-obvious moves and to stress-test the plan's core assumptions.",
+  "inScope": [
+   "The whole acquisition strategy: the core artifact, the growth model, the trust and status layer, the ethics guardrails, the realistic velocity, and the funding lever."
+  ],
+  "outOfScope": [
+   "Product/pedagogy, retention beyond first activation, and the donor/scholarship-granting-organization funnel (a separate motion)."
+  ],
+  "audience": "Skeptical, well-educated parents of top-percentile third-through-eighth graders across three segments (high-resource cultivation parents; immigrant/striver families embedded in dense community networks; under-identified high-ability families the scholarship newly reaches), plus the gifted child (8-13) as the engine, and teachers/GT coordinators and community institutions as gatekeepers."
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Prestige / signaling / status economics",
+     "facts": [
+      "Henrich & Gil-White",
+      "Zahavi/Grafen (costly signaling",
+      "note the 2024 dispute over Grafen's formalization)",
+      "Han/Nunes/Drèze + Berger & Ward (quiet luxury/insider signals)",
+      "Bourdieu",
+      "Mauss. Summary: status is conferred sideways and via hard-to-fake/earned signals",
+      "a free thing stays elite if entry is earned. -> SPOV 5, child B."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Network science / social movements / organizing",
+     "facts": [
+      "Centola & Macy (complex contagion) + the 2025 PNAS reach-reinforcement caveat",
+      "McAdam (strong-tie high-risk activism)",
+      "Snow et al. (frame bridging)",
+      "Gerber & Green + Schein et al. (relational > broadcast)",
+      "positive deviance. Summary: grow through dense clusters and embedded peers, scoped to reinforcement-heavy adoption. -> SPOV 2, children A/A'."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Behavioral design / game systems / motivation",
+     "facts": [
+      "Elo/belts/Duolingo leagues (earned rank, small pools)",
+      "Csikszentmihalyi flow",
+      "variable-ratio reinforcement (highest-risk for kids)",
+      "Bai & Hew (relative>absolute leaderboards)",
+      "Deci/Koestner/Ryan + Mueller & Dweck",
+      "2025 gamification meta (g=0.31 primary-age). Summary: under-use the strongest hooks",
+      "use relative pools, process-praise, SDT. -> SPOV 3, children C/D."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Credence goods / credentialing / markets",
+     "facts": [
+      "Dulleck/Kerschbamer/Sutter (liability>verifiability>reputation)",
+      "Open Badges",
+      "Schoolhouse verified certification",
+      "Warne/Assouline (above-level adaptive testing)",
+      "Chetty (selectivity signaling value, top-tail",
+      "contested for average earnings)",
+      "Duke-TIP vacated slot. Summary: mint a verifiable, liability-backed, above-level credential recognized by third parties. -> SPOVs 1/5, children B/B'."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Uptake / funding / velocity",
+     "facts": [
+      "TN ESA (7.2% eligible",
+      "29% of approved never used)",
+      "Khanmigo 15%",
+      "RSM/QuestBridge/AZ velocity",
+      "OBBBA IRC 25F ($1,700/taxpayer, 2027, opt-in, <=300% AMI, sibling-priority, ~$26B/10yr",
+      "\"$200B\" false)",
+      "Texas TEFA ~274k applications. Summary: free is slow",
+      "plan an activation ramp",
+      "family-unit funnel + real deadlines. -> SPOVs 4, children E/F."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Ethics bright lines",
+     "facts": [
+      "Whitehouse (identification vs fusion)",
+      "BITE/OneTaste",
+      "children's-rights precautionary principle",
+      "nonprofit private-inurement",
+      "FTC 255.6. Summary: the guardrails that make the anti-patterns explicit. -> SPOV 3, child D."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-5"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "a free, universal, above-level diagnostic result can be the lead magnet, the credential, the kid's status object, the re",
+   "text": "a free, universal, above-level diagnostic result can be the lead magnet, the credential, the kid's status object, the referral trigger, the family hook, and the equity engine simultaneously. [children B, B', C, A, F] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "costly, trust-gated enrollment spreads as a complex contagion through dense clusters and embedded peers; reach is near-u",
+   "text": "costly, trust-gated enrollment spreads as a complex contagion through dense clusters and embedded peers; reach is near-useless. [children A, A', F, E] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "the fastest-hooking mechanics are the most harmful and radioactive here, so publicly refusing them is the trust wedge",
+   "text": "the fastest-hooking mechanics are the most harmful and radioactive here, so publicly refusing them is the trust wedge. [children C, D] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "free-benefit uptake is slow, so plan an activation-first, relational, credential-led ramp with funding-deadline urgency",
+   "text": "free-benefit uptake is slow, so plan an activation-first, relational, credential-led ramp with funding-deadline urgency. [children E, F] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "status is conferred by others' deference to an earned, liability-backed result, not by self-claim or \"free.\" [child B + ",
+   "text": "status is conferred by others' deference to an earned, liability-backed result, not by self-claim or \"free.\" [child B + the two prior children]",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Build the entire funnel as one object — a free, universal, above-level diagnostic whose earned result does every job at once.",
+   "feature": "one artifact — the result screen of a free, universal, above-level adaptive (IRT) diagnostic — engineered to be defensible, portable/verifiable, privately status-conferring, and shareable, with the parent-consent gate placed at the result. Why it wins: an above-level adaptive result is the only version that is both defensible to skeptics and a genuine status object (child B'); for a credence good, verifiability and liability substitute for the reputation a new entrant lacks (Dulleck, Kerschbamer & Sutter, 2011); and the market teardown found that no incumbent fuses these jobs — the white space is exactly a single, earned, shareable result.",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice, which runs the lead magnet, the credential, the status badge, the referral program, and the equity-outreach as five separate tactics.",
+   "nonObviousAngle": "it overlaps five children and four fields. The same earned, above-level, adaptive result is simultaneously the lead magnet (marketing), a hard-to-fake credential (credence-good economics + credentialing sociology — child B/B'), the child's quiet status object (positional-goods + game-rating theory — child C), the relational-referral trigger (a shareable proof an embedded peer passes along — child A), the family-unit hook (statutory sibling-priority — child F), and the equity/discovery engine (universal screening surfaces under-identified talent — child B'). The obvious take is to build these as separate features.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "the one-artifact funnel beats a bundle of purpose-built separate tactics on cost per qualified, retained activation. If genuinely purpose-built alternatives win on that metric, it fails.",
+   "howToResolve": "a funnel A/B (unified artifact vs multi-tactic) on cost per qualified retained activation.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (reach to any credence-good talent-ID product); Test 3 HOLDS-PENDING.",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (reach to any credence-good talent-ID product)",
+    "test3": "HOLDS-PENDING"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Grow like high-risk activism, not an ad campaign — dense-cluster, embedded-peer, family-unit, reinforcement-first.",
+   "feature": "seed a small number of dense communities (congregations, existing enrichment cohorts, immigrant/diaspora networks) to saturation via embedded-peer, family-unit asks; use paid media only to ignite clusters, never as the engine. Enter those networks by sponsoring an institution's real need with flat honoraria, never per-enrollment commissions (child A' — both an affinity-fraud and a nonprofit private-inurement risk). Why it wins: referred, embedded-peer adoption is higher-trust and higher-value; broad giveaways draw prize-seekers and sustained viral coefficients above one are rare; and 10,000 is under one percent of the reachable pool, so the constraint is trust density, not reach.",
+   "featureGroup": "",
+   "spikyRelativeTo": "reach-maximizing growth (broad paid social, single-influencer pushes, giveaways).",
+   "nonObviousAngle": "it imports social-movement sociology and network epidemiology. McAdam's Freedom Summer finding is that belief did not predict who showed up for costly action — network embeddedness did; and costly, identity-laden behaviors spread as \"complex contagions\" that need reinforcement from multiple trusted contacts (Centola & Macy), which means saturating a few dense clusters beats broad reach. Enrolling a child in a demanding multi-year program is closer to high-risk activism than to a purchase. (Boundary, per the gate: this holds where adoption is reinforcement-heavy; a 2025 PNAS result shows clustering is not universally optimal, so the claim is scoped, not blanket.)",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "dense-cluster relational recruitment beats broad paid reach on cost per qualified activated learner for this decision. If broad reach wins on that metric, it fails.",
+   "howToResolve": "a geo/channel test of cluster-seeding-plus-relational vs broad paid on cost per qualified activation.",
+   "validation": "Test 1 PASS/WEAK; Test 2 PASS (called one of the strongest; reach to any high-trust family decision); Test 3 HOLDS-PENDING (McAdam established; contagion caveat scoped).",
+   "testing": {
+    "test1": "PASS/WEAK",
+    "test2": "PASS (called one of the strongest",
+    "test3": "HOLDS-PENDING (McAdam established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Compete on restraint — publish a charter of the manipulative tactics you refuse, and make that the trust wedge.",
+   "feature": "a public \"design charter\" naming refused anti-patterns (no public/global leaderboards, no slot-machine rewards, no high-intensity belonging rituals, no commission referrals, no unverified \"top X%\" claims), backed by small relative-progress pools, process-praise, and an SDT-based core loop (children C and D). Why it wins: public leaderboards and intelligence-praise demotivate the majority and induce fixed-mindset fragility (Bai & Hew; Mueller & Dweck); variable-ratio rewards are the single highest-risk pattern for children; and a competitor (Level Up Math) is already differentiating on exactly this restraint, showing the market gap is live.",
+   "featureGroup": "",
+   "spikyRelativeTo": "a category full of dark patterns (leaderboards, streaks, urgency, self-claimed \"top X%\").",
+   "nonObviousAngle": "it inverts the growth playbook using developmental psychology, cult-studies ethics, and signaling theory. The mechanics that hook kids fastest (public leaderboards, variable-ratio \"slot-machine\" rewards, intelligence-praise, identity-fusion rituals) are the ones most harmful to perfectionism-prone gifted children and most legally/reputationally radioactive (the BITE model now features in prosecutions) — so a program that publicly refuses them converts skepticism into trust. Restraint is a costly, hard-to-fake signal (only a genuinely confident program forgoes the cheap engagement levers). The obvious take is \"add gamification like everyone else.\"",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "a published restraint charter increases qualified conversion/trust among the target parents versus the identical offer without it. If it moves neither (for a pre-locked segment and metric), it is decoration.",
+   "howToResolve": "a message test of the charter vs no-charter on trust and qualified conversion with skeptical parents.",
+   "validation": "Test 1 PASS/PASS; Test 2 WEAK (defensible; lock the segment + metric before testing); Test 3 HOLDS (harm evidence established). Featured as Strong-pending-proof.",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "WEAK (defensible",
+    "test3": "HOLDS (harm evidence established)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "Abandon \"10,000 fast because it's free\" — run an activation-first, multi-quarter, relational-plus-credential ramp measured in activated learners.",
+   "feature": "an activation-first funnel (not an awareness blast) with success defined as 10,000 activated learners (not signups), compressed only by stacking the levers that move high-trust decisions (relational asks + an earned credential + dense-cluster saturation), and urgency drawn from real funding deadlines. Why it wins: signups are not enrollments and enrollments are not activation; planning for a viral flood guarantees disappointment and wasted spend on low-intent, high-churn cohorts.",
+   "featureGroup": "",
+   "spikyRelativeTo": "the near-universal assumption (and the spec's own premise) that a free, funded offer floods in fast.",
+   "nonObviousAngle": "it overlaps credence-good economics with hard free-benefit uptake data. Free removes a price barrier but does nothing for trust or activation, which are the real constraints: Tennessee's ESA reached only 7.2% of eligible families in year three and 29% of approved families never used it; only ~15% of students with Khanmigo access engage; and no comparable free, ability-gated, parental-signup program has reached 10,000 net-new fast (RSM took ~16 years to cross 10,000; QuestBridge ~two decades). The one honest accelerant is a real deadline — the state ESA/OBBBA funding windows — not manufactured scarcity.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "a fast free-signup blast will not produce 10,000 activated, retained learners as cheaply/quickly as the relational-plus-credential ramp. If it does, this is wrong.",
+   "howToResolve": "track activation-and-retention (pre-defined) per channel; compare a blast cohort vs a relational-ramp cohort.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS; Test 3 HOLDS-ESTABLISHED (TN ESA, Khanmigo, RSM/QuestBridge velocity).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS",
+    "test3": "HOLDS-ESTABLISHED (TN ESA, Khanmigo, RSM/QuestBridge velocity)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "Never lead with \"free\" or self-claimed eliteness — let status be conferred by third parties recognizing an earned, liability-backed result.",
+   "feature": "position the diagnostic as the successor to the national gifted-identification credential Duke TIP vacated; secure recognition partners (schools, competitions, selective programs) who confer status on the result; stake credibility on a validator that fails publicly if the claim is wrong. Why it wins: for a new entrant with no reputation, status conferred by others' deference and a validator bearing real downside build trust far faster than louder self-claims — which is exactly the trap (unverified \"top 1%/2x\") that damaged the sibling brand.",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice, where \"free,\" \"gifted,\" \"elite,\" and self-claimed \"top X%\" are the standard headline hooks.",
+   "nonObviousAngle": "it overlaps evolutionary prestige theory (Henrich: prestige is freely-conferred deference — you become high-status when respected others defer to you, not when you claim it) with credence-good economics (liability beats verifiability beats reputation) and the vacated Duke-TIP credential slot. So pursue third-party recognition of an earned, liability-backed, above-level result, and reframe \"free\" as an earned, funded seat — not a discount and not a boast. This also carries forward the two prior children (lead with the earned bar, not \"free\"; borrow risk-bearing verification, not logos).",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "third-party-recognized, liability-backed results convert and signal legitimate status better than \"free\" + self-claimed \"top X%\". If self-claim signals eliteness equally, it fails.",
+   "howToResolve": "a message + partnership test measuring parent/counselor deference and qualified retained activation.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (operationalize \"status\"); Test 3 HOLDS (Henrich; Dulleck; Caltech/Alpha cautionary; OBBBA verified).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (operationalize \"status\")",
+    "test3": "HOLDS (Henrich"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "How should Alpha AI (sibling of Alpha School) market a free, scholarship-funded, motivation-built-in online afterschool accelerated-learning program to rapidly enroll ~10,000 of the top ~1-5% US 3rd-8th graders (parents sign up; kids pull them in), fast enough to launch ASAP?",
+ "targetUser": "Skeptical, well-educated parents of top-percentile third-through-eighth graders across three segments (high-resource cultivation parents; immigrant/striver families embedded in dense community networks; under-identified high-ability families the scholarship newly reaches), plus the gifted child (8-13) as the engine, and teachers/GT coordinators and community institutions as gatekeepers.",
+ "map": [
+  {
+   "component": "Evolutionary biology & anthropology",
+   "detail": "prestige vs dominance hierarchies, costly-signaling/handicap principle, coalitional psychology, reciprocal/kin altruism, rites of passage & initiation."
+  },
+  {
+   "component": "Cultural evolution & the sociology of credentialing",
+   "detail": "how tests/belts/degrees become trusted status tokens across societies; how a NEW credential gets minted and adopted."
+  },
+  {
+   "component": "Network epidemiology",
+   "detail": "contagion thresholds, R0, super-spreaders, complex vs simple contagion, seeding strategy."
+  },
+  {
+   "component": "Social",
+   "detail": "movement theory & relational organizing: mass mobilization, framing, collective identity, how campaigns move millions to act fast (e.g., voter turnout, public-health campaigns)."
+  },
+  {
+   "component": "Religious studies & new",
+   "detail": "religious-movement / high-commitment-org research: commitment mechanisms, testimony, escalating commitment, identity fusion, and the ethical bright lines (BITE model as a cautionary mirror)."
+  },
+  {
+   "component": "Recruiting from militaries, gangs, MLMs, elite fraternities",
+   "detail": "selection, belonging, escalating commitment, referral structures (and their harms)."
+  },
+  {
+   "component": "Addiction science & the attention economy",
+   "detail": "variable-ratio reward, hooks, habit loops (and their dark-pattern/ethics limits)."
+  },
+  {
+   "component": "Matchmaking & elite",
+   "detail": "admissions markets: selectivity as value creation; two-sided cold-start."
+  },
+  {
+   "component": "Immigration & diaspora network formation; ethnic capital; hometown associations as distribution.",
+   "detail": ""
+  },
+  {
+   "component": "Fandoms, scenes, subcultures & brand cults (Apple/Tesla/CrossFit)",
+   "detail": "belonging, status ladders, community-led growth."
+  },
+  {
+   "component": "Sports & esports ranking systems (ELO, martial",
+   "detail": "arts belts, ladders): status + motivation engines."
+  },
+  {
+   "component": "Status/luxury economics",
+   "detail": "artificial scarcity, waitlists, velvet ropes, positional arms races."
+  },
+  {
+   "component": "Trust formation & con",
+   "detail": "artistry/scam psychology: what earns fast trust (and its dark mirror), applied to a \"free elite\" offer."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Prestige / signaling / status economics",
+    "category": "Knowledge Tree",
+    "factCount": 7
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Network science / social movements / organizing",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Behavioral design / game systems / motivation",
+    "category": "Knowledge Tree",
+    "factCount": 7
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Credence goods / credentialing / markets",
+    "category": "Knowledge Tree",
+    "factCount": 7
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Uptake / funding / velocity",
+    "category": "Knowledge Tree",
+    "factCount": 9
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Ethics bright lines",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "a free, universal, above-level diagnostic result can be the lead magnet, the credential, the kid's status object, the re",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "costly, trust-gated enrollment spreads as a complex contagion through dense clusters and embedded peers; reach is near-u",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "the fastest-hooking mechanics are the most harmful and radioactive here, so publicly refusing them is the trust wedge",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "free-benefit uptake is slow, so plan an activation-first, relational, credential-led ramp with funding-deadline urgency",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "status is conferred by others' deference to an earned, liability-backed result, not by self-claim or \"free.\" [child B + ",
+    "num": 5
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Build the entire funnel as one object — a free, universal, above-level diagnostic whose ea",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Grow like high-risk activism, not an ad campaign — dense-cluster, embedded-peer, family-un",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Compete on restraint — publish a charter of the manipulative tactics you refuse, and make ",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Abandon \"10,000 fast because it's free\" — run an activation-first, multi-quarter, relation",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Never lead with \"free\" or self-claimed eliteness — let status be conferred by third partie",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "How should Alpha AI (sibling of Alpha School) market a free, scholarship-funded, motivation-built-in online afterschool accelerated-learning program to rapidly enroll ~10,000 of the top ~1-5% US 3rd-8th graders (parents sign up; kids pull them in), fast enough to launch ASAP?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i5"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 6,
+  "facts": 40,
+  "insights": 5,
+  "spovs": 5,
+  "experts": 0,
+  "tiers": {
+   "Strong": 5
+  }
+ },
+ "children": [
+  {
+   "slug": "alpha-ai-gtm-deep/children/A-community-entry-ethics",
+   "title": "Grandchild A' — Community-Entry Ethics (entering dense/diaspora networks without backfiring)",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/A-dense-network-seeding",
+   "title": "Child A — Seeding & Spreading Through Dense Networks (complex contagion + relational organizing)",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/B-credential-minting",
+   "title": "Child B — Minting a Trusted Gifted Credential Fast",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/B-fast-psychometric-assessment",
+   "title": "Grandchild B' — A Defensible Fast Above-Level Assessment (the credential's technical core)",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/C-gamified-status",
+   "title": "Child C — Gamified Status/Rank for Gifted Kids Without Harm",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/D-ethical-brightlines",
+   "title": "Child D — Ethical Bright Lines for High-Commitment + Behavioral Mechanics on Children",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/E-velocity-and-uptake",
+   "title": "Child E — Velocity-vs-Trust + Free-Benefit Uptake",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "alpha-ai-gtm-deep/children/F-esa-funding-engine",
+   "title": "Child F — ESA/OBBBA Funding as an Acquisition Engine",
+   "question": "",
+   "gate": "spawned",
+   "exists": true,
+   "status": "complete"
+  }
+ ],
+ "parent": null
+}

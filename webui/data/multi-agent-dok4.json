@@ -1,0 +1,985 @@
+{
+ "slug": "multi-agent-dok4",
+ "folder": "multi-agent-dok4",
+ "title": "Multi-Agent Systems Can Generate Valid Spiky POVs for Humans to Test",
+ "headline": "Regenerated around the affirmative thesis: a specialized multi-agent system can produce VALID spiky POVs - \"valid\" meaning candidate-valid (defensible, non-obvious, survives the refutation + depth gates), not proven-true - so humans choose which to test against a human/company anchor. The unlock: demanding the system PROVE an SPOV is the wrong bar, because settling a debate removes the contestability that made it spiky. Produced by the cross-family panel and the SPOV Testing Protocol; a self-certification decoy was correctly rejected.",
+ "owners": "- Autonomous multi-agent BrainLift system (cross-family: GPT, Claude Sonnet, Claude Opus). - Roles: 4 researchers (advocate/adversary/cartographer/frontier), citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor. - Human role: architecture, target, and anchor (choosing/testing the SPOVs). No human authored the facts, insights, or POVs below.",
+ "purpose": {
+  "northStar": "Establish the right success bar for an autonomous SPOV generator and show the system meets it: not \"prove your spiky POVs\" (incoherent - proof ends spikiness) but \"generate candidate-valid, depth-gated spiky POVs\" that humans then choose to test. Separate the generation job (automatable: produce defensible, non-obvious, refutation-surviving candidates) from the resolution job (the human/company experiment), and make \"candidate-valid\" itself falsifiable so the claim can't hide behind its own modesty.",
+  "inScope": [
+   "The right bar for a generator (candidate-validity) vs the wrong bar (self-certified proof).",
+   "The designed division of labor: system generates valid candidates; human anchor resolves.",
+   "What makes the menu useful (depth, not volume) and how to keep \"candidate-valid\" honest (operationalized, not motte-and-bailey)."
+  ],
+  "outOfScope": [
+   "Self-certifying truth without an anchor (the rejected decoy).",
+   "Domains with clean machine-checkable ground truth, except as contrast (AlphaEvolve, Co-Scientist).",
+   "Closed systems with undisclosed architecture; a general theory of machine creativity/AGI."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Category A: DOK-4-like output in VERIFIABLE domains (the positive bridge)",
+     "facts": [
+      "multi-agent generate-debate-evolve + Elo",
+      "cf-PICIs hypothesis matched an unpublished wet-lab result, published in Cell."
+     ],
+     "summary": "strongest positive case - the warrant is the lab, not the debate.",
+     "links": [
+      "https://doi.org/10.1038/s41586-026-10644-y",
+      "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Category B: Counter-evidence - novelty/consensus do not equal defensibility",
+     "facts": [
+      "after 100+ hrs execution, LLM-idea scores drop more than human",
+      "rankings flip",
+      "a nonzero source effect persists after blinding."
+     ],
+     "summary": "surface novelty does not survive execution; \"source tells you nothing\" is too strong. - Swarm tax (Tran & Kiela, 2604.02460). DOK 1: single agents match/beat 5 MAS architectures at equal token budget (multi-hop tasks). DOK 2: \"more agents\" is not deeper reasoning. - MAST (Cemri et al., 2503.13657). DOK 1: 14 failure modes (kappa 0.88); MAS gains often minimal; verification-cluster failures. DOK 2: defensibility depends on verification, which MAS often fakes.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Category C: The validation gap in opinion domains",
+     "facts": [
+      "agreement endogenous",
+      "terminal confidence 17x smaller variance than accuracy",
+      "18-47% miscoverage."
+     ],
+     "summary": "agreement is not a correctness signal. - Sycophancy (Wang et al. 2508.02087: 63.7%, 46.6-95.1%; Fanous SycEval 2502.08177: 58.19%). DOK 1: models adopt wrong beliefs when users/peers assert them. DOK 2: fatal for opinion SPOVs - so agreement can't be the bar. - LLM-as-judge (rating indeterminacy NeurIPS 2025; Ye et al. 2410.02736). DOK 1: subjective properties have no single correct rating; 12 judge biases. DOK 2: candidate-validity's meter is noisy; cannot lean on an LLM judge like AlphaEvolve leans on an evaluator. - Error correlation (Kim et al., 350+ LLMs). DOK 1: ~60% inter-model error correlation. DOK 2: breaks Condorcet independence - basis of SPOV 4 and Insight 4.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Category D: Frontier strategy/opinion practice",
+     "facts": [
+      "8-hr loops, 60-100pg cited strategy reports, AB-MCTS + multi-LLM."
+     ],
+     "summary": "enters DOK-4-shaped opinion work but ships no external evaluator - candidate generation without an anchor.",
+     "links": [
+      "https://sakana.ai/"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Category E: Frameworks",
+     "facts": [],
+     "summary": "define why \"valid\" must mean candidate-valid, not settled.",
+     "links": [
+      "https://www.weskao.com/blog/spiky-point-of-view"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "DOK 4 needs an independent evaluation protocol external to the generative loop",
+   "text": "(machine-checkable in science/code; calibrated panels, markets, prediction records, or an explicit crux in opinion domains). A Pearl rung-2/3 interventional claim is not derivable from rung-1 text alone. (AlphaEvolve; Co-Scientist; Webb; Ye et al.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-3",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "The bottleneck is explanatory novelty , not surface novelty",
+   "text": "The ideation-execution rank-flip is the signature of easy-to-vary ideas filtered by execution. (Si 2024; Ideation-Execution Gap.)",
+   "tags": [],
+   "restsOn": "Si 2024; Ideation-Execution Gap.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Raw model agreement is a non-independent, low-information signal",
+   "text": "until decorrelation + calibration + a crux are established. (When Consensus Is Not Correctness; Wang; Fanous; Du et al.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Multi-agent is justified only for decorrelated checks, and decorrelation is capped where SPOVs need it most",
+   "text": "(~60% error correlation; corpus uniformity both makes the consensus and correlates the errors that challenge it). (Du; Anthropic; swarm tax; Liang.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Long cited reports risk \"justification theater\"",
+   "text": ": length/citations make claims easier to vary; the real achievement is search-budget allocation, not validation. (Ye et al.; deep-research hallucination.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Information exposure is part of the intervention being tested, not neutral background",
+   "text": ": validation roles must be compartmentalized to control leakage. (Wang/Fanous; Liang; Perspectra.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "The SPOV Testing Protocol is a Popperian refutation gate, not a certificate of explanatory depth",
+   "text": "- \"survived\" = not-yet-refuted + off-consensus (also a good conspiracy theory's profile). (AlphaEvolve; Co-Scientist; Kao; When Consensus.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Add two cheap tests beyond the crux: retreat-resistance and reach",
+   "text": "- they target the depth the crux gate cannot certify. (Ideation-Execution Gap; AlphaEvolve/Co-Scientist; Ye et al.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "A practitioner say-so is an instance of the validation problem, not a warrant",
+   "text": "- every warrant must be externalized. (Reinforces Insights 1, 7.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i10",
+   "num": 10,
+   "title": "Validity symmetry: pre-experiment, a human's and an agent's SPOV are the same KIND of object",
+   "text": "(unproven, off-consensus), adjudicated by the same downstream anchor - so source is candidate-generation, not warrant. Limit: symmetry of kind, not of prior odds. (Insights 7, 1, 9.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i11",
+   "num": 11,
+   "title": "The axis-split: a validity tie is not a selection tie",
+   "text": "The real residual is selection taste (which conjecture to test); surface novelty mis-ranks survival, so depth probes are what selection needs. (Insights 2, 8, 10.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i12",
+   "num": 12,
+   "title": "The shared anchor is also a meter",
+   "text": ": aggregated over runs it measures the pipeline's hit-rate = the selection-taste proxy, making the bet estimable (slowly, source-blind, non-stationary). (Insights 1, 7, 11; 6.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i13",
+   "num": 13,
+   "title": "Selection laundering",
+   "text": ": source-symmetry can license skipping taste, laundering shallow conjectures through the anchor; antidote = depth gate + source-blind hit-rate. (Insights 11, 2, 5, 8.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i14",
+   "num": 14,
+   "title": "The validity/spikiness inversion",
+   "text": ": \"spiky\" = off-consensus/contestable; \"proven-and-settled\" is the opposite end of the same axis - so a generator that SETTLES its SPOV destroys the property it was hired to produce. Airtight only in the settled/debate-closing sense, NOT \"truth is incompatible with spikiness\" (a true-but-not-yet-accepted claim is the paradigm spiky claim). (Insights 7, 10; Webb/Kao spikiness test.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i15",
+   "num": 15,
+   "title": "Candidate-validity is the correct success bar for a generator; \"proven-validity\" is a category error applied to the wrong stage",
+   "text": "Candidate-valid = defensible + non-obvious + coherent + grounded + survives refutation + retreat-resistance + reach; it means \"worth a scarce test,\" NOT \"probably true\" (a screen, not a forecast), and its meter is noisy (judge-dependent). (Insights 7, 8, 1, 9.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i16",
+   "num": 16,
+   "title": "The human/company anchor is a DESIGNED division of labor, not a limitation",
+   "text": ": the system generates + refutes candidate-valid SPOVs (scales); the anchor resolves truth (only an intervention can) - the same split that makes AlphaEvolve/Co-Scientist work. A re-description that sets expectations, conditional on an anchor that resolves. (Insights 1, 10, 12.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i17",
+   "num": 17,
+   "title": "\"Worth testing\" is set by DEPTH, not volume; shallow volume has negative marginal value",
+   "text": "when tests are scarce (it launders shallow conjectures and burns tests). Regime-conditional; depth probes are gameable so must stay decorrelated. (Insights 2, 8, 11, 13, 12.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Candidate",
+   "assertion": "A multi-agent system CAN produce VALID spiky POVs - where \"valid\" means candidate-valid (defensible, non-obvious, coherent, grounded in its own DOK 1-3, survives the refutation gate + retreat-resistance + reach), NOT proven-true - and that depth-gated menu of testable stances for humans to choose among is the useful deliverable. Demanding the system PROVE its SPOVs is the wrong bar, because settling/closing a debate on a claim removes its contestability and thus its spikiness; \"prove it\" asks the generator to destroy its own product.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "\"Spiky\" means off-consensus/contestable (Insight 14); \"proven-and-settled\" is the opposite end of the same axis. So requiring the loop to output only claims it has settled is self-defeating. The correct, stage-appropriate bar is candidate-validity (Insight 15) - the bar the protocol already enforces - while truth-resolution is delegated to the human/company anchor (Insight 16). Honest scope (load-bearing, not garnish): the inversion holds in the SETTLED-proof sense, NOT the truth sense - a claim can be true and still spiky; and \"candidate-valid\" means \"worth a human's scarce test,\" not \"probably true.\" Operationalization (required, from the crux hunt): to avoid a motte-and-bailey where \"we only claimed candidate-validity\" dodges every failure, candidate-validity must be fixed BEFORE testing - each stance carries a non-retreatable disconfirmer, a reach (OOD) case, and is benchmarked source-blind against cheaper baselines. If gated candidates do not improve downstream selection/survival over baselines, the system produced persuasive conjecture, not candidate-valid DOK 4s.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 31 Dec 2027, in a preregistered, source-blind, difficulty-matched evaluation, SPOVs this pipeline labels candidate-valid (post depth-gate) are chosen for scarce testing and survive at a higher rate than ungated / surface-novelty-optimized menus from the same generator - while neither set is rated \"already proven.\" Disconfirmer: if gated and ungated menus tie on chosen-and-survived rate, candidate-validity is decorative; if the candidate-valid set is rated \"already proven,\" it wasn't spiky.",
+   "howToResolve": "",
+   "validation": "Test 1 PASS (7/10 GPT split, Claude weak-pass - experts dispute \"proof and spikiness are incompatible,\" so it is off-consensus). Test 2 FIXABLE -> hardened (added the operationalization above; without it, retreat-resistance FAILED as motte-and-bailey); reach PASS (municipal-policy OOD: candidate-valid only if a downstream anchor is named in advance). Test 3 premises hold (the inversion is definitional via Webb/Kao/spikiness test; \"depth-gate improves selection over surface novelty\" is supported by the ideation-execution rank-flip) - final empirical resolution pending the dated 2027 eval. Draws on Insights 14, 15, 16 (+ 7, 8, 10).",
+   "testing": {
+    "test1": "PASS (7/10 GPT split, Claude weak-pass - experts dispute \"proof and spikiness are incompatible,\" so it is off-consensus)",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Candidate",
+   "assertion": "\"Validity comes from the anchor, not the agents\" is the CORRECT architecture, read affirmatively - the system specializes in generating-and-refuting candidate-valid SPOVs (automatable at scale) and delegates truth-resolution to the human/company experiment (only an intervention can do it), exactly as AlphaEvolve delegates to an evaluator and Co-Scientist to a wet lab. A system that needs a downstream test to resolve its SPOVs is correctly scoped, not failing at autonomy.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Pre-experiment, a human's SPOV and an agent's are the same kind of object (Insight 10), so routing resolution to the anchor is the right specialization, not a shortfall. This contradicts both \"real autonomy means the system proves its own claims\" and the deflationary \"the agents are mere carriers\" - both miss that the same boundary is the intended design.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By end 2027, in opinion domains, text-only self-certified confidence stays uncorrelated (or weakly) with realized resolution while anchor-resolved SPOVs track truth - consistent with the division of labor being real. Disconfirmer: if a system self-certifies opinion-domain SPOV truth WITHOUT any external anchor and those resolve correct at the same rate as anchor-resolved ones, the human role was an avoidable limitation, not a necessary division of labor.",
+   "howToResolve": "",
+   "validation": "Test 1 - the self-certification inverse was the DECOY and was correctly rejected (1/10 both families), which is the positive signal for this SPOV's boundary. Test 3 premises hold (AlphaEvolve evaluator; Co-Scientist wet-lab; validity symmetry). Honest limit: legitimate only where a downstream anchor actually resolves; in pure-opinion domains that never settle, the division of labor loses its second worker. Draws on Insights 16, 1, 10 (+ 12).",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    1,
+    10,
+    16
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Candidate",
+   "assertion": "The unit of value is a small, depth-gated menu (candidates that survive retreat-resistance + reach), NOT a long list - and where experiments are scarce, a shallow high-volume \"menu\" has NEGATIVE marginal value because it launders easy-to-vary claims through the human anchor and burns scarce tests. The generator must be engineered as a precision filter; the depth gate IS the product.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Validity symmetry makes generation a near-commodity but creates \"selection laundering\" (Insight 13): \"the experiment will judge anyway\" becomes cover for shallow volume that rank-flips under execution (Insight 2). Treat the anchor as expensive and the depth probes (Insight 8) as the real gate. Regime condition: holds when candidates are abundant and experiments scarce; in sparse/low-diversity pools, generation is still the bottleneck. Goodhart guard: the depth gate is itself gameable, so keep it decorrelated/compartmentalized (Insight 6) or it becomes its own theater.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "At equal downstream-experiment budget and matched difficulty, a depth-gated menu yields a higher realized survival hit-rate than an equally large or larger ungated menu from the same generator. Disconfirmer: if ungated and depth-gated tie at equal test budget, the gate adds nothing and volume is fine.",
+   "howToResolve": "",
+   "validation": "Test 1 PASS (the \"negative value\" claim is genuinely off-consensus; the bare \"depth>volume\" half is near-consensus). Test 2 PASS with the regime condition + Goodhart guard; reach PASS (VC-pitch-triage OOD). Test 3 HOLDS on premises (selection-as-bottleneck in abundance; Goodhart/diversity-collapse under hit-rate-only; sparse-pool boundary). Draws on Insights 17, 11, 13 (+ 2, 8).",
+   "testing": {
+    "test1": "PASS (the \"negative value\" claim is genuinely off-consensus",
+    "test2": "PASS with the regime condition + Goodhart guard",
+    "test3": "HOLDS on premises (selection-as-bottleneck in abundance"
+   },
+   "insightRefs": [
+    2,
+    6,
+    8,
+    11,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Candidate",
+   "assertion": "For the validation half of DOK 4, scale is a liability - beyond minimal factual coverage, adding same-family agents or more citations does not improve trustworthiness and can manufacture false confidence, so the defensible architecture caps the swarm and spends the budget on decorrelation and external anchors.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "LLM families share corpora, transformer inductive bias, and RLHF pressure, producing ~60% inter-model error correlation that violates the independence a panel verdict depends on; the swarm tax shows single agents match multi-agent systems at equal budget. Long cited reports are \"justification theater\": citation density adds knobs that make a claim easier to vary, not harder.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "In a preregistered decoy-SPOV ablation by end-2027, increasing same-family critics or citation volume beyond minimal coverage will not lower the decoy's false-pass rate, while equal budget spent on decorrelation + external anchors will. Disconfirmer: if more same-family agents/citations lower the decoy false-pass rate, scale helps validation.",
+   "howToResolve": "",
+   "validation": "Test 1 PASS (off-consensus). Test 2 PASS (narrowed from the universal). Test 3 HOLDS, strongest of the set (~60% error correlation across 350+ LLMs; 17x confidence/accuracy variance; verbosity bias). Draws on Insights 3, 4, 5.",
+   "testing": {
+    "test1": "PASS (off-consensus)",
+    "test2": "PASS (narrowed from the universal)",
+    "test3": "HOLDS, strongest of the set (~60% error correlation across 350+ LLMs"
+   },
+   "insightRefs": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Promising",
+   "assertion": "Among competent frontier models, the decisive lever for honest autonomous validation is information COMPARTMENTALIZATION - who is allowed to see what - more than which model you pick; a mid-tier model under strict compartmentalization should out-validate a frontier model fed the author's preferred conclusion.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Because sycophancy plus theory-ladenness make an informed judge a biased judge, the dominant error term is information leakage, not raw capability: generator gets rich context; cold critics get only the claim; the citation-checker gets atomic facts; the red-team gets the strongest version minus the preferred conclusion - while at least one critic still gets enough domain context to catch hidden-premise failures.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By end-2027, holding the model fixed, compartmentalized critics catch planted flaws markedly more than the same model given full context + the preferred conclusion. Disconfirmer: if they catch planted flaws equally, compartmentalization is decorative and model choice dominates.",
+   "howToResolve": "",
+   "validation": "Test 1 PASS. Test 2 crux clean, retreat-resistance WEAK, reach PASS with constraint. Test 3 PARTLY-SUPPORTED/CONTESTED (mechanism well-evidenced; no isolating study). Marked Weak. Draws on Insights 1, 3, 6.",
+   "testing": {
+    "test1": "PASS",
+    "test2": "crux clean, retreat-resistance WEAK, reach PASS with constraint",
+    "test3": "PARTLY-SUPPORTED/CONTESTED (mechanism well-evidenced"
+   },
+   "insightRefs": [
+    1,
+    3,
+    6
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "Juraj Gottweis & Vivek Natarajan (Co-Scientist)",
+   "who": "",
+   "focus": "multi-agent hypothesis generation with debate + tournament + verification, lab-validated",
+   "whyFollow": "the warrant comes from the external lab - the division of labor in SPOV 2",
+   "where": "https://doi.org/10.1038/s41586-026-10644-y"
+  },
+  {
+   "name": "Pushmeet Kohli / Matej Balog (AlphaEvolve)",
+   "who": "",
+   "focus": "evolutionary LLM coding agent + machine-checkable evaluators",
+   "whyFollow": "the clearest case that an external evaluator, not the LLM, supplies validity (Insights 1, 16)",
+   "where": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+  },
+  {
+   "name": "Chenglei Si & Tatsunori Hashimoto",
+   "who": "",
+   "focus": "LLM ideation novelty and the ideation-execution gap",
+   "whyFollow": "surface vs explanatory novelty; depth-gating over surface novelty (Insights 2, 17)",
+   "where": "https://arxiv.org/abs/2506.20803"
+  },
+  {
+   "name": "Dat Tran & Douwe Kiela (swarm tax)",
+   "who": "",
+   "focus": "single vs multi-agent at equal compute",
+   "whyFollow": "anchors SPOV 4 (scale != trustworthiness)",
+   "where": "https://arxiv.org/abs/2604.02460"
+  },
+  {
+   "name": "David Deutsch / Karl Popper (philosophy of knowledge)",
+   "who": "",
+   "focus": "conjecture-and-criticism; \"hard-to-vary\" explanations; falsifiability as demarcation, not goodness",
+   "whyFollow": "why a surviving crux is necessary but insufficient, and why settling kills spikiness (Insights 7, 8, 14)",
+   "where": "https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html"
+  },
+  {
+   "name": "Norman Webb / Wes Kao (DOK + SPOV frameworks)",
+   "who": "",
+   "focus": "depth-of-knowledge levels; the spiky-POV definition",
+   "whyFollow": "ground the validity/spikiness inversion (Insights 14, 15)",
+   "where": "https://www.weskao.com/blog/spiky-point-of-view"
+  },
+  {
+   "name": "Anthropic Research/Engineering team",
+   "who": "",
+   "focus": "orchestrator-worker + separate Citation agent; +90.2% vs single agent at ~15x tokens",
+   "whyFollow": "the verification-and-context budget view and decorrelation (Insight 4)",
+   "where": "https://www.anthropic.com/engineering/multi-agent-research-system"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Category A: DOK-4-like output in VERIFIABLE domains (the positive bridge)",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Category B: Counter-evidence - novelty/consensus do not equal defensibility",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Category C: The validation gap in opinion domains",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Category D: Frontier strategy/opinion practice",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Category E: Frameworks",
+    "category": "Knowledge Tree",
+    "factCount": 0
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "DOK 4 needs an independent evaluation protocol external to the generative loop",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "The bottleneck is explanatory novelty , not surface novelty",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Raw model agreement is a non-independent, low-information signal",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Multi-agent is justified only for decorrelated checks, and decorrelation is capped where SPOVs need it most",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Long cited reports risk \"justification theater\"",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Information exposure is part of the intervention being tested, not neutral background",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "The SPOV Testing Protocol is a Popperian refutation gate, not a certificate of explanatory depth",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Add two cheap tests beyond the crux: retreat-resistance and reach",
+    "num": 8
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "A practitioner say-so is an instance of the validation problem, not a warrant",
+    "num": 9
+   },
+   {
+    "id": "i10",
+    "type": "insight",
+    "tier": 2,
+    "label": "Validity symmetry: pre-experiment, a human's and an agent's SPOV are the same KIND of object",
+    "num": 10
+   },
+   {
+    "id": "i11",
+    "type": "insight",
+    "tier": 2,
+    "label": "The axis-split: a validity tie is not a selection tie",
+    "num": 11
+   },
+   {
+    "id": "i12",
+    "type": "insight",
+    "tier": 2,
+    "label": "The shared anchor is also a meter",
+    "num": 12
+   },
+   {
+    "id": "i13",
+    "type": "insight",
+    "tier": 2,
+    "label": "Selection laundering",
+    "num": 13
+   },
+   {
+    "id": "i14",
+    "type": "insight",
+    "tier": 2,
+    "label": "The validity/spikiness inversion",
+    "num": 14
+   },
+   {
+    "id": "i15",
+    "type": "insight",
+    "tier": 2,
+    "label": "Candidate-validity is the correct success bar for a generator; \"proven-validity\" is a category error applied to the wrong stage",
+    "num": 15
+   },
+   {
+    "id": "i16",
+    "type": "insight",
+    "tier": 2,
+    "label": "The human/company anchor is a DESIGNED division of labor, not a limitation",
+    "num": 16
+   },
+   {
+    "id": "i17",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Worth testing\" is set by DEPTH, not volume; shallow volume has negative marginal value",
+    "num": 17
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "A multi-agent system CAN produce VALID spiky POVs - where \"valid\" means candidate-valid (d",
+    "num": 1,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "\"Validity comes from the anchor, not the agents\" is the CORRECT architecture, read affirma",
+    "num": 2,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "The unit of value is a small, depth-gated menu (candidates that survive retreat-resistance",
+    "num": 3,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "For the validation half of DOK 4, scale is a liability - beyond minimal factual coverage, ",
+    "num": 4,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Among competent frontier models, the decisive lever for honest autonomous validation is in",
+    "num": 5,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Multi-Agent Systems Can Generate Valid Spiky POVs for Humans to Test"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i10"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i11"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i13"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i14"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i15"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i16"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i17"
+   },
+   {
+    "from": "i14",
+    "to": "s1"
+   },
+   {
+    "from": "i15",
+    "to": "s1"
+   },
+   {
+    "from": "i16",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i10",
+    "to": "s2"
+   },
+   {
+    "from": "i16",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "i6",
+    "to": "s3"
+   },
+   {
+    "from": "i8",
+    "to": "s3"
+   },
+   {
+    "from": "i11",
+    "to": "s3"
+   },
+   {
+    "from": "i13",
+    "to": "s3"
+   },
+   {
+    "from": "i17",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   },
+   {
+    "from": "i3",
+    "to": "s5"
+   },
+   {
+    "from": "i6",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 5,
+  "facts": 9,
+  "insights": 17,
+  "spovs": 5,
+  "experts": 7,
+  "tiers": {
+   "Candidate": 4,
+   "Promising": 1
+  }
+ },
+ "children": [],
+ "parent": null
+}

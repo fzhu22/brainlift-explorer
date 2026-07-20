@@ -1,0 +1,556 @@
+{
+ "slug": "alpha-ai-free-but-elite-trust",
+ "folder": "alpha-ai-free-but-elite-trust",
+ "title": "Free-but-Elite: Earning Trust for a Free, Scholarship-Funded Gifted Program",
+ "headline": "A free elite program earns trust by making entry scarce and verification external, not by advertising that it is free.",
+ "owners": "Autonomous multi-agent BrainLift system. Child BrainLift of alpha-ai-marketing (the parent go-to-market run). Produced via three cross-family researchers, a citation gate, cross-domain synthesis, and the three-test SPOV protocol with a blind decoy. Frame: market. Full artifacts in this folder.",
+ "purpose": {
+  "northStar": "Resolve the central messaging tension the parent run depends on: a free, scholarship-funded program that must simultaneously read as elite/selective and as legitimate/not-a-scam, in the credibility shadow of Alpha School's contested claims. In scope: how to signal quality and earn fast trust when there is no price to signal it. Out of scope: the acquisition funnel mechanics (Child B), and the parent's channel plan.",
+  "inScope": [
+   "how to signal quality and earn fast trust when there is no price to signal it."
+  ],
+  "outOfScope": [
+   "the acquisition funnel mechanics (Child B), and the parent's channel plan."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Signaling & pricing",
+     "facts": [
+      "Spence 1973",
+      "Kirmani & Rao 2000",
+      "Rao & Monroe 1989 (price->quality eta^2=.12)",
+      "Shampanier/Mazar/Ariely 2007 (zero-price)",
+      "Vonasch et al. 2025 (phantom costs, N=4,205",
+      "explanation restores acceptance). Summary: free removes and inverts the price cue unless replaced by costly signals + a stated reason."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Selectivity as status",
+     "facts": [
+      "Veblen 1899",
+      "Worchel 1975 (scarcity)",
+      "Wai/Lubinski/Benbow 2005",
+      "Davidson (free + IQ145+/top 0.13%)",
+      "CTY (qualify-to-enter). Summary: earned scarcity is a credible, free-compatible status signal."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Borrowed credibility & its failures",
+     "facts": [
+      "Rao/Qu/Ruekert 1999",
+      "Simonin & Ruth 1998",
+      "Alpha School (WIRED declined",
+      "Victor Lee",
+      "PA \"untested\" for the analogous Unbound Academy)",
+      "Caltech/Simplilearn 2025 settlement. Summary: only stake a validator with real risk",
+      "overstated halos backfire."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Trust, legitimacy & funding",
+     "facts": [
+      "Kim et al. 2006 (integrity>competence to repair)",
+      "Adena et al. 2019 (nonprofit certificate ~+10%)",
+      "FTC Consumer Review Rule (no fake testimonials)",
+      "OBBBA IRC 25F ($1,700/taxpayer, no aggregate cap, ~$26B/10yr",
+      "ITEP high-end ~$101B/yr",
+      "the client's \"$200B\" is unsupported). Summary: verifiable nonprofit/funding legitimacy + a real \"why free\" beat claims."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-3"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "free deletes the main quality cue and triggers phantom-cost suspicion, so it must be paired with a costly counter-signal",
+   "text": "free deletes the main quality cue and triggers phantom-cost suspicion, so it must be paired with a costly counter-signal and an explicit reason. [Spence; Kirmani & Rao; Rao & Monroe; Shampanier; Vonasch] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "a free program stays elite if entry is scarce and earned; the admission rate becomes the price",
+   "text": "a free program stays elite if entry is scarce and earned; the admission rate becomes the price. [Veblen; Worchel; SMPY; Davidson; CTY] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "a halo transfers trust only when the validator bears risk and the tie is honest; Alpha and Caltech are the cautionary ca",
+   "text": "a halo transfers trust only when the validator bears risk and the tie is honest; Alpha and Caltech are the cautionary cases. [Rao/Qu/Ruekert; Simonin & Ruth; WIRED/CNN; Caltech] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "you cannot prove quality fast, and integrity is harder to repair than competence, so import others' costly signals rathe",
+   "text": "you cannot prove quality fast, and integrity is harder to repair than competence, so import others' costly signals rather than making bigger claims. [Kim et al.; FTC substantiation; Darby & Karni] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "an access-first story defuses the \"elitist subsidy\" attack and widens the funnel",
+   "text": "an access-first story defuses the \"elitist subsidy\" attack and widens the funnel. [Census 2025; Brookings; TCF]",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Do not lead with \"free.\" Lead with the bar.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice (free/scholarship and microschool programs headline \"free\"/\"fully funded\" to kill the cost objection).",
+   "nonObviousAngle": "it overlaps signaling economics (price is a quality cue; removing it deletes the signal) with positional-goods theory (scarcity earned through an above-level qualification restores the signal) — so the counterintuitive move is to hide the free part until a place is earned. The obvious take is \"free is our best hook\"; this inverts it. Decision: make a scarce, earned above-level qualification the headline; reveal that a qualifying seat is fully funded only after it is earned. Admission rate becomes the \"price.\" Why it wins: Because quality is unobservable and price signals quality (Rao & Monroe, price->quality eta^2=.12), a $0 price removes the cue and, per the zero-price/phantom-cost work, unexplained generosity lowers acceptance (Vonasch et al., 2025). Free-but-selective programs already prove the fix reads as elite: Davidson Young Scholars is free yet admits only IQ 145+ (top ~0.13%) with a non-family recommender, and CTY makes families qualify to enter. An earned bar is a hard-to-fake signal a low-quality mimic could not cheaply copy (Kirmani & Rao).",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "among top-percentile parents, an identical offer framed as an earned, then funded place out-converts and out-signals one led with \"free.\" If it does not in a controlled A/B, the SPOV fails.",
+   "howToResolve": "an A/B on framing (earned-then-funded vs free-first) measuring conversion and perceived quality among top-percentile parents.",
+   "validation": "Test 1 PASS/PASS (market leads with free); Test 2 PASS (crux + retreat-resistance + reach to any free elite offer); Test 3 HOLDS-ESTABLISHED.",
+   "testing": {
+    "test1": "PASS/PASS (market leads with free)",
+    "test2": "PASS (crux + retreat-resistance + reach to any free elite offer)",
+    "test3": "HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Borrow verification, not claims — stake a reputation you do not control.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (self-reported \"top 1%\"/\"2x\" outcome claims are the norm).",
+   "nonObviousAngle": "it overlaps costly-signaling theory (a signal is credible only when a low-quality firm would lose by faking it) with the trust-repair finding that integrity is harder to restore than competence — so the move is to import a validator that bears falsifiable risk, which is the opposite of making a bigger claim. The obvious take is \"add testimonials / a big claim.\" Decision: replace self-reported outcomes with an external validator that bears real risk — an independent researcher publishing the methodology, a recognized assessment/norming body, or a public conditional guarantee. Why it wins: Self-reported superlatives are exactly what damaged Alpha School (WIRED requested the underlying data and Alpha declined; a Stanford researcher said the refusal \"implies there's something to hide\"), and the Caltech/Simplilearn settlement shows borrowed prestige without real involvement invites legal and reputational harm. A validator with reputation at stake is a costly, hard-to-fake signal (Kirmani & Rao; Rao/Qu/Ruekert); a decorative advisory logo is not.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "skeptical parents and press rate a risk-bearing, externally verified claim as more credible than a self-reported one. If independent verification moves credibility no more than self-report, the SPOV fails.",
+   "howToResolve": "a message test (self-reported vs externally-verified claim) on credibility with skeptical parents and education reporters.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (reach to any borrowed-prestige claim); Test 3 HOLDS-ESTABLISHED (Caltech; Alpha).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (reach to any borrowed-prestige claim)",
+    "test3": "HOLDS-ESTABLISHED (Caltech"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "Make \"why it is free\" central hero messaging, not a footnote.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (funder credits/logos exist but are rarely elevated to the core trust message).",
+   "nonObviousAngle": "it treats the phantom-cost finding as a conversion mechanism rather than PR hygiene — the counterintuitive claim that a clear reason for the generosity is load-bearing for uptake, not decoration. Decision: put a concrete named-funder-and-motive story at the center of the pitch, and A/B it as hero copy. Why it wins: Unexplained generosity reduces acceptance, and providing an explicit reason restores it (Vonasch et al., 2025, N=4,205). For a fully funded program the \"why free\" is precisely the missing reason skeptical parents supply with worst-case guesses (\"you're the product / it's a scam\").",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "removing the \"why free\" story lowers conversion/trust among skeptical parents. If it does not, this is mere hygiene.",
+   "howToResolve": "an A/B with and without a prominent funding-rationale block.",
+   "validation": "Test 1 WEAK/WEAK (funders are sometimes shown already); Test 2 PASS; Test 3 HOLDS-ESTABLISHED. Kept as Weak: right direction, only modestly contrarian.",
+   "testing": {
+    "test1": "WEAK/WEAK (funders are sometimes shown already)",
+    "test2": "PASS",
+    "test3": "HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "Lead the public story with reaching the unidentified gifted.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (talent-search-lineage programs market to the already-identified gifted).",
+   "nonObviousAngle": "it overlaps the equity evidence (identified-gifted is an income-biased proxy — 20% vs under 4% by income, Census 2025) with political-risk management (a large elite scholarship draws an \"elitist subsidy\" attack orthogonal to quality) — so an access-first story is simultaneously a growth story and a reputational shield. Decision: lead the public narrative with finding overlooked high-ability children (universal-screening logic), not with serving the already-identified. Why it wins: It defuses the predictable \"subsidizes the advantaged\" critique (Brookings, TCF) and opens a large under-served, credible audience.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "an access-first message draws less hostile/\"elitist\" framing than a \"top 1%\" message. If framing hostility is unchanged, the SPOV fails.",
+   "howToResolve": "a message test on hostile-framing/press reception; and outreach-yield among under-identified high-ability families.",
+   "validation": "Test 1 PASS/WEAK; Test 2 WEAK (reach weak, causal under-specified); Test 3 supported. Kept as Weak.",
+   "testing": {
+    "test1": "PASS/WEAK",
+    "test2": "WEAK (reach weak, causal under-specified)",
+    "test3": "supported"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "How can a free, scholarship-funded gifted-education program signal elite quality and selectivity and earn parent (and press) trust fast, instead of reading as low-quality, \"you're the product,\" or too-good-to-be-true, especially in the credibility shadow of Alpha School's contested outcome claims?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Signaling theory & credence goods (quality unobservable; costly signals substitute for price).",
+   "detail": ""
+  },
+  {
+   "component": "Price",
+   "detail": "quality inference, the zero-price effect, and the \"phantom costs\" backlash to unexplained generosity."
+  },
+  {
+   "component": "Positional/Veblen goods & scarcity (selectivity as status; a free thing can still be exclusive if entry is earned).",
+   "detail": ""
+  },
+  {
+   "component": "Source credibility, halo, and borrowed trust (founder/institution/third",
+   "detail": "party validators); trust transfer."
+  },
+  {
+   "component": "Nonprofit/scholarship legitimacy signals (named funder, verifiable status, no fees, privacy",
+   "detail": "first) and how funded/free programs overcome the \"catch\" suspicion."
+  },
+  {
+   "component": "Trust repair & skepticism/scam",
+   "detail": "detection heuristics (authority + outsized reward = scam pattern); extraordinary-claims backlash (Alpha School precedent)."
+  },
+  {
+   "component": "Selective",
+   "detail": "admission-as-signal (CTY qualify-to-enter earned identity) applied to a FREE offer."
+  },
+  {
+   "component": "Adjacent",
+   "detail": "PR/earned media & political-risk of a large elite-outcome scholarship program."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Signaling & pricing",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Selectivity as status",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Borrowed credibility & its failures",
+    "category": "Knowledge Tree",
+    "factCount": 7
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Trust, legitimacy & funding",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "free deletes the main quality cue and triggers phantom-cost suspicion, so it must be paired with a costly counter-signal",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "a free program stays elite if entry is scarce and earned; the admission rate becomes the price",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "a halo transfers trust only when the validator bears risk and the tie is honest; Alpha and Caltech are the cautionary ca",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "you cannot prove quality fast, and integrity is harder to repair than competence, so import others' costly signals rathe",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "an access-first story defuses the \"elitist subsidy\" attack and widens the funnel",
+    "num": 5
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Do not lead with \"free.\" Lead with the bar.",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Borrow verification, not claims — stake a reputation you do not control.",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Make \"why it is free\" central hero messaging, not a footnote.",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Lead the public story with reaching the unidentified gifted.",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "How can a free, scholarship-funded gifted-education program signal elite quality and selectivity and earn parent (and press) trust fast, instead of reading as low-quality, \"you're the product,\" or too-good-to-be-true, especially in the credibility shadow of Alpha School's contested outcome claims?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i4"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 4,
+  "facts": 24,
+  "insights": 5,
+  "spovs": 4,
+  "experts": 0,
+  "tiers": {
+   "Strong": 2,
+   "Weak": 2
+  }
+ },
+ "children": [],
+ "parent": null
+}

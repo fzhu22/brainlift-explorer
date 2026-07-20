@@ -1,0 +1,1301 @@
+{
+ "slug": "recruit-top-10k-conversion",
+ "folder": "recruit-top-10k-conversion",
+ "title": "Marketing & Converting Qualified Families into Alpha School (\"2 Hour Learning\"): The Cheapest Path to a Retained, Dosage-Hitting Enrollee (Conversion Run)",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system (conversion/marketing run). Role roster (deliberately heterogeneous / cross-family so the panel is decorrelated): - Researchers — researcher-advocate (GPT, academic evidence FOR what converts), researcher-adversary (Claude Sonnet, persuasion failure modes), researcher-cartographer (Claude Sonnet, neutral funnel/decision landscape + base rates), researcher-frontier (Claude Opus, how programs actually convert; reliability-flagged). - Citation gate — citation-checker (Claude Sonnet); the load-bearing conversion spine verified to primary sources. - Synthesis",
+ "purpose": {
+  "northStar": "Given an already-identified, contactable pool of qualified top students (identification is treated as solved), what is the cheapest path to a retained, dosage-hitting enrollee of the ~2-hour/day, ~$40–75k Alpha model — where \"cheapest\" is defined operationally as the lowest cost per enrollee whose child still hits the prescribed daily dosage at 90 days? The run also resolves one open question the evidence repeatedly forced: the decision unit is the parent–child DYAD, with asymmetric roles — the parent is the formal buyer, legal authority, and payer; the child is the conversion proof (the evidence that makes the parent willing to buy) and the retention engine (the variable that decides whether the purchase compounds into value). This document is an internal decision-menu, not a single recommendation: most conversion choices below can only be settled by an A/B experiment Alpha itself runs, so the deliverable is the largest honest set of testable marketing stances, each with the experiment that would resolve it.",
+  "inScope": [
+   "The message / what to sell: outcome-claim vs inspectable \"freed-day life\"; the credence-good problem; the verified \"2x → 2-hour\" message flip.",
+   "The screen as a conversion + retention instrument: a revealed-self-regulation trial (NOT talent identification) used simultaneously to market, qualify, and screen for fit.",
+   "The funnel / channel: founder/owned-media awareness vs the consultative experience loop; speed-to-lead; capacity discipline.",
+   "Guarantees / risk reversal: dosage-contingent guarantees as screening instruments.",
+   "Referral & word-of-mouth: measured on the retained unit, not on leads.",
+   "Comp / org-design: what to pay closers and referrers on.",
+   "The decision unit: parent-vs-child, and the adverse-selection trap inside \"time back.\"",
+   "The cost denominator: cost per 90-day retained dosage-hitter; why a non-dosage signature is negative-value."
+  ],
+  "outOfScope": []
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "The failure mode: persuasion-at-scale doesn't convert a qualified pool (OPPOSING \"just market harder\")",
+     "facts": [
+      "an ~800,000-student FAFSA nudge campaign produced a null on aid receipt and enrollment overall and for all subgroups; framing/timing/advising access didn't help."
+     ],
+     "summary": "large, well-designed informational nudges don't move a committed high-stakes decision at scale.",
+     "links": [
+      "https://www.nber.org/system/files/working_papers/w26158/w26158.pdf",
+      "https://doi.org/10.1017/S0003055417000363",
+      "https://www.nber.org/system/files/working_papers/w26059/w26059.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "What moves commitment: certainty, assistance, experience (SUPPORTING)",
+     "facts": [
+      "an up-front 4-year free-tuition commitment raised applications 35%→63% (+28pp) and enrollment 17%→26%; the information-only arm had no detectable effect."
+     ],
+     "summary": "certainty/risk-reversal vastly outperforms information.",
+     "links": [
+      "https://doi.org/10.1257/aeri.20220094",
+      "https://doi.org/10.1093/qje/qjs017",
+      "https://www.nber.org/system/files/working_papers/w20861/w20861.pdf",
+      "https://alpha.school/admission/",
+      "https://www.cuemath.com/blog/mathnasium-cost/",
+      "https://blog.lineleader.com/hubfs/2019%20US%20Benchmarks%20Report.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Why outcome claims are weak: education is a credence good (OPPOSING \"sell the outcome\")",
+     "facts": [
+      "for credence goods, quality is hard to verify even after purchase, creating an incentive to over-promise; \"education is a credence good\" is a services-marketing application of the concept."
+     ],
+     "summary": "unverifiable acceleration claims are structurally hard for parents to validate.",
+     "links": [
+      "https://doi.org/10.1086/466756",
+      "https://link.springer.com/article/10.1007/s11747-024-01002-3",
+      "https://alpha.school/",
+      "https://nepc.colorado.edu/blog/fprice-kids-pay"
+     ],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "The winning message: time/lifestyle, not raw outcomes (SUPPORTING — Alpha's verified flip)",
+     "facts": [
+      "messaging \"2x learning\" drew \"we don't care\" from parents (even the founders' own families); reframing as \"two-hour learning / time back\" flipped parent response and drives student engagement; internal codename \"Time Back\" → TimeBack."
+     ],
+     "summary": "the value that converts is the freed day, not the multiplier. Links: https://michaelbhorn.substack.com/p/the-ai-behind-alpha ; https://alpha.school/shane-parrish-alpha-school-2-hour-school-day/ - NCES / Mulvaney-Panjwani (2024), NHES 2019. DOK 1: parents rated \"very important\": teacher/staff quality 79%, safety/discipline 71%, curriculum/unique programs 60%, student academic performance 53%. DOK 2 / FIX: academic performance ranks below teachers, safety, and curriculum — phrase as \"ranks below,\" not \"parents don't care\" (it remains a real counterweight to POV 1).",
+     "links": [
+      "https://michaelbhorn.substack.com/p/the-ai-behind-alpha",
+      "https://alpha.school/shane-parrish-alpha-school-2-hour-school-day/",
+      "https://nces.ed.gov/pubs2023/2023085/index.asp"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Who decides: parent authority, child engine (the resolved open question)",
+     "facts": [
+      "\"parents are core influencers and decision-makers\"; ~45% of school-switchers cite \"good fit\" as the top barrier (> distance 34% > scheduling 19%); parents value a 1:1 mentor/coach (28%) over curated online recs (25%) or exposure to enrolled families (15%); legal authority rests with parents/guardians."
+     ],
+     "summary": "the parent is the decider and \"fit\" is the dominant barrier — a consultative, fit-proving sale.",
+     "links": [
+      "https://tytonpartners.com/",
+      "https://doi.org/10.1080/15582159.2025.2474778",
+      "https://blockclubchicago.org/",
+      "https://doi.org/10.1037/0022-3514.72.5.1161",
+      "https://selfdeterminationtheory.org/"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Trust, word-of-mouth, referral (SUPPORTING, with a selection caveat)",
+     "facts": [
+      "92% trust recommendations from friends/family above all advertising; online reviews ~70%."
+     ],
+     "summary": "WOM is the highest-trust channel.",
+     "links": [
+      "https://www.nielsen.com/insights/2012/global-trust-in-advertising-and-brand-messages-2/",
+      "https://doi.org/10.1509/jm.10.0458",
+      "https://microschoolingcenter.org/news-blog/microschool-enrollment"
+     ],
+     "subcategory": "",
+     "id": "src-0-5"
+    },
+    {
+     "name": "Conversion is a high-ticket consultative SALE, not a media funnel (SUPPORTING)",
+     "facts": [
+      "\"Director of Admissions & Enrollment\" $200,000/yr (requires high-net-worth/ultra-high-touch sales; KPIs = \"conversion rates, retention figures, referral volume\"); \"Director of Family Advocacy\" $400,000/yr (continuous family dialogue across \"entire campus tenure\" — a dedicated retention function)."
+     ],
+     "summary": "Alpha already runs a high-ticket advisory sale + a retention-as-acquisition role — expensive per lead, which is why the experience loop is capacity-bound.",
+     "links": [
+      "https://www.crossover.com/",
+      "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing",
+      "https://www.consumer.org.nz/articles/crimson-education-s-unfair-contract-terms"
+     ],
+     "subcategory": "",
+     "id": "src-0-6"
+    },
+    {
+     "name": "Risk reversal / guarantees as screens (SUPPORTING, with the spiky reframe)",
+     "facts": [
+      "45-day risk-free (full refund); Growth Guarantee <2× NWEA → 50% coaching discount (not 50% off tuition); <1× AND ≥80% Essential Skills completed → refund + cancel — dosage adherence is a contractual gate; an Alpha HS track markets \"$1M by graduation or 100% tuition back.\""
+     ],
+     "summary": "Alpha already conditions guarantees on dosage.",
+     "links": [
+      "https://www.alphaanywhere.co/guarantee-and-refund-policy",
+      "https://doi.org/10.1086/209331",
+      "https://doi.org/10.1287/mksc.14.4.442",
+      "https://doi.org/10.3389/fpsyg.2018.00206"
+     ],
+     "subcategory": "",
+     "id": "src-0-7"
+    },
+    {
+     "name": "The unit: cost per RETAINED, dosage-hitting enrollee (the denominator)",
+     "facts": [
+      "median funnel ~385 inquiries → 180 apps (46.6%) → 113 accepted (66%) → 79 enrolled (yield 71.4%); attrition ~8.1% median; median cost-per-enrollment $3,677 (elementary $2,869), cost-per-inquiry $697, ROI ~$7:$1."
+     ],
+     "summary": "private-school acquisition is expensive but high-yield/high-retention — the realistic CPE floor and the right unit (per enrollment, trending toward per retained enrollment).",
+     "links": [
+      "https://www.nais.org/resource-center/resources/research/2022-independent-school-cost-per-enrollment-study",
+      "https://doi.org/10.1016/j.jebo.2014.12.008",
+      "https://doi.org/10.1111/jofi.12233",
+      "https://doi.org/10.1016/j.jfineco.2018.05.003",
+      "https://doi.org/10.1257/aer.20140774",
+      "https://doi.org/10.1162/qjec.2008.123.4.1373",
+      "https://www.edchoice.org/2025-arizona-and-the-diffusion-of-private-education/"
+     ],
+     "subcategory": "",
+     "id": "src-0-8"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Optimize the parent–child dyad, but score success on the child's RETAINED DOSAGE, not the parent's signature",
+   "text": "Parents hold the authority, certainty needs, fit judgment, and the purse; the child generates the proof that makes the parent willing to buy and determines whether enrollment compounds into retention. So the funnel should be child-first in experience and parent-facing in certainty, and the optimized unit is the retained dosage-hitter. Rests on: Tyton \"Choose to Learn 2024\" (parent = core decider; \"good fit\" ~45% top barrier); Archer 2025 (children's low formal input, scope-caveated to Seventh-day Adventist AU/NZ/Pacific schools); Alpha's Shadow Day (the child is the engine) and its $400k Family-Advocacy retention/referral KPIs; SDT (autonomous motivation → persistence: Vallerand 1997). ### Theme B — The spiky core: one construct, revealed not stated",
+   "tags": [],
+   "restsOn": "Tyton \"Choose to Learn 2024\" (parent = core decider; \"good fit\" ~45% top barrier); Archer 2025 (children's low formal input, scope-caveated to Seventh-day Adventist AU/NZ/Pacific schools); Alpha's Shadow Day (the child is the engine) and its $400k Family-Advocacy retention/referral KPIs; SDT (autonomous motivation → persistence: Vallerand 1997). ### Theme B — The spiky core: one construct, revealed not stated",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4",
+    "src-0-8",
+    "src-0-1",
+    "src-0-6",
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Alpha's best conversion lever and its best retention predictor may be the SAME construct: the child's autonomous desire to use the freed-day life",
+   "text": "Not \"sell the benefits better\" — the student's revealed attraction to the autonomous day should both raise parent willingness and predict retained dosage, which means acquisition and retention are downstream of one cause. Rests on: the verified \"2x → 2-hour\" message flip (parent and student response); Shadow Day (child experiences, parent observes); SDT (autonomous vs controlled motivation → persistence/dropout); Tyton fit barrier; the retained-dosage-hitter unit.",
+   "tags": [],
+   "restsOn": "the verified \"2x → 2-hour\" message flip (parent and student response); Shadow Day (child experiences, parent observes); SDT (autonomous vs controlled motivation → persistence/dropout); Tyton fit barrier; the retained-dosage-hitter unit.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3",
+    "src-0-4",
+    "src-0-8"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "The fit screen cannot be a preference question; it must be a REVEALED SELF-REGULATION trial",
+   "text": "A lightly-supervised, self-paced trial where Alpha observes whether the child starts, persists, recovers from friction, and uses freedom without constant adult regulation is simultaneously the experience, the anti-close, and the self-selecting message made observable — because stated preference doesn't survive the intention–behavior gap. Rests on: direct-experience attitudes (Fazio & Zanna; Glasman & Albarracín 2006); the intention–behavior gap (Sheeran 2002, intentions ≈ 28% of variance); Robinson/Duckworth/Rogers (commitment take-up ≠ behavior change); SDT; credence/experience-good theory. ### Theme C — The message and its adverse-selection trap",
+   "tags": [],
+   "restsOn": "direct-experience attitudes (Fazio & Zanna; Glasman & Albarracín 2006); the intention–behavior gap (Sheeran 2002, intentions ≈ 28% of variance); Robinson/Duckworth/Rogers (commitment take-up ≠ behavior change); SDT; credence/experience-good theory. ### Theme C — The message and its adverse-selection trap",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-4",
+    "src-0-3",
+    "src-0-2",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "\"Time back\" works because it converts a credence claim into an inspectable attribute — but it carries an ADVERSE-SELECTION trap",
+   "text": "Reframing from unverifiable acceleration to an imaginable, child-feelable, parent-observable freed day is why the message flipped; however, the same message attracts two segments (parent convenience/status vs child ambition), and only the child-facing, cost-accepting version predicts retention. Don't treat all \"time back\" enthusiasm as equal. Rests on: the verified message flip; Darby & Karni (credence good); Alpha's self-reported/variable multipliers (flagged); NCES NHES 2019 (academic performance 53% ranks below teachers 79% / safety 71% / curriculum 60% — \"ranks below,\" not \"parents don't care\"); SDT. ### Theme D — What actually moves a high-stakes credence-good decision",
+   "tags": [],
+   "restsOn": "the verified message flip; Darby & Karni (credence good); Alpha's self-reported/variable multipliers (flagged); NCES NHES 2019 (academic performance 53% ranks below teachers 79% / safety 71% / curriculum 60% — \"ranks below,\" not \"parents don't care\"); SDT. ### Theme D — What actually moves a high-stakes credence-good decision",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3",
+    "src-0-4",
+    "src-0-2",
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Replace claims/information persuasion with CERTAINTY + ASSISTANCE + EXPERIENCE",
+   "text": "The null isn't \"persuasion never works\"; it's that generic info/claims rarely move committed high-stakes decisions, while up-front certainty, hands-on assistance, and inspectable experience do. Rests on: \"Power of Certainty\" (Burland/Dynarski 2023: +28pp applications; info-only null); Bettinger 2012 (assistance +8pp; info-only null); the scaled nudge nulls (Bird/Castleman ~800k; Kalla & Broockman 49 experiments); the campus-visit/experience-converts literature; Shadow Day; Mathnasium's free diagnostic-then-quote.",
+   "tags": [],
+   "restsOn": "\"Power of Certainty\" (Burland/Dynarski 2023: +28pp applications; info-only null); Bettinger 2012 (assistance +8pp; info-only null); the scaled nudge nulls (Bird/Castleman ~800k; Kalla & Broockman 49 experiments); the campus-visit/experience-converts literature; Shadow Day; Mathnasium's free diagnostic-then-quote.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-2",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Founder/media scale qualified CURIOSITY; the consultative experience loop CONVERTS and screens for retained-dosage fit",
+   "text": "Media/founder content is not refuted by the persuasion-null studies (different function: awareness/social proof before a committed decision exists); the expensive high-touch loop then converts, diagnoses, and filters — and because the loop is capacity-bound at top-10k scale, media and trials are complements, not substitutes. Rests on: Price's large IG following + amplification (partly unverified, flagged); Kalla & Broockman (the null is brief persuasive contact, not brand awareness); Alpha's $200k Director of Admissions + $400k Director of Family Advocacy; speed-to-lead (vendor/correlational); Crimson's consultative motion. ### Theme E — Screening, guarantees, and referral as retention instruments",
+   "tags": [],
+   "restsOn": "Price's large IG following + amplification (partly unverified, flagged); Kalla & Broockman (the null is brief persuasive contact, not brand awareness); Alpha's $200k Director of Admissions + $400k Director of Family Advocacy; speed-to-lead (vendor/correlational); Crimson's consultative motion. ### Theme E — Screening, guarantees, and referral as retention instruments",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-6",
+    "src-0-7",
+    "src-0-5",
+    "src-0-3",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Guarantees should be DOSAGE-CONTINGENT screening instruments, not reassurance copy",
+   "text": "Up-front certainty works, so the point isn't \"time the guarantee late\" — it's \"attach it to observable effort/dosage\" so it makes low-commitment use expensive to fake and repels downside-protection seekers and gamers. Rests on: \"Power of Certainty\" (up-front certainty worked); Alpha Anywhere guarantees requiring Essential-Skills completion; signaling theory (guarantees as costly-to-fake signals: Boulding & Kirmani; Moorthy & Srinivasan); \"$1M or tuition back\"; Robinson/Duckworth/Rogers; the retained-dosage unit.",
+   "tags": [],
+   "restsOn": "\"Power of Certainty\" (up-front certainty worked); Alpha Anywhere guarantees requiring Essential-Skills completion; signaling theory (guarantees as costly-to-fake signals: Boulding & Kirmani; Moorthy & Srinivasan); \"$1M or tuition back\"; Robinson/Duckworth/Rogers; the retained-dosage unit.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-7",
+    "src-0-1",
+    "src-0-3",
+    "src-0-8"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Referral is a RETENTION-biased acquisition channel, but the mechanism is partly SELECTION",
+   "text": "Referred families arrive with more trust, model comprehension, and fit (valuable beyond low CAC), but the retention edge is partly homophily/selection, not pure treatment — so measure \"referred RETAINED dosage-hitters,\" not referred leads. Rests on: Nielsen (92% trust friends/family recs above all ads); Wharton (≥16% CLV, ~18% lower churn, banking-domain, partly selection); microschool WOM growth (+73%/+130%, survivor-flavored); Alpha's Family-Advocacy referral KPI. ---",
+   "tags": [],
+   "restsOn": "Nielsen (92% trust friends/family recs above all ads); Wharton (≥16% CLV, ~18% lower churn, banking-domain, partly selection); microschool WOM growth (+73%/+130%, survivor-flavored); Alpha's Family-Advocacy referral KPI. ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-5",
+    "src-0-8",
+    "src-0-3"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Sell the inspectable freed-day life, not the unverifiable outcome. (candidate #7)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 4 and 5. Learning acceleration is a credence attribute — quality stays hard to verify even after purchase (Darby & Karni, 1973 — https://doi.org/10.1086/466756) — and Alpha's own multiplier wanders across its pages (2.0/2.3/2.6x; \"10x faster\" undocumented), so leaning on it invites both skepticism and the wrong buyer. The decisive, verified Alpha fact is the message flip: when Alpha said \"2x learning,\" parents (even the founders' own families) said \"we don't care\"; reframing as \"two-hour learning / time back\" flipped parent response and drove student engagement (Price on Class Disrupted; Liemandt on The Knowledge Project, via Horn — https://michaelbhorn.substack.com/p/the-ai-behind-alpha). This is consistent with NCES: parents rate \"student academic performance\" 53% \"very important\" — ranking it below teacher quality (79%), safety (71%), and curriculum fit (60%) (NCES NHES 2019 — https://nces.ed.gov/pubs2023/2023085/index.asp); outcomes are not what they shop on. The novelty is treating the message change as a good-category change (credence → inspectable experience), not mere copy optimization. Reach: home-trial/test-drive categories (mattresses, cars) retain better — lower returns — than spec/claim selling. Caveat (why segment-dependent): the NCES counter is real — academics still register as \"very important,\" so this is a segmented claim, strongest for the freed-day-seeking segment, not a blanket \"never mention outcomes.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, a pre-registered paid-acquisition A/B finds \"come see/try your child's freed day\" beats \"2x outcomes / MIT-level\" on cost per 90-day retained dosage-hitter; if the outcome-claim creative matches or beats it (CI excluding the experience-message advantage), falsified — and \"the claim built brand\" does not count.",
+   "howToResolve": "Run the A/B at equal spend in matched segments, pre-registering the dosage threshold and the cost denominator. Substrate check (independently verifiable): scaled claims-persuasion ~null (Bird/Castleman; Kalla & Broockman), credence-good theory (Darby & Karni), and the campus-visit/experience-converts literature.",
+   "validation": "Test 1 — cold models off-consensus but with a truism flag (Claude 6 / GPT 7 / Composer truism-risk): PASS, segmented to defuse the truism reading. Test 2 — GPT adversary extracted the crux \"inspectable-life message < outcome-claim message on cost/retained-dosage (segmented)\"; retreat-resistance PASS, reach PASS. Test 3 — CRUX HOLDS-PENDING: the mechanisms are ESTABLISHED (scaled persuasion ~null; credence good; visits convert), but the message head-to-head + the segmentation pend Alpha's A/B; the NCES counter is real → Strong (segment-dependent). ---",
+   "testing": {
+    "test1": "cold models off-consensus but with a truism flag (Claude 6 / GPT 7 / Composer truism-risk): PASS, segmented to defuse the truism reading",
+    "test2": "",
+    "test3": "CRUX HOLDS-PENDING: the mechanisms are ESTABLISHED (scaled persuasion ~null"
+   },
+   "insightRefs": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "A non-dosage signature is a NEGATIVE-value conversion; optimize cost per 90-day retained dosage-hitter. (candidate #4)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1 and 3. The marketing default treats the signature as the finish line; here it is a mid-funnel event. Stated intent badly overstates conversion — summer melt runs 10–40% even among accepted, intending students (Castleman & Page — https://doi.org/10.1016/j.jebo.2014.12.008) — and a signature is not usage (MOOCs convert registrants to completion at ~5–15%; education apps retain ~4% at Day 30). Because Alpha runs a daily-dosage model with a dedicated $400k Director of Family Advocacy retention function (Crossover postings — https://www.crossover.com/), the economic unit is the retained dosage-hitter, so any KPI upstream of it (leads, tours, signatures) can be optimized while destroying value. The novelty is the sign flip: a conversion you'd normally celebrate (a paying signature) can be negative once dosage fails. Reach: subscription businesses that optimize trial→active-at-90-days (not trial signups) show higher LTV/CAC.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, switching the optimized KPI from signups to 90-day retained dosage-hitters makes raw signups FALL while net retained-revenue per marketing dollar RISES; if both fall (or retained-revenue/dollar doesn't rise), falsified — \"brand improved\" doesn't count.",
+   "howToResolve": "Pre-register the finance definitions (retained-revenue, refund/chargeback netting, capacity cost), switch the KPI for one cohort, and compare net retained-revenue/marketing-dollar against a signups-optimized control. Substrate check: melt 10–40%; signature ≠ usage (MOOC completion).",
+   "validation": "Test 1 — off-consensus (Claude 6 / GPT 8-dispute / Composer spiky): PASS. Test 2 — crux \"KPI switch → signups fall AND retained-rev/$ rises\"; retreat-resistance PASS (if finance definitions pre-registered), reach PASS. Test 3 — CRUX HOLDS-PENDING: melt and signature-≠-usage are ESTABLISHED; the joint \"signups fall AND rev/$ rises\" pends Alpha's A/B → Strong. ---",
+   "testing": {
+    "test1": "off-consensus (Claude 6 / GPT 8-dispute / Composer spiky): PASS",
+    "test2": "",
+    "test3": "CRUX HOLDS-PENDING: melt and signature-≠-usage are ESTABLISHED"
+   },
+   "insightRefs": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Market and admit on the SAME object: a revealed-self-regulation trial of the freed-day life. (candidate #1)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 2, 3, and 4. Attitudes formed by direct experience predict behavior far better than attitudes formed from messaging (Fazio & Zanna; Glasman & Albarracín, 2006 meta — https://doi.org/10.1037/0033-2909.132.5.778), and stated intentions explain only ~28% of behavioral variance (Sheeran, 2002 — https://doi.org/10.1080/14792772143000003), so a pitch + questionnaire measures the wrong thing twice. Alpha already owns the raw material — the Shadow Day where the child experiences the model and \"watching your kid experience the model is entirely another\" (https://alpha.school/admission/). The spiky move is to insist the marketing asset and the admissions screen be one identical revealed-self-regulation trial, collapsing message, qualification, and fit-screen onto a single behavioral construct. The novelty: most high-ticket funnels deliberately separate selling from screening; this says that separation is the defect. Reach: B2B SaaS product-qualified-lead trials out-retain demo-then-start on 90-day active accounts; a supervised first-workout gym trial out-retains tour+testimonials.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, pre-registered: trial-as-screen admits hit the 90-day daily-dosage threshold on a materially higher share of days (≥15pp) than pitch+questionnaire admits; parity or worse (CI excluding the advantage) falsifies it — \"the trial families were just more committed\" can't rescue it, since the trial claims to measure exactly that.",
+   "howToResolve": "Randomize qualified families to (a) trial-as-screen vs (b) pitch + questionnaire, hold downstream onboarding constant, pre-register the dosage threshold, and compare 90-day dosage-hit share. Substrate check: direct-experience attitudes; intention–behavior gap; SDT.",
+   "validation": "Test 1 — off-consensus (Claude 6-split / GPT 7-split / Composer spiky): PASS. Test 2 — crux \"trial admits hit 90-day dosage ≥15pp > pitch+questionnaire\"; retreat-resistance PASS (if pre-registered), reach PASS. Test 3 — CRUX HOLDS-PENDING: direct-experience attitudes, PKM (Friestad & Wright), the intention–behavior gap, and SDT are ESTABLISHED; the ≥15pp magnitude pends Alpha's A/B → Strong. ---",
+   "testing": {
+    "test1": "off-consensus (Claude 6-split / GPT 7-split / Composer spiky): PASS",
+    "test2": "",
+    "test3": "CRUX HOLDS-PENDING: direct-experience attitudes, PKM (Friestad & Wright), the intention–behavior gap, and SDT are ESTABLISHED"
+   },
+   "insightRefs": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "An eager convenience/status parent with NO child pull is a churn RED FLAG. (candidate #3)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1, 2, and 4. \"Time back\" attracts two segments that look identical at the point of sale: a parent who wants convenience/status (the buyer) and a child who wants the autonomous day (the user). Self-Determination Theory predicts only the second sustains the behavior: autonomous motivation predicts persistence while controlled/coerced motivation predicts actual dropout (Vallerand, Fortier & Guay, 1997, JPSP, prospective N=4,537 — https://doi.org/10.1037/0022-3514.72.5.1161; cf. Jeno et al. 2018, weaker because cross-sectional/intentions). Because the unit is retained dosage, the buyer's motive is the wrong signal and the user's motive is the right one — so high parent eagerness without child pull predicts the expensive failure mode (enroll → no dosage → churn/refund). The novelty is counter-intuitive and uncomfortable for a sales org: your hottest lead can be your worst customer. Reach (limited): buyer-≠-user purchases — New-Year-guilt gym memberships, gifted-to-someone subscriptions — get less use; the user's motive, not the payer's, predicts retention. (Reach is rated weak because the analogy is tight to daily-dosage models where the user must do recurring costly work.)",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a pre-registered intake 2×2 — (parent-convenience-dominant vs not) × (child-ambition-dominant vs not) — finds the convenience-dominant / low-child-pull segment hits 90-day retained dosage at a LOWER rate than the child-ambition segment; if convenience-dominant retain ≥, falsified (no post-hoc reclassification).",
+   "howToResolve": "Pre-register the segment classifier before outcomes, with controls for income/logistics, then compare 90-day dosage by cell. Substrate check: autonomous vs controlled motivation → persistence/dropout (Vallerand 1997).",
+   "validation": "Test 1 — off-consensus (Claude 6-split / GPT 8-dispute / Composer spiky): PASS. Test 2 — crux \"convenience/low-child-pull segment retains worse net of confounds\"; retreat-resistance PASS (if controls pre-registered), reach WEAK (limited to daily-dosage models). Test 3 — CRUX HOLDS-PENDING: controlled-vs-autonomous motivation → dropout is ESTABLISHED; the convenience-segment proxy net of confounds pends Alpha data → Strong (reach-limited). ---",
+   "testing": {
+    "test1": "off-consensus (Claude 6-split / GPT 8-dispute / Composer spiky): PASS",
+    "test2": "",
+    "test3": "CRUX HOLDS-PENDING: controlled-vs-autonomous motivation → dropout is ESTABLISHED"
+   },
+   "insightRefs": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "Comp the acquisition engine — closers AND referrers — on RETAINED dosage, with clawback; not signatures or leads. (candidates #12 + #11)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1, 4, and 8. This stance folds two candidates that share one principle (\"pay on the retained unit\"): the internal-comp arm (candidate #12) and the referral-payout arm (candidate #11). The strongest substrate is the internal-comp arm: randomized loan-officer field experiments show that performance pay plus clawback cuts bad \"originations,\" while volume-based pay drove +28% defaults (Cole, Kanz & Klapper, 2015, J. Finance — https://doi.org/10.1111/jofi.12233; Agarwal & Ben-David, 2018, JFE — https://doi.org/10.1016/j.jfineco.2018.05.003) — the cleanest causal evidence that compensating on the funded-and-performing unit changes front-line selection behavior. (SaaS \"comp on net revenue retention\" is practitioner evidence only and carries far less weight.) The referral arm rests on referred customers retaining better — ≥16% higher CLV and ~18% lower churn (Wharton: Schmitt, Skiera & Van den Bulte, 2011 — https://doi.org/10.1509/jm.10.0458) — but that edge is partly selection/homophily, not pure treatment, and the evidence is banking-domain, so the referral arm is weaker than the internal-comp arm and its payout-trigger switch is untested. The novelty is structural: the adverse selection in Strong POV 4 isn't a buyer accident, it's manufactured by the incentive — fix the incentive and the funnel stops importing churn. Reach: mortgage originators paid on funded-and-performing loans, and SaaS reps paid on retained ARR not bookings, show lower default/churn; affiliate/influencer programs paid on activated-and-retained customers reduce fraud and raise LTV.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "- Internal-comp arm (Strong): By 2028-12-31, shifting comp to a retained-dosage basis (with clawback) makes the low-fit share of enrollments fall and cohort retained dosage rise, with no net drop in retained revenue per rep; if rep close behavior is unchanged OR retained revenue/rep falls, falsified. - Referral arm (Weak-grade, distinct crux): By 2028-12-31, switching referral payout from per-signup to per-90-day-retained-dosage-hitter raises the referred channel's retained-dosage rate and lowers its cost per retained dosage-hitter, even if referral signup volume drops; if retained dosage doesn't rise (volume just falls), falsified.",
+   "howToResolve": "Internal arm — A/B the comp plan across matched rep pools, pre-registering \"retained dosage,\" clawback terms, and revenue/rep. Referral arm — A/B the payout trigger across referrer cohorts, measuring referred retained dosage, not referred leads. Substrate checks: loan-officer experiments (internal); Wharton referral CLV/churn + a homophily control (referral).",
+   "validation": "Test 1 — off-consensus (Claude 6-split / GPT 8-dispute / Composer sharpest): PASS. Test 2 — internal crux \"retained-dosage comp+clawback cuts low-fit enroll, raises cohort dosage, no rev/rep drop\"; retreat-resistance PASS, reach PASS. Referral crux \"per-retained-dosage payout raises referred retained rate, lowers cost/retained\"; retreat-resistance PASS, reach PASS. Test 3 — internal CRUX HOLDS-PENDING (strongest substrate on the menu): loan-officer performance-pay+clawback is ESTABLISHED; the \"no net rev/rep drop\" rider pends Alpha's rollout → Strong. Referral CRUX PARTLY-CONTESTED (selection/homophily; banking-domain; trigger-switch untested) → that arm is Weak-grade evidence kept inside this stance. ---",
+   "testing": {
+    "test1": "off-consensus (Claude 6-split / GPT 8-dispute / Composer sharpest): PASS",
+    "test2": "",
+    "test3": "internal CRUX HOLDS-PENDING (strongest substrate on the menu): loan-officer performance-pay+clawback is ESTABLISHED"
+   },
+   "insightRefs": [
+    1,
+    4,
+    8
+   ]
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Promising",
+   "assertion": "The anti-close: deliberately reject low-self-regulation kids even when parents are eager and able to pay. (candidate #5)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1, 3, and 7. Both sides of this fork are evidence-backed, which is exactly why it is Promising rather than Strong and why it is the single highest-value experiment on the menu. The screen-out side rests on self-regulation predicting outcomes — self-discipline outpredicts IQ for academic performance by roughly 2× (Duckworth & Seligman, 2005 — https://doi.org/10.1111/j.1467-9280.2005.01641.x) — so admitting a willing payer whose child fails the trial buys negative-value enrollment. But its rival (Promising POV's Weak-tier counterpart, candidate #6) is also established: self-regulation is malleable (SRL-training meta-analyses: Theobald 2021 g≈0.38 — https://doi.org/10.1016/j.cedpsych.2021.101976; Dignath & Büttner 2008 g≈0.61–0.71 — https://doi.org/10.1007/s11409-008-9029-x), so a borderline child might be cheaper to rescue than to replace. The crux is comparative and genuinely open: does rejecting the bottom decile beat enrolling them with Alpha's best feasible support ramp? The novelty: a sales organization deliberately turning away willing, able-to-pay buyers — the opposite of every revenue incentive — justified only by the retained-dosage denominator. Reach: elite sales orgs that hard-qualify out low-fit leads, and boutique programs that reject non-committers, show better cohort economics than enroll-everyone.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a pre-registered hard screen-out (reject the bottom-decile self-regulation triallists) raises net retained-revenue/marketing-dollar AND cohort retained-dosage versus enrolling them with the best feasible onboarding ramp, despite lower enrollment count; if rejecting that pre-specified decile lowers net retained-revenue/dollar, falsified — and POV 8 (onboard-support) gains.",
+   "howToResolve": "A three-arm experiment on borderline triallists — (a) reject, (b) standard onboarding, (c) intensive autonomy-scaffolding ramp — comparing net retained-revenue/dollar and cohort dosage. This is the decisive reject-vs-support fork; run it first. Substrate check: self-regulation→outcomes (Duckworth) vs malleability (Theobald; Dignath & Büttner).",
+   "validation": "Test 1 — off-consensus and sharpest (Claude 6-split / GPT 8-dispute / Composer sharpest): PASS. Test 2 — crux \"reject bottom-decile > enroll-with-BEST-feasible-ramp on net retained-rev/$\"; retreat-resistance PASS, reach PASS. Test 3 — PARTLY-CONTESTED: both the screen-out substrate (self-regulation→dropout) and the rival (malleability) are ESTABLISHED, so \"reject > best-feasible support\" is genuinely open — only the reject-vs-ramp experiment settles it → Promising (the highest-value experiment). ---",
+   "testing": {
+    "test1": "off-consensus and sharpest (Claude 6-split / GPT 8-dispute / Composer sharpest): PASS",
+    "test2": "",
+    "test3": "PARTLY-CONTESTED: both the screen-out substrate (self-regulation→dropout) and the rival (malleability) are ESTABLISHED, so \"reject > best-feasible support\" is genuinely open — only"
+   },
+   "insightRefs": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "Conversion and retention are the SAME latent variable; model and measure it once. (candidate #2)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1, 2, and 3. This is the most theoretically ambitious stance and the spikiest in cold testing (Claude scored it 3 — strong disagreement). SDT supplies the shared cause: autonomous motivation drives both the willingness that converts and the persistence that retains (Vallerand 1997; Ryan & Deci — https://selfdeterminationtheory.org/). Why Weak: the crux is near-circular unless the behavioral index is locked before outcomes — otherwise any post-hoc parent-side predictor can be relabeled \"a proxy for child desire,\" and the claim can't fail. It survives only with a pre-registered index (start latency, unprompted persistence, recovery-after-stuck, voluntary use of freed time). Reach: in consumer SaaS, a single activation/\"aha\" behavior predicts both free→paid and long-run retention better than firmographics.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a pre-registered behavioral autonomous-desire index predicts both trial→enroll and 90-day retained dosage, and out-predicts the best parent-side variables on retained dosage; if any parent-side variable predicts retained dosage as well or better, falsified (no post-hoc \"it's a proxy for child desire\").",
+   "howToResolve": "Pre-register and lock the behavioral index before observing outcomes; fit one model; compare its retained-dosage prediction against the best parent-side model. Substrate check: SDT autonomous-motivation→persistence.",
+   "validation": "Test 1 — spikiest on the menu (Claude 3-dispute / GPT 6-dispute / Composer spiky): PASS. Test 2 — crux \"behavioral autonomous-desire index out-predicts any parent-side var on retained dosage\"; retreat-resistance FAIL unless the index is locked pre-outcome (circularity), reach PASS. Test 3 — HOLDS-PENDING but circularity-gated: SDT is ESTABLISHED; \"one child construct out-predicts parent-side vars\" is untested and unfalsifiable unless pre-locked → Weak (needs a pre-locked behavioral index). ---",
+   "testing": {
+    "test1": "spikiest on the menu (Claude 3-dispute / GPT 6-dispute / Composer spiky): PASS",
+    "test2": "",
+    "test3": "HOLDS-PENDING but circularity-gated: SDT is ESTABLISHED"
+   },
+   "insightRefs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Weak",
+   "assertion": "Don't screen out; manufacture motivation (the onboard-support side of the fork). (candidate #6)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "This is the explicit rival of Promising POV 6, kept on the menu because its substrate is equally established (SRL-training g≈0.38–0.71; Theobald 2021; Dignath & Büttner 2008) and Alpha already pays for a $400k retention/advocacy function that could run the ramp. Why Weak (not Promising): it was the least spiky in cold testing (GPT 4, Claude 5 — closest to consensus), and its crux fails retreat-resistance unless the ramp specification is fixed in advance (otherwise \"we'd have rescued them with a better ramp\" is unfalsifiable). It is presented as the support-arm of the single highest-value experiment (see POV 6). Reach: onboarding-streak scaffolding (Duolingo, Couch-to-5K) lifts long-run retention among initially low-motivation users versus no onboarding.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, randomizing borderline admits into (a) intensive 30-day autonomy-scaffolding vs (b) standard onboarding raises the supported arm's 90-day retained dosage enough that incremental retained LTV exceeds intervention cost + the savings screening would have captured; if supported borderline kids retain no better, falsified (and POV 6 wins).",
+   "howToResolve": "The same three-arm reject-vs-support experiment as POV 6, with the ramp spec pre-registered. Substrate check: SRL-training meta-analyses.",
+   "validation": "Test 1 — off-consensus but least spiky (Claude 5-split / GPT 4-split / Composer —): PASS, weakly. Test 2 — crux \"pre-specified ramp's retained-LTV > ramp cost + screening savings\"; retreat-resistance FAIL unless ramp spec fixed, reach PASS. Test 3 — HOLDS-PENDING: malleability/autonomy-support internalization is ESTABLISHED; transfer to a high-ticket private model and \"support beats screening on net LTV\" is untested → Weak (rival of POV 6; ramp spec must be fixed). ---",
+   "testing": {
+    "test1": "off-consensus but least spiky (Claude 5-split / GPT 4-split / Composer —): PASS, weakly",
+    "test2": "",
+    "test3": "HOLDS-PENDING: malleability/autonomy-support internalization is ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "Zero out UNVERIFIABLE-claim ad spend; fund awareness + the experience loop. (candidate #8)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 5 and 6, and is the channel-discipline corollary to POV 1 (what to sell) and POV 5 (what to pay on). The scaled-persuasion nulls are the substrate: ~800,000-student FAFSA nudges produced a null on enrollment (Bird/Castleman — https://www.nber.org/system/files/working_papers/w26158/w26158.pdf), and 49 field experiments put persuasive contact's effect near zero (Kalla & Broockman, 2018 — https://doi.org/10.1017/S0003055417000363). Why Weak — the critical narrowing: the absolute \"$0 outcome-claim spend\" was refuted at Test 3 — credible, verifiable outcome information demonstrably moves demand and market share (\"Report Cards\": Andrabi, Das & Khwaja, 2017, AER — https://doi.org/10.1257/aer.20140774; Hastings & Weinstein, 2008 — https://doi.org/10.1162/qjec.2008.123.4.1373). The stance survives only narrowed to cutting unverifiable claims at the top of funnel, while keeping credible, verifiable proof for late-funnel. The crux is also retreat-prone (whether a given creative is \"claim\" vs \"proof\" is reclassifiable). Reach (weak): political persuasion ads and feature-claim SaaS ads — cutting claim spend for trial/experience spend doesn't reduce retained customers.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, a pre-registered geo holdout cutting unverifiable outcome-claim creative to ~$0 (awareness + experience-loop spend held constant) does not worsen cost per 90-day retained dosage-hitter beyond a pre-set noise band; if it measurably worsens, falsified.",
+   "howToResolve": "Pre-register the \"unverifiable claim\" vs \"verifiable proof\" creative taxonomy before the holdout (this is what makes or breaks retreat-resistance); run the geo holdout; compare cost/retained. Substrate check: scaled-persuasion nulls vs the report-card demand effects.",
+   "validation": "Test 1 — off-consensus, sharpest in Composer (Claude 5-split / GPT 5-dispute / Composer sharpest): PASS. Test 2 — FATAL as stated, FIXABLE if narrowed; crux \"cutting unverifiable-claim creative doesn't worsen cost/retained\"; retreat-resistance FAIL (claim-vs-proof reclassifiable), reach WEAK. Test 3 — PARTLY-CONTESTED: the absolute \"$0 claim spend\" is refuted (credible info moves demand); survives only narrowed → Weak (must be narrowed to unverifiable-claim prospecting). ---",
+   "testing": {
+    "test1": "off-consensus, sharpest in Composer (Claude 5-split / GPT 5-dispute / Composer sharpest): PASS",
+    "test2": "",
+    "test3": "PARTLY-CONTESTED: the absolute \"$0 claim spend\" is refuted (credible info moves demand)"
+   },
+   "insightRefs": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s10",
+   "num": 10,
+   "tier": "Weak",
+   "assertion": "Media = curiosity only; cap awareness spend to experience-loop capacity. (candidate #9)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 5 and 6 and is the second channel-discipline corollary. The defensible core: media/founder content (Price's large IG following — reported ~0.75–1.2M, unverified; Ackman-style amplification) is awareness, which the persuasion-nulls do not refute (they concern informational nudges to flip a committed decision, not brand awareness before one exists), while the expensive $200k/$400k experience loop is the actual closer (Crossover postings). Why Weak: \"capacity\" and \"qualified curiosity\" are operationally slippery — without a pre-registered, hard definition the stance can retreat indefinitely (\"that curiosity wasn't qualified\"; \"capacity was actually higher\"), so it reads close to a truism once stated (Claude 7 / GPT 7). Reach: hyped app/restaurant launches that generate buzz beyond onboarding capacity waste the surge.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, pre-register loop capacity, then scale awareness past it: marginal awareness dollars beyond capacity show sharply rising cost per 90-day retained dosage-hitter; if cost stays flat or improves as awareness scales past the pre-registered capacity, falsified.",
+   "howToResolve": "Pre-register a functional, hard definition of \"experience-loop capacity\" and \"qualified curiosity\" before scaling; then scale awareness past capacity and watch cost/retained. Substrate check: persuasion-null = brief contact, not brand awareness; capacity-bound conversion economics.",
+   "validation": "Test 1 — truism-ish, NODs (Claude 7-nod / GPT 7-split / Composer —): PASS, weakly. Test 2 — crux \"awareness past measured capacity → rising cost/retained\"; retreat-resistance FAIL (\"capacity\"/\"qualified\" slippery), reach PASS. Test 3 — PARTLY-CONTESTED / retreat-prone: capacity-bound conversion is plausible but the definitions are slippery → Weak (operationally slippery). ---",
+   "testing": {
+    "test1": "truism-ish, NODs (Claude 7-nod / GPT 7-split / Composer —): PASS, weakly",
+    "test2": "",
+    "test3": "PARTLY-CONTESTED / retreat-prone: capacity-bound conversion is plausible but the definitions are slippery → Weak (operationally slippery)"
+   },
+   "insightRefs": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s11",
+   "num": 11,
+   "tier": "Weak",
+   "assertion": "A dosage-contingent guarantee that REPELS gamers. (candidate #10)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 4 and 7. Money-back guarantees act as costly-to-fake quality signals (Boulding & Kirmani, 1993 — https://doi.org/10.1086/209331; Moorthy & Srinivasan, 1995 — https://doi.org/10.1287/mksc.14.4.442), and Alpha's online product already conditions its growth guarantee on Essential-Skills completion (a dosage gate) — refund + cancel only if <1× growth and ≥80% Essential Skills completed (https://www.alphaanywhere.co/guarantee-and-refund-policy). The reframe: don't sell the guarantee as risk-removal (which attracts downside-protection seekers); attach it to observable effort/dosage so it self-selects committed families. Why Weak: this is sound but established offer-design — low spikiness (Claude 7 / GPT 8 nodded; \"TRUISM-ish\"), an instance of well-known signaling/screening theory rather than a contrarian claim. Reach: StickK/gym deposits returned on attendance, and behavior-tied insurance deductibles, select more committed users at lower operator cost.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, pre-registered: (A) dosage-contingent refund vs (B) unconditional refund — families who accept A retain dosage at a higher rate AND A's realized payout cost per enrollee is lower; if A improves neither, falsified.",
+   "howToResolve": "A/B the guarantee structure at point of sale, pre-registering dosage and payout-cost accounting; compare retained dosage and realized payout cost. Substrate check: guarantees as costly-to-fake signals; effort-contingent screening.",
+   "validation": "Test 1 — truism-ish (Claude 7-nod / GPT 8-dispute / Composer —): PASS, weakly (low spikiness). Test 2 — crux \"dosage-contingent guarantee raises dosage AND lowers payout cost vs unconditional\"; retreat-resistance PASS, reach PASS. Test 3 — HOLDS-PENDING: signaling/effort-contingent-screening is ESTABLISHED; the joint dosage-up + payout-down pends Alpha's A/B → Weak (sound but established offer-design). ---",
+   "testing": {
+    "test1": "truism-ish (Claude 7-nod / GPT 8-dispute / Composer —): PASS, weakly (low spikiness)",
+    "test2": "",
+    "test3": "HOLDS-PENDING: signaling/effort-contingent-screening is ESTABLISHED"
+   },
+   "insightRefs": [
+    4,
+    7
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "Benjamin Castleman & Lindsay Page",
+   "who": "behavioral-education researchers",
+   "focus": "\"summer melt\" and low-cost nudges",
+   "whyFollow": "the calibration line for what light-touch outreach can (+4–7pp with human support) and cannot (no effect at scale) do, and why stated intent overstates conversion (10–40% melt)",
+   "where": "https://doi.org/10.1016/j.jebo.2014.12.008"
+  },
+  {
+   "name": "Susan Dynarski",
+   "who": "economist of education; co-author of \"The Power of Certainty.\"",
+   "focus": "up-front commitment vs information",
+   "whyFollow": "the single cleanest demonstration that certainty/risk-reversal (+28pp applications) beats information (info-only null) — the core of \"sell certainty, not claims.\"",
+   "where": "https://doi.org/10.1257/aeri.20220094"
+  },
+  {
+   "name": "David Broockman & Joshua Kalla",
+   "who": "political scientists",
+   "focus": "the limits of persuasion at scale",
+   "whyFollow": "49 field experiments showing brief impersonal persuasion's effect is ~zero — the empirical ceiling on claim-based marketing to a committed decision",
+   "where": "https://doi.org/10.1017/S0003055417000363"
+  },
+  {
+   "name": "Robert Vallerand",
+   "who": "motivation psychologist",
+   "focus": "Self-Determination Theory and actual school dropout",
+   "whyFollow": "the prospective (N=4,537) evidence that controlled/coerced motivation predicts dropout while autonomous motivation predicts persistence — the backbone of \"child pull, not parent convenience, predicts retention.\"",
+   "where": "https://doi.org/10.1037/0022-3514.72.5.1161"
+  },
+  {
+   "name": "Richard Ryan & Edward Deci",
+   "who": "motivation psychologists",
+   "focus": "autonomous vs controlled motivation",
+   "whyFollow": "the theoretical engine behind the spiky core — why the child's autonomous desire is the shared cause of both conversion and retention",
+   "where": "https://selfdeterminationtheory.org/"
+  },
+  {
+   "name": "Angela Duckworth",
+   "who": "psychologist of self-regulation",
+   "focus": "self-discipline and outcomes; commitment devices",
+   "whyFollow": "self-discipline outpredicts IQ ~2× for academic performance (the screen-out substrate), and her commitment-device work shows take-up ≠ behavior change (why a signature isn't retention)",
+   "where": "https://characterlab.org/"
+  },
+  {
+   "name": "Christophe Van den Bulte",
+   "who": "marketing scientist",
+   "focus": "referral-program customer value and retention",
+   "whyFollow": "the defensible referral economics — referred customers ~≥16% higher CLV, ~18% lower churn — with the honest caveat that the edge is partly selection/homophily and banking-domain",
+   "where": "https://doi.org/10.1509/jm.10.0458"
+  },
+  {
+   "name": "Marian Friestad & Peter Wright",
+   "who": "consumer-behavior and information-economics scholars",
+   "focus": "how consumers detect and resist \"persuasion attempts,\" and why education's quality is unverifiable even post-purchase",
+   "whyFollow": "together they explain why outcome-claim selling triggers reactance and adverse selection, and why an inspectable experience beats a claim",
+   "where": "https://doi.org/10.1086/209380"
+  },
+  {
+   "name": "Clayton Christensen",
+   "who": "originator of Jobs To Be Done",
+   "focus": "the \"job\" a customer hires a product for",
+   "whyFollow": "the lens that reframes Alpha's job as \"give my family the day back,\" not \"raise test scores\" — the conceptual parent of the message flip",
+   "where": "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing"
+  },
+  {
+   "name": "Tyton Partners — \"Choose to Learn\"",
+   "who": "education-market research firm",
+   "focus": "how parents actually decide on schools",
+   "whyFollow": "the decision-unit evidence — parents are the core deciders, \"good fit\" is the ~45% top barrier, and parents value a 1:1 mentor/coach above online recs — grounding the dyad and the consultative-sale stances",
+   "where": "https://tytonpartners.com/"
+  },
+  {
+   "name": "MacKenzie Price & Joe Liemandt",
+   "who": "the program's founders",
+   "focus": "the premium AI-accelerator model and its go-to-market",
+   "whyFollow": "the source of the verified \"2x → 2-hour\" message flip and the funnel/staffing facts — the most directly relevant precedent. Treat their outcome multipliers as self-reported/unaudited hypotheses, not evidence",
+   "where": "https://2hourlearning.com/founder/"
+  },
+  {
+   "name": "NAIS / EMA (funnel & cost-per-enrollment benchmarks) & David Skok (LTV:CAC)",
+   "who": "the independent-school data bodies and the canonical SaaS-economics writer",
+   "focus": "realistic funnel yields, cost-per-enrollment, and the unit-economics discipline",
+   "whyFollow": "the outside benchmarks for what a private-school funnel actually costs (CPE ~$3,677; yield ~71%) and the LTV:CAC frame for the retained-dosage denominator",
+   "where": "https://www.nais.org/resource-center/resources/research/2022-independent-school-cost-per-enrollment-study"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "The failure mode: persuasion-at-scale doesn't convert a qualified pool (OPPOSING \"just market harder\")",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "What moves commitment: certainty, assistance, experience (SUPPORTING)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Why outcome claims are weak: education is a credence good (OPPOSING \"sell the outcome\")",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "The winning message: time/lifestyle, not raw outcomes (SUPPORTING — Alpha's verified flip)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Who decides: parent authority, child engine (the resolved open question)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Trust, word-of-mouth, referral (SUPPORTING, with a selection caveat)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Conversion is a high-ticket consultative SALE, not a media funnel (SUPPORTING)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Risk reversal / guarantees as screens (SUPPORTING, with the spiky reframe)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-8",
+    "type": "source",
+    "tier": 1,
+    "label": "The unit: cost per RETAINED, dosage-hitting enrollee (the denominator)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Optimize the parent–child dyad, but score success on the child's RETAINED DOSAGE, not the parent's signature",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Alpha's best conversion lever and its best retention predictor may be the SAME construct: the child's autonomous desire to use the freed-day life",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "The fit screen cannot be a preference question; it must be a REVEALED SELF-REGULATION trial",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Time back\" works because it converts a credence claim into an inspectable attribute — but it carries an ADVERSE-SELECTION trap",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Replace claims/information persuasion with CERTAINTY + ASSISTANCE + EXPERIENCE",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Founder/media scale qualified CURIOSITY; the consultative experience loop CONVERTS and screens for retained-dosage fit",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Guarantees should be DOSAGE-CONTINGENT screening instruments, not reassurance copy",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Referral is a RETENTION-biased acquisition channel, but the mechanism is partly SELECTION",
+    "num": 8
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell the inspectable freed-day life, not the unverifiable outcome. (candidate #7)",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "A non-dosage signature is a NEGATIVE-value conversion; optimize cost per 90-day retained d",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Market and admit on the SAME object: a revealed-self-regulation trial of the freed-day lif",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "An eager convenience/status parent with NO child pull is a churn RED FLAG. (candidate #3)",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Comp the acquisition engine — closers AND referrers — on RETAINED dosage, with clawback; n",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "The anti-close: deliberately reject low-self-regulation kids even when parents are eager a",
+    "num": 6,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Conversion and retention are the SAME latent variable; model and measure it once. (candida",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "Don't screen out; manufacture motivation (the onboard-support side of the fork). (candidat",
+    "num": 8,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "Zero out UNVERIFIABLE-claim ad spend; fund awareness + the experience loop. (candidate #8)",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s10",
+    "type": "spov",
+    "tier": 3,
+    "label": "Media = curiosity only; cap awareness spend to experience-loop capacity. (candidate #9)",
+    "num": 10,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s11",
+    "type": "spov",
+    "tier": 3,
+    "label": "A dosage-contingent guarantee that REPELS gamers. (candidate #10)",
+    "num": 11,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Marketing & Converting Qualified Families into Alpha School (\"2 Hour Learning\"): The Cheapest Path to a Retained, Dosage-Hitting Enrollee (Conversion Run)"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-4",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-8",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-6",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-8",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-6",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-7",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-7",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-8",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-8",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i8"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s4"
+   },
+   {
+    "from": "i2",
+    "to": "s4"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   },
+   {
+    "from": "i4",
+    "to": "s5"
+   },
+   {
+    "from": "i8",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s6"
+   },
+   {
+    "from": "i3",
+    "to": "s6"
+   },
+   {
+    "from": "i7",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s7"
+   },
+   {
+    "from": "i2",
+    "to": "s7"
+   },
+   {
+    "from": "i3",
+    "to": "s7"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s8"
+   },
+   {
+    "from": "i4",
+    "to": "s8"
+   },
+   {
+    "from": "i3",
+    "to": "s8"
+   },
+   {
+    "from": "i2",
+    "to": "s8"
+   },
+   {
+    "from": "i5",
+    "to": "s9"
+   },
+   {
+    "from": "i6",
+    "to": "s9"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s10"
+   },
+   {
+    "from": "i6",
+    "to": "s10"
+   },
+   {
+    "from": "s10",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s11"
+   },
+   {
+    "from": "i7",
+    "to": "s11"
+   },
+   {
+    "from": "s11",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 9,
+  "facts": 9,
+  "insights": 8,
+  "spovs": 11,
+  "experts": 12,
+  "tiers": {
+   "Strong": 5,
+   "Promising": 1,
+   "Weak": 5
+  }
+ },
+ "children": [],
+ "parent": null
+}

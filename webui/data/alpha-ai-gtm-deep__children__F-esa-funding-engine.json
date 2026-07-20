@@ -1,0 +1,187 @@
+{
+ "slug": "alpha-ai-gtm-deep/children/F-esa-funding-engine",
+ "folder": "alpha-ai-gtm-deep/children/F-esa-funding-engine",
+ "title": "Child F — ESA/OBBBA Funding as an Acquisition Engine",
+ "headline": "The bill is real money but not \"$200B free\" — and its most useful feature is a sibling clause nobody is marketing to.",
+ "owners": "Autonomous multi-agent BrainLift; child of alpha-ai-gtm-deep (depth 1). Frame: market. Gate B applied (OBBBA 25F = HOLDS-ESTABLISHED).",
+ "purpose": {
+  "northStar": "Turn the funding mechanism from a vague \"it's free\" claim into a precise acquisition lever. In scope: how the funding law shapes acquisition. Out of scope: the uptake reality (Child E), trust messaging (reused trust child).",
+  "inScope": [],
+  "outOfScope": []
+ },
+ "dok2": [],
+ "insights": [],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Design the FAMILY (not the individual child) as the acquisition unit, exploiting the sibling-priority written into the statute.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "near-universal per-child/per-student acquisition targeting.",
+   "nonObviousAngle": "overlaps a close reading of the statute (OBBBA 25F mandates SGOs give priority to prior-year recipients, THEN their siblings) with acquisition design — the law itself privileges the family unit, so household-level acquisition compounds (one enrolled child structurally advantages siblings' funded access) in a way individual-child marketing ignores. Why it wins: sibling-priority is a legislated tailwind; a family-unit funnel (enroll one child -> siblings get priority + household trust already earned) lowers effective CAC per additional child and matches the funding mechanics.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "family-level acquisition yields lower effective CAC / higher activation than child-by-child, because sibling-priority + household trust compound; if child-by-child matches it, it fails.",
+   "howToResolve": "",
+   "validation": "T1 WEAK/PASS (genuinely unused mechanic; one family found it context-specific); T2 PASS; T3 HOLDS-ESTABLISHED (statutory sibling-priority verified). Sources: 26 USC 25F sibling-priority (CRS R48724) - https://www.everycrsreport.com/reports/R48724.html",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": false
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": false
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Design the FAMILY (not the individual child) as the acquisition unit, exploiting the sibli",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Child F — ESA/OBBBA Funding as an Acquisition Engine"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s1",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 0,
+  "facts": 0,
+  "insights": 0,
+  "spovs": 1,
+  "experts": 0,
+  "tiers": {
+   "Strong": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "alpha-ai-gtm-deep",
+  "title": "Alpha AI Go-To-Market (Deep): A Cross-Domain Strategy for Enrolling 10,000 Top-Percentile Families"
+ }
+}

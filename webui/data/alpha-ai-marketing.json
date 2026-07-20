@@ -1,0 +1,823 @@
+{
+ "slug": "alpha-ai-marketing",
+ "folder": "alpha-ai-marketing",
+ "title": "Marketing Alpha AI: Acquiring 10,000 Top-Percentile Families for a Free, Scholarship-Funded Program",
+ "headline": "Do not market the program; market the child's result: a free, earned, shareable proof of how advanced they really are, delivered through the people families already trust.",
+ "owners": "Franklin Zhu. Produced by the autonomous multi-agent BrainLift system (seven cross-family researchers, a citation gate, cross-domain synthesis, isolated cross-family critique, and the three-test SPOV protocol with two decoys), in product-doc mode against the provided spec. Two child BrainLifts were spawned and completed first, and their conclusions are pre-gated inputs here: alpha-ai-free-but-elite-trust (the trust/signaling layer) and alpha-ai-kid-acquisition-engine-compliant (the COPPA-legal kid-first funnel). Frame: market. Full artifacts, the reject log, and the child folders accompany thi",
+ "purpose": {
+  "northStar": "Decide how Alpha AI should market a free, scholarship-funded, motivation-built-in online afterschool accelerated-learning program so that it enrolls roughly 10,000 of the top one-to-five-percent US third-through-eighth graders quickly. The strategy has to get parents to sign up while letting children pull them in, and it has to build trust fast enough to launch soon.",
+  "inScope": [
+   "The acquisition strategy: the core lead artifact, the channels and sequencing, the trust and messaging layer, the kid-first funnel mechanics, and the creator strategy."
+  ],
+  "outOfScope": [
+   "The product and pedagogy themselves, retention beyond first activation, and the separate donor-acquisition funnel that funds the scholarships (a distinct effort from acquiring families)."
+  ],
+  "audience": "The buyer is a well-educated, skeptical parent of an academically advanced third-through-eighth grader (roughly the top one-to-five percent), often already paying for enrichment and quietly worried the school under-challenges their child. Three sub-segments matter: high-resource \"concerted cultivation\" parents, immigrant and first-generation striver families (who spread programs rapidly through dense community networks), and under-served families for whom a scholarship is the only route in. The user and acquisition engine is the gifted child themselves."
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Word-of-mouth, diffusion & referrals",
+     "facts": [
+      "Trusov et al. 2009 (elasticity ~0.53, ~20x an event)",
+      "Schmitt et al. 2011 (referred customers 16-25% more valuable, ~18% lower churn)",
+      "Gershon & Jiang 2024 (refer 31-57% more)",
+      "Centola 2010 (clustered > random spread)",
+      "Rogers 2003 (interpersonal > mass media). Summary: seed dense networks",
+      "let referrals compound",
+      "broadcast is the wrong primary motion."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Credence goods, pricing & signaling",
+     "facts": [
+      "Nelson 1970",
+      "Darby & Karni 1973",
+      "Rao & Monroe 1989 (price->quality eta^2~.12)",
+      "Shampanier/Mazar/Ariely 2007 (zero-price)",
+      "Vonasch et al. 2025 (phantom costs, N=4,205)",
+      "Kirmani & Rao 2000 (costly signals). Summary: sell the finding, reframe free as earned+funded, borrow risk-bearing verification. (Detailed in child run A.)"
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Talent identification & selectivity as status",
+     "facts": [
+      "Brody & Stanley (SMPY above-level testing)",
+      "Wai/Lubinski/Benbow 2005",
+      "Davidson (free + top ~0.13%)",
+      "CTY (~15,300 participants, ~27% recognized, qualify-to-enter)",
+      "Duke TIP shutdown 2020 (a vacated national talent-search brand). Summary: an earned above-level result is a credible, shareable, status-conferring signal, and there is an open gap in the market."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "The kid-first funnel (legal + effective)",
+     "facts": [
+      "COPPA 312.5 (consent before collection",
+      "email-plus)",
+      "no-login incumbents (Kahoot/Blooket/Gimkit/Duolingo ABC/Khan Academy Kids)",
+      "Prodigy dark-pattern complaint",
+      "Roblox non-cash rewards",
+      "Deci/Koestner/Ryan 1999. Summary: zero-data demo, parent gate at the result, non-cash status rewards, pride not nagging. (Detailed in child run B.)"
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Recent working campaigns & channels",
+     "facts": [
+      "CrunchLabs (creator halo + free curriculum + compliant prize)",
+      "ClassDojo (~95% of US K-8, organic teacher->parent)",
+      "RSM (free eval + dense-community WoM, 80,000+ students)",
+      "Synthesis (SpaceX halo + free diagnostic",
+      "FY2025 rev ~$11.0M",
+      "Tutor ages 5-11)",
+      "GT Anywhere (Alpha sibling",
+      "advanced online K-8",
+      "free contingent on the Texas ESA lottery)",
+      "Duolingo Dead Duo (Android MAU +25% YoY, downloads +38% next day, third-party measured)",
+      "TikTok Educator Award ($100k -> ~108,000 creators / ~320,000 videos). Summary: the durable mechanics are earned diagnostics, dense-network WoM, creator-halo-plus-curriculum, and honestly-scoped halos",
+      "giveaways and broad ads are not."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Base rates, funding & risks",
+     "facts": [
+      "grades 3-8 ~22-23M (incl. private/homeschool",
+      "public-only ~21.3M)",
+      "top 1% ~220-230k, top 5% ~1.1-1.15M, so 10,000 is <1% of the pool",
+      "Census CES 2025 (gifted ID 20% top-income vs <4% bottom)",
+      "OBBBA IRC 25F ($1,700/taxpayer, ~$26B/10yr",
+      "\"$200B\" unsupported)",
+      "screen-time backlash among affluent parents (2026)",
+      "broad-giveaway and low-k realities. Summary: the constraint is trust and velocity, not TAM",
+      "aim at the under-identified",
+      "message \"free\" honestly."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-5"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "one free above-level diagnostic result can be the lead magnet, the selectivity signal, the child's pride artifact, and t",
+   "text": "one free above-level diagnostic result can be the lead magnet, the selectivity signal, the child's pride artifact, and the word-of-mouth unit at once. [Brody & Stanley; Veblen/Worchel; child run B; Berger; Trusov] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "sell the finding, never the activity or \"free,\" because free deletes the quality cue and triggers suspicion",
+   "text": "sell the finding, never the activity or \"free,\" because free deletes the quality cue and triggers suspicion. [Nelson/Darby-Karni; Rao & Monroe; Vonasch] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "seed dense clusters and a teacher rail; broadcast paid is high-cost, low-intent, and rarely goes viral",
+   "text": "seed dense clusters and a teacher rail; broadcast paid is high-cost, low-intent, and rarely goes viral. [Centola; Rogers; Schmitt; RSM] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "the kid engine is legal only as a zero-data demo with the parent gate at the result; and the ask must be small (\"approve",
+   "text": "the kid engine is legal only as a zero-data demo with the parent gate at the result; and the ask must be small (\"approve my free account\"), because kid influence collapses for big commitments. [child run B] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "reframe free as earned and funded, and borrow risk-bearing verification instead of self-reporting outcomes",
+   "text": "reframe free as earned and funded, and borrow risk-bearing verification instead of self-reporting outcomes. [child run A] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "a creator halo plus a free curriculum rail beats a prize contest for durable, qualified reach",
+   "text": "a creator halo plus a free curriculum rail beats a prize contest for durable, qualified reach. [CrunchLabs; ClassDojo; giveaway failures; child run B] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "velocity and trust, not audience size, are the bottleneck (10,000 is under one percent of the pool), and aiming at the u",
+   "text": "velocity and trust, not audience size, are the bottleneck (10,000 is under one percent of the pool), and aiming at the under-identified gifted both widens the funnel and defuses the \"elitist subsidy\" attack. [cartographer; Census 2025; child run A]",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-5",
+    "src-0-3"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Sell the result, never the test or the word \"free.\"",
+   "feature": "every headline, teacher email, and landing page promises the answer to \"how advanced is your child, really, and what is school missing?\" The challenge is merely the price of that answer.",
+   "featureGroup": "The Proof Engine: a free above-level diagnostic whose result is the entire funnel",
+   "spikyRelativeTo": "current market practice, which leads with the activity and the price (\"free assessment,\" \"free trial\").",
+   "nonObviousAngle": "it bridges credence-good economics with the zero-price effect. Because parents cannot verify education quality, \"free\" is not a neutral hook here; it deletes the price-quality cue and, per the phantom-cost research, unexplained generosity actively lowers uptake. So the headline must promise the finding, not the free activity. The obvious take is \"lead with free.\"",
+   "elaboration": "Education is a credence good whose quality is unobservable even after use (Nelson, 1970; Darby & Karni, 1973), so buyers lean on cues; price is a strong one (Rao & Monroe, 1989, price-to-quality eta-squared about .12), and removing it via \"free\" both erases that cue and triggers suspicion, since unexplained generosity is accepted less unless a reason is given (Vonasch et al., 2025, N=4,205). A diagnostic finding restores a concrete, high-value reason to engage that \"free\" cannot supply, and it matches what these parents actually want, which is to know whether the school is under-serving their child.",
+   "whyItWins": "Education is a credence good whose quality is unobservable even after use (Nelson, 1970; Darby & Karni, 1973), so buyers lean on cues; price is a strong one (Rao & Monroe, 1989, price-to-quality eta-squared about .12), and removing it via \"free\" both erases that cue and triggers suspicion, since unexplained generosity is accepted less unless a reason is given (Vonasch et al., 2025, N=4,205). A diagnostic finding restores a concrete, high-value reason to engage that \"free\" cannot supply, and it matches what these parents actually want, which is to know whether the school is under-serving their child.",
+   "statusQuo": "the market advertises a free activity; Alpha AI advertises a private finding that the activity happens to produce.",
+   "audienceFit": "strong. Anxious top-percentile parents are specifically seeking a verdict on whether their child is under-challenged; the finding is the thing they came for.",
+   "prediction": "among top-percentile parents, a result-led headline out-converts an activity-led or \"free\"-led headline at comparable creative quality. If it does not, the SPOV fails.",
+   "howToResolve": "a headline A/B (result-led vs activity-led vs free-led) on qualified parent conversion.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (reach to any free elite offer, e.g. an audition-led music program); Test 3 HOLDS-PENDING.",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (reach to any free elite offer, e",
+    "test3": "HOLDS-PENDING"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Make one artifact do the work of the whole funnel.",
+   "feature": "design the result screen as the product's center of gravity: a scarce, nationally-normed percentile the child earned, rendered as a parent-legible report and a privacy-safe shareable card, with the \"study this next\" hook built in.",
+   "featureGroup": "The Proof Engine: a free above-level diagnostic whose result is the entire funnel",
+   "spikyRelativeTo": "current practice, which runs the lead magnet, the status badge, the referral program, and the share mechanic as four separate tactics.",
+   "nonObviousAngle": "it overlaps four fields at once. The same diagnostic result can be the lead magnet (marketing), the earned selectivity signal (positional-goods economics), the child's pride artifact (the COPPA-legal kid pull from the child run), and the word-of-mouth unit (social-currency sharing). No incumbent unifies them; the market's white space is precisely a single shareable, status-conferring result. The obvious take is to build these as separate features.",
+   "elaboration": "An above-level qualification is a credible, hard-to-fake earned signal (Brody & Stanley; Kirmani & Rao), scarcity confers status even at a zero price (Veblen; Worchel et al., scarce items rated markedly more desirable), people share pride artifacts as social currency (Berger), and word-of-mouth is the dominant driver of these decisions (Trusov et al., 2009, long-run referral elasticity about 0.53, roughly twenty times a marketing event). The market teardown found that no competitor combines free access, earned selectivity, a kid pull, a shareable result, and fast enrollment; one artifact that does is the leverage point.",
+   "whyItWins": "An above-level qualification is a credible, hard-to-fake earned signal (Brody & Stanley; Kirmani & Rao), scarcity confers status even at a zero price (Veblen; Worchel et al., scarce items rated markedly more desirable), people share pride artifacts as social currency (Berger), and word-of-mouth is the dominant driver of these decisions (Trusov et al., 2009, long-run referral elasticity about 0.53, roughly twenty times a marketing event). The market teardown found that no competitor combines free access, earned selectivity, a kid pull, a shareable result, and fast enrollment; one artifact that does is the leverage point.",
+   "statusQuo": "the market stitches together separate acquisition tactics; Alpha AI invests everything in one artifact that performs all four jobs.",
+   "audienceFit": "strong across all three segments, because an earned percentile is both a status object for cultivation-minded parents and an access credential for under-served ones.",
+   "prediction": "a single result-artifact beats a stack of separate tactics on cost per qualified, retained enrollment. If separate purpose-built tactics win on that full-funnel metric, the SPOV fails. (Crux sharpened per red-team: the metric is qualified retained enrollment, not top-of-funnel leads.)",
+   "howToResolve": "a funnel test comparing the unified-artifact design against a conventional multi-tactic funnel on cost per qualified retained enrollment.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS after tightening the disconfirmer; Test 3 HOLDS-PENDING.",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS after tightening the disconfirmer",
+    "test3": "HOLDS-PENDING"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Let the child earn the result with zero data, and place the parent-consent gate at the result moment.",
+   "feature": "a no-login, zero-personal-information challenge a child can start in seconds; the detailed result and any data capture sit behind a parent step (an \"email a parent\" / \"show a parent\" handoff, an email-plus consent method) placed at the moment of peak curiosity.",
+   "featureGroup": "The Proof Engine: a free above-level diagnostic whose result is the entire funnel",
+   "spikyRelativeTo": "kid-edtech norms, which front-load a parent email or account wall before any value.",
+   "nonObviousAngle": "it bridges child-privacy law with growth science and finds they agree. COPPA forbids collecting any under-13 personal information before verifiable parental consent, and product-led-growth evidence independently says defer friction and deliver value first, so the compliant shape (a stateless, no-login demo, then a parent gate exactly at the result) is also the higher-converting one. The obvious take treats COPPA as a conversion tax to work around.",
+   "elaboration": "COPPA requires verifiable parental consent before any collection of a child's data, so a zero-data preview is the only lawful way a child can experience the product first (child run, gated); no-login \"join with a code\" products such as Kahoot, Blooket, Gimkit, Duolingo ABC, and Khan Academy Kids demonstrate the delight-first pattern at scale; and gating the entrance is what kills completion. This is the pre-gated conclusion of the alpha-ai-kid-acquisition-engine-compliant child BrainLift.",
+   "whyItWins": "COPPA requires verifiable parental consent before any collection of a child's data, so a zero-data preview is the only lawful way a child can experience the product first (child run, gated); no-login \"join with a code\" products such as Kahoot, Blooket, Gimkit, Duolingo ABC, and Khan Academy Kids demonstrate the delight-first pattern at scale; and gating the entrance is what kills completion. This is the pre-gated conclusion of the alpha-ai-kid-acquisition-engine-compliant child BrainLift.",
+   "statusQuo": "the market gates the entrance; Alpha AI gates the payoff.",
+   "audienceFit": "strong. It is the only version of \"kids pull parents in\" that is both legal for under-13s and low-friction.",
+   "prediction": "the zero-data-preview-then-parent-gate funnel beats a parent-first wall on activation-to-consent. If not, the SPOV fails.",
+   "howToResolve": "an A/B of preview-then-gate versus parent-first wall on activation-to-consent, with the demo endpoint pre-registered.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS; Test 3 HOLDS-ESTABLISHED (COPPA).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS",
+    "test3": "HOLDS-ESTABLISHED (COPPA)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "Concentrate the launch in dense communities and a teacher/GT rail, and use paid media only to ignite them.",
+   "feature": "pick a small number of dense clusters (specific high-density suburbs, immigrant-community networks, gifted-parent groups, and a ClassDojo-style teacher/GT-coordinator rail), win them deeply with the free evaluation and referrals, and spend paid media only to seed those clusters, not to reach the nation.",
+   "featureGroup": "Seed dense networks and a teacher rail, rather than broadcasting",
+   "spikyRelativeTo": "the default of broad national paid social and search.",
+   "nonObviousAngle": "it bridges diffusion theory and network science with referral economics. High-trust, complex adoption spreads faster through clustered interpersonal networks than through broadcast (Centola, 2010), which is exactly how the Russian School of Mathematics grew through condensed immigrant-community word-of-mouth; and referred customers are both more numerous and more valuable. The obvious take is \"run ads to everyone who looks gifted.\"",
+   "elaboration": "Interpersonal channels beat mass media for persuasion under uncertainty (Rogers, 2003), clustered networks spread reinforcement-requiring behaviors better (Centola, 2010), referred customers are 16-to-25 percent more valuable and refer more themselves (Schmitt, Skiera & Van den Bulte, 2011; Gershon & Jiang, 2024), and the audience physically concentrates in identifiable communities (Lee & Zhou, 2015). Meanwhile broad paid acquisition is expensive and low-intent for a high-consideration credence good, sustained viral coefficients above one are rare, and broad giveaways draw prize-seekers (a documented $40,000 giveaway returned about $25,000 over eighteen months). Because 10,000 enrollments is under one percent of the top-five-percent pool, the bottleneck is trust and velocity, not reach, which favors deep cluster penetration over broad spend.",
+   "whyItWins": "Interpersonal channels beat mass media for persuasion under uncertainty (Rogers, 2003), clustered networks spread reinforcement-requiring behaviors better (Centola, 2010), referred customers are 16-to-25 percent more valuable and refer more themselves (Schmitt, Skiera & Van den Bulte, 2011; Gershon & Jiang, 2024), and the audience physically concentrates in identifiable communities (Lee & Zhou, 2015). Meanwhile broad paid acquisition is expensive and low-intent for a high-consideration credence good, sustained viral coefficients above one are rare, and broad giveaways draw prize-seekers (a documented $40,000 giveaway returned about $25,000 over eighteen months). Because 10,000 enrollments is under one percent of the top-five-percent pool, the bottleneck is trust and velocity, not reach, which favors deep cluster penetration over broad spend.",
+   "statusQuo": "the market buys broad reach; Alpha AI buys density and lets word-of-mouth compound.",
+   "audienceFit": "strong, and especially so for the immigrant/striver segment where community word-of-mouth is the primary channel.",
+   "prediction": "dense-cluster seeding plus teacher referrals beats broad national paid acquisition on cost per qualified enrollment. If broad paid wins on that metric, cluster-first is the wrong primary motion.",
+   "howToResolve": "a geo/channel test comparing cluster-seeding-plus-referral against broad paid on cost per qualified enrollment.",
+   "validation": "Test 1 PASS/WEAK (paid often runs alongside in practice); Test 2 PASS (reach to any selective high-trust program); Test 3 HOLDS-PENDING.",
+   "testing": {
+    "test1": "PASS/WEAK (paid often runs alongside in practice)",
+    "test2": "PASS (reach to any selective high-trust program)",
+    "test3": "HOLDS-PENDING"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "Sell an earned, funded seat and stake credibility on a validator that bears real risk, not on self-reported claims.",
+   "feature": "reframe the offer as an earned, funded place (the qualification is the gate; the scholarship covers those who earn in), name the funder concretely, and back any outcome claim with an external, risk-bearing validator, an independent researcher publishing the methodology, a recognized norming body, or a public conditional guarantee, explicitly avoiding the Alpha claim pattern.",
+   "featureGroup": "Reframe \"free\" as earned and funded, and borrow verification",
+   "spikyRelativeTo": "market practice, where self-reported \"top one percent / two-times\" outcome claims are standard.",
+   "nonObviousAngle": "it bridges costly-signaling theory with trust-repair research. A signal is only credible when a low-quality imitator would lose by faking it, and integrity violations are harder to repair than competence ones, so the fast, credible move is to import a validator with reputation at stake rather than to make a bigger self-claim. The obvious take is \"add testimonials and a bold outcome promise.\"",
+   "elaboration": "This is the pre-gated conclusion of the alpha-ai-free-but-elite-trust child BrainLift. Self-reported superlatives are exactly what damaged Alpha School (it declined WIRED's request for underlying data; a Stanford researcher said the refusal \"implies there's something to hide\"), and the Caltech/Simplilearn settlement shows borrowed prestige without real involvement invites legal and reputational harm. A validator with reputation at stake is a hard-to-fake signal (Kirmani & Rao, 2000); a decorative logo is not (Kim et al., 2006, on integrity repair). Free-but-selective programs already read as elite: Davidson Young Scholars is free yet admits only the top roughly 0.13 percent with a non-family recommender, and CTY makes families qualify to enter.",
+   "whyItWins": "This is the pre-gated conclusion of the alpha-ai-free-but-elite-trust child BrainLift. Self-reported superlatives are exactly what damaged Alpha School (it declined WIRED's request for underlying data; a Stanford researcher said the refusal \"implies there's something to hide\"), and the Caltech/Simplilearn settlement shows borrowed prestige without real involvement invites legal and reputational harm. A validator with reputation at stake is a hard-to-fake signal (Kirmani & Rao, 2000); a decorative logo is not (Kim et al., 2006, on integrity repair). Free-but-selective programs already read as elite: Davidson Young Scholars is free yet admits only the top roughly 0.13 percent with a non-family recommender, and CTY makes families qualify to enter.",
+   "statusQuo": "the market makes unverifiable self-claims; Alpha AI makes claims someone else would be punished for if they were false.",
+   "audienceFit": "strong, and it is the specific antidote to the skepticism this audience and the education press will bring.",
+   "prediction": "skeptical parents and reporters rate an earned-seat, externally-verified claim as more credible than a self-reported \"top one percent.\" If external verification moves credibility no more than self-report, the SPOV fails.",
+   "howToResolve": "a message test (self-reported vs externally verified vs earned-seat framing) on credibility with skeptical parents and education reporters.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS; Test 3 HOLDS (Caltech; Alpha; costly signaling).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS",
+    "test3": "HOLDS (Caltech"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Strong",
+   "assertion": "Recruit a credible creator's halo and ship a free teacher-facing curriculum rail, instead of running a cash giveaway or contest.",
+   "feature": "partner with a credible educator/creator for reach and trust, and ship a genuinely free, standards-aligned curriculum teachers adopt (a rail into classrooms and homes), rather than a sweepstakes.",
+   "featureGroup": "Creator halo plus a free curriculum rail, not a prize contest",
+   "spikyRelativeTo": "market practice, where the reflex for fast reach is a prize giveaway or a creator contest.",
+   "nonObviousAngle": "it bridges the creator economy with B2B2C trust distribution and the giveaway-failure evidence. A trusted creator's halo plus a free classroom curriculum (the CrunchLabs and ClassDojo pattern) recruits mission-fit families and a durable teacher rail, whereas a cash giveaway recruits prize-seekers and trips child-contest law. The obvious take, which the spec itself reaches for, is \"get a big creator and run a contest with prizes.\"",
+   "elaboration": "Mark Rober's CrunchLabs grew to profitability and hundreds of thousands of subscribers largely without paid ads, on a creator halo plus a free NGSS curriculum, and its prize element (the Platinum Ticket) is run compliantly (no purchase necessary, a free alternate entry, entry restricted to adults). ClassDojo reached roughly 95 percent of US K-8 schools organically as a teacher-to-parent rail. By contrast, broad giveaways convert poorly and draw the wrong audience, creator ROI is highly variable, and kid-directed cash-ambassador or \"refer-to-win\" contests are a legal and reputational minefield for under-13s (the pre-gated child conclusion, and the Mindgrasp and RevisionDojo blowups). This SPOV also carries a hard guardrail from the child reject log: no cash-for-referral or kid-ambassador contests.",
+   "whyItWins": "Mark Rober's CrunchLabs grew to profitability and hundreds of thousands of subscribers largely without paid ads, on a creator halo plus a free NGSS curriculum, and its prize element (the Platinum Ticket) is run compliantly (no purchase necessary, a free alternate entry, entry restricted to adults). ClassDojo reached roughly 95 percent of US K-8 schools organically as a teacher-to-parent rail. By contrast, broad giveaways convert poorly and draw the wrong audience, creator ROI is highly variable, and kid-directed cash-ambassador or \"refer-to-win\" contests are a legal and reputational minefield for under-13s (the pre-gated child conclusion, and the Mindgrasp and RevisionDojo blowups). This SPOV also carries a hard guardrail from the child reject log: no cash-for-referral or kid-ambassador contests.",
+   "statusQuo": "the market buys attention with prizes; Alpha AI earns durable distribution through a creator's credibility and a free teacher tool.",
+   "audienceFit": "strong for reach into exactly the households and classrooms the program needs, without the prize-seeker dilution.",
+   "prediction": "a creator-halo-plus-curriculum rail produces more qualified, retained enrollments than a cash giveaway of equal budget. If the giveaway wins on qualified retained enrollments, the SPOV collapses.",
+   "howToResolve": "a budget-matched comparison of a creator-halo/curriculum rail versus a cash giveaway on qualified retained enrollments.",
+   "validation": "Test 1 PASS/WEAK (free-teacher-tool loops partly exist); Test 2 PASS (retention qualifier blocks vanity-lead reinterpretation); Test 3 HOLDS-PENDING. A sixth, Weak SPOV (make the \"why it's free\" funder story central and lead the public narrative with reaching under-identified high-ability children) is carried in brainlift-additional-spovs.md.",
+   "testing": {
+    "test1": "PASS/WEAK (free-teacher-tool loops partly exist)",
+    "test2": "PASS (retention qualifier blocks vanity-lead reinterpretation)",
+    "test3": "HOLDS-PENDING"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "How should Alpha AI (a sibling of Alpha School) market a free, scholarship-funded, motivation-built-in online afterschool accelerated-learning program so that it rapidly enrolls 10,000 of the top ~1-5% US 3rd-8th graders, by getting parents to sign up and kids to pull them in, fast enough to launch ASAP?",
+ "targetUser": "The buyer is a well-educated, skeptical parent of an academically advanced third-through-eighth grader (roughly the top one-to-five percent), often already paying for enrichment and quietly worried the school under-challenges their child. Three sub-segments matter: high-resource \"concerted cultivation\" parents, immigrant and first-generation striver families (who spread programs rapidly through dense community networks), and under-served families for whom a scholarship is the only route in. The user and acquisition engine is the gifted child themselves.",
+ "map": [
+  {
+   "component": "Consumer behavior / marketing science (buyer",
+   "detail": "vs-user split, family decision journey, CAC)."
+  },
+  {
+   "component": "Behavioral economics & motivation (status/positional goods, loss aversion, endowment, scarcity, commitment",
+   "detail": "consistency)."
+  },
+  {
+   "component": "Diffusion of innovations (Rogers)",
+   "detail": "early adopters, network density, tipping (RSM condensed-town word-of-mouth)."
+  },
+  {
+   "component": "Word",
+   "detail": "of-mouth / viral / network science (k-factor, referral loops, status-driven sharing)."
+  },
+  {
+   "component": "Credence goods & signaling / information economics (education quality unobservable; assessment as credibility signal; the \"free = low quality\" paradox).",
+   "detail": ""
+  },
+  {
+   "component": "Persuasion / influence (Cialdini) and source credibility / halo (Synthesis's SpaceX/Musk borrow).",
+   "detail": ""
+  },
+  {
+   "component": "Gifted education & talent identification (above",
+   "detail": "level testing, Stanley/SMPY, Talent Search model; \"the school is missing my kid\" pain)."
+  },
+  {
+   "component": "Creator economy / influencer marketing & contest mechanics (recent creator",
+   "detail": "led education campaigns; economics + backfire modes)."
+  },
+  {
+   "component": "Product",
+   "detail": "led growth (free self-serve funnel, activation/aha, COPPA gate placement, freemium conversion)."
+  },
+  {
+   "component": "Regulatory / compliance (adjacent)",
+   "detail": "COPPA (under-13 data), advertising-to-children rules, FERPA/school procurement, the scholarship-bill legitimacy as a marketing asset."
+  },
+  {
+   "component": "Sociology of parenting & status competition (concerted cultivation, intensive/\"tiger\" parenting, the anxiety market).",
+   "detail": ""
+  },
+  {
+   "component": "Adjacent touches",
+   "detail": "game design (the challenge's first two minutes), assessment psychometrics (a credible, shareable nationally-normed above-level result), PR/political-risk & earned media (a $200B-funded elite program invites scrutiny), nonprofit/ESA-voucher scholarship marketing."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Word-of-mouth, diffusion & referrals",
+    "category": "Knowledge Tree",
+    "factCount": 7
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Credence goods, pricing & signaling",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Talent identification & selectivity as status",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "The kid-first funnel (legal + effective)",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Recent working campaigns & channels",
+    "category": "Knowledge Tree",
+    "factCount": 12
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Base rates, funding & risks",
+    "category": "Knowledge Tree",
+    "factCount": 10
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "one free above-level diagnostic result can be the lead magnet, the selectivity signal, the child's pride artifact, and t",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "sell the finding, never the activity or \"free,\" because free deletes the quality cue and triggers suspicion",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "seed dense clusters and a teacher rail; broadcast paid is high-cost, low-intent, and rarely goes viral",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "the kid engine is legal only as a zero-data demo with the parent gate at the result; and the ask must be small (\"approve",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "reframe free as earned and funded, and borrow risk-bearing verification instead of self-reporting outcomes",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "a creator halo plus a free curriculum rail beats a prize contest for durable, qualified reach",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "velocity and trust, not audience size, are the bottleneck (10,000 is under one percent of the pool), and aiming at the u",
+    "num": 7
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell the result, never the test or the word \"free.\"",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Make one artifact do the work of the whole funnel.",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Let the child earn the result with zero data, and place the parent-consent gate at the res",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Concentrate the launch in dense communities and a teacher/GT rail, and use paid media only",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell an earned, funded seat and stake credibility on a validator that bears real risk, not",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Recruit a credible creator's halo and ship a free teacher-facing curriculum rail, instead ",
+    "num": 7,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "How should Alpha AI (a sibling of Alpha School) market a free, scholarship-funded, motivation-built-in online afterschool accelerated-learning program so that it rapidly enrolls 10,000 of the top ~1-5% US 3rd-8th graders, by getting parents to sign up and kids to pull them in, fast enough to launch ASAP?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i7"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "i7",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i5",
+    "to": "s2"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i1",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "i6",
+    "to": "s4"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "i4",
+    "to": "s5"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   },
+   {
+    "from": "i7",
+    "to": "s5"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s7"
+   },
+   {
+    "from": "i7",
+    "to": "s7"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "i4",
+    "to": "s7"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 6,
+  "facts": 46,
+  "insights": 7,
+  "spovs": 6,
+  "experts": 0,
+  "tiers": {
+   "Strong": 6
+  }
+ },
+ "children": [],
+ "parent": null
+}

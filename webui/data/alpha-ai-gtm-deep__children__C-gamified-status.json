@@ -1,0 +1,222 @@
+{
+ "slug": "alpha-ai-gtm-deep/children/C-gamified-status",
+ "folder": "alpha-ai-gtm-deep/children/C-gamified-status",
+ "title": "Child C — Gamified Status/Rank for Gifted Kids Without Harm",
+ "headline": "The mechanics that hook kids fastest are the ones that hurt this population most — win by deliberately not using them.",
+ "owners": "Autonomous multi-agent BrainLift; child of alpha-ai-gtm-deep (depth 1). Frame: market. Gate A applied.",
+ "purpose": {
+  "northStar": "The kid is the acquisition/retention engine, so the status/motivation design matters. In scope: rank/leaderboard/reward design for 3rd-8th gifted kids. Out of scope: the legal kid-funnel (reused kid-engine child), ethics bright lines (Child D).",
+  "inScope": [],
+  "outOfScope": []
+ },
+ "dok2": [],
+ "insights": [],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Do NOT build a public/global leaderboard or a \"smartest kid\" praise frame; use small (~30) relative-progress pools and process-praise.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "kids' ed-tech norm (Prodigy/Mathletics-style global leaderboards, \"top 1%\" framing).",
+   "nonObviousAngle": "overlaps gamification/education research (relative/neighbor leaderboards beat absolute/public ones; public ranks raise stress and demotivate the middle+bottom — i.e., the majority) with Dweck's praise research (praising intelligence induces a fixed mindset and fragility) and the finding that gamification's motivational effect is SMALLEST for primary-age children. The obvious take is \"add a leaderboard and call them gifted.\" Why it wins: for a top-percentile, perfectionism-prone population, public ranks and intelligence-praise are actively counterproductive; small relative pools (Duolingo-league style, ~30) let a kid win locally, and process-praise protects persistence.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "public global leaderboards + intelligence-praise produce no better motivation and more fixed-mindset/anxiety harm than relative pools + process-praise; if global ranks motivate equally with no harm, it fails.",
+   "howToResolve": "",
+   "validation": "T1 PASS/PASS; T2 PASS; T3 HOLDS (Bai & Hew; Mueller & Dweck; 2025 gamification meta g=0.31 primary-age). Sources: Bai & Hew (2025) relative vs absolute leaderboards - https://doi.org/10.30191/ets.202510_28(4).rp03 ; Mueller & Dweck (1998) - https://www.columbia.edu/cu/psychology/courses/3615/Readings/Mueller_Dweck.pdf ; gamification meta (2025) - https://doi.org/10.1002/pits.70056",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Deliberately UNDER-use variable-ratio (\"slot-machine\") reward mechanics for children; build the core loop on autonomy/competence/relatedness (SDT).",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "kids' ed-tech norm of streaks/loot-box-style intermittent rewards.",
+   "nonObviousAngle": "the single most engaging behavioral-design tool (variable-ratio reinforcement) is exactly the pattern children's-rights researchers flag as highest-risk (precautionary principle), and SDT-based motivation (autonomy/competence/relatedness) is more DURABLE anyway — so restraint is both the safe and the better-performing long-run choice, not a sacrifice. Why it wins: tangible/expected reward loops undermine intrinsic motivation (Deci/Koestner/Ryan d=-0.40) and pose real child-harm/regulatory risk; SDT sustains motivation without the downside.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "an SDT-based loop produces equal-or-better durable learning motivation than a variable-ratio loop for kids, with less harm; if variable-ratio wins durably with no harm, it fails.",
+   "howToResolve": "",
+   "validation": "T1 PASS/PASS; T2 PASS; T3 HOLDS (Deci/Koestner/Ryan; Frontiers Digital Health 2022 precautionary — mechanism solid, harm-magnitude precautionary). Sources: Deci, Koestner & Ryan (1999) - https://doi.org/10.1037/0033-2909.125.6.627 ; Ryan & Deci SDT - https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": false
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": false
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Do NOT build a public/global leaderboard or a \"smartest kid\" praise frame; use small (~30)",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Deliberately UNDER-use variable-ratio (\"slot-machine\") reward mechanics for children; buil",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Child C — Gamified Status/Rank for Gifted Kids Without Harm"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 0,
+  "facts": 0,
+  "insights": 0,
+  "spovs": 2,
+  "experts": 0,
+  "tiers": {
+   "Strong": 2
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "alpha-ai-gtm-deep",
+  "title": "Alpha AI Go-To-Market (Deep): A Cross-Domain Strategy for Enrolling 10,000 Top-Percentile Families"
+ }
+}

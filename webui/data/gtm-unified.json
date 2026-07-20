@@ -1,0 +1,445 @@
+{
+ "slug": "gtm-unified",
+ "folder": "gtm-unified",
+ "title": "Alpha GTM — The Unified BrainLift: Make the Challenge the Spine of the Funnel",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system — unification run. Built on the five prior gated runs (reusing their citation-checked facts and gate-validated stances with their tiers) plus three new cross-family researchers (best-path/precedents, legality/financing, cool-without-backfire/ops), a citation gate, Test 1 cold-disagreement across GPT / Claude / Composer (with a blind decoy), and a GPT red-teamer (decorrelated from the Claude synthesizer) for the crux + depth gate. Tiers come only from the SPOV Testing Protocol. Alpha's own outcome claims (\"2x / MIT-level\") are treated as self-reported/unv",
+ "purpose": {
+  "northStar": "Define the single direct-to-family go-to-market motion Alpha should execute to get qualified U.S. families to start, and stay, learning — at the lowest cost per retained, dosage-hitting enrollee. The five prior runs each solved one face of this (identification, conversion, channel/message, creator-reach, legality); this document fuses them into one motion and stress-tests whether it is genuinely the best path.",
+  "inScope": [
+   "The one primary GTM motion (channel + message + identification + trial + conversion + financing), end to end.",
+   "Inbound/creator vs paid ads; motivation/cool for kids; credibility for parents; legality of marketing to kids; financing to close price; logistics to retain.",
+   "Concrete actions (a phased execution playbook), not just concepts."
+  ],
+  "outOfScope": []
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Channel/message:",
+     "facts": [
+      "credence-good (Darby & Karni)",
+      "scaled-persuasion nulls (Kalla & Broockman",
+      "Bird/Castleman) vs verifiable-info demand effects (Andrabi/Das/Khwaja)",
+      "brand reach (Binet & Field 60/40",
+      "Sharp",
+      "95-5)",
+      "WoM dominance (Nielsen 88%",
+      "McKinsey 20-50%)",
+      "zero-click erosion (SparkToro 68%). → cut claim-ads",
+      "buy reach + experience + WoM."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Cool/motivation:",
+     "facts": [
+      "coolness from illegitimate-norm divergence (Warren & Campbell)",
+      "overjustification worse-for-kids (Deci/Koestner/Ryan)",
+      "leaderboard backfire (Bursztyn & Jensen −24%/top −40%)",
+      "identity-based motivation / possible selves (Oyserman",
+      "Markus & Nurius)",
+      "near-peer relatability (Denner",
+      "Gladstone & Cimpian)",
+      "diffusion (Rogers). → near-peer, possible-self, private/mastery, no leaderboard/cash."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Identification:",
+     "facts": [
+      "above-level 2-stage validity (CTY",
+      "SMPY",
+      "Breit",
+      "Lohman & Korb)",
+      "instruments (CogAT Screening $13.45",
+      "CTY SCAT $65",
+      "CTD CogAT $150",
+      "NNAT3",
+      "PSAT 8/9)",
+      "anti-gaming (Campbell's Law). → fun Stage-1 → external Stage-2."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Conversion/retention:",
+     "facts": [
+      "market-and-admit-on-same-trial",
+      "experiential close (Mathnasium free diagnostic",
+      "AoPS",
+      "Synthesis)",
+      "retained-dosage denominator",
+      "parent-child dyad (NCES",
+      "Tyton)",
+      "AI nurture acute-only (Pounce −21%)",
+      "dense hubs (MOOC ~6-12% completion). → Challenge Map → parent → hub → retained dosage."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Legality/financing:",
+     "facts": [
+      "COPPA 2025 (mixed-audience, parent account, separate VPC)",
+      "skill-contest vs lottery (FL §849.094)",
+      "FTC Part 255 + CARU (MrBeast/Feastables)",
+      "FERPA family-owned",
+      "prize tax (§74/§117)",
+      "ECCA §25F ($1,700/taxpayer, 2027, ~27-28 states, ≤300% AMGI, 90/10)",
+      "Texas ESA $10,474",
+      "design codes (CA AADC",
+      "MD Kids Code). → parent-buyer + skill-contest + family-owned result + ESA/ECCA close."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Best-path/precedent:",
+     "facts": [
+      "challenge-as-funnel precedents (Hour of Code >1.5B",
+      "Duolingo",
+      "Kaggle",
+      "AMC 300k",
+      "CTY) vs alternatives' base rates (paid CPE ~$3,677",
+      "B2B2C 6-18mo",
+      "centers",
+      "referral) vs failure modes (NatGeo Bee collapse",
+      "Beast Games losses",
+      "spike-not-slope). → spine of the funnel, not a one-off event",
+      "pair with parent-conversion + retention + always-on distribution."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-5"
+    }
+   ]
+  }
+ ],
+ "insights": [],
+ "spovs": [
+  {
+   "id": "s0",
+   "num": 0,
+   "tier": "Candidate",
+   "assertion": "Make the Challenge the LEAD kid-facing demand generator (the candidate funnel spine): one free, creator-amplified, opt-in Above-Level Challenge should be Alpha's primary awareness + cool + identification + trial layer, shifting budget away from paid outcome-claim advertising; conversion then runs to the parent on the same artifact and the price is closed with ESA/ECCA financing, all measured on retained dosage-hitters. It earns the word \"spine\" only once Challenge-first families convert at a lower fully-loaded CAC than Alpha's best parent-led mix (the holdout below).",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "This fuses the five runs' validated cores. The channel inversion (cut unverifiable-claim ads → reach + experience + WoM) is Validated in gtm-direct. The \"test is the funnel / family owns the report\" is the spikiest Strong stance in recruit-guided. \"Market and admit on the same trial,\" the parent-child dyad, and the retained-dosage denominator are the conversion run's spine. Creator-amplified opt-in (opt-in pre-selects motivation, a feature for a daily-dosage program) is the mrbeast premise. The new research confirms the conditions under which this is genuinely best (a credence good a buyer can't verify from ads + a WoM-driven buyer + ESA-subsidized multi-year LTV + owned/creator distribution that drives awareness CAC toward zero) and the guardrail that it must be a spine paired with a separate parent-conversion step + retention metric + always-on distribution, never a standalone event. The novelty is the unification itself: most operators run awareness, identification, trial, and conversion as four separate spends; here one owned artifact does the first three and seeds the fourth.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, in a pre-registered matched-market holdout, incremental retained 90-day dosage-hitting enrollments attributable to Challenge-FIRST acquisition beat an equal-budget best-parent-led mix (paid + referral + founder + local + nurture) on fully-loaded cost per retained dosage-hitter — counting creator fees, prize/assessment ops, the COPPA flow, fraud controls, content, local follow-up, and parent-sales labor. If the parent-led mix matches or beats it, the \"spine/primary\" claim is falsified. Strict attribution only: brand lift, participation, shares, and lead volume do NOT count, and \"any family the Challenge touched\" may not be credited to it.",
+   "howToResolve": "Run the holdout in 2-3 matched ESA metros (one Challenge-led, one paid-ads-led), pre-registering the retained-dosage threshold and the cost denominator; in parallel measure the Stage-1→Stage-2 reclassification rate (validity) and the Challenge-Map→parent-conversion rate. Pilot ONE dense hub first — the hard unknown is retained dosage after novelty fades, not click-through.",
+   "validation": "Test 1 — off-consensus across all three cold families (GPT 6 / Composer 4 / Claude 5, all DISPUTED): PASS. Test 2 — the GPT red-teamer (decorrelated from the Claude synthesizer) found a load-bearing, falsifiable crux but judged \"best path\" OVERSTATED: retreat-resistance FAILED as first written (\"primary\"/\"awareness engine\" can be reinterpreted after a loss; brand/lead/participation metrics can launder a conversion failure) and PASSES only when hardened to incremental retained dosage-hitting enrollments attributable to Challenge-FIRST acquisition vs a holdout, after fully-loaded costs; reach PASS (binds a $10-20k premium-tutoring case) but weakens as price/switching-cost rise. Test 3 — the crux's mechanisms HOLD-ESTABLISHED against primary sources (credence-good → experience converts; scaled-persuasion nulls; WoM dominance; above-level 2-stage ID validity; ESA/ECCA financing exists), but the fully-loaded-CAC comparison vs the best parent-led mix is HOLDS-PENDING the holdout → Strong (candidate-valid as a testable lead stance, NOT a proven \"primary engine\" until the holdout). The honest claim the evidence earns: the Challenge is the strongest top-of-funnel + diagnostic + trial layer and the right LEAD kid-facing demand generator — paired with a separate parent-conversion engine, strict incremental attribution, local trust-building, and a retained-dosage metric; it becomes the funnel \"spine\" only if Challenge-first families convert at a lower fully-loaded CAC than the best alternative mix.",
+   "testing": {
+    "test1": "off-consensus across all three cold families (GPT 6 / Composer 4 / Claude 5, all DISPUTED): PASS",
+    "test2": "the GPT red-teamer (decorrelated from the Claude synthesizer) found a load-bearing, falsifiable crux but judged \"best path\" OVERSTATED: retreat-resistance FAILED as first written (",
+    "test3": "the crux's mechanisms HOLD-ESTABLISHED against primary sources (credence-good → experience converts"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Caleb Warren & Margaret Campbell",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://doi.org/10.1086/676680"
+  },
+  {
+   "name": "Leonardo Bursztyn & Robert Jensen",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://doi.org/10.1093/qje/qjv021"
+  },
+  {
+   "name": "Richard Ryan & Edward Deci",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://selfdeterminationtheory.org/"
+  },
+  {
+   "name": "Daphna Oyserman / Hazel Markus",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://dornsife.usc.edu/profile/daphna-oyserman/"
+  },
+  {
+   "name": "David Lubinski & Camilla Benbow (SMPY) / Julian Stanley (CTY)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://my.vanderbilt.edu/smpy/"
+  },
+  {
+   "name": "David Card & Laura Giuliano",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://www.pnas.org/doi/10.1073/pnas.1605043113"
+  },
+  {
+   "name": "Les Binet & Peter Field; Byron Sharp & John Dawes",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://www.thinkbox.tv/research/thinkbox-research/the-long-and-the-short-of-it"
+  },
+  {
+   "name": "Richard Rusczyk (AoPS) / Hadi Partovi (Code.org) / Luis von Ahn (Duolingo)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://artofproblemsolving.com/company/history"
+  },
+  {
+   "name": "Lindsay Page & Hunter Gehlbach",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://journals.sagepub.com/doi/10.1177/2332858417749220"
+  },
+  {
+   "name": "Justin Reich",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://www.science.org/doi/10.1126/science.aav7958"
+  },
+  {
+   "name": "FTC (Privacy & Identity Protection) & CARU / BBB National Programs",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy"
+  },
+  {
+   "name": "U.S. Treasury/IRS (FSTC program) & EdChoice",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+  },
+  {
+   "name": "MacKenzie Price & Joe Liemandt (Alpha / 2HL)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": "https://2hourlearning.com/founder/"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": false
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": false
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Channel/message:",
+    "category": "Knowledge Tree",
+    "factCount": 10
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Cool/motivation:",
+    "category": "Knowledge Tree",
+    "factCount": 8
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Identification:",
+    "category": "Knowledge Tree",
+    "factCount": 10
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Conversion/retention:",
+    "category": "Knowledge Tree",
+    "factCount": 9
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Legality/financing:",
+    "category": "Knowledge Tree",
+    "factCount": 9
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Best-path/precedent:",
+    "category": "Knowledge Tree",
+    "factCount": 11
+   },
+   {
+    "id": "s0",
+    "type": "spov",
+    "tier": 3,
+    "label": "Make the Challenge the LEAD kid-facing demand generator (the candidate funnel spine): one ",
+    "num": 0,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Alpha GTM — The Unified BrainLift: Make the Challenge the Spine of the Funnel"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s0",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 6,
+  "facts": 57,
+  "insights": 0,
+  "spovs": 1,
+  "experts": 13,
+  "tiers": {
+   "Candidate": 1
+  }
+ },
+ "children": [],
+ "parent": null
+}

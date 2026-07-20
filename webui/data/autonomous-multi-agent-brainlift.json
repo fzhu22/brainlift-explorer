@@ -1,0 +1,989 @@
+{
+ "slug": "autonomous-multi-agent-brainlift",
+ "folder": "autonomous-multi-agent-brainlift",
+ "title": "Can Autonomous Multi-Agent AI Systems Produce a Full DOK 1-4 BrainLift?",
+ "headline": "A BrainLift about BrainLifts: produced end-to-end by a panel of specialized AI agents (researchers, synthesizer, skeptic, red-teamer, domain experts, impact-tester, editor) with no human authoring the content - to test whether that is even possible.",
+ "owners": "- Autonomous multi-agent BrainLift system (Cursor subagents) - Role roster: 4 researchers (advocate / adversary / cartographer / frontier-scout), synthesizer, spov-generator, skeptic-validator, red-teamer, 2 domain-expert personas (cognitive scientist; MAS practitioner), spov-impact-tester, editor. - Human role: architecture and conventions only (see \"the lifecycle caveat\" in SPOV reasoning and DOK 3 Insight 7). No human wrote the facts, insights, or POVs below.",
+ "purpose": {
+  "northStar": "Determine, from current evidence, whether a system of specialized AI agents operating without human intervention at runtime can autonomously produce a complete BrainLift across all four Depth-of-Knowledge levels - including genuinely spiky, defensible DOK 4 Points of View - and, if so, under what architectural conditions. The North Star is not \"is AI smart enough?\" but \"what must be true of the system for its output to earn the DOK 3/DOK 4 labels?\"",
+  "inScope": [
+   "Evidence on autonomous/multi-agent systems producing DOK 1-4-equivalent outputs.",
+   "Multi-agent debate (MAD): when it helps, when it fails, and why.",
+   "The conditions (heterogeneity, verification, role design, calibrated disagreement) under which autonomous spiky-POV generation is or is not credible.",
+   "The validation problem for opinion/strategy SPOVs that lack ground truth."
+  ],
+  "outOfScope": [
+   "Advocacy for any product or framework.",
+   "A general theory of machine consciousness or AGI timelines.",
+   "Domains with clean external ground truth (wet-lab science, formal proofs) except as contrast cases.",
+   "Claims about specific closed systems whose architecture is undisclosed and unverifiable (e.g., Zochi)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "A: Autonomous discovery - can agents generate validated novelty without humans?",
+   "sources": [
+    {
+     "name": "Co-Scientist (Gottweis et al., DeepMind, Nature 2026)",
+     "facts": [
+      "role-specialized multi-agent system on Gemini (Generation/Reflection/Ranking/Evolution/Proximity/Meta-review)",
+      "\"generate, debate, evolve\" + Elo tournament",
+      "produced in-vitro-validated AML and liver-fibrosis hypotheses",
+      "recapitulated an unpublished gene-transfer mechanism",
+      "majority of compute on verification."
+     ],
+     "summary": "the strongest proof a no-runtime-human agent panel can yield externally validated novelty - in a domain with a falsifier.",
+     "links": [
+      "https://www.nature.com/articles/s41586-026-10644-y"
+     ],
+     "subcategory": "Success existence-proofs.",
+     "id": "src-0-0"
+    },
+    {
+     "name": "SciAgents (Ghafarollahi & Buehler, Advanced Materials 2025)",
+     "facts": [
+      "Ontologist/Scientist-1/Scientist-2/Critic roles grounded in knowledge graphs",
+      "produced a new biocomposite",
+      "\"surpasses human-driven methods.\""
+     ],
+     "summary": "success attributed to curated external grounding, not debate alone.",
+     "links": [
+      "https://arxiv.org/abs/2409.05556"
+     ],
+     "subcategory": "Success existence-proofs.",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Sakana AI Scientist v1/v2 (2024-25)",
+     "facts": [
+      "end-to-end idea->paper at <$15",
+      "one of three manuscripts passed an ICLR-workshop review (6.33), then withdrawn",
+      "the other two rejected."
+     ],
+     "summary": "a real autonomy milestone, but fragile and inconsistent.",
+     "links": [
+      "https://arxiv.org/abs/2408.06292"
+     ],
+     "subcategory": "Success existence-proofs.",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Si et al. (Stanford 2024) + Ideation-Execution Gap (ICLR 2026)",
+     "facts": [
+      "LLM ideas judged more novel than experts (p<0.05) but cannot self-evaluate",
+      "after execution, LLM-idea scores drop significantly more than human ideas."
+     ],
+     "summary": "pre-execution novelty does not survive contact with reality.",
+     "links": [
+      "https://arxiv.org/abs/2409.04109"
+     ],
+     "subcategory": "Success existence-proofs.",
+     "id": "src-0-3"
+    }
+   ]
+  },
+  {
+   "name": "B: Multi-agent debate - does collaboration improve reasoning?",
+   "sources": [
+    {
+     "name": "Du et al. (MIT, ICML 2024)",
+     "facts": [
+      "GSM8K 77->85%, MMLU 64->71%",
+      "converges on one answer, drops contested facts",
+      "heterogeneous Bard+ChatGPT 17/20 vs 11/14 solo."
+     ],
+     "summary": "debate improves factual accuracy via convergence.",
+     "links": [
+      "https://arxiv.org/abs/2305.14325"
+     ],
+     "subcategory": "Debate helps.",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Stanford \"swarm tax\"",
+     "facts": [
+      "under equal token budgets, single agents match/beat five MAS architectures",
+      "gains attributed to compute, not architecture."
+     ],
+     "summary": "the multi-agent \"advantage\" may be a compute artifact.",
+     "links": [],
+     "subcategory": "Debate helps.",
+     "id": "src-1-1"
+    },
+    {
+     "name": "\"Talk Isn't Always Cheap\" / \"The Cost of Consensus\" (2026)",
+     "facts": [
+      "group accuracy often declines over rounds",
+      "stronger agents flip to match weaker peers",
+      "homogeneous debate shows up to 85.5% modal adoption (32B preliminary 95.4%)",
+      "isolated self-correction beats unguided debate at 2-3x lower token cost."
+     ],
+     "summary": "more debate can make a group worse and costs more.",
+     "links": [
+      "https://arxiv.org/html/2605.00914"
+     ],
+     "subcategory": "Debate helps.",
+     "id": "src-1-2"
+    }
+   ]
+  },
+  {
+   "name": "C: Diversity, conformity, and the validity of consensus",
+   "sources": [
+    {
+     "name": "\"Scaling Sameness\" / generative monoculture",
+     "facts": [
+      "~60% error correlation across 350+ models",
+      "same/similar base models share blind spots."
+     ],
+     "summary": "more agents != more diversity; consensus can be shared error.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-2-0"
+    },
+    {
+     "name": "multi-agent sycophancy/conformity studies",
+     "facts": [
+      "correct->incorrect flips 44-98%",
+      "\"When Consensus Is Not Correctness\" - agreement endogenous to the protocol (\"manufactured overconfidence\")."
+     ],
+     "summary": "agreement is not a calibrated correctness signal.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-2-1"
+    },
+    {
+     "name": "Liang et al. Degeneration-of-Thought (EMNLP 2024)",
+     "facts": [
+      "confident agents can't self-correct",
+      "MAD helps only with calibrated \"tit-for-tat\" disagreement (over-disagreement ~0.988 polarizes)."
+     ],
+     "summary": "there is a narrow band of productive disagreement.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-2-2"
+    }
+   ]
+  },
+  {
+   "name": "D: The validation gap",
+   "sources": [
+    {
+     "name": "LLM-as-a-Judge surveys + Berkeley MAST",
+     "facts": [
+      "judges gameable/unreliable",
+      "MAST catalogs 14 failure modes (κ=0.88) clustered on verification."
+     ],
+     "summary": "internal AI judgment is untrustworthy alone; failures cluster on verification.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Co-Scientist verification budget + Anthropic Citation Agent",
+     "facts": [
+      "Co-Scientist spends most compute checking ChEMBL/UniProt",
+      "Anthropic runs a separate Citation Agent."
+     ],
+     "summary": "working systems anchor to external ground truth.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "E: Frontier/industry practice",
+   "sources": [
+    {
+     "name": "Anthropic multi-agent research system (2025)",
+     "facts": [
+      "orchestrator-worker",
+      "+90.2% vs single-agent Opus 4",
+      "~15x tokens",
+      "tokens explain ~80% of variance",
+      "early \"50 subagents\" bug fixed by prompt engineering."
+     ],
+     "summary": "parallelize thinking + serialize the artifact, at high compute cost and with human-engineered guardrails.",
+     "links": [
+      "https://www.anthropic.com/engineering/multi-agent-research-system"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Cognition (2025 \"Don't Build Multi-Agents\" -> 2026 \"What's Actually Working\")",
+     "facts": [
+      "2025 - parallel agents fragile, conflicting implicit decisions",
+      "2026 - keep writes single-threaded, agents add intelligence not actions."
+     ],
+     "summary": "convergence on \"parallelize thinking, serialize the artifact.\"",
+     "links": [
+      "https://cognition.ai/blog/dont-build-multi-agents"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    },
+    {
+     "name": "Gartner (June 2025)",
+     "facts": [
+      ">40% of agentic AI projects canceled by 2027",
+      "models lack maturity for autonomous complex goals",
+      "widespread \"agent washing.\""
+     ],
+     "summary": "at market scale, autonomous-agent complexity mostly fails to deliver.",
+     "links": [
+      "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+     ],
+     "subcategory": "",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "F: Conceptual frameworks",
+   "sources": [
+    {
+     "name": "Webb's Depth of Knowledge",
+     "facts": [
+      "four levels (recall",
+      "skill/concept",
+      "strategic",
+      "extended thinking)",
+      "measures complexity of thought, not difficulty",
+      "DOK 4 has no single ground-truth answer."
+     ],
+     "summary": "the ladder this whole document climbs; DOK 4's lack of ground truth is constitutive, not accidental.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-5-0"
+    },
+    {
+     "name": "Wes Kao, Spiky POV",
+     "facts": [
+      "a debatable, defensible, advocacy-oriented stance",
+      "explicitly not contrarian-for-its-own-sake."
+     ],
+     "summary": "spikiness requires sustained, defensible disagreement - the opposite of consensus.",
+     "links": [],
+     "subcategory": "",
+     "id": "src-5-1"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Surprise is not quality; replace empirical execution with an argumentative proxy",
+   "text": "LLM \"novelty\" is an inductivist signal (statistical surprise vs a corpus), not Deutsch's \"hard-to-vary\" explanatory creativity; it collapses on empirical execution (Ideation-Execution Gap). An SPOV is never empirically executed, so the missing step must be reconstructed as red-team survival + impact-test shift + complete evidence trace. (Si 2024; Ideation-Execution Gap; AI Scientist false-novelty; Deutsch.)",
+   "tags": [],
+   "restsOn": "Si 2024; Ideation-Execution Gap; AI Scientist false-novelty; Deutsch.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3",
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Convergence is a feature at DOK 1-2 and fatal at DOK 4",
+   "text": "The machinery that improves facts (converge, drop contested claims) destroys spikiness (sycophancy 44-98%; diversity collapse). Use two oppositely-configured subgraphs; agreement among same-lineage models fails the independence/Condorcet condition. (Du et al.; sycophancy data; diversity collapse; Anthropic; Condorcet.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-2-1",
+    "src-4-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "An SPOV = ground-truthable base + constitutively-debatable leap; validation shifts modality",
+   "text": "Success cases anchor to external ground truth; an SPOV's base is checkable, its leap is meant to be debatable (Webb). Evidence-ground the base, adversarially test the leap, optionally attach a falsifiable dated prediction. The residual difficulty is a cognition problem (weak critics), not missing data. (Co-Scientist; Anthropic Citation Agent; MAST; Webb; superforecasting.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-0-0",
+    "src-4-1",
+    "src-4-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Heterogeneity reduces correlated error, which is orthogonal to spikiness",
+   "text": "~60% error correlation means correlated consensus is shared error in confident costume; but decorrelation alone does not create a stance. The hard inputs are evidence diversity and stance diversity; model-family diversity is one (not the cheapest) decorrelation lever, alongside tool/grounding asymmetry, prompt-induced stance, and temperature. (Scaling Sameness; \"When Consensus Is Not Correctness\"; Du et al.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-1-2"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "The real lesson is \"separate divergence from commitment,\" not \"labs agree.\"",
+   "text": "Anthropic and Cognition use parallel workers + single writer + separate verifier (not adversarial debate), and disagreed in 2025 before a narrow 2026 convergence. \"Convergence = truth\" is itself the herd fallacy; the durable signal is the mechanism plus single-writer + durable state (checkpointing) as the recoverable topology. (Anthropic; Cognition 2025/2026; MAST.)",
+   "tags": [],
+   "restsOn": "Anthropic; Cognition 2025/2026; MAST.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-4-1",
+    "src-4-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "\"More agents helps\" is really \"a verification-and-context budget helps.\"",
+   "text": "Swarm tax: single agents match MAS at equal budget; Co-Scientist's gains track verification compute; Anthropic: tokens explain ~80% of variance. Roles are how you spend that budget across context windows. Corroboration is asymmetric: compute buys criticism, not conjecture - so defensibility rises with spend while spikiness plateaus. (Swarm tax; Co-Scientist; Anthropic; sparse-topology.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-1-1",
+    "src-4-0",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "\"No human in the loop\" is runtime-only; compiled human knowledge migrated into topology/state/checkpoints/verifiers",
+   "text": "Every autonomous success embeds heavy pre-frozen design. Testable corollary: required pre-frozen architecture is inversely proportional to external-verifier strength - opinion domains owe the most scaffolding. Cap: you cannot compile in a conjecture you have not yet had, so scaffolding bounds defensibility, not the creative leap. (Gartner; Co-Scientist/SciAgents; Anthropic.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-4-2",
+    "src-0-1",
+    "src-4-0",
+    "src-0-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Candidate",
+   "assertion": "A uniformly-configured multi-agent pipeline is structurally incapable of producing both reliable facts and spiky POVs - you must build two oppositely-tuned machines and bolt them together.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "The convergence that makes multi-agent debate good at facts - agents converge and drop contested claims (Du et al.: GSM8K 77%->85%) - is the same force that destroys spikiness, via sycophancy/conformity (correct->incorrect flips of 44-98%) and diversity collapse (~60% error correlation across 350+ models). One global configuration cannot simultaneously seek and suppress consensus. So the system must split: a DOK 1-2 layer that reconciles agents against external evidence/sources (not against each other - \"The Cost of Consensus\" finds isolated source-grounded self-correction beats unguided homogeneous debate even on facts), and a DOK 4 layer that is high-temperature, isolated-context, and adversarially prompted (Anthropic: subagents work best knowing \"almost nothing\" about each other), with DOK 3 insight-generation as a deliberate divergence-then-evidence-check handoff. The recoverable backbone is parallel workers + a single writer + a separate verifier. Implication: most \"multi-agent brainstorming\" tools are mis-configured for their hardest job.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "spikiness PASS; red-team FIXABLE->hardened (lower layer = source-grounded reconciliation); impact test COLD \"one diverse-agent debate + judge for everything\" -> INFORMED \"two oppositely-configured machines; evidence-grounded isolated self-correction for facts\" (medium -> medium-high; changed: yes, strong). Draws on Insights 2, 5.",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Candidate",
+   "assertion": "An autonomous system should refuse to accept an empirically-contingent SPOV unless it commits to a concrete, dated, falsifiable prediction - manufacturing the external referee that opinion domains otherwise lack.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Every verified case of AI producing high-order output (Co-Scientist, SciAgents) works because an external falsifier exists; opinion SPOVs have none and LLM-as-judge is gameable. But an SPOV decomposes into a ground-truthable factual base (automatically checkable - exactly what Anthropic's separate Citation Agent does) and a constitutively-debatable leap whose debatability is the goal, not a defect (Webb: DOK 4 has no ground-truth answer; if a referee could settle it, it would fail the spikiness test). The prescriptive move: force the leap to stake a dated, falsifiable prediction so that superforecasting/Brier scoring/prediction markets supply a delayed referee; purely normative SPOVs must instead name the observable they would accept as disconfirming. This converts \"we can't validate opinions\" into a design rule - and a dated bet is spikier than a vague stance. Caveat: tournament scoring rules are gameable, so the prediction is a forcing device, not a perfect oracle.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "spikiness PASS (scoped to empirical/normative split); red-team FIXABLE->scoped; impact test COLD already reached \"validation shifts to defensibility\" (near-consensus) but INFORMED shifted on the acceptance gate (\"refuse SPOVs that won't stake a dated prediction\") (changed: yes, partial-but-real - the gate is the spiky delta). Draws on Insights 1, 3.",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Candidate",
+   "assertion": "When same-lineage agents agree, treat the agreement as low-weight and worth investigating - not as corroboration - and reward instead the claims that survive decorrelated disagreement.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Agreement boosts confidence only for independent voters (Condorcet); ~60% inter-model error correlation across 350+ models means same-base agents grossly violate independence, producing \"manufactured overconfidence\" (terminal confidence has ~17x smaller variance than accuracy). Crucially, the discount is error-type-specific: same-model agreement corroborates against stochastic/variance error (this is why self-consistency sampling works) but carries near-zero weight against shared/bias error. So a system should discount consensus in proportion to estimated inter-agent error correlation (toward a correlated floor, not to zero) and treat survival of heterogeneous, different-family, adversarially-prompted disagreement as the real positive signal. Implication: architect for decorrelation and instrument the pipeline to detect and discount correlated agreement.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "spikiness PASS (with correlation-proportional discount); red-team FIXABLE->hardened (bias vs variance scoping); impact test COLD \"consensus helps a bit, discount for shared biases\" -> INFORMED \"separate variance from bias error; reward decorrelated survival; quantitative correlation floor\" (medium -> medium-high; changed: yes, strong; \"defect signal\" softened to \"low-weight / investigate\"). Draws on Insights 2, 4, 5.",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    2,
+    4,
+    5
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "Yilun Du",
+   "who": "researcher (MIT/Google), lead author of multi-agent debate (\"society of minds\")",
+   "focus": "whether multiple LLM instances debating improves reasoning/factuality",
+   "whyFollow": "his results are the strongest evidence FOR debate and the basis for Insight 2's \"convergence helps facts.\"",
+   "where": "https://yilundu.github.io/"
+  },
+  {
+   "name": "Walden Yan",
+   "who": "co-founder, Cognition (Devin)",
+   "focus": "why naive multi-agent systems are fragile, and which narrow patterns actually ship",
+   "whyFollow": "the \"Don't Build Multi-Agents\" (2025) -> \"What's Actually Working\" (2026) evolution anchors SPOV 1's topology",
+   "where": "https://cognition.ai/blog/dont-build-multi-agents"
+  },
+  {
+   "name": "Anthropic Research/Engineering team",
+   "who": "authors of the multi-agent research system writeup",
+   "focus": "orchestrator-worker architecture, parallel subagents, separate Citation Agent, token economics",
+   "whyFollow": "empirical source for \"parallel workers + single writer + separate verifier\" and \"tokens explain ~80% of variance.\"",
+   "where": "https://www.anthropic.com/engineering/multi-agent-research-system"
+  },
+  {
+   "name": "Juraj Gottweis & Vivek Natarajan (Co-Scientist team)",
+   "who": "Google DeepMind/Research",
+   "focus": "multi-agent scientific hypothesis generation with self-play debate + Elo tournament + heavy verification, lab-validated",
+   "whyFollow": "the strongest existence proof of autonomous high-order output - and of verification-heavy compute (Insights 3, 6)",
+   "where": "https://www.nature.com/articles/s41586-026-10644-y"
+  },
+  {
+   "name": "Chenglei Si & Tatsunori Hashimoto",
+   "who": "Stanford",
+   "focus": "LLM research ideation vs experts, and the ideation-execution gap",
+   "whyFollow": "source of \"novelty is real pre-execution but collapses on execution\" (Insight 1)",
+   "where": "https://noviscl.github.io/"
+  },
+  {
+   "name": "Markus Buehler & Alireza Ghafarollahi (SciAgents)",
+   "who": "MIT",
+   "focus": "knowledge-graph-grounded multi-agent hypothesis generation (Ontologist/Scientist/Critic roles)",
+   "whyFollow": "shows role specialization + curated external substrate producing novel results (Insights 3, 7)",
+   "where": "https://lamm.mit.edu/"
+  },
+  {
+   "name": "David Deutsch / Noam Chomsky (philosophy-of-knowledge lens)",
+   "who": "physicist; linguist",
+   "focus": "knowledge grows by conjecture-and-criticism; good explanations are \"hard to vary\"; statistical engines lack counterfactual-causal reasoning",
+   "whyFollow": "reframes \"novelty\" as explanatory creativity, sharpening Insights 1 and 6",
+   "where": "https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html"
+  },
+  {
+   "name": "Anushree Verma (Gartner)",
+   "who": "Senior Director Analyst",
+   "focus": "agentic-AI maturity, \"agent washing,\" project cancellation forecast",
+   "whyFollow": "the market-level reality check behind Insight 7 (\"no human in the loop\" failures)",
+   "where": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "Can a system of specialized AI agents, operating without human intervention, autonomously produce a complete BrainLift across DOK 1-4 - including validated, genuinely spiky DOK 4 Spiky POVs?",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Co-Scientist (Gottweis et al., DeepMind, Nature 2026)",
+    "category": "A: Autonomous discovery - can agents generate validated novelty without humans?",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "SciAgents (Ghafarollahi & Buehler, Advanced Materials 2025)",
+    "category": "A: Autonomous discovery - can agents generate validated novelty without humans?",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Sakana AI Scientist v1/v2 (2024-25)",
+    "category": "A: Autonomous discovery - can agents generate validated novelty without humans?",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Si et al. (Stanford 2024) + Ideation-Execution Gap (ICLR 2026)",
+    "category": "A: Autonomous discovery - can agents generate validated novelty without humans?",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Du et al. (MIT, ICML 2024)",
+    "category": "B: Multi-agent debate - does collaboration improve reasoning?",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Stanford \"swarm tax\"",
+    "category": "B: Multi-agent debate - does collaboration improve reasoning?",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "\"Talk Isn't Always Cheap\" / \"The Cost of Consensus\" (2026)",
+    "category": "B: Multi-agent debate - does collaboration improve reasoning?",
+    "factCount": 4
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "\"Scaling Sameness\" / generative monoculture",
+    "category": "C: Diversity, conformity, and the validity of consensus",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "multi-agent sycophancy/conformity studies",
+    "category": "C: Diversity, conformity, and the validity of consensus",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Liang et al. Degeneration-of-Thought (EMNLP 2024)",
+    "category": "C: Diversity, conformity, and the validity of consensus",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "LLM-as-a-Judge surveys + Berkeley MAST",
+    "category": "D: The validation gap",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Co-Scientist verification budget + Anthropic Citation Agent",
+    "category": "D: The validation gap",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Anthropic multi-agent research system (2025)",
+    "category": "E: Frontier/industry practice",
+    "factCount": 5
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Cognition (2025 \"Don't Build Multi-Agents\" -> 2026 \"What's Actually Working\")",
+    "category": "E: Frontier/industry practice",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Gartner (June 2025)",
+    "category": "E: Frontier/industry practice",
+    "factCount": 3
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Webb's Depth of Knowledge",
+    "category": "F: Conceptual frameworks",
+    "factCount": 6
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Wes Kao, Spiky POV",
+    "category": "F: Conceptual frameworks",
+    "factCount": 2
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Surprise is not quality; replace empirical execution with an argumentative proxy",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Convergence is a feature at DOK 1-2 and fatal at DOK 4",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "An SPOV = ground-truthable base + constitutively-debatable leap; validation shifts modality",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Heterogeneity reduces correlated error, which is orthogonal to spikiness",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "The real lesson is \"separate divergence from commitment,\" not \"labs agree.\"",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"More agents helps\" is really \"a verification-and-context budget helps.\"",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"No human in the loop\" is runtime-only; compiled human knowledge migrated into topology/state/checkpoints/verifiers",
+    "num": 7
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "A uniformly-configured multi-agent pipeline is structurally incapable of producing both re",
+    "num": 1,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "An autonomous system should refuse to accept an empirically-contingent SPOV unless it comm",
+    "num": 2,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "When same-lineage agents agree, treat the agreement as low-weight and worth investigating ",
+    "num": 3,
+    "spovTier": "Candidate"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Can a system of specialized AI agents, operating without human intervention, autonomously produce a complete BrainLift across DOK 1-4 - including validated, genuinely spiky DOK 4 Spiky POVs?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-3",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-4-2",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i7"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i5",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 17,
+  "facts": 50,
+  "insights": 7,
+  "spovs": 3,
+  "experts": 8,
+  "tiers": {
+   "Candidate": 3
+  }
+ },
+ "children": [],
+ "parent": null
+}

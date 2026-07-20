@@ -1,0 +1,1068 @@
+{
+ "slug": "lumosity-success-paradox",
+ "folder": "lumosity-success-paradox",
+ "title": "How Lumosity Won With a Mediocre Product: A BrainLift on the Success Paradox",
+ "headline": "Lumosity sold a believable, measurable feeling of a sharper mind — and thrived until its claims outran its evidence.",
+ "owners": "Autonomous multi-agent BrainLift system (fast mode). Produced end-to-end by a cross-family panel: six Sonar-backed researchers (foundations / advocate / adversary / cartographer / frontier / edge), a citation gate, a synthesizer, an isolated four-critic round (skeptic + red-teamer + a cognitive-science domain expert + a production-operator domain expert), a spov-generator, two cold spikiness-testers on different model families with two blind decoys, a red-teamer crux round, and a citation-checker crux verification. Humans set the panel and conventions only. Frame: market, intensity moderate. A",
+ "purpose": {
+  "northStar": "Explain, in transferable mechanisms, how Lumosity became a category-defining subscription business (tens of millions of members, $23.7M revenue as early as 2012, >$70M raised) despite a product whose core promise — that brain games make you generally smarter or stave off decline — is contradicted by the strongest science (Owen 2010; Simons 2016) and was formally sanctioned by the FTC in 2016 ($2M paid, $50M suspended). The goal is not to admire the trick but to extract what a builder can ethically reuse.",
+  "inScope": [
+   "The commercial engine: how a \"credence good\" (a benefit the buyer cannot verify) is sold; the role of belief/expectation; the engagement and measurement design (streaks, the Lumosity Performance Index); freemium acquisition and subscription monetization; the regulatory boundary that both enabled and punished the business; and what each mechanism implies as a concrete, buildable feature for a founder building a consumer self-improvement app."
+  ],
+  "outOfScope": [
+   "Whether cognitive training ever produces far transfer (treated as contested and largely unsupported — it is the input to this analysis, not the question); Lumosity's internal financials beyond public figures (its scale numbers are company claims); clinical/DTx product design (the LumosityRx FDA path is discussed only as a strategy example, not verified as a commercial success)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Category: Commercial success and scale",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Lumosity reported $23.7M revenue in 2012, reached 50M users by 2013, and had raised more than $70M by 2013.",
+      "By the mid-2010s it reported roughly 67M registered users, 30M app downloads, and 2B games played.",
+      "The current company page claims 100M+ members and 8B+ gameplays; this is a company claim, not audited active-user or revenue data."
+     ],
+     "summary": "Link to source: https://www.inc.com/magazine/201312/robin-schatz/from-research-lab-to-market-leader-in-no-time.html",
+     "links": [
+      "https://www.inc.com/magazine/201312/robin-schatz/from-research-lab-to-market-leader-in-no-time.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Efficacy, scientific contest, and the FTC boundary",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "In 11,430 adults, six weeks of online brain training improved trained tasks but produced no generalized improvement or transfer to untrained tasks (Owen et al., 2010).",
+      "Reviews found robust trained-task and some near-transfer gains but little convincing evidence of far transfer or everyday cognitive benefit (Simons et al., 2016; Melby-Lervåg et al., 2016).",
+      "A meta-analysis reported a small significant fluid-intelligence effect from n-back training, preserving a genuine scientific qualification rather than a blanket \"nothing works\" conclusion (Au et al., 2015).",
+      "The FTC settled deceptive-advertising charges in 2016: Lumos paid $2M under a suspended $50M judgment and must substantiate specified cognition and health claims with competent scientific evidence."
+     ],
+     "summary": "Link to source: https://doi.org/10.1177/1529100616661983",
+     "links": [
+      "https://doi.org/10.1177/1529100616661983"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Credence goods, expectancy, and perceived benefit",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Credence goods are goods whose quality buyers cannot readily determine even after purchase; seller-supplied information can therefore shape demand (Darby & Karni, 1973).",
+      "Identical one-hour cognitive training produced a 5-10-point IQ-test improvement only among participants recruited with suggestive cognitive-enhancement language (Foroughi et al., 2016).",
+      "Lumosity's industry-funded RCT reported a small aggregate assessment advantage and a small self-reported cognition/emotional advantage over crossword controls, alongside ~50% attrition and employee-stock conflicts (Hardy et al., 2015).",
+      "Efficacy expectations shape whether people begin, persist with, and exert effort in coping behavior (Bandura, 1977)."
+     ],
+     "summary": "Link to source: https://doi.org/10.1073/pnas.1601243113",
+     "links": [
+      "https://doi.org/10.1073/pnas.1601243113"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Engagement and behavioral design",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Progress toward a reward increases purchase frequency, persistence, retention, and reengagement (Kivetz et al., 2006).",
+      "Artificially endowed progress increased completion despite leaving the same real work remaining (Nunes & Drèze, 2006).",
+      "Competence feedback can support intrinsic motivation when users retain autonomy; expected performance-contingent rewards can undermine it (Ryan & Deci, 2000).",
+      "Lumosity uses daily workouts, adaptive challenges, an LPI score, badges, and visible streaks (Lumos Labs, 2025-26)."
+     ],
+     "summary": "Link to source: https://doi.org/10.1509/jmkr.43.1.39",
+     "links": [
+      "https://doi.org/10.1509/jmkr.43.1.39"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Learning-science tension (felt fluency vs durable transfer)",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Information available during study can make people feel more competent than later testing warrants (Koriat & Bjork, 2005).",
+      "Conditions that speed immediate acquisition can harm long-term retention and transfer, while \"desirable difficulties\" can reverse this (Bjork, 1994).",
+      "Gamification improved physical activity versus active non-gamified controls (g=0.42), but the effect attenuated to g=0.15 by a ~14-week mean follow-up (Mazeas et al., 2022).",
+      "Gamification's educational effect varies sharply by design (g=0.822 overall, I²=94%); mechanics-plus-dynamics-and-esthetics (g=1.285) far outperformed mechanics alone (g=0.533) (Li et al., 2023)."
+     ],
+     "summary": "Link to source: https://doi.org/10.2196/26779",
+     "links": [
+      "https://doi.org/10.2196/26779"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Acquisition and onboarding",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Lumosity bought hundreds of cognition-, memory-, dementia-, and Alzheimer's-related search keywords and advertised across TV, radio, streaming, email, social, and content channels (FTC, 2016).",
+      "Estimated early-2015 TV airtime was approximately $11.8M (STAT, 2016).",
+      "A five-page pre-registration survey reduced raw sign-ups but produced about 10% higher subscription among completers and longer retention (First Round Review, 2015).",
+      "Onboarding let users play before encountering a progressively stronger paywall (First Run UX)."
+     ],
+     "summary": "Link to source: https://review.firstround.com/how-lumosity-spiked-active-users-10-with-complexity-not-simplicity/",
+     "links": [
+      "https://review.firstround.com/how-lumosity-spiked-active-users-10-with-complexity-not-simplicity/"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Monetization and subscription mechanics",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Lumosity combines a limited free tier with paid access to the full game library and progress tools via monthly, annual, multi-year, and lifetime plans, including auto-renewal (Lumosity).",
+      "The App Store lists Premium options including $11.99 monthly and multiple higher annual-term SKUs (Apple App Store, 2026).",
+      "In a ~2M-reader experiment, half of automatic-renewal takers continued at full price while rarely using the service; auto-renewal raised medium-run revenue but was revenue-equivalent to auto-cancel after one year and yielded fewer subscribers (Sahni et al., 2024)."
+     ],
+     "summary": "Link to source: https://doi.org/10.25740/sv488gs4209",
+     "links": [
+      "https://doi.org/10.25740/sv488gs4209"
+     ],
+     "subcategory": "",
+     "id": "src-6-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Regulatory pivot and second act",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "After the FTC action, estimated TV spend fell from roughly $11.8M to $541K; app users and downloads declined, and Peak overtook Lumosity in spring 2016 (STAT, 2016).",
+      "The consumer product now states it is not intended to diagnose, treat, cure, or prevent disease (Lumos Labs).",
+      "LumosityRx received FDA 510(k) clearance for improving attention in adults aged 22-55 with ADHD; the company-reported GAMES study enrolled 560 people across 13 sites and reported a 44.2% clinically meaningful attention-gain figure (Fierce Biotech, 2025)."
+     ],
+     "summary": "Link to source: https://www.fiercebiotech.com/medtech/fda-clears-lumos-labs-prescription-digital-therapy-treat-adhd-adults",
+     "links": [
+      "https://www.fiercebiotech.com/medtech/fda-clears-lumos-labs-prescription-digital-therapy-treat-adhd-adults"
+     ],
+     "subcategory": "",
+     "id": "src-7-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Competition, timing, and category formation",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "The digital brain-health market expanded alongside smartphone adoption and rising demand for proactive brain-health management (SharpBrains, 2012).",
+      "Competing products occupied distinct positions: Peak pursued subscription puzzle engagement, Elevate earned platform prestige (Apple iPhone App of the Year 2014), and BrainHQ is tied to targeted-training research including ACTIVE (Edwards et al., 2017: 29% lower dementia risk at 10 years in the speed-training arm).",
+      "Duolingo shows a large habit product can keep core content free and monetize paid features; about 9% of its MAUs were paid subscribers in 2025 on $1.04B revenue (Duolingo 10-K).",
+      "Edward Awh publicly argues brain games do not change native cognitive capacity, while Henry Mahncke publicly argues targeted exercises now have sufficient evidence — attributed competing positions, not settled facts."
+     ],
+     "summary": "Link to source: https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/duol-20251231.htm",
+     "links": [
+      "https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/duol-20251231.htm"
+     ],
+     "subcategory": "",
+     "id": "src-8-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "In a self-improvement credence good, belief is a product input — but to effort and persistence, not to proven cognitive ",
+   "text": "In a self-improvement credence good, belief is a product input — but to effort and persistence, not to proven cognitive change. Because the user cannot observe counterfactual improvement, a credible theory-of-change shapes how hard they try, how they read noisy scores, and whether they persist. Foroughi shows framing alone shifted a single-session score (an acute contamination of measurement, not a durable therapeutic loop); Bandura explains why efficacy beliefs still drive the effort that becomes retention. This bridges credence-good economics, placebo/expectancy science, and advertising law. [Darby & Karni 1973; Foroughi 2016; Bandura 1977; FTC 2016] Value: 74",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-8-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Lumosity's loop optimizes felt progress — which is real but narrow — while users over-infer the general benefit",
+   "text": "Lumosity's loop optimizes felt progress — which is real but narrow — while users over-infer the general benefit. Three distinct layers must be kept apart: trained-task performance (real and measurable), metacognitive overgeneralization (the fluent rising score makes users infer global gains the evidence denies), and far transfer (unsupported). The retention engine runs on the first two. This bridges behavioral design, learning-science metacognition, and cognitive-transfer evidence. [Kivetz 2006; Nunes & Drèze 2006; Koriat & Bjork 2005; Owen 2010; Melby-Lervåg 2016] Value: 90",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-0",
+    "src-3-0",
+    "src-4-0",
+    "src-8-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "A single proprietary score is a proof-surface that manufactures the observability a credence good lacks — and its commer",
+   "text": "A single proprietary score is a proof-surface that manufactures the observability a credence good lacks — and its commercial power does not require diagnostic validity. One ascending, personally-benchmarked number converts scattered play into a legible object to monitor and pay for; it is legitimate only if its construct is disclosed and semantically fenced from transfer/health claims, otherwise it is quantified credibility signaling. This bridges information economics, self-quantification/gamification, and measurement validity. [Darby & Karni 1973; Kivetz 2006; Simons 2016] Value: 80",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Auto-renew inertia is a temporary revenue source in a credence good — it repels sophisticated buyers and collapses when ",
+   "text": "Auto-renew inertia is a temporary revenue source in a credence good — it repels sophisticated buyers and collapses when trust breaks. Auto-renewal is revenue-equivalent to auto-cancel within a year, yields fewer subscribers, and deters a quarter to a third of sophisticated consumers; layered on unverifiable benefit, it invites the cancellation complaints and enforcement that eventually cost more than the inertia earned. This bridges subscription-default economics, credence-good asymmetry, and trust/regulation. [Sahni 2024; Darby & Karni 1973; FTC 2016] Value: 74",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-6-0",
+    "src-8-0",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Lumosity's FDA pivot is a warrant-structure migration, not a marketing upgrade — match claim scope to evidence scope, or",
+   "text": "Lumosity's FDA pivot is a warrant-structure migration, not a marketing upgrade — match claim scope to evidence scope, or pay the tax. The consumer liability was claiming verified-good outcomes under credence-good observability; LumosityRx re-indexed the warrant to a narrow population, endpoint, and trial. This is a strategic fork (bounded wellness vs a narrow clinical indication), never the broad-consumer-enhancement middle. This bridges regulation/clinical evidence, the efficacy controversy, and business-model strategy. [FTC 2016; LumosityRx 510(k); Owen/Simons vs ACTIVE] Value: 78",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Lumosity's post-FTC decline suggests the old engine was acquisition-amplified, not a self-sustaining retention moat",
+   "text": "Lumosity's post-FTC decline suggests the old engine was acquisition-amplified, not a self-sustaining retention moat. When claims and ad spend were restricted, users and downloads fell and a competitor overtook it — so momentum depended materially on a claim-heavy paid-distribution narrative. The transferable discipline is to measure organic retention net of claim-driven acquisition before copying anyone's mechanics. This bridges paid-acquisition economics, the post-enforcement natural experiment, and habit architecture. [FTC 2016; STAT 2016; First Round 2015] Value: 70",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-7-0",
+    "src-5-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "The credence-good edge is a decaying asset — you are selling into temporary information asymmetry, and the market eventu",
+   "text": "The credence-good edge is a decaying asset — you are selling into temporary information asymmetry, and the market eventually learns. Lumosity's peak exploited a window when \"brain training\" was novel and buyers could not yet discount the claims; the FTC action and 2014 scientists' consensus were the market catching up. A moat built on ambiguity has a shelf-life, so building for the post-sophistication market (bounded claims, transparent measurement, real habit value) is structurally more durable. This bridges information economics, market maturation/trust erosion, and product strategy. [Darby & Karni 1973; Sahni 2024; FTC 2016] Value: 79",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-8-0",
+    "src-2-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Validated",
+   "assertion": "Match your claims to your evidence, or pay the FTC tax.",
+   "feature": "a \"claims matrix\" governance artifact — every user-facing claim tagged to an evidence tier (in-app practice result / self-report / peer-reviewed RCT / regulatory clearance), and no claim ships above its tier; plus an explicit, pre-launch choice of lane (bounded non-clinical wellness vs a narrow evidence-backed clinical indication).",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — consumer wellness and brain-training apps routinely make broad enhancement claims (\"boost your brain,\" \"sharpen memory,\" \"fight decline\") that sit far above their evidence.",
+   "nonObviousAngle": "this bridges advertising-substantiation law with the economics of a credence good. Lumosity's liability was not \"being unproven\" — it was asserting verified-good outcomes (better school/work performance, protection against dementia) under credence-good conditions where it had no competent science. The same fear-and-authority claims that powered its growth are precisely what drew the enforcement. (Feature bucket F1.)",
+   "elaboration": "this is the one lesson the record already proves. The FTC's 2016 order made Lumos Labs pay $2M (against a suspended $50M judgment) and process over 13,000 refund requests for claims it could not substantiate (FTC, 2016 - https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program), and FTC substantiation doctrine explicitly scales required proof to the strength of the claim. Overclaiming is not a growth hack with a downside; it is a demonstrated, itemized cost.",
+   "whyItWins": "this is the one lesson the record already proves. The FTC's 2016 order made Lumos Labs pay $2M (against a suspended $50M judgment) and process over 13,000 refund requests for claims it could not substantiate (FTC, 2016 - https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program), and FTC substantiation doctrine explicitly scales required proof to the strength of the claim. Overclaiming is not a growth hack with a downside; it is a demonstrated, itemized cost.",
+   "statusQuo": "treat claims as marketing copy written to maximize conversion -> treat claims as a strategic commitment hard-capped at the evidence that backs them.",
+   "audienceFit": "strong — this is the single most important pitfall the target founder must avoid, and it applies to every wellness/self-improvement category.",
+   "prediction": "through 2027, consumer brands that keep claims bounded to their evidence tier avoid FTC/ASA action, while brands borrowing clinical-sounding warrant without evidence draw enforcement or forced claim-withdrawal. Disconfirmer: a brand sustains broad cognitive-enhancement claims at scale with no enforcement, forced withdrawal, or measurable refund/trust cost over a multi-year window.",
+   "howToResolve": "already resolved on the crux — the Lumosity order and FTC doctrine establish the cost of over-tier claims (Test 3 HOLDS-ESTABLISHED). The only open parameter is how fast enforcement arrives, which is selective and lagged.",
+   "validation": "Test 1 spiky vs market (the market still overclaims); Test 2 crux + reach PASS (retreat-resistance narrow — sharpened to the concrete Lumosity cost); Test 3 HOLDS-ESTABLISHED. Lead of the menu. Value: 86",
+   "testing": {
+    "test1": "",
+    "test2": "crux + reach PASS (retreat-resistance narrow — sharpened to the concrete Lumosity cost)",
+    "test3": "HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Promising",
+   "assertion": "Ship two numbers — the one that feels good and the one that's actually true.",
+   "feature": "a dual-track dashboard — Track A, an \"Engagement Index\" (proprietary, ascending, the felt-progress driver); Track B, a low-frequency externally-anchored \"Outcome Check\" run roughly monthly — with the divergence surfaced after the habit forms (around day 30), not at onboarding.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — self-improvement apps ship one hero metric (a score, an index, a streak) that silently conflates \"you engaged\" with \"you improved,\" and never surface an independent outcome check.",
+   "nonObviousAngle": "this bridges learning-science metacognition with information economics. The retention engine is not the score's accuracy; it is the illusion of competence that a fluent, rising number creates (Koriat & Bjork, 2005) on top of authentic but narrow practice gains. Because the buyer cannot observe their own cognition (a credence good; Darby & Karni, 1973), the number becomes the proof. You can keep that engine and stay honest by instrumenting both layers and showing the gap. (Feature bucket F2.)",
+   "elaboration": "the felt-progress mechanisms are well established (goal-gradient, Kivetz et al. 2006; endowed progress, Nunes & Drèze 2006), and the transfer gap that makes a single score misleading is equally established (Owen 2010; Melby-Lervåg et al. 2016). Separating the two lets a builder keep the retention driver without inheriting Lumosity's credibility risk.",
+   "whyItWins": "the felt-progress mechanisms are well established (goal-gradient, Kivetz et al. 2006; endowed progress, Nunes & Drèze 2006), and the transfer gap that makes a single score misleading is equally established (Owen 2010; Melby-Lervåg et al. 2016). Separating the two lets a builder keep the retention driver without inheriting Lumosity's credibility risk.",
+   "statusQuo": "a single number that implies benefit -> two explicit tracks (felt vs measured) plus a divergence readout.",
+   "audienceFit": "strong — transfers to any category where the user cannot directly verify the outcome (brain-training, wellness, habit, EdTech).",
+   "prediction": "by 2027, in a same-content in-product test, surfacing Track B around day 30 raises D90 paid retention among habit-formed users versus a single-score control. Disconfirmer (non-retreatable): the transparent dual-track fails to both match and beat single-score theater on conversion and D90 retention — a measured loss may not be re-labeled \"long-term brand benefit.\"",
+   "howToResolve": "run that A/B; the mechanism is established, the product magnitude pends the experiment (Test 3 PARTLY-CONTESTED — no RCT yet tests delayed dual-track disclosure).",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (retreat-resistant + strong reach to nutrition/biomarker apps); Test 3 mechanism-supported, magnitude pending. Value: 84",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (retreat-resistant + strong reach to nutrition/biomarker apps)",
+    "test3": "mechanism-supported, magnitude pending"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Promising",
+   "assertion": "Sell \"you trained today,\" not \"you'll get smarter.\"",
+   "feature": "reframe the product promise and core loop around activity identity — \"sessions completed,\" \"skills practiced today,\" streaks tied to doing not results; paywall depth, convenience, and personalization, never the core practice; delete every life-outcome claim from the funnel.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — brain/wellness apps sell the outcome (a sharper mind, better memory); the entire pitch is the result.",
+   "nonObviousAngle": "this bridges the far-transfer evidence with habit-business economics. Duolingo scaled to 133M monthly users and $1.04B FY2025 revenue while keeping its core learning content free and never promising fluency by a date (Duolingo 10-K, 2025) — it sells the activity and identity (\"I'm someone who practices\"), not a guaranteed outcome. Doing the same removes the FTC attack surface entirely (you made no verifiable-outcome claim) while keeping the daily competence loop. (Feature bucket F1.)",
+   "elaboration": "it is the safest positioning against the exact liability that cost Lumosity, and there is a hard existence proof (Duolingo's SEC filings) that an activity-first habit business scales without claiming or paywalling the outcome.",
+   "whyItWins": "it is the safest positioning against the exact liability that cost Lumosity, and there is a hard existence proof (Duolingo's SEC filings) that an activity-first habit business scales without claiming or paywalling the outcome.",
+   "statusQuo": "\"our app makes you smarter\" -> \"our app is the best place to practice this every day.\"",
+   "audienceFit": "strong; Duolingo is a direct adjacent proof point.",
+   "prediction": "by 2027, entrants making zero verifiable-outcome claims and selling activity-identity sustain conversion/retention comparable to outcome-claiming competitors with materially lower regulatory/refund exposure. Disconfirmer: activity-only positioning cannot convert free-to-paid at competitive rates in a controlled test — and may not be rescued by quietly re-adding a soft outcome claim.",
+   "howToResolve": "an A/B on positioning (activity-identity vs outcome-claim) measuring conversion, retention, and complaint/refund rate; Duolingo proves the pattern exists, the brain-training transfer pends (Test 3 PARTLY-CONTESTED).",
+   "validation": "Test 1 PASS (mild on one family); Test 2 PASS (strong reach to personal-finance); Test 3 existence-proof established, head-to-head pending. Value: 83",
+   "testing": {
+    "test1": "PASS (mild on one family)",
+    "test2": "PASS (strong reach to personal-finance)",
+    "test3": "existence-proof established, head-to-head pending"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Promising",
+   "assertion": "One-tap cancel wins more customers than auto-renew traps keep.",
+   "feature": "auto-cancel-friendly defaults — one-tap cancellation, pre-renewal reminders, and usage-aware proactive win-back (\"you haven't trained in three weeks — want to pause?\"); auto-cancel-as-default treated as a board-level fork. Explicitly not dark-pattern retention.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — the subscription industry defaults to auto-renewal plus cancellation friction as revenue protection.",
+   "nonObviousAngle": "this bridges the field economics of subscription defaults with credence-good trust. In a ~2M-reader randomized experiment, auto-renewal was revenue-equivalent to auto-cancel by roughly one year, yielded about 10% fewer subscribers, and deterred 24-36% of sophisticated consumers from ever signing up because they anticipate their own inertia (Sahni et al., 2024). In a category where the benefit is unverifiable, trust is the asset — and Lumosity's cancellation complaints plus the FTC-mandated easy-cancel are the tax on getting this wrong. (Feature bucket F4.)",
+   "elaboration": "the inertia revenue everyone protects is largely illusory in the long run and actively shrinks the sophisticated top of the funnel, while the trust cost is highest precisely for an unverifiable product.",
+   "whyItWins": "the inertia revenue everyone protects is largely illusory in the long run and actively shrinks the sophisticated top of the funnel, while the trust cost is highest precisely for an unverifiable product.",
+   "statusQuo": "auto-renew default plus cancel friction -> frictionless cancel, reminders, and usage-aware win-back that trades borrowed inertia revenue for genuine take-up and trust.",
+   "audienceFit": "strong, though the Sahni result is from newspapers, so the cross-category transfer is a reasonable but flagged bet reinforced by credence-good logic.",
+   "prediction": "by 2027, in a trust-sensitive subscription category, auto-cancel-default plus easy-cancel matches auto-renew net revenue within about 12 months with higher sign-up take-up and fewer complaints. Disconfirmer: auto-renew-default durably out-earns net of refunds, chargebacks, complaint-driven churn, and CAC over a full year.",
+   "howToResolve": "a defaults A/B measuring 12-month net revenue, take-up, complaints, and chargebacks; the mechanism is established in newspapers (Test 3), the app transfer pends.",
+   "validation": "Test 1 PASS/WEAK; Test 2 PASS (strong reach to dating apps); Test 3 mechanism established cross-category, app magnitude pending. Value: 80",
+   "testing": {
+    "test1": "PASS/WEAK",
+    "test2": "PASS (strong reach to dating apps)",
+    "test3": "mechanism established cross-category, app magnitude pending"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Promising",
+   "assertion": "Stop bolting on badges — engineer the difficulty that actually hooks.",
+   "feature": "an adaptive difficulty engine that keeps each user near their personal challenge threshold per skill, pairing progress with competence feedback (\"you cleared a harder level\") rather than tangible performance-contingent rewards; de-emphasize badges and points.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — apps (including Lumosity's own 2025 rebuild, which added badges and more visible streaks) keep piling on extrinsic gamification to drive retention.",
+   "nonObviousAngle": "this bridges the decay curve of gamification with self-determination theory and desirable difficulties. Gamification's behavioral lift decays (Mazeas et al. 2022: g=0.42 falling to g=0.15 by a ~14-week mean follow-up), and expected, tangible, performance-contingent rewards can undermine intrinsic motivation, whereas competence feedback supports it (Ryan & Deci, 2000). The durable engine is calibrated challenge at the edge of ability (Bjork, 1994), which both produces authentic skill gains and satisfies the need for competence. (Feature bucket F3.)",
+   "elaboration": "the extrinsic layer everyone doubles down on is exactly the layer the evidence says decays, while calibrated difficulty is both the more durable hook and the source of the real, ownable practice gains.",
+   "whyItWins": "the extrinsic layer everyone doubles down on is exactly the layer the evidence says decays, while calibrated difficulty is both the more durable hook and the source of the real, ownable practice gains.",
+   "statusQuo": "add more badges/streaks to fight churn -> invest in adaptive difficulty and competence feedback, treating extrinsic rewards as a decaying starter, not the engine.",
+   "audienceFit": "strong; any skill or practice app can build adaptive difficulty.",
+   "prediction": "by 2027, in an RCT, an adaptive-difficulty-plus-competence-feedback build retains better at D90 than a badge/points-heavy build of the same content. Disconfirmer: the badge/points-heavy build matches or beats it at D90 (a short novelty spike cannot be excluded post hoc; D90 is the committed horizon).",
+   "howToResolve": "a same-content A/B on the two builds measuring D90 retention; mechanism supported, head-to-head pending (Test 3 PARTLY-CONTESTED).",
+   "validation": "Test 1 PASS/WEAK; Test 2 PASS (strong reach to coding-practice apps); Test 3 mechanism-supported, magnitude pending. Value: 80",
+   "testing": {
+    "test1": "PASS/WEAK",
+    "test2": "PASS (strong reach to coding-practice apps)",
+    "test3": "mechanism-supported, magnitude pending"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Promising",
+   "assertion": "A credence good has no scoreboard — so build one, and label exactly what it does and doesn't mean.",
+   "feature": "a branded \"practice index\" — personally benchmarked, ascending, unlockable — with an always-visible fence (\"measures your activity and in-app skill, not real-world ability or health\"), shipped as its own surface and never merged with an outcome or health claim.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — the market splits into deceptive apps that ship a number implying real-world outcomes, and cautious \"scientific\" apps that refuse to build a signature metric at all and cede the retention engine.",
+   "nonObviousAngle": "this bridges information economics with measurement validity. In a credence good the buyer has no natural feedback about the outcome (Darby & Karni, 1973), so a legible, personally-benchmarked, ascending number is the substitute that makes scattered play monitorable, chaseable, and worth paying for. Its power comes from manufacturing observability, not from diagnostic validity — which means you can build it honestly by semantically fencing it. (Feature bucket F2.)",
+   "elaboration": "it captures the retention value of a signature score (the mechanism Lumosity's LPI exploited) while the fence removes the misperception and regulatory hazard that make the deceptive version fragile.",
+   "whyItWins": "it captures the retention value of a signature score (the mechanism Lumosity's LPI exploited) while the fence removes the misperception and regulatory hazard that make the deceptive version fragile.",
+   "statusQuo": "either a pseudo-diagnostic hero number or no signature metric at all -> a deliberately constructed but transparently fenced index that is honest about being a practice measure.",
+   "audienceFit": "strong across categories where outcomes are unobservable.",
+   "prediction": "by 2027, an ablation (no score / transparent task-only score / fenced proprietary composite) shows the fenced composite lifts D30 retention and conversion over the plain task score without raising users' false belief in real-world benefit (survey-measured). Disconfirmer: the composite adds no lift over a plain task score, or it lifts only by inflating false outcome-belief — either way the stance as written is wrong.",
+   "howToResolve": "run the three-arm ablation with a belief survey; mechanism supported, the specific ablation untested (Test 3 PARTLY-CONTESTED).",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (strong reach to meditation apps); Test 3 mechanism-supported, magnitude pending. Value: 78",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (strong reach to meditation apps)",
+    "test3": "mechanism-supported, magnitude pending"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Promising",
+   "assertion": "Don't kill the belief that makes people try — just point it at what you can prove.",
+   "feature": "an onboarding \"why this works\" module and per-skill mechanism explainers that attach expectancy only to bounded, locally-verifiable promises (practice fluency, habit streaks, in-game skill curves), each paired with an explicit \"what this won't do\" line.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — post-FTC, the \"safe\" reaction is to strip out any motivating theory-of-change and go bland, while the reckless half still over-promises broad enhancement. Neither ships a bounded belief engine.",
+   "nonObviousAngle": "this bridges expectancy/placebo science with self-efficacy. Foroughi et al. (2016) is usually cited as a debunk — suggestive recruitment alone shifted IQ-test scores 5-10 points after identical training — but reframed, expectation is a real motivation lever, and efficacy beliefs determine whether people start, persist, and exert effort (Bandura, 1977), which is retention. The move is to separate belief-as-motivation (legitimate) from belief-as-evidence (invalid in a credence good; an FTC hazard), and attach expectancy only to the practice. (Feature bucket F1.)",
+   "elaboration": "it recovers the motivational value of belief — a genuine driver of adherence — without the unbounded claims that create legal and trust risk.",
+   "whyItWins": "it recovers the motivational value of belief — a genuine driver of adherence — without the unbounded claims that create legal and trust risk.",
+   "statusQuo": "broad enhancement promises, or a claimless bland product -> a bounded theory-of-change that motivates effort without asserting unverifiable outcomes.",
+   "audienceFit": "strong.",
+   "prediction": "by 2027, a randomized claim-framing test (identical content) shows a \"practice-fluency\" bounded framing raises D30/D90 retention and conversion versus a no-narrative control. Disconfirmer (non-retreatable): bounded-belief framing moves only next-session scores but not D30/D90 retention/renewal — an acute expectancy bump may not be relabeled as durable retention.",
+   "howToResolve": "run the framing A/B tracking retention, not just next-session scores; Foroughi supports the acute effect, persistence pends (Test 3 PARTLY-CONTESTED).",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (strong reach to rehab-adherence apps); Test 3 acute mechanism established, persistence pending. Value: 76",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (strong reach to rehab-adherence apps)",
+    "test3": "acute mechanism established, persistence pending"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Weak",
+   "assertion": "If it only retains while you're paying to acquire, it's a treadmill, not a moat.",
+   "feature": "an \"organic-cohort\" retention dashboard — segment cohorts by acquisition channel and claim intensity, track D30/D90 for users acquired without claim-heavy persuasion, report retention net of auto-renew inertia, and gate incremental paid spend on organic-cohort health.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice — growth teams celebrate blended retention and DAU while running heavy paid acquisition, and copy competitors' engagement mechanics without checking whether retention survives without the acquisition narrative.",
+   "nonObviousAngle": "this bridges paid-acquisition economics with the post-enforcement natural experiment. When the FTC forced Lumosity to drop its central claims, TV spend collapsed (from about $11.8M to $541K), app users roughly halved, and Peak overtook it (STAT, 2016) — evidence that momentum was materially claim-funded distribution, not a proven retention moat. (Feature bucket F4.)",
+   "elaboration": "it separates a real habit loop from an expensive persuasion loop before you trust or scale it.",
+   "whyItWins": "it separates a real habit loop from an expensive persuasion loop before you trust or scale it.",
+   "statusQuo": "blended vanity retention plus copy-the-mechanics -> organic-cohort retention (acquisition narrative held constant) as the KPI that gates spend.",
+   "audienceFit": "strong and universal for any paid-acquisition consumer app, but the crux is a correlational natural experiment, not a clean causal test (hence Weak).",
+   "prediction": "by 2027, apps that gate paid spend on organic-cohort D30 show more stable LTV/CAC through an acquisition-channel cut. Disconfirmer: organic-only cohorts retain at the same rate as claim/paid-acquired cohorts across multiple products, making the treadmill risk illusory.",
+   "howToResolve": "pre-registered cohort analysis holding product and intent constant; today's support is correlational (Test 3 PARTLY-CONTESTED), and reach beyond the exact case is weak.",
+   "validation": "Test 1 mixed (one family called it standard discipline); Test 2 WEAK (causal comparison under-specified); Test 3 correlational. Value: 66",
+   "testing": {
+    "test1": "",
+    "test2": "WEAK (causal comparison under-specified)",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Daniel J. Simons",
+   "who": "Professor of psychology, University of Illinois",
+   "focus": "transfer of training and the evidentiary standards for cognitive-enhancement claims",
+   "whyFollow": "lead author of the definitive 2016 review that found \"little evidence\" brain training improves everyday cognition, and the clearest guide to what a defensible claim looks like",
+   "where": "https://psychology.illinois.edu/directory/profile/dsimons"
+  },
+  {
+   "name": "Adrian M. Owen",
+   "who": "Neuroscientist, Western University",
+   "focus": "large-scale online brain-training trials",
+   "whyFollow": "ran the 11,430-participant study that found no transfer to untrained tasks — the empirical backbone of the \"it doesn't generalize\" case",
+   "where": "https://www.owenlab.uwo.ca/"
+  },
+  {
+   "name": "Cyrus K. Foroughi",
+   "who": "Cognitive scientist, George Mason University",
+   "focus": "placebo and expectancy effects in cognitive training",
+   "whyFollow": "showed that suggestive recruitment alone can manufacture a 5-10 point IQ-test gain — the key to understanding why \"belief\" is part of the product",
+   "where": "https://psychology.gmu.edu/people/cforoughi"
+  },
+  {
+   "name": "Jessica Rich (FTC)",
+   "who": "then-Director, FTC Bureau of Consumer Protection",
+   "focus": "deceptive health/performance advertising",
+   "whyFollow": "authored the enforcement logic (\"preyed on consumers' fears... did not have the science\") that defines the claim-scope line every builder must respect",
+   "where": "https://www.ftc.gov/"
+  },
+  {
+   "name": "Robert A. Bjork",
+   "who": "Distinguished Professor, UCLA",
+   "focus": "learning, memory, and \"desirable difficulties.\"",
+   "whyFollow": "explains why fluent, easy-feeling practice miscalibrates real learning — the mechanism beneath the felt-vs-real progress gap",
+   "where": "https://bjorklab.psych.ucla.edu/"
+  },
+  {
+   "name": "Michael Merzenich & Henry Mahncke",
+   "who": "neuroscientist and CEO behind Posit Science / BrainHQ",
+   "focus": "targeted plasticity-based training (the ACTIVE speed-of-processing lineage)",
+   "whyFollow": "the strongest industry counter-narrative to the skeptics — useful precisely because their public stance (\"these exercises work\") conflicts with Owen/Simons and marks the contested edge",
+   "where": "https://www.brainhq.com/"
+  },
+  {
+   "name": "Nir Eyal",
+   "who": "author of Hooked and Indistractable",
+   "focus": "habit-forming product design and its ethics",
+   "whyFollow": "the engagement playbook behind these mechanics, plus the \"regret test\" that separates a durable habit from a dark pattern — directly relevant to \"the engine without the pitfalls.\"",
+   "where": "https://www.nirandfar.com/"
+  },
+  {
+   "name": "Navdeep Sahni",
+   "who": "Professor of marketing, Stanford GSB",
+   "focus": "subscription defaults and consumer inertia",
+   "whyFollow": "the ~2M-reader field experiment that reframes auto-renewal as a shrinking, sophisticated-buyer-repelling tactic",
+   "where": "https://www.gsb.stanford.edu/faculty-research/faculty/navdeep-s-sahni"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "How is Lumosity (Lumos Labs) so commercially successful — tens of millions of users, a large subscription business, category-defining brand — despite a product widely judged mediocre and an efficacy claim that is scientifically contested and was formally sanctioned by the FTC in 2016?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "What \"success\" is",
+   "detail": "business/subscription economics: revenue, downloads (85M+ claimed), paid subscribers, churn/LTV, freemium funnel, valuation. → Base: subscription/SaaS economics, unit economics, business strategy, category design."
+  },
+  {
+   "component": "What \"not very good\" is",
+   "detail": "efficacy science: does brain training produce far transfer to general intelligence/daily life? The Owen 2010 (Nature) & Simons 2016 consensus, the \"you only get better at the game\" critique. → Base: cognitive psychology, cognitive-training science, psychometrics, neuroscience of plasticity."
+  },
+  {
+   "component": "Why people buy & keep paying anyway",
+   "detail": "consumer/health psychology: the \"worried well,\" aging/dementia fear, self-improvement identity, perceived vs actual benefit, placebo/expectation effects (Foroughi 2016). → Base: behavioral economics, motivation psychology (SDT), health psychology, placebo science. Adjacent: credence-good theory (you can't verify your own cognition improved)."
+  },
+  {
+   "component": "How they grow / are believed",
+   "detail": "marketing & credibility: \"science-y\" positioning, \"designed by neuroscientists,\" \"50+ universities / 100M+ users,\" content/SEO, podcast/radio ads, freemium virality. → Base: marketing, persuasion/influence (Cialdini authority + social proof), branding, growth loops. Adjacent: signaling theory, credibility/halo effects."
+  },
+  {
+   "component": "Why they're sticky",
+   "detail": "engagement/behavioral design: daily streaks, personalized \"training program,\" LPI score, progress dashboards, variable reward, gamification. → Base: gamification, habit formation (Fogg, Hooked), behavioral design, game design. Adjacent: learning science / educational psychology (engagement vs actual learning), self-quantification."
+  },
+  {
+   "component": "Why the FTC hit didn't kill it",
+   "detail": "trust/regulation/reputation: $2M 2016 settlement for unfounded claims, yet survival & pivot. → Base: advertising law/substantiation, reputation/trust repair, crisis response."
+  },
+  {
+   "component": "Why the timing worked",
+   "detail": "category creation & diffusion: \"brain fitness\" category, quantified-self wave, aging boomers, smartphone adoption. → Base: diffusion of innovations, category design, demographics, timing."
+  }
+ ],
+ "obviousBaseline": [
+  "A shallow explanation says Lumosity won because it had strong marketing, gamified streaks, aging anxiety, and freemium subscriptions. Those are ingredients, not the deeper mechanisms below."
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Commercial success and scale",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Efficacy, scientific contest, and the FTC boundary",
+    "factCount": 4
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Credence goods, expectancy, and perceived benefit",
+    "factCount": 4
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Engagement and behavioral design",
+    "factCount": 4
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Learning-science tension (felt fluency vs durable transfer)",
+    "factCount": 4
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Acquisition and onboarding",
+    "factCount": 4
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Monetization and subscription mechanics",
+    "factCount": 3
+   },
+   {
+    "id": "src-7-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Regulatory pivot and second act",
+    "factCount": 3
+   },
+   {
+    "id": "src-8-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Competition, timing, and category formation",
+    "factCount": 4
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "In a self-improvement credence good, belief is a product input — but to effort and persistence, not to proven cognitive ",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Lumosity's loop optimizes felt progress — which is real but narrow — while users over-infer the general benefit",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "A single proprietary score is a proof-surface that manufactures the observability a credence good lacks — and its commer",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Auto-renew inertia is a temporary revenue source in a credence good — it repels sophisticated buyers and collapses when ",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Lumosity's FDA pivot is a warrant-structure migration, not a marketing upgrade — match claim scope to evidence scope, or",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Lumosity's post-FTC decline suggests the old engine was acquisition-amplified, not a self-sustaining retention moat",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "The credence-good edge is a decaying asset — you are selling into temporary information asymmetry, and the market eventu",
+    "num": 7
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Match your claims to your evidence, or pay the FTC tax.",
+    "num": 1,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Ship two numbers — the one that feels good and the one that's actually true.",
+    "num": 2,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell \"you trained today,\" not \"you'll get smarter.\"",
+    "num": 3,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "One-tap cancel wins more customers than auto-renew traps keep.",
+    "num": 4,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Stop bolting on badges — engineer the difficulty that actually hooks.",
+    "num": 5,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "A credence good has no scoreboard — so build one, and label exactly what it does and doesn",
+    "num": 6,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Don't kill the belief that makes people try — just point it at what you can prove.",
+    "num": 7,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "If it only retains while you're paying to acquire, it's a treadmill, not a moat.",
+    "num": 8,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "How is Lumosity (Lumos Labs) so commercially successful — tens of millions of users, a large subscription business, category-defining brand — despite a product widely judged mediocre and an efficacy claim that is scientifically contested and was formally sanctioned by the FTC in 2016?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-2-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-7-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i7"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "i7",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i6",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s5"
+   },
+   {
+    "from": "i7",
+    "to": "s5"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s6"
+   },
+   {
+    "from": "i2",
+    "to": "s6"
+   },
+   {
+    "from": "i1",
+    "to": "s6"
+   },
+   {
+    "from": "i7",
+    "to": "s6"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s7"
+   },
+   {
+    "from": "i6",
+    "to": "s7"
+   },
+   {
+    "from": "i4",
+    "to": "s7"
+   },
+   {
+    "from": "i3",
+    "to": "s7"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s8"
+   },
+   {
+    "from": "i6",
+    "to": "s8"
+   },
+   {
+    "from": "i2",
+    "to": "s8"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 9,
+  "facts": 33,
+  "insights": 7,
+  "spovs": 8,
+  "experts": 8,
+  "tiers": {
+   "Validated": 1,
+   "Promising": 6,
+   "Weak": 1
+  }
+ },
+ "children": [],
+ "parent": null
+}

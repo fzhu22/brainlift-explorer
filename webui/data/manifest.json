@@ -1,0 +1,662 @@
+[
+ {
+  "slug": "ecca-immediate-conversion-marketing-deep",
+  "title": "ECCA Immediate-Conversion Marketing (Deep)",
+  "headline": "Let declared tax facts set the ask—not a universal $1,700 default.",
+  "stats": {
+   "sources": 115,
+   "facts": 162,
+   "insights": 5,
+   "spovs": 5,
+   "experts": 0,
+   "tiers": {
+    "Strong": 2,
+    "Weak": 3
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "mcat-anki-study-app",
+  "title": "A Desktop + Mobile Study App Built on a Fork of Anki for the MCAT — Honestly Measuring Memory, Performance, and Readiness",
+  "headline": "",
+  "stats": {
+   "sources": 34,
+   "facts": 34,
+   "insights": 11,
+   "spovs": 12,
+   "experts": 16,
+   "tiers": {
+    "Strong": 5,
+    "Weak": 5,
+    "Promising": 2
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "mcat-anki-study-app-mild",
+  "title": "MCAT Anki Study App - Lower-Spikiness Edition: Defensible, Non-Obvious Product & Measurement Positions",
+  "headline": "Compete on honest measurement, not more content: separate the three scores, test against leakage, and abstain when evidence is thin. ---",
+  "stats": {
+   "sources": 34,
+   "facts": 34,
+   "insights": 11,
+   "spovs": 12,
+   "experts": 12,
+   "tiers": {
+    "Strong": 6,
+    "Weak": 4,
+    "Promising": 2
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "jsmcr-sponsorship-conversion-gtm",
+  "title": "Texas State Mathworks JSMCR Sponsorship-to-Enrollment Go-to-Market",
+  "headline": "Prove sponsorship beats your owned rail—or do not buy the camp seat.",
+  "stats": {
+   "sources": 44,
+   "facts": 78,
+   "insights": 6,
+   "spovs": 4,
+   "experts": 6,
+   "tiers": {
+    "Weak": 4
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "recruit-top-10k-students",
+  "title": "Recruiting the Top ~10,000 U.S. 3rd-8th Graders: The Most Cost-Effective Go-to-Market for the Alpha School 2-Hour/Day Acceleration Program",
+  "headline": "Revised edition. The program partner is now Alpha School (\"2 Hour Learning\"), an instruction-supplying engine - which shifts the recruitment target from students who already excel (demonstrated achievement) to students with the highest learning capacity (uncoachable, multi-dimensional, above-level reasoning). See SPOV 6/7 and Insights 10-11; full revision record in 05-aptitude-revision.md.",
+  "stats": {
+   "sources": 28,
+   "facts": 28,
+   "insights": 11,
+   "spovs": 6,
+   "experts": 15,
+   "tiers": {
+    "Candidate": 5,
+    "Validated": 1
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "mcat-anki-learning-science-features",
+  "title": "Learning-Science Features to Build into a Fork of Anki for the MCAT — What to Implement, How, and What Backfires",
+  "headline": "",
+  "stats": {
+   "sources": 17,
+   "facts": 17,
+   "insights": 12,
+   "spovs": 12,
+   "experts": 15,
+   "tiers": {
+    "Validated": 1,
+    "Strong": 3,
+    "Weak": 8
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "recruit-top-10k-guided",
+  "title": "Recruiting the Top ~10,000 U.S. 3rd–8th Graders into Alpha School (\"2 Hour Learning\"): A Cost-Effective Go-To-Market Decision-Menu (Guided Run)",
+  "headline": "",
+  "stats": {
+   "sources": 23,
+   "facts": 22,
+   "insights": 9,
+   "spovs": 11,
+   "experts": 12,
+   "tiers": {
+    "Strong": 6,
+    "Weak": 4,
+    "Promising": 1
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "ecca-universal-tax-redirection",
+  "title": "ECCA Universal Tax Redirection",
+  "headline": "Default to net-benefit math, explicit cash consent, and verified routing—not automatic funding.",
+  "stats": {
+   "sources": 16,
+   "facts": 37,
+   "insights": 14,
+   "spovs": 8,
+   "experts": 1,
+   "tiers": {
+    "Validated": 1,
+    "Strong": 2,
+    "Weak": 5
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": [
+   "ecca-lawful-liquidity-synchronization",
+   "ecca-usable-credit-denominator",
+   "ecca-intermediary-channel-legality",
+   "ecca-sgo-throughput-economics"
+  ]
+ },
+ {
+  "slug": "ecca-tax-redirection-campaign",
+  "title": "ECCA Tax-Redirection Campaign",
+  "headline": "Open with tax relevance; close only after the donor understands the cash and credit.",
+  "stats": {
+   "sources": 22,
+   "facts": 55,
+   "insights": 7,
+   "spovs": 7,
+   "experts": 10,
+   "tiers": {
+    "Weak": 7
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "ecca-usable-credit-denominator",
+  "title": "ECCA Usable-Credit Denominator",
+  "headline": "Model usable §25F bands; never treat liable filers as full $1,700 users.",
+  "stats": {
+   "sources": 20,
+   "facts": 31,
+   "insights": 9,
+   "spovs": 4,
+   "experts": 9,
+   "tiers": {
+    "Validated": 3,
+    "Strong": 1
+   }
+  },
+  "parentSlug": "ecca-universal-tax-redirection",
+  "childSlugs": []
+ },
+ {
+  "slug": "recruit-top-10k-conversion",
+  "title": "Marketing & Converting Qualified Families into Alpha School (\"2 Hour Learning\"): The Cheapest Path to a Retained, Dosage-Hitting Enrollee (Conversion Run)",
+  "headline": "",
+  "stats": {
+   "sources": 9,
+   "facts": 9,
+   "insights": 8,
+   "spovs": 11,
+   "experts": 12,
+   "tiers": {
+    "Strong": 5,
+    "Promising": 1,
+    "Weak": 5
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "ecca-sgo-throughput-economics",
+  "title": "ECCA SGO Throughput Economics",
+  "headline": "Tag acquisition funding; measure payback on verified eligible contributions—not imported charity benchmarks.",
+  "stats": {
+   "sources": 20,
+   "facts": 45,
+   "insights": 8,
+   "spovs": 4,
+   "experts": 7,
+   "tiers": {
+    "Validated": 3,
+    "Strong": 1
+   }
+  },
+  "parentSlug": "ecca-universal-tax-redirection",
+  "childSlugs": []
+ },
+ {
+  "slug": "multi-agent-dok4",
+  "title": "Multi-Agent Systems Can Generate Valid Spiky POVs for Humans to Test",
+  "headline": "Regenerated around the affirmative thesis: a specialized multi-agent system can produce VALID spiky POVs - \"valid\" meaning candidate-valid (defensible, non-obvious, survives the refutation + depth gates), not proven-true - so humans choose which to test against a human/company anchor. The unlock: demanding the system PROVE an SPOV is the wrong bar, because settling a debate removes the contestability that made it spiky. Produced by the cross-family panel and the SPOV Testing Protocol; a self-certification decoy was correctly rejected.",
+  "stats": {
+   "sources": 5,
+   "facts": 9,
+   "insights": 17,
+   "spovs": 5,
+   "experts": 7,
+   "tiers": {
+    "Candidate": 4,
+    "Promising": 1
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "ecca-orthogonal-mechanisms",
+  "title": "ECCA Market Entry and SGO Structure — Orthogonal Mechanisms",
+  "headline": "A State is covered only when a family completes the path—not when an SGO claims it.",
+  "stats": {
+   "sources": 24,
+   "facts": 112,
+   "insights": 4,
+   "spovs": 4,
+   "experts": 10,
+   "tiers": {
+    "Promising": 2,
+    "Weak": 2
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "gtm-competition-channel-sourcing",
+  "title": "Sourcing the Top ~10,000 U.S. 3rd-6th Graders Through Competitions and Talent Organizations: A Go-to-Market BrainLift",
+  "headline": "Give trophies, don't take lists: source gifted kids through competitions, then convert families on a tryout you can actually prove.",
+  "stats": {
+   "sources": 15,
+   "facts": 27,
+   "insights": 7,
+   "spovs": 7,
+   "experts": 6,
+   "tiers": {
+    "Candidate": 1,
+    "Strong": 3,
+    "Weak": 3
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "mcat-anki-contrarian-bets",
+  "title": "Contrarian & Outside-the-Frame Bets for an MCAT Study App Built on Anki — Strategy, Adherence, AI, Pedagogy, and the Whole Student",
+  "headline": "Presentation → candidate map: 1←#3 · 2←#5 · 3←#1 · 4←#4 · 5←#9 · 6←#2 · 7←#6 · 8←#8 · 9←#7.",
+  "stats": {
+   "sources": 15,
+   "facts": 15,
+   "insights": 7,
+   "spovs": 9,
+   "experts": 0,
+   "tiers": {
+    "Weak": 9
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "gtm-direct-marketing-v2",
+  "title": "Recruiting Families to START on Alpha: A Direct-to-Family GTM (Trust-Led, Parent-Targeted, Child-Safe)",
+  "headline": "",
+  "stats": {
+   "sources": 5,
+   "facts": 5,
+   "insights": 9,
+   "spovs": 12,
+   "experts": 0,
+   "tiers": {
+    "Validated": 2,
+    "Strong": 6,
+    "Weak": 4
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": [
+   "gtm-direct-marketing-v2-kid-desirability",
+   "gtm-direct-marketing-v2-parent-credibility"
+  ]
+ },
+ {
+  "slug": "autonomous-multi-agent-brainlift",
+  "title": "Can Autonomous Multi-Agent AI Systems Produce a Full DOK 1-4 BrainLift?",
+  "headline": "A BrainLift about BrainLifts: produced end-to-end by a panel of specialized AI agents (researchers, synthesizer, skeptic, red-teamer, domain experts, impact-tester, editor) with no human authoring the content - to test whether that is even possible.",
+  "stats": {
+   "sources": 17,
+   "facts": 50,
+   "insights": 7,
+   "spovs": 3,
+   "experts": 8,
+   "tiers": {
+    "Candidate": 3
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "lumosity-success-paradox",
+  "title": "How Lumosity Won With a Mediocre Product: A BrainLift on the Success Paradox",
+  "headline": "Lumosity sold a believable, measurable feeling of a sharper mind — and thrived until its claims outran its evidence.",
+  "stats": {
+   "sources": 9,
+   "facts": 33,
+   "insights": 7,
+   "spovs": 8,
+   "experts": 8,
+   "tiers": {
+    "Validated": 1,
+    "Promising": 6,
+    "Weak": 1
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "ecca-intermediary-channel-legality",
+  "title": "ECCA Intermediary Channel Legality",
+  "headline": "Gate every §25F rail on contract-verified recipient and control, not charitable branding.",
+  "stats": {
+   "sources": 20,
+   "facts": 51,
+   "insights": 6,
+   "spovs": 1,
+   "experts": 9,
+   "tiers": {
+    "Validated": 1
+   }
+  },
+  "parentSlug": "ecca-universal-tax-redirection",
+  "childSlugs": []
+ },
+ {
+  "slug": "gtm-direct-marketing",
+  "title": "Alpha GTM BrainLift — Direct-to-Family Marketing: Make Learning Cool Without Backfiring, and Sell to the Parent Who Buys",
+  "headline": "",
+  "stats": {
+   "sources": 1,
+   "facts": 1,
+   "insights": 7,
+   "spovs": 7,
+   "experts": 15,
+   "tiers": {
+    "Validated": 1,
+    "Strong": 4,
+    "Weak": 2
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "ecca-lawful-liquidity-synchronization",
+  "title": "ECCA Lawful Liquidity Synchronization",
+  "headline": "Cash-first §25F donations; dual-clock household views; W-4 is optional estimation only.",
+  "stats": {
+   "sources": 7,
+   "facts": 22,
+   "insights": 8,
+   "spovs": 3,
+   "experts": 10,
+   "tiers": {
+    "Validated": 2,
+    "Weak": 1
+   }
+  },
+  "parentSlug": "ecca-universal-tax-redirection",
+  "childSlugs": []
+ },
+ {
+  "slug": "anki-ui-design-mcat",
+  "title": "Anki's UI, Choice by Tiny Choice: What to Change for the MCAT (and What to Leave Alone)",
+  "headline": "Most of Anki's tiny UI choices are already right for a high-volume reviewer, and the grounded fixes are narrow: a colorblind-safe pass-or-fail cue on the grading buttons, reading-grade typography on long cards, and a lower-glare off-white surface, not a blue tint, not dark-by-default, and not animation.",
+  "stats": {
+   "sources": 5,
+   "facts": 5,
+   "insights": 7,
+   "spovs": 7,
+   "experts": 0,
+   "tiers": {
+    "Strong": 4,
+    "Weak": 3
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-marketing",
+  "title": "Marketing Alpha AI: Acquiring 10,000 Top-Percentile Families for a Free, Scholarship-Funded Program",
+  "headline": "Do not market the program; market the child's result: a free, earned, shareable proof of how advanced they really are, delivered through the people families already trust.",
+  "stats": {
+   "sources": 6,
+   "facts": 46,
+   "insights": 7,
+   "spovs": 6,
+   "experts": 0,
+   "tiers": {
+    "Strong": 6
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "gt-copromotion-sourcing",
+  "title": "Sourcing the Top 1% Through Competition Co-Promotion: A Go-to-Market BrainLift (grades 3-6)",
+  "headline": "To find gifted kids through competitions, don't buy the list and don't buy the logo - become the contest and own the funnel.",
+  "stats": {
+   "sources": 7,
+   "facts": 10,
+   "insights": 5,
+   "spovs": 3,
+   "experts": 5,
+   "tiers": {
+    "Promising": 1,
+    "Strong": 2
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep",
+  "title": "Alpha AI Go-To-Market (Deep): A Cross-Domain Strategy for Enrolling 10,000 Top-Percentile Families",
+  "headline": "Make one earned result do everything, spread it like a movement rather than an ad, and win on the restraint the rest of the market abandons.",
+  "stats": {
+   "sources": 6,
+   "facts": 40,
+   "insights": 5,
+   "spovs": 5,
+   "experts": 0,
+   "tiers": {
+    "Strong": 5
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": [
+   "alpha-ai-gtm-deep/children/A-community-entry-ethics",
+   "alpha-ai-gtm-deep/children/A-dense-network-seeding",
+   "alpha-ai-gtm-deep/children/B-credential-minting",
+   "alpha-ai-gtm-deep/children/B-fast-psychometric-assessment",
+   "alpha-ai-gtm-deep/children/C-gamified-status",
+   "alpha-ai-gtm-deep/children/D-ethical-brightlines",
+   "alpha-ai-gtm-deep/children/E-velocity-and-uptake",
+   "alpha-ai-gtm-deep/children/F-esa-funding-engine"
+  ]
+ },
+ {
+  "slug": "alpha-ai-free-but-elite-trust",
+  "title": "Free-but-Elite: Earning Trust for a Free, Scholarship-Funded Gifted Program",
+  "headline": "A free elite program earns trust by making entry scarce and verification external, not by advertising that it is free.",
+  "stats": {
+   "sources": 4,
+   "facts": 24,
+   "insights": 5,
+   "spovs": 4,
+   "experts": 0,
+   "tiers": {
+    "Strong": 2,
+    "Weak": 2
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-kid-acquisition-engine-compliant",
+  "title": "The Gifted Child as a COPPA-Legal Acquisition Engine",
+  "headline": "Let the child feel the win first and hand the parent a proof of it; the law that forces this funnel is also the one that makes it convert.",
+  "stats": {
+   "sources": 4,
+   "facts": 24,
+   "insights": 5,
+   "spovs": 4,
+   "experts": 0,
+   "tiers": {
+    "Strong": 3,
+    "Weak": 1
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "gtm-unified",
+  "title": "Alpha GTM — The Unified BrainLift: Make the Challenge the Spine of the Funnel",
+  "headline": "",
+  "stats": {
+   "sources": 6,
+   "facts": 57,
+   "insights": 0,
+   "spovs": 1,
+   "experts": 13,
+   "tiers": {
+    "Candidate": 1
+   }
+  },
+  "parentSlug": null,
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/A-dense-network-seeding",
+  "title": "Child A — Seeding & Spreading Through Dense Networks (complex contagion + relational organizing)",
+  "headline": "Enrollment is high-risk activism, not a purchase — so grow it through embedded peers in dense clusters, not through reach.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 2,
+   "experts": 0,
+   "tiers": {
+    "Strong": 2
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/B-credential-minting",
+  "title": "Child B — Minting a Trusted Gifted Credential Fast",
+  "headline": "A new credential earns status not by claiming it, but by getting others to defer to it — and by being impossible to fake.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 2,
+   "experts": 0,
+   "tiers": {
+    "Strong": 2
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/C-gamified-status",
+  "title": "Child C — Gamified Status/Rank for Gifted Kids Without Harm",
+  "headline": "The mechanics that hook kids fastest are the ones that hurt this population most — win by deliberately not using them.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 2,
+   "experts": 0,
+   "tiers": {
+    "Strong": 2
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/A-community-entry-ethics",
+  "title": "Grandchild A' — Community-Entry Ethics (entering dense/diaspora networks without backfiring)",
+  "headline": "Enter a community by serving its institutions, not by paying its leaders per head.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 1,
+   "experts": 0,
+   "tiers": {
+    "Strong": 1
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/B-fast-psychometric-assessment",
+  "title": "Grandchild B' — A Defensible Fast Above-Level Assessment (the credential's technical core)",
+  "headline": "The psychometric rigor is not back-office — it is the marketing asset.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 1,
+   "experts": 0,
+   "tiers": {
+    "Strong": 1
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/E-velocity-and-uptake",
+  "title": "Child E — Velocity-vs-Trust + Free-Benefit Uptake",
+  "headline": "\"Free\" is not an accelerant — it is a trust problem wearing a discount's clothing.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 1,
+   "experts": 0,
+   "tiers": {
+    "Strong": 1
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ },
+ {
+  "slug": "alpha-ai-gtm-deep/children/F-esa-funding-engine",
+  "title": "Child F — ESA/OBBBA Funding as an Acquisition Engine",
+  "headline": "The bill is real money but not \"$200B free\" — and its most useful feature is a sibling clause nobody is marketing to.",
+  "stats": {
+   "sources": 0,
+   "facts": 0,
+   "insights": 0,
+   "spovs": 1,
+   "experts": 0,
+   "tiers": {
+    "Strong": 1
+   }
+  },
+  "parentSlug": "alpha-ai-gtm-deep",
+  "childSlugs": []
+ }
+]

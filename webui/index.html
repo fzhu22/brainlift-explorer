@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrainLift Explorer — the DOK knowledge tree</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span>
+      </div>
+      <div class="brand-text">
+        <h1>BrainLift Explorer</h1>
+        <p>Watch a Spiky POV get built from facts &rarr; insights &rarr; stances</p>
+      </div>
+    </div>
+
+    <div class="run-picker">
+      <a class="nav-link" href="process.html">How it works &rarr;</a>
+      <label for="runSelect">BrainLift run</label>
+      <select id="runSelect" aria-label="Select a BrainLift run"></select>
+      <div class="run-stats" id="runStats"></div>
+      <div class="dl-wrap" id="dlWrap">
+        <button class="nav-link" id="btnDownload" type="button" aria-haspopup="true" aria-expanded="false" title="Download this BrainLift">&#8595; Download &#9662;</button>
+        <div class="dl-menu" id="dlMenu" role="menu" hidden>
+          <button type="button" role="menuitem" data-fmt="pdf">PDF</button>
+          <button type="button" role="menuitem" data-fmt="md">Markdown (.md)</button>
+          <button type="button" role="menuitem" data-fmt="docx">Word (.docx)</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- LEFT RAIL: the pipeline (thought process) + stats -->
+    <aside class="rail" id="rail">
+      <section class="rail-block">
+        <h2 class="rail-title">The pipeline
+          <span class="rail-sub">how the panel thinks</span>
+        </h2>
+        <ol class="pipeline" id="pipeline"></ol>
+      </section>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <nav class="tabs" id="tabs">
+        <button class="tab is-active" data-tab="tree">Knowledge tree</button>
+        <button class="tab" data-tab="overview">Purpose &amp; breakdown</button>
+        <button class="tab" data-tab="spovs">Spiky POVs</button>
+        <button class="tab" data-tab="experts">Experts</button>
+      </nav>
+
+      <!-- TREE TAB -->
+      <section class="tabpanel is-active" data-panel="tree">
+        <div class="tree-top">
+          <div class="tree-question">
+            <span class="q-eyebrow">Core question</span>
+            <p id="treeQuestion" class="q-text"></p>
+            <div class="tree-rel" id="treeRel"></div>
+          </div>
+          <div class="build-bar">
+            <button class="btn btn-primary" id="btnReplay"><span class="ico">&#9658;</span> Build it</button>
+            <button class="btn" id="btnStep">Step &rsaquo;</button>
+            <button class="btn" id="btnShowAll">Show all</button>
+            <button class="btn" id="btnCollapse">Collapse sources</button>
+            <button class="btn" id="btnOrient">Columns view</button>
+            <div class="speed">
+              <label for="speed">speed</label>
+              <input type="range" id="speed" min="500" max="3000" step="250" value="1600" />
+            </div>
+          </div>
+        </div>
+
+        <div class="narration" id="narration">
+          <span class="narr-step" id="narrStep">Ready</span>
+          <span class="narr-text" id="narrText">Press <strong>Build it</strong> to watch the knowledge tree assemble, one Depth-of-Knowledge level at a time. Or click any node to inspect it.</span>
+        </div>
+
+        <div class="tree-wrap">
+          <div class="tier-rail" id="tierRail"></div>
+          <div class="canvas-holder" id="canvasHolder">
+            <canvas id="canvas3d" class="canvas3d"></canvas>
+            <svg id="graph" xmlns="http://www.w3.org/2000/svg">
+              <g id="viewport">
+                <g id="bands"></g>
+                <g id="edges"></g>
+                <g id="nodes"></g>
+              </g>
+            </svg>
+            <div class="canvas-controls">
+              <button class="cbtn" id="zoomIn" title="Zoom in">+</button>
+              <button class="cbtn" id="zoomOut" title="Zoom out">&minus;</button>
+              <button class="cbtn" id="zoomFit" title="Fit to screen">&#9633;</button>
+              <button class="cbtn" id="btnMax" title="Fullscreen (or double-click the canvas)">&#10530;</button>
+              <button class="cbtn" id="btn3d" title="Toggle 3D view">3D</button>
+            </div>
+            <div class="minimap" id="minimap" title="Overview - click or drag to navigate">
+              <svg id="mmSvg" xmlns="http://www.w3.org/2000/svg"></svg>
+            </div>
+            <div class="legend3d" id="legend3d">
+              <div class="lg-title">Highlight a layer</div>
+              <button class="lg-chip" data-tier="4"><i class="lg-dot" style="background:#34d399"></i>Question <b>4</b></button>
+              <button class="lg-chip" data-tier="3"><i class="lg-dot" style="background:#f6b73c"></i>Spiky POVs <b>3</b></button>
+              <button class="lg-chip" data-tier="2"><i class="lg-dot" style="background:#a78bfa"></i>Insights <b>2</b></button>
+              <button class="lg-chip" data-tier="1"><i class="lg-dot" style="background:#38bdf8"></i>Sources <b>1</b></button>
+              <div class="tier-filter" id="tierFilter"></div>
+              <button class="lg-chip lg-spin on" id="lgSpin" title="Pause / resume auto-rotation">&#9208; Rotating</button>
+            </div>
+            <div class="canvas-hint" id="canvasHint">scroll or ,&nbsp;. to zoom &middot; drag or WASD/arrows to move &middot; space to reset &middot; click a node</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OVERVIEW TAB -->
+      <section class="tabpanel" data-panel="overview">
+        <div class="overview" id="overview"></div>
+      </section>
+
+      <!-- SPOVS TAB -->
+      <section class="tabpanel" data-panel="spovs">
+        <div class="spov-list" id="spovList"></div>
+      </section>
+
+      <!-- EXPERTS TAB -->
+      <section class="tabpanel" data-panel="experts">
+        <div class="expert-grid" id="expertGrid"></div>
+      </section>
+    </main>
+
+    <!-- DETAIL DRAWER -->
+    <aside class="drawer" id="drawer" aria-live="polite">
+      <button class="drawer-close" id="drawerClose" aria-label="Close" title="Close / deselect (Esc or Backspace)">&times;</button>
+      <div class="drawer-body" id="drawerBody">
+        <div class="drawer-empty">
+          <div class="drawer-empty-mark">◆</div>
+          <p>Click any node in the knowledge tree to see the facts, reasoning, and validation behind it.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="databadge" id="dataBadge"></div>
+
+  <!-- data.js sets window.__BRAINLIFTS__ so this works with no server -->
+  <script src="data/data.js" onerror="window.__DATA_LOAD_FAILED__=true"></script>
+  <script src="app.js"></script>
+</body>
+</html>

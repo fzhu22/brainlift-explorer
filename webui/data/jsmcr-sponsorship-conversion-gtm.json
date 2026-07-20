@@ -1,0 +1,1710 @@
+{
+ "slug": "jsmcr-sponsorship-conversion-gtm",
+ "folder": "jsmcr-sponsorship-conversion-gtm",
+ "title": "Texas State Mathworks JSMCR Sponsorship-to-Enrollment Go-to-Market",
+ "headline": "Prove sponsorship beats your owned rail—or do not buy the camp seat.",
+ "owners": "Autonomous multi-agent BrainLift system (fast mode). Produced end-to-end by a cross-family panel: six Sonar-backed researchers (foundations / advocate / adversary / cartographer / frontier / edge), a market teardown (product-doc mode), a citation gate, a synthesizer, an isolated four-critic round (skeptic + red-teamer + two domain experts), a spov-generator, cold spikiness-testers on two families with two blind decoys, a red-teamer crux round, and a citation-checker crux verification. Humans set the panel and conventions only. Frame: market, intensity moderate. All artifacts, unit-economics an",
+ "purpose": {
+  "northStar": "Determine what transparent, consent-first partnership with Texas State University Mathworks’ Junior Summer Math Camp Residential (JSMCR) program—if any—can produce the most retained, qualified, paying GT School enrollments per dollar, and when sponsoring one or more camp seats outperforms other active summer-program channels. The honest denominator is cost per retained student at a pre-declared milestone—not opens, clicks, test starts, applications, or first payments. No source establishes a JSMCR-to-paid-enrollment conversion rate; all economics use break-even scenarios until a bounded pilot reports observed results.",
+  "inScope": [
+   "Partner-permission and Texas State gift/sponsorship governance; parent-trust, disclosure, and assessment-validity constraints on invitation copy; a capped single-cell pilot design for a 76-family cohort; channel comparison across JSMCR, JSMCH, MOEMS, school-awards models, and other live summer programs; separate philanthropy and acquisition accounting; and a build-versus-buy gate against an owned no–personally identifiable information (PII) school-awards rail. Detailed scenario math lives in [sponsorship-unit-economics.md](sponsorship-unit-economics.md)."
+  ],
+  "outOfScope": [
+   "GT School pedagogy and curriculum; post-enrollment retention beyond the chosen acquisition milestone; non-U.S. populations; using the independent young-mathematicians initiative (prd/math-talent-engine-PRD.md) as a covert funnel or data source; any parent-facing commercial communication without written Texas State approval; and treating borrowed free-program application rates as paid-conversion priors."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Category: Texas State Mathworks — JSMCR program",
+   "sources": [
+    {
+     "name": "Texas State Mathworks — JSMCR program page (2026)",
+     "facts": [
+      "JSMCR is a two-week residential mathematics camp running June 7–19, 2026 for students currently in grades 6–8. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html)",
+      "Published 2026 tuition is $2,200, including room, board, books, and supplies. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html)",
+      "Enrollment is limited to 76 students; applications open December 1 and are reviewed on a rolling basis until the camp fills. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html)",
+      "Need-based scholarships are requested through the financial-needs portion of the application; payment is not required until acceptance. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html)",
+      "During JSMCR, campers may not take online courses or participate in other programs. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html)",
+      "The program page is marked “Applications closed for 2026.” (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Texas State Mathworks — JSMCR application requirements (2026)",
+     "facts": [
+      "A complete application includes a student essay, school transcript, and teacher recommendation, preferably from a mathematics teacher or coach. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-preparing-for-your-application-page.html)",
+      "Mathworks begins accepting students on or after February 15 and warns that fewer positions remain after that date because the camp usually fills early. (Texas State Mathworks, 2026 — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-preparing-for-your-application-page.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-preparing-for-your-application-page.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-preparing-for-your-application-page.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-preparing-for-your-application-page.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Texas State Mathworks — 2025 annual report",
+     "facts": [
+      "Mathworks reports that 232 students applied to JSMCR in 2025 and 76 attended. (Texas State Mathworks, 2025 — https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf)",
+      "Mathworks reports 14 JSMCR scholarships totaling $24,700 in 2025. (Texas State Mathworks, 2025 — https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf)",
+      "Forty-one percent of 2025 JSMCR attendees had taken the 2024 Mathworks Math Contest (MMC). (Texas State Mathworks, 2025 — https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf)"
+     ],
+     "summary": "",
+     "links": [
+      "https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf",
+      "https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf",
+      "https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf",
+      "https://docs.gato.txst.edu/757229/2025%20Annual%20Report.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Texas State Mathworks — Mathworks Math Contest (MMC)",
+     "facts": [
+      "MMC is a free, proctored 15-question contest for grades 6–8 that Mathworks uses to help identify students who may fit JSMCR; MMC participants are invited to apply to JSMCR or JSMCH. (Texas State Mathworks — https://www.txst.edu/mathworks/mmc-information.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/mmc-information.html",
+      "https://www.txst.edu/mathworks/mmc-information.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Texas State Mathworks — JSMCR sample schedule",
+     "facts": [
+      "Mathworks’ sample JSMCR schedule includes a Friday guest lecture from academia or industry. (Texas State Mathworks — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-daily-schedule-events-page.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-daily-schedule-events-page.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-residential-jsmcr/jsmcr-daily-schedule-events-page.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Texas State Mathworks — donate page",
+     "facts": [
+      "Mathworks states that donors may support daily operations, scholarships, or endowments and directs parties interested in a named scholarship or corporate sponsorship to call 512-245-3439. (Texas State Mathworks — https://www.txst.edu/mathworks/donate.html)",
+      "Mathworks does not publish a sponsorship package granting a sponsor parent email, application, advertising, or data rights. (Texas State Mathworks — https://www.txst.edu/mathworks/donate.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/donate.html",
+      "https://www.txst.edu/mathworks/donate.html",
+      "https://www.txst.edu/mathworks/donate.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-5"
+    },
+    {
+     "name": "Texas State University — G. R. White Trust award (2026)",
+     "facts": [
+      "Texas State reports that the G. R. White Trust awarded Mathworks $29,647 for ten summer-camp scholarships in 2026, focused on rural Texas students. (Texas State University, 2026 — https://news.txst.edu/university-statements/2026/g-r-white-mathworks-summer-2026.html)",
+      "The same G. R. White award funds two in-service teachers and four Texas State undergraduate Mathworks Fellows. (Texas State University, 2026 — https://news.txst.edu/university-statements/2026/g-r-white-mathworks-summer-2026.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://news.txst.edu/university-statements/2026/g-r-white-mathworks-summer-2026.html",
+      "https://news.txst.edu/university-statements/2026/g-r-white-mathworks-summer-2026.html",
+      "https://news.txst.edu/university-statements/2026/g-r-white-mathworks-summer-2026.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-6"
+    },
+    {
+     "name": "Texas State Mathworks — H-E-B scholarship report (2025)",
+     "facts": [
+      "Mathworks states that H-E-B Tournament of Champions has funded approximately 40 Junior Summer Math Camp scholarships. [practitioner-report] (Texas State Mathworks, 2025 — https://www.txst.edu/mathworks/time-line/2025-storeis-and-updates/2025-mathworks-prepares-students-for-bright-future.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/time-line/2025-storeis-and-updates/2025-mathworks-prepares-students-for-bright-future.html",
+      "https://www.txst.edu/mathworks/time-line/2025-storeis-and-updates/2025-mathworks-prepares-students-for-bright-future.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-7"
+    }
+   ]
+  },
+  {
+   "name": "Category: Texas State policy — gifts, commercial use, and brand",
+   "sources": [
+    {
+     "name": "Texas State University — UPPS 03.05.01 (gifts)",
+     "facts": [
+      "UPPS 03.05.01 defines a gift as a voluntary philanthropic contribution for which the donor expects nothing significant of economic or tangible value beyond recognition and disposition according to donor wishes. (Texas State University — https://policies.txst.edu/university-policies/03-05-01.html)",
+      "University Advancement is responsible for soliciting, accepting, and processing gifts initiated anywhere in the university. (Texas State University — https://policies.txst.edu/university-policies/03-05-01.html)",
+      "If a solicitation offers a quid-pro-quo benefit, the benefit plan must be provided in advance to the Vice President for University Advancement’s designee, and the fair-market value of the benefit must be disclosed. (Texas State University — https://policies.txst.edu/university-policies/03-05-01.html)",
+      "The Vice President for University Advancement and Media Relations coordinate publicity related to gifts; individual units do not unilaterally grant a donor publicity rights. (Texas State University — https://policies.txst.edu/university-policies/03-05-01.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://policies.txst.edu/university-policies/03-05-01.html",
+      "https://policies.txst.edu/university-policies/03-05-01.html",
+      "https://policies.txst.edu/university-policies/03-05-01.html",
+      "https://policies.txst.edu/university-policies/03-05-01.html",
+      "https://policies.txst.edu/university-policies/03-05-01.html"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Texas State University — UPPS 04.01.07 (information resources)",
+     "facts": [
+      "Texas State prohibits use of university information resources for commercial purposes and for transmitting personal advertisements, solicitations, or promotions. (Texas State University — https://policies.txst.edu/university-policies/04-01-07.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://policies.txst.edu/university-policies/04-01-07.html",
+      "https://policies.txst.edu/university-policies/04-01-07.html"
+     ],
+     "subcategory": "",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Texas State University — UPPS 07.04.03 (solicitation)",
+     "facts": [
+      "Texas State defines solicitation as the sale or offer for sale of property, goods, products, or services, or the receipt of or request for a gift or contribution, and prohibits solicitation on campus except through approved processes. (Texas State University — https://policies.txst.edu/university-policies/07-04-03.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://policies.txst.edu/university-policies/07-04-03.html",
+      "https://policies.txst.edu/university-policies/07-04-03.html"
+     ],
+     "subcategory": "",
+     "id": "src-1-2"
+    },
+    {
+     "name": "Texas State University — UPPS 01.04.10 (symbols and licensing)",
+     "facts": [
+      "All use of university symbols requires written licensing approval, and symbols may not be used in commercial activity in a way that suggests university endorsement. (Texas State University — https://policies.txst.edu/university-policies/01-04-10.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://policies.txst.edu/university-policies/01-04-10.html",
+      "https://policies.txst.edu/university-policies/01-04-10.html"
+     ],
+     "subcategory": "",
+     "id": "src-1-3"
+    },
+    {
+     "name": "Texas State University — brand guidance",
+     "facts": [
+      "Texas State’s brand guidance allows partners to identify the university accurately as a collaborator only when the use does not imply endorsement, sponsorship, or approval. (Texas State University — https://brand.txst.edu/visual-identity/our-university-logo-system.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://brand.txst.edu/visual-identity/our-university-logo-system.html",
+      "https://brand.txst.edu/visual-identity/our-university-logo-system.html"
+     ],
+     "subcategory": "",
+     "id": "src-1-4"
+    }
+   ]
+  },
+  {
+   "name": "Category: Federal child privacy and endorsement",
+   "sources": [
+    {
+     "name": "16 CFR §312.5 (COPPA)",
+     "facts": [
+      "The Children’s Online Privacy Protection Act (COPPA) requires verifiable parental consent before an operator collects, uses, or discloses personal information from a child under 13, subject to enumerated exceptions. (16 CFR §312.5 — https://www.law.cornell.edu/cfr/text/16/312.5)",
+      "Where third-party disclosure is not integral to a child-directed service, a parent must be able to consent to collection and use without consenting to third-party disclosure. (16 CFR §312.5 — https://www.law.cornell.edu/cfr/text/16/312.5)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/cfr/text/16/312.5",
+      "https://www.law.cornell.edu/cfr/text/16/312.5",
+      "https://www.law.cornell.edu/cfr/text/16/312.5"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    },
+    {
+     "name": "16 CFR §255.0 and §255.5 (FTC endorsement)",
+     "facts": [
+      "FTC guidance treats an organization’s name or seal as an endorsement when consumers are likely to understand the message as reflecting that organization’s opinion. (16 CFR §255.0 — https://www.law.cornell.edu/cfr/text/16/255.0)",
+      "A material, non-obvious relationship between an endorser and seller, including payment or free services, must be clearly and conspicuously disclosed. (16 CFR §255.5 — https://www.law.cornell.edu/cfr/text/16/255.5)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/cfr/text/16/255.0",
+      "https://www.law.cornell.edu/cfr/text/16/255.5",
+      "https://www.law.cornell.edu/cfr/text/16/255.5"
+     ],
+     "subcategory": "",
+     "id": "src-2-1"
+    }
+   ]
+  },
+  {
+   "name": "Category: Partnership evidence",
+   "sources": [
+    {
+     "name": "Badgett (2016) — business–education partnerships",
+     "facts": [
+      "In interviews with 18 for-profit business leaders, Badgett found that relationships, communication, trust, and student futures formed one partnership construct, while return on investment, integrity, and responsibility formed a second. [qualitative-study] (Badgett, 2016 — https://files.eric.ed.gov/fulltext/EJ1123994.pdf)",
+      "Ten of Badgett’s 18 participants reported prior K–12 partnership experience, limiting generalizability while retaining direct relevance to business–education partnership design. [qualitative-study] (Badgett, 2016 — https://files.eric.ed.gov/fulltext/EJ1123994.pdf)"
+     ],
+     "summary": "",
+     "links": [
+      "https://files.eric.ed.gov/fulltext/EJ1123994.pdf",
+      "https://files.eric.ed.gov/fulltext/EJ1123994.pdf",
+      "https://files.eric.ed.gov/fulltext/EJ1123994.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Levine (2024) — out-of-school-time partnerships",
+     "facts": [
+      "Levine’s systematic review included 118 publications representing 100 U.S. out-of-school-time programs for low-income adolescents; 53 programs involved schools or districts and 45 involved colleges or universities. [systematic-review; audience-transfer-limited] (Levine, 2024 — https://files.eric.ed.gov/fulltext/EJ1437931.pdf)",
+      "Levine reports that cross-sector out-of-school-time partnerships were most successful when partners shared a clear vision, aligned missions, maintained ongoing communication, and delineated roles and responsibilities. [systematic-review; audience-transfer-limited] (Levine, 2024 — https://files.eric.ed.gov/fulltext/EJ1437931.pdf)"
+     ],
+     "summary": "",
+     "links": [
+      "https://files.eric.ed.gov/fulltext/EJ1437931.pdf",
+      "https://files.eric.ed.gov/fulltext/EJ1437931.pdf",
+      "https://files.eric.ed.gov/fulltext/EJ1437931.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "Category: Gifted assessment and motivation",
+   "sources": [
+    {
+     "name": "Card and Giuliano (2016) — universal screening",
+     "facts": [
+      "Card and Giuliano report that universal screening substantially changed gifted identification among disadvantaged, Black, and Hispanic students at unchanged eligibility standards. [field-study; audience-transfer-limited] (Card and Giuliano, 2016 — https://doi.org/10.1073/pnas.1605043113)"
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1073/pnas.1605043113",
+      "https://doi.org/10.1073/pnas.1605043113"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Colorado Department of Education — gifted assessment matrix",
+     "facts": [
+      "Colorado’s education department states that gifted-identification instruments must be selected with regard to their purpose, reliability, and validity. (Colorado Department of Education — https://www.cde.state.co.us/gt/matrix-of-commonly-used-assessments-gifted-education)",
+      "Colorado states that short, periodic, informal formative assessments are not qualifying evidence for gifted identification. (Colorado Department of Education — https://www.cde.state.co.us/gt/matrix-of-commonly-used-assessments-gifted-education)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.cde.state.co.us/gt/matrix-of-commonly-used-assessments-gifted-education",
+      "https://www.cde.state.co.us/gt/matrix-of-commonly-used-assessments-gifted-education",
+      "https://www.cde.state.co.us/gt/matrix-of-commonly-used-assessments-gifted-education"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    },
+    {
+     "name": "Center for Self-Determination Theory",
+     "facts": [
+      "Self-determination theory identifies autonomy, competence, and relatedness as psychological needs and predicts higher-quality engagement when contexts support them. [foundational-theory] (Center for Self-Determination Theory — https://www.selfdeterminationtheory.org/theory)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.selfdeterminationtheory.org/theory",
+      "https://www.selfdeterminationtheory.org/theory"
+     ],
+     "subcategory": "",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: Summer learning and operating precedents",
+   "sources": [
+    {
+     "name": "RAND (2015) — voluntary summer programs",
+     "facts": [
+      "A RAND randomized evaluation of voluntary summer programs across five districts and more than 5,000 rising fourth graders found a statistically significant positive mathematics effect averaging 11 percent of a standard deviation, but no significant reading effect. [RCT; audience-transfer-limited] (RAND, 2015 — https://www.rand.org/pubs/research_briefs/RB9819.html)",
+      "RAND’s observational analyses associated stronger attendance and more mathematics instruction with better mathematics outcomes. [observational; audience-transfer-limited] (RAND, 2015 — https://www.rand.org/pubs/research_briefs/RB9819.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.rand.org/pubs/research_briefs/RB9819.html",
+      "https://www.rand.org/pubs/research_briefs/RB9819.html",
+      "https://www.rand.org/pubs/research_briefs/RB9819.html"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    },
+    {
+     "name": "MATHCOUNTS — sponsors page",
+     "facts": [
+      "MATHCOUNTS lists both Art of Problem Solving and Brilliant among current for-profit education sponsors of its grades 6–8 competition. (MATHCOUNTS — https://www.mathcounts.org/sponsors)",
+      "MATHCOUNTS publishes a strategic-partnership intake path but does not establish that sponsors receive participant contact information or direct parent solicitation rights. (MATHCOUNTS — https://www.mathcounts.org/sponsors)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.mathcounts.org/sponsors",
+      "https://www.mathcounts.org/sponsors",
+      "https://www.mathcounts.org/sponsors"
+     ],
+     "subcategory": "",
+     "id": "src-5-1"
+    },
+    {
+     "name": "National Math Stars — school awards",
+     "facts": [
+      "National Math Stars’ school-awards model has schools recognize approximately the top two percent of students without transferring personally identifiable information; families then apply themselves. [operating-precedent] (National Math Stars — https://nationalmathstars.org/awards/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://nationalmathstars.org/awards/",
+      "https://nationalmathstars.org/awards/"
+     ],
+     "subcategory": "",
+     "id": "src-5-2"
+    },
+    {
+     "name": "Iowa Department of Education (2026) — National Math Stars response",
+     "facts": [
+      "Iowa’s education department reports that 569 of 785 invited grade-three students applied to National Math Stars in 2026. [operating-precedent; audience-transfer-limited] (Iowa Department of Education, 2026 — https://educate.iowa.gov/headline-story/2026-06-22/nearly-800-iowa-elementary-students-invited-apply-national-math-stars)"
+     ],
+     "summary": "",
+     "links": [
+      "https://educate.iowa.gov/headline-story/2026-06-22/nearly-800-iowa-elementary-students-invited-apply-national-math-stars",
+      "https://educate.iowa.gov/headline-story/2026-06-22/nearly-800-iowa-elementary-students-invited-apply-national-math-stars"
+     ],
+     "subcategory": "",
+     "id": "src-5-3"
+    },
+    {
+     "name": "AwesomeMath (2026) — summer program operations",
+     "facts": [
+      "AwesomeMath held a virtual family-facing open house in 2026, provides homework feedback and session assessment tests, directs students judged not ready toward the year-round AwesomeMath Academy, and encourages declined applicants to retry through a later admission test. [official-statement] (AwesomeMath, 2026 — https://www.awesomemath.org/summer-program/overview/program-information/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "https://www.awesomemath.org/summer-program/overview/program-information/"
+     ],
+     "subcategory": "",
+     "id": "src-5-4"
+    }
+   ]
+  },
+  {
+   "name": "Category: Market substitutes — live summer-program comparison (July 2026)",
+   "sources": [
+    {
+     "name": "Texas State Mathworks — JSMCH (2026)",
+     "facts": [
+      "JSMCH serves grades 3–8 as a local half-day program; 2026 price is $400; June 8–18; scholarships available. (Texas State Mathworks — https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-half-day.html)",
+      "The same Mathworks giving route applies; no published co-promotion rights. (Texas State Mathworks — https://www.txst.edu/mathworks/donate.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-half-day.html",
+      "https://www.txst.edu/mathworks/donate.html",
+      "https://www.txst.edu/mathworks/mathworks-camps/junior-summer-math-camp-half-day.html"
+     ],
+     "subcategory": "",
+     "id": "src-6-0"
+    },
+    {
+     "name": "Texas State Mathworks — 2025 junior-camp participation report",
+     "facts": [
+      "Mathworks reported 177 total junior-camp participants in 2025, including approximately 100 from San Marcos. [practitioner-report] (Texas State Mathworks, 2025 — https://www.txst.edu/mathworks/time-line/2025-storeis-and-updates/2025-mathworks-prepares-students-for-bright-future.html)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.txst.edu/mathworks/time-line/2025-storeis-and-updates/2025-mathworks-prepares-students-for-bright-future.html",
+      "https://www.txst.edu/mathworks/time-line/2025-storeis-and-updates/2025-mathworks-prepares-students-for-bright-future.html"
+     ],
+     "subcategory": "",
+     "id": "src-6-1"
+    },
+    {
+     "name": "MOEMS — host-a-tournament",
+     "facts": [
+      "MOEMS Division E covers grades 4–6. (MOEMS — https://www.moems.org/pages/contests-tournaments)",
+      "MOEMS permits local tournament sponsors/hosts and, for an additional fee, will email invitations to area schools or provide a school list; pricing is quote-only. (MOEMS — https://www.moems.org/pages/contests-tournaments)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.moems.org/pages/contests-tournaments",
+      "https://www.moems.org/pages/contests-tournaments",
+      "https://www.moems.org/pages/contests-tournaments"
+     ],
+     "subcategory": "",
+     "id": "src-6-2"
+    },
+    {
+     "name": "Math Kangaroo — Title I support (2026)",
+     "facts": [
+      "Math Kangaroo reports 60,504 participants and 1,682 centers in 2026. (Math Kangaroo — https://mathkangaroo.org/mks/)",
+      "Its public page states that $500 supports registration for 50 Title I students. (Math Kangaroo — https://mathkangaroo.org/mks/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://mathkangaroo.org/mks/",
+      "https://mathkangaroo.org/mks/",
+      "https://mathkangaroo.org/mks/"
+     ],
+     "subcategory": "",
+     "id": "src-6-3"
+    },
+    {
+     "name": "Math Kangaroo — sponsors page (July 2026 verification)",
+     "facts": [
+      "No live public rate card on the Math Kangaroo primary site grants a sponsor certificate, email, QR, or parent call to action in July 2026. (Math Kangaroo — https://mathkangaroo.org/mks/about-math-kangaroo/math-kangaroo-sponsors/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://mathkangaroo.org/mks/about-math-kangaroo/math-kangaroo-sponsors/",
+      "https://mathkangaroo.org/mks/about-math-kangaroo/math-kangaroo-sponsors/"
+     ],
+     "subcategory": "",
+     "id": "src-6-4"
+    },
+    {
+     "name": "Epsilon Camp (2026)",
+     "facts": [
+      "Epsilon Camp serves ages 7–12 with parent attendance; 2026 tuition is $3,250 plus $150 registration. (Epsilon Camp — https://www.epsiloncamp.org/cost)",
+      "Epsilon Camp’s published on-campus camper-plus-parent estimate is $5,780 before travel. (Epsilon Camp — https://www.epsiloncamp.org/cost)",
+      "Epsilon Camp offers a “Sponsor a Camper” donation route; no published commercial parent-email or handout rights. (Epsilon Camp — https://www.epsiloncamp.org/how-to-donate)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.epsiloncamp.org/cost",
+      "https://www.epsiloncamp.org/cost",
+      "https://www.epsiloncamp.org/how-to-donate",
+      "https://www.epsiloncamp.org/cost"
+     ],
+     "subcategory": "",
+     "id": "src-6-5"
+    },
+    {
+     "name": "Belin-Blank Junior Scholars Academy (2026)",
+     "facts": [
+      "Belin-Blank Junior Scholars Academy serves grades 3–6 commuter students at $480 per class; July 6–10 and July 13–17, 2026 sessions; applications closed. (Belin-Blank — https://belinblank.education.uiowa.edu/students/jsa/)",
+      "No published sponsor promotion package or capacity is listed. (Belin-Blank — https://belinblank.education.uiowa.edu/students/jsa/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://belinblank.education.uiowa.edu/students/jsa/",
+      "https://belinblank.education.uiowa.edu/students/jsa/",
+      "https://belinblank.education.uiowa.edu/students/jsa/"
+     ],
+     "subcategory": "",
+     "id": "src-6-6"
+    },
+    {
+     "name": "Firecracker Math (2026)",
+     "facts": [
+      "Firecracker Math serves ages 6–16 in the San Francisco Bay Area; first week $350 half-day or $575 full-day; scholarships available. (Firecracker Math — https://firecrackermath.org/summer-winter-programs/math-summer-camp/)",
+      "No public sponsor package or cohort size is published. (Firecracker Math — https://firecrackermath.org/summer-winter-programs/math-summer-camp/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://firecrackermath.org/summer-winter-programs/math-summer-camp/",
+      "https://firecrackermath.org/summer-winter-programs/math-summer-camp/",
+      "https://firecrackermath.org/summer-winter-programs/math-summer-camp/"
+     ],
+     "subcategory": "",
+     "id": "src-6-7"
+    },
+    {
+     "name": "PROMYS Pathways Explorers (2026)",
+     "facts": [
+      "PROMYS Pathways Explorers serves Massachusetts rising grades 5–6 in a free July 27–August 7, 2026 program at Boston University. (PROMYS — https://promys.org/programs/pathways/promys-pathways-explorers/)",
+      "No published commercial co-promotion package is listed. (PROMYS — https://promys.org/programs/pathways/promys-pathways-explorers/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://promys.org/programs/pathways/promys-pathways-explorers/",
+      "https://promys.org/programs/pathways/promys-pathways-explorers/",
+      "https://promys.org/programs/pathways/promys-pathways-explorers/"
+     ],
+     "subcategory": "",
+     "id": "src-6-8"
+    },
+    {
+     "name": "Johns Hopkins Center for Talented Youth (2026)",
+     "facts": [
+      "CTY offers day programs grades 2–8, residential grades 5–12, and online grades 2–12. (Johns Hopkins University, 2026 — https://hub.jhu.edu/at-work/2026/01/15/cty-summer-courses/)",
+      "CTY’s summer 2026 programming is active; university development and scholarship pathways exist with no public external-program acquisition rights. (Johns Hopkins University, 2026 — https://hub.jhu.edu/2026/06/30/center-for-talented-youth-summer-2026/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://hub.jhu.edu/at-work/2026/01/15/cty-summer-courses/",
+      "https://hub.jhu.edu/2026/06/30/center-for-talented-youth-summer-2026/",
+      "https://hub.jhu.edu/at-work/2026/01/15/cty-summer-courses/"
+     ],
+     "subcategory": "",
+     "id": "src-6-9"
+    },
+    {
+     "name": "Northwestern Center for Talent Development (2026)",
+     "facts": [
+      "CTD offers PreK–5 day camps and grades 6–12 day/residential summer programs. (Northwestern CTD — https://www.ctd.northwestern.edu/summer-programs)",
+      "A gift route exists; CTD’s financial-aid page stated 2025–26 aid was fully dispersed; no published third-party promotion package. (Northwestern CTD — https://www.ctd.northwestern.edu/financial-aid)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.ctd.northwestern.edu/summer-programs",
+      "https://www.ctd.northwestern.edu/financial-aid",
+      "https://www.ctd.northwestern.edu/summer-programs"
+     ],
+     "subcategory": "",
+     "id": "src-6-10"
+    },
+    {
+     "name": "Davidson Summer Programs (2026)",
+     "facts": [
+      "Davidson Summer Programs serve Davidson Young Scholars ages 8–13 in four five-day residential sessions at the University of Nevada, Reno. (Davidson Institute — https://www.davidsongifted.org/gifted-programs/summer-opportunities/davidson-summer-programs/)",
+      "No published external commercial activation is listed. (Davidson Institute — https://www.davidsongifted.org/gifted-programs/summer-opportunities/davidson-summer-programs/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.davidsongifted.org/gifted-programs/summer-opportunities/davidson-summer-programs/",
+      "https://www.davidsongifted.org/gifted-programs/summer-opportunities/davidson-summer-programs/",
+      "https://www.davidsongifted.org/gifted-programs/summer-opportunities/davidson-summer-programs/"
+     ],
+     "subcategory": "",
+     "id": "src-6-11"
+    },
+    {
+     "name": "MathPath (2026)",
+     "facts": [
+      "MathPath serves ages 11–14; 2026 program June 28–July 26 at the University of Portland; tuition $6,600; aid up to full tuition available. (MathPath — https://www.mathpath.org/)",
+      "No public marketing or sponsor package is published. (MathPath — https://www.mathpath.org/about/financialaidtuition)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.mathpath.org/",
+      "https://www.mathpath.org/about/financialaidtuition",
+      "https://www.mathpath.org/"
+     ],
+     "subcategory": "",
+     "id": "src-6-12"
+    },
+    {
+     "name": "AwesomeMath — market competitor (2026)",
+     "facts": [
+      "AwesomeMath serves ages 12–18 in an online-only format with recommendation and admission test for new students. (AwesomeMath — https://www.awesomemath.org/summer-program/overview/program-information/)",
+      "No public third-party acquisition package is published. (AwesomeMath — https://www.awesomemath.org/summer-program/overview/program-information/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "https://www.awesomemath.org/summer-program/overview/program-information/"
+     ],
+     "subcategory": "",
+     "id": "src-6-13"
+    },
+    {
+     "name": "MathILy (2026)",
+     "facts": [
+      "MathILy lists $6,175 tuition and approximately 45 students for its secondary-student summer program. (MathILy — https://www.mathily.org/facts.html)",
+      "MathILy-Er is a separate secondary program track. (MathILy — https://www.mathily.org/mathily-er/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.mathily.org/facts.html",
+      "https://www.mathily.org/mathily-er/",
+      "https://www.mathily.org/facts.html"
+     ],
+     "subcategory": "",
+     "id": "src-6-14"
+    },
+    {
+     "name": "PROMYS core program (2026)",
+     "facts": [
+      "PROMYS core program serves high-school students; approximately 80 students participate. (PROMYS — https://promys.org/programs/promys/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://promys.org/programs/promys/",
+      "https://promys.org/programs/promys/"
+     ],
+     "subcategory": "",
+     "id": "src-6-15"
+    },
+    {
+     "name": "Ross Mathematics Program (2026)",
+     "facts": [
+      "Ross lists $7,500 program cost for its participants page. (Ross Program — https://rossprogram.org/participants/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://rossprogram.org/participants/",
+      "https://rossprogram.org/participants/"
+     ],
+     "subcategory": "",
+     "id": "src-6-16"
+    },
+    {
+     "name": "Canada/USA Mathcamp (2026)",
+     "facts": [
+      "Canada/USA Mathcamp held its 2026 session at Champlain College. (Canada/USA Mathcamp — https://www.mathcamp.org/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.mathcamp.org/",
+      "https://www.mathcamp.org/"
+     ],
+     "subcategory": "",
+     "id": "src-6-17"
+    }
+   ]
+  },
+  {
+   "name": "Category: Independent initiative boundary",
+   "sources": [
+    {
+     "name": "prd/math-talent-engine-PRD.md (product context)",
+     "facts": [
+      "The independent young-mathematicians initiative’s product requirements include a hard independence rule and data firewall. (Alpha PRD — prd/math-talent-engine-PRD.md)"
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-7-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Treat activation approval as a condition precedent, not an assumed sponsorship benefit",
+   "text": "Treat activation approval as a condition precedent, not an assumed sponsorship benefit. A published $2,200 JSMCR seat price does not include a parent email, handout, challenge, advertising, data, or GT School acquisition right; Texas State separates gift recognition from significant benefits and reviews commercial quid-pro-quo activity. Until an activation is separately approved in writing, the seat has zero attributable acquisition value—book early cash as philanthropy, not CAC. (Texas State UPPS 03.05.01; Mathworks donate page; G. R. White award precedent.) Value: 92",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-5",
+    "src-0-0",
+    "src-0-6",
+    "src-0-1",
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Use a single pre-registered pilot, and label its CAC correctly",
+   "text": "Use a single pre-registered pilot, and label its CAC correctly. At most 76 families and no credible paid-retention prior, routine multi-variant optimization is unjustified without a power calculation; without a holdout or credible baseline, results are descriptive observed channel CAC—not incremental CAC. Pre-register Tier-A eligibility, Tier-B routing, separate Tier-C admission, consent points, retention milestone, all-in cost, attribution window, and expand/pause/stop rules. (Texas State JSMCR capacity; J-PAL power guidance; market teardown.) Value: 92",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-4",
+    "src-0-4",
+    "src-0-0",
+    "src-0-1",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Define “qualified” before using it",
+   "text": "Define “qualified” before using it. JSMCR attendance establishes mathematics interest and a selective application process, not GT School admission or gifted status. Use three tiers: A — Eligibility (“eligible/invited” meets a disclosed participation rule); B — Routing (pre-registered rubric states what a challenge does and does not measure); C — Status (“gifted,” “admitted,” or equivalent requires a separate validated process). Build a Copy Contract with permitted Tier-A terms, Tier-B rubric, prohibited Tier-C implications, sponsor disclosure, and no-endorsement wording. No source measures parent interpretation of “qualified.” (Colorado GT assessment matrix; FTC endorsement rules; Texas State brand policy.) Value: 86",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-4-1",
+    "src-1-4",
+    "src-0-0",
+    "src-0-5"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Compare JSMCR, JSMCH, MOEMS, and school awards as unpriced channel candidates—not a prestige ranking",
+   "text": "Compare JSMCR, JSMCH, MOEMS, and school awards as unpriced channel candidates—not a prestige ranking. JSMCR is dense but capped and partially age-mismatched; JSMCH has better grade fit and cheaper seats but unpublished rights; MOEMS publishes a quote-based host and school-outreach route; school-awards models offer controllable no-PII parent self-initiation. Before allocating beyond capped discovery, collect for every candidate: approved activation rights, reachable-family count and grade mix, full cost, route to parent opt-in, approval probability and lead time, and whether the educational benefit would still be funded with no GT School activation. (Market teardown; National Math Stars; MOEMS host page.) Value: 86",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-2",
+    "src-5-3",
+    "src-0-0",
+    "src-6-0",
+    "src-6-4"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Maintain separate philanthropy and acquisition ledgers",
+   "text": "Maintain separate philanthropy and acquisition ledgers. Scholarship access can succeed with zero GT School enrollment while acquisition may be recorded only when a distinct activation exists. State before commitment whether the scholarship would still be funded if activation were denied; prohibit post-hoc reclassification. Separate ledgers improve attribution integrity but prove no enrollment effect. (Texas State gift policy; Mathworks scholarship precedents.) Value: 83",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-7",
+    "src-0-5",
+    "src-0-1",
+    "src-0-0",
+    "src-6-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Make post-camp continuity an educational asset, with GT School as a separate opt-in path",
+   "text": "Make post-camp continuity an educational asset, with GT School as a separate opt-in path. JSMCR prohibits concurrent outside programs; Mathworks has precedents for aid and teaching-capacity support; RAND supports measuring mathematics dosage but not a camp-to-GT-School conversion mechanism. If approved, offer every family a universal post-camp educational asset without requiring GT School engagement; place any GT School pathway behind a separately disclosed parent opt-in. This is a student-benefit hypothesis only—Candidate SPOV 3 failed Test 2 as a DOK 4 claim. (Texas State JSMCR exclusivity rule; RAND summer evaluation; AwesomeMath separation of feedback and next steps.) Value: 78",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [
+    3
+   ],
+   "sourceRefs": [
+    "src-0-0",
+    "src-0-1",
+    "src-0-4",
+    "src-0-5",
+    "src-0-7"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "Make sponsorship beat your owned rail—or do not buy it.",
+   "feature": "Cost and pilot an owned, COPPA-safe school-awards route; pre-register cost boundaries, overhead allocation, scale threshold, and attribution window; fund JSMCR only if its approved forecast beats the owned benchmark within a pre-set uncertainty margin.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, which treats a prestigious university camp partnership as the default starting point and an owned distribution route as backup.",
+   "nonObviousAngle": "Build-versus-buy channel economics applied to no-PII school recognition. National Math Stars demonstrates that schools can recognize students without transferring PII and that parents self-initiate—but its Iowa result is a free application response, not paid conversion. The contrarian move is to cost a fully burdened owned-school-awards pilot first and require any external sponsorship (including JSMCR) to beat that benchmark on full cost per parent-initiated retained student, control, and lead time.",
+   "elaboration": "It avoids pricing an ungranted Texas State activation as acquisition inventory and creates a reusable distribution asset whose true cost is unknown until measured—not assumed cheap from a competitor’s free program.",
+   "whyItWins": "It avoids pricing an ungranted Texas State activation as acquisition inventory and creates a reusable distribution asset whose true cost is unknown until measured—not assumed cheap from a competitor’s free program.",
+   "statusQuo": "External sponsorship as default → sponsorship as a challenger against a controlled distribution baseline.",
+   "audienceFit": "Parents self-initiate from honest school recognition; Mathworks is approached only if its channel offers incremental value beyond what GT School can reach directly. The independent young-mathematicians initiative cannot supply this rail (hard data firewall).",
+   "prediction": "By December 31, 2026, a fully costed owned-school-awards pilot establishes actual cost per invited family, parent initiation, and retained student; JSMCR is funded only if its approved forecast beats that benchmark. Disconfirmer: Owned school recruitment and operations cost more or take longer than the approved JSMCR route once fully burdened.",
+   "howToResolve": "Complete the owned pilot cost model (school recruitment, printing, shipping, compliance, support, analytics); obtain MOEMS and JSMCH quotes for the same scorecard; compare on identical retained milestone and all-in cost bands from sponsorship-unit-economics.md.",
+   "validation": "Test 1 PASS/PASS; Test 2 WEAK (retreat until cost boundaries frozen); Test 3 HOLDS-PENDING (National Math Stars proves operating feasibility of no-PII awards; no fully burdened GT School lifecycle cost exists yet). Resolve with costed owned pilot by December 31, 2026. Value: 76",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "WEAK (retreat until cost boundaries frozen)",
+    "test3": "HOLDS-PENDING (National Math Stars proves operating feasibility of no-PII awards"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Weak",
+   "assertion": "Invite first; qualify only after the test.",
+   "feature": "A Texas-State-approved Copy Contract listing permitted Tier-A terms, published Tier-B routing rubric, prohibited Tier-C implications, sponsor disclosure, and no-endorsement text.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, which uses status-implying “qualified” language to create urgency in parent emails tied to selective camps.",
+   "nonObviousAngle": "Assessment validity crossed with university endorsement boundaries. JSMCR attendance signals interest and selection, not GT School admission or gifted classification; Colorado’s gifted-identification guidance excludes short informal activities as qualifying evidence; Texas State and Federal Trade Commission (FTC) rules make sponsor-connected status language sensitive. The defensible move is a Copy Contract with three tiers: Tier-A “eligible/invited” before opt-in; Tier-B pre-registered routing after the challenge; Tier-C gifted/admission terms only after a separate validated process.",
+   "elaboration": "It removes dual misrepresentation risk—borrowed Texas State authority and unearned GT School status—without eliminating selective routing after an honest challenge.",
+   "whyItWins": "It removes dual misrepresentation risk—borrowed Texas State authority and unearned GT School status—without eliminating selective routing after an honest challenge.",
+   "statusQuo": "Status-implying scarcity email → a governed invitation that earns every status word through a disclosed criterion.",
+   "audienceFit": "Parents receive an accurate invitation; Mathworks can review language that does not imply its endorsement or a gifted classification. No parent message ships without written Texas State approval.",
+   "prediction": "By December 31, 2026, a pre-registered parent-comprehension test with at least 20 target parents finds more parents incorrectly infer Texas State/GT School admission or gifted certification from “qualified” than from the Tier-A invitation. Disconfirmer: No material reduction in those misbeliefs.",
+   "howToResolve": "Pre-register exact copy, population, outcome, and materiality threshold; run the comprehension test; do not infer conversion from copy alone.",
+   "validation": "Test 1 PASS/PASS; Test 2 WEAK (retreat until copy and thresholds frozen); Test 3 HOLDS-PENDING (misinterpretation risk established in policy; no primary source measures “qualified” vs “invited” for this offer). Resolve with comprehension test by December 31, 2026. Value: 69",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "WEAK (retreat until copy and thresholds frozen)",
+    "test3": "HOLDS-PENDING (misinterpretation risk established in policy"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "The cheaper camp may beat the flagship.",
+   "feature": "Price a JSMCH activation under the same rights, consent, reporting, and all-in-cost template as JSMCR; verify standalone capacity and parent inventory before allocating.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, which sponsors the $2,200 residential flagship because prestige implies better leads.",
+   "nonObviousAngle": "Fixed activation cost plus seat-price arithmetic under equal rights. JSMCH costs $400, covers grades 3–8 (better overlap with GT School’s grades 3–6 target), and lowers the known seat component by $1,800 versus JSMCR—but capacity and activation rights are unpublished. At the illustrative $4,500 administration band and $2,000 retained-CAC ceiling, break-even retained counts are three versus four students respectively.",
+   "elaboration": "JSMCH better matches younger target grades and lowers the seat-cost component; conversion superiority is not assumed—only arithmetic under held-constant activation scope.",
+   "whyItWins": "JSMCH better matches younger target grades and lowers the seat-cost component; conversion superiority is not assumed—only arithmetic under held-constant activation scope.",
+   "statusQuo": "Flagship-first sponsorship → head-to-head rights-and-cost comparison with the $400 grades 3–8 day camp.",
+   "audienceFit": "Includes grade-six parents plus younger target grades; Mathworks can evaluate the same partnership logic in a community-oriented program.",
+   "prediction": "Holding approved activation scope and administrative cost constant, one JSMCH seat produces a lower all-in break-even retained count than one JSMCR seat at the same CAC ceiling. Disconfirmer: Verified reach, rights, capacity, or extra operating cost erases the all-in advantage.",
+   "howToResolve": "Obtain written JSMCH/JSMCR/MOEMS rights and cost information by December 31, 2026; do not use the rejected ~101-seat inference as capacity fact.",
+   "validation": "Test 1 PASS/WEAK; Test 2 WEAK (retreat excludes variables that decide actual superiority); Test 3 HOLDS-ESTABLISHED for arithmetic ($400 vs $2,200; 3 vs 4 break-even at stated bands)—channel superiority remains pending. See sponsorship-unit-economics.md. Value: 69",
+   "testing": {
+    "test1": "PASS/WEAK",
+    "test2": "WEAK (retreat excludes variables that decide actual superiority)",
+    "test3": "HOLDS-ESTABLISHED for arithmetic ($400 vs $2,200"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "Do not A/B test 76 families—run one honest bet.",
+   "feature": "One approved parent invitation, one landing path, one challenge, and one decision memo defining eligibility, routing, admission, consent, retention milestone, all-in cost, attribution window, and expand/pause/stop thresholds—report observed retained channel CAC, not incremental CAC without a counterfactual.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, which splits small camp lists across subject lines and optimizes clicks.",
+   "nonObviousAngle": "Small-sample decision theory applied to sponsorship economics. JSMCR’s 76-seat cap cannot support a conventional two-cell retained-outcome test at 80% power for plausible baseline rates and 3–5 percentage-point lifts; with 38 families per arm, hundreds per arm would be required. The honest alternative is one frozen message, one flow, and one pre-registered decision memo.",
+   "elaboration": "It caps downside and prevents a small random fluctuation from becoming the basis for channel scale.",
+   "whyItWins": "It caps downside and prevents a small random fluctuation from becoming the basis for channel scale.",
+   "statusQuo": "Noisy multi-cell optimization → a single bounded pilot reported honestly.",
+   "audienceFit": "Families receive one reviewed message; Mathworks approves one artifact. One cell does not reduce consent, sender, or reporting approvals.",
+   "prediction": "Before launch, a documented power calculation shows whether 76 families can detect the minimum useful difference in the retained outcome at 80% power. Disconfirmer: The calculation shows a feasible two-cell design for the pre-specified effect and baseline—in which case the blanket one-cell rule fails for that effect size.",
+   "howToResolve": "Complete the two-cell power calculation by December 31, 2026; pre-register baseline, minimum detectable effect, and decision thresholds before any 2027 cash commit.",
+   "validation": "Test 1 WEAK/PASS; Test 2 WEAK (retreat if minimum detectable effect changed post hoc); Test 3 HOLDS-ESTABLISHED for the conditional power claim (76-seat cap verified; conventional two-proportion test infeasible for plausible effects)—preserve the escape clause if a very large absolute effect is pre-specified. Sources: Texas State JSMCR; Casagrande, Pike and Smith (1978); J-PAL power guidance. Value: 60 Failed candidates, the NOT VALIDATED post-camp problem-set hypothesis, decoy controls, and shelved stances are in brainlift-additional-spovs.md and rejected.md.",
+   "testing": {
+    "test1": "WEAK/PASS",
+    "test2": "WEAK (retreat if minimum detectable effect changed post hoc)",
+    "test3": "HOLDS-ESTABLISHED for the conditional power claim (76-seat cap verified"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Max Warshauer",
+   "who": "Founder and Director, Texas State Mathworks",
+   "focus": "university-integrated summer camps as a learning laboratory and continuing community",
+   "whyFollow": "Mathworks leadership frames camps as educational contribution surfaces—not purchased marketing inventory—and sets the institutional tone for any sponsor proposal",
+   "where": "https://www.txst.edu/mathworks.html"
+  },
+  {
+   "name": "Cody Patterson",
+   "who": "Assistant Director, Texas State Mathworks",
+   "focus": "scholarship access and teacher education; G. R. White Trust award operations",
+   "whyFollow": "Recent public statements tie sponsorship to student access and belonging, the value case GT School must lead with before any acquisition ask",
+   "where": "https://news.txst.edu/university-statements/2026/g-r-white-mathworks-summer-2026.html"
+  },
+  {
+   "name": "Verna Lalbeharie",
+   "who": "Partnership practitioner (EdTech Hub)",
+   "focus": "mutual benefit, balanced power, and transparent disclosure in education partnerships",
+   "whyFollow": "Her 2025 stance—that partners must disclose what each party gains—matches the run’s consent-first, non-deceptive partnership design",
+   "where": "https://edtechhub.org/2025/11/20/partnerships-in-education-technology/"
+  },
+  {
+   "name": "Jennifer Sloan McCombs & Catherine Augustine",
+   "who": "RAND Corporation researchers",
+   "focus": "summer-learning program evaluation and mathematics dosage",
+   "whyFollow": "Their evidence supports measuring instructional dosage but does not establish a JSMCR-to-GT-School conversion mechanism—an essential limit for this run",
+   "where": "https://www.rand.org/pubs/research_briefs/RB9819.html"
+  },
+  {
+   "name": "Curtis Sakow",
+   "who": "Director of Strategic Partnerships, MATHCOUNTS",
+   "focus": "grades 6–8 mathematics program sponsorship operations",
+   "whyFollow": "MATHCOUNTS shows education companies can support middle-school math programs visibly while publishing no participant-contact rights—a realistic comparator for sponsor surfaces",
+   "where": "https://www.mathcounts.org/sponsors"
+  },
+  {
+   "name": "David Card & Laura Giuliano",
+   "who": "Economists (UC Berkeley / UC Santa Cruz)",
+   "focus": "universal screening and gifted identification access",
+   "whyFollow": "Their field evidence separates valid identification instruments from informal screens—the backbone of Insight 1’s tier taxonomy",
+   "where": "https://doi.org/10.1073/pnas.1605043113"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "What transparent, consent-first partnership with Texas State University Mathworks' Junior Summer Math Camp Residential program will produce the most retained, qualified, paying GT School enrollments per dollar, and when does sponsoring one or more camp seats outperform other active summer-program channels?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Partner permission and institutional fit",
+   "detail": ""
+  },
+  {
+   "component": "Parent conversion under trust and uncertainty",
+   "detail": ""
+  },
+  {
+   "component": "Student and parent experience",
+   "detail": ""
+  },
+  {
+   "component": "Funnel and causal measurement",
+   "detail": ""
+  },
+  {
+   "component": "Privacy, advertising, and claims",
+   "detail": ""
+  },
+  {
+   "component": "Sponsorship economics and alternatives",
+   "detail": ""
+  },
+  {
+   "component": "Current market and channel substitutes",
+   "detail": ""
+  }
+ ],
+ "obviousBaseline": [
+  "1. Sponsor a JSMCR seat because the campers are strong prospects. 2. Ask Mathworks to email parents a GT School offer. 3. Say “your child qualified for a challenge” to create urgency. 4. A/B test subject lines and choose the highest-clicking one. 5. Prefer JSMCR because a selective residential camp feels more prestigious."
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — JSMCR program page (2026)",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — JSMCR application requirements (2026)",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — 2025 annual report",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — Mathworks Math Contest (MMC)",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — JSMCR sample schedule",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — donate page",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State University — G. R. White Trust award (2026)",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — H-E-B scholarship report (2025)",
+    "category": "Category: Texas State Mathworks — JSMCR program",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State University — UPPS 03.05.01 (gifts)",
+    "category": "Category: Texas State policy — gifts, commercial use, and brand",
+    "factCount": 4
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State University — UPPS 04.01.07 (information resources)",
+    "category": "Category: Texas State policy — gifts, commercial use, and brand",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State University — UPPS 07.04.03 (solicitation)",
+    "category": "Category: Texas State policy — gifts, commercial use, and brand",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State University — UPPS 01.04.10 (symbols and licensing)",
+    "category": "Category: Texas State policy — gifts, commercial use, and brand",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State University — brand guidance",
+    "category": "Category: Texas State policy — gifts, commercial use, and brand",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "16 CFR §312.5 (COPPA)",
+    "category": "Category: Federal child privacy and endorsement",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "16 CFR §255.0 and §255.5 (FTC endorsement)",
+    "category": "Category: Federal child privacy and endorsement",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Badgett (2016) — business–education partnerships",
+    "category": "Category: Partnership evidence",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Levine (2024) — out-of-school-time partnerships",
+    "category": "Category: Partnership evidence",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Card and Giuliano (2016) — universal screening",
+    "category": "Category: Gifted assessment and motivation",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Colorado Department of Education — gifted assessment matrix",
+    "category": "Category: Gifted assessment and motivation",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Center for Self-Determination Theory",
+    "category": "Category: Gifted assessment and motivation",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "RAND (2015) — voluntary summer programs",
+    "category": "Category: Summer learning and operating precedents",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "MATHCOUNTS — sponsors page",
+    "category": "Category: Summer learning and operating precedents",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-2",
+    "type": "source",
+    "tier": 1,
+    "label": "National Math Stars — school awards",
+    "category": "Category: Summer learning and operating precedents",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Iowa Department of Education (2026) — National Math Stars response",
+    "category": "Category: Summer learning and operating precedents",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-4",
+    "type": "source",
+    "tier": 1,
+    "label": "AwesomeMath (2026) — summer program operations",
+    "category": "Category: Summer learning and operating precedents",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — JSMCH (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Texas State Mathworks — 2025 junior-camp participation report",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-2",
+    "type": "source",
+    "tier": 1,
+    "label": "MOEMS — host-a-tournament",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Math Kangaroo — Title I support (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Math Kangaroo — sponsors page (July 2026 verification)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Epsilon Camp (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 3
+   },
+   {
+    "id": "src-6-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Belin-Blank Junior Scholars Academy (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Firecracker Math (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-8",
+    "type": "source",
+    "tier": 1,
+    "label": "PROMYS Pathways Explorers (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Johns Hopkins Center for Talented Youth (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-10",
+    "type": "source",
+    "tier": 1,
+    "label": "Northwestern Center for Talent Development (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Davidson Summer Programs (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-12",
+    "type": "source",
+    "tier": 1,
+    "label": "MathPath (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-13",
+    "type": "source",
+    "tier": 1,
+    "label": "AwesomeMath — market competitor (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-14",
+    "type": "source",
+    "tier": 1,
+    "label": "MathILy (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-15",
+    "type": "source",
+    "tier": 1,
+    "label": "PROMYS core program (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-16",
+    "type": "source",
+    "tier": 1,
+    "label": "Ross Mathematics Program (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-17",
+    "type": "source",
+    "tier": 1,
+    "label": "Canada/USA Mathcamp (2026)",
+    "category": "Category: Market substitutes — live summer-program comparison (July 2026)",
+    "factCount": 1
+   },
+   {
+    "id": "src-7-0",
+    "type": "source",
+    "tier": 1,
+    "label": "prd/math-talent-engine-PRD.md (product context)",
+    "category": "Category: Independent initiative boundary",
+    "factCount": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Treat activation approval as a condition precedent, not an assumed sponsorship benefit",
+    "num": 2
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Use a single pre-registered pilot, and label its CAC correctly",
+    "num": 4
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Define “qualified” before using it",
+    "num": 1
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Compare JSMCR, JSMCH, MOEMS, and school awards as unpriced channel candidates—not a prestige ranking",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Maintain separate philanthropy and acquisition ledgers",
+    "num": 6
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Make post-camp continuity an educational asset, with GT School as a separate opt-in path",
+    "num": 3
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "Make sponsorship beat your owned rail—or do not buy it.",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Invite first; qualify only after the test.",
+    "num": 1,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "The cheaper camp may beat the flagship.",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Do not A/B test 76 families—run one honest bet.",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "What transparent, consent-first partnership with Texas State University Mathworks' Junior Summer Math Camp Residential program will produce the most retained, qualified, paying GT School enrollments per dollar, and when does sponsoring one or more camp seats outperform other active summer-program channels?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-5",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-6",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i2"
+   },
+   {
+    "from": "src-1-4",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-4",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i1"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-3",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-6-4",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-7",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-7",
+    "to": "i3"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s9"
+   },
+   {
+    "from": "i6",
+    "to": "s9"
+   },
+   {
+    "from": "i3",
+    "to": "s9"
+   },
+   {
+    "from": "i4",
+    "to": "s9"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "i6",
+    "to": "s1"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "i6",
+    "to": "s7"
+   },
+   {
+    "from": "i3",
+    "to": "s7"
+   },
+   {
+    "from": "i2",
+    "to": "s7"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 44,
+  "facts": 78,
+  "insights": 6,
+  "spovs": 4,
+  "experts": 6,
+  "tiers": {
+   "Weak": 4
+  }
+ },
+ "children": [],
+ "parent": null
+}

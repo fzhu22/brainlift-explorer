@@ -1,0 +1,1031 @@
+{
+ "slug": "ecca-intermediary-channel-legality",
+ "folder": "ecca-intermediary-channel-legality",
+ "title": "ECCA Intermediary Channel Legality",
+ "headline": "Gate every §25F rail on contract-verified recipient and control, not charitable branding.",
+ "owners": "Autonomous multi-agent BrainLift system (researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge, citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor). Child lineage: Depth 1; parent = ecca-universal-tax-redirection.",
+ "purpose": {
+  "northStar": "This BrainLift answers which payroll, workplace-giving, payment-processor, donor-advised-fund (DAF), preparer, and tax-software structures can preserve a qualified cash contribution to a listed scholarship-granting organization (SGO) under Section 25F (Federal Scholarship Tax Credit) — and what SGO operators and platform partners must build to evaluate distribution rails without mistaking a charitable label for legal recipient-of-record facts. The retained record establishes contract-level recipient and control diligence as an operational requirement: first-party platform terms can show a non-SGO initial donee and upstream legal control or advisory-only downstream designation, so a partner's 501(c)(3) status or \"workplace giving\" branding cannot substitute for terms review. It does not establish a blanket intermediary ban, a direct-to-SGO mandate, an agency safe harbor, a look-through rule, a processor safe harbor, or a controlling acknowledgment issuer. Rev. Proc. 2026-6 addresses state advance election only; Notice 2025-70 leaves fundraising-organization and substantiation questions open.",
+  "inScope": [
+   "Legal recipient, control, custody, remittance, fee, and evidence-chain distinctions across payroll, workplace-giving, giving-fund, payment-processor, and tax-software channels.",
+   "First-party platform and operator terms for PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell, Benevity partner foundations, and Daffy Charitable Fund.",
+   "Adjacent §170, DAF, Combined Federal Campaign (CFC), payroll, and payment facts as explicitly labeled analogues.",
+   "Agency and conduit doctrine as disqualification screens, not qualification safe harbors.",
+   "Buildable onboarding, evidence, and governance controls for SGO operators evaluating rails."
+  ],
+  "outOfScope": [
+   "IRS final donor-number, portal API, and reporting field specifications (deferred parent candidate).",
+   "Household liquidity synchronization (parent child ecca-lawful-liquidity-synchronization).",
+   "Usable-credit denominator modeling (parent child ecca-usable-credit-denominator).",
+   "SGO internal throughput and operating economics (parent child ecca-sgo-throughput-economics).",
+   "§25F qualification conclusions drawn from platform terms or guidance-status facts alone.",
+   "Unverified vendor leads (Charityvest, Bright Funds, Millie Giving; Benevity End User Terms fetch timeout)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "1. Qualified contribution, listing, and open §25F implementation",
+   "sources": [
+    {
+     "name": "26 U.S.C. §25F — https://www.law.cornell.edu/uscode/text/26/25F",
+     "facts": [
+      "Fact 1: A qualified contribution is a charitable contribution of cash to an SGO used for eligible-student scholarships solely within the listing State (I002).",
+      "Fact 2: A qualifying SGO must maintain separate accounts exclusively for qualified contributions and appear on the State-submitted list (I003).",
+      "Fact 3: An SGO may not earmark contributions for a particular student (I004).",
+      "Fact 4: Section 25F(h) directs the Secretary to issue implementing guidance, including recordkeeping or information reporting (I006)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.law.cornell.edu/uscode/text/26/25F"
+     ],
+     "subcategory": "1.1 Statutory contribution object",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+     "facts": [
+      "Fact 1: Treasury and IRS intend to issue proposed regulations and requested comments by December 26, 2025 (I008).",
+      "Fact 2: Section 4.03 requests information on fundraising organizations that distribute to organizations that may qualify as SGOs (I013).",
+      "Fact 3: Section 4.05(4)(a) asks what donation-time information would identify cash requiring segregation (I014).",
+      "Fact 4: Section 4.05(4)(c) asks whether an SGO should provide written substantiation for the donor's §25F claim (I015).",
+      "Fact 5: Section 3.03(5)(b) anticipates requiring multistate organizations to have donors designate the State in which a qualified contribution is to be used (I012)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf"
+     ],
+     "subcategory": "1.2 Notice 2025-70 open questions",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Rev. Proc. 2026-6 — https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+     "facts": [
+      "Fact 1: Rev. Proc. 2026-6 is the exclusive procedure for a State to make an advance election to be a \"covered state\" via Form 15714 for 2027 (I018; Step 6b I-S063).",
+      "Fact 2: The procedure contains no intermediary look-through, conduit safe harbor, DAF/workplace-platform routing rule, or acknowledgment/substantiation issuer assignment (Step 6b I-S063 bounded negative).",
+      "Fact 3: Failure to submit a State SGO list by the future deadline means no organization in that State qualifies as an SGO for 2027 (I020)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf"
+     ],
+     "subcategory": "1.3 Rev. Proc. 2026-6 and guidance status (Step 6b)",
+     "id": "src-0-2"
+    }
+   ]
+  },
+  {
+   "name": "2. Legal donee, agency, and conduit boundary",
+   "sources": [
+    {
+     "name": "IRS EO CPE Topic C — https://www.irs.gov/pub/irs-tege/eotopicc02.pdf",
+     "facts": [
+      "Fact 1: Agency is a fiduciary relation in which an agent acts on a principal's behalf and subject to the principal's control (I049).",
+      "Fact 2: Receipt of funds by an agent constitutes receipt by the principal for federal-tax purposes (I050).",
+      "Fact 3: Contractual labels do not control; the Service evaluates all facts and circumstances (I051)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-tege/eotopicc02.pdf",
+      "https://www.irs.gov/pub/irs-tege/eotopicc02.pdf"
+     ],
+     "subcategory": "2.1 Agency as facts-and-circumstances screen",
+     "id": "src-1-0"
+    },
+    {
+     "name": "IRS EO CPE Topic E — https://www.irs.gov/pub/irs-tege/eotopice96.pdf",
+     "facts": [
+      "Fact 1: A contribution is not made \"to\" a charity if facts show the charity is merely a conduit to a particular person (I053).",
+      "Fact 2: Contributions earmarked for a particular individual are treated as gifts to that individual (I054).",
+      "Fact 3: The organization must have full control of donated funds and the contributor must intend to benefit the organization itself (I055)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-tege/eotopice96.pdf",
+      "https://www.irs.gov/pub/irs-tege/eotopice96.pdf"
+     ],
+     "subcategory": "2.2 Conduit and anti-earmarking",
+     "id": "src-1-1"
+    }
+   ]
+  },
+  {
+   "name": "3. DAF and giving-fund recipient substitution",
+   "sources": [
+    {
+     "name": "3.1 DAF legal-control model",
+     "facts": [
+      "Fact 1: A DAF is owned and controlled by a sponsoring organization while affording the donor advisory privileges (I060, I067).",
+      "Fact 2: NPT states no donor may claim a deduction for a DAF grant (I070)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/4966",
+      "https://www.irs.gov/charities-non-profits/charitable-organizations/donor-advised-funds",
+      "https://www.irs.gov/charities-non-profits/charitable-organizations/donor-advised-funds"
+     ],
+     "subcategory": "3.1 DAF legal-control model",
+     "id": "src-2-0"
+    },
+    {
+     "name": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "facts": [
+      "Fact 1: The donation is made to PayPal Giving Fund; the charity designation is advisory only and nonbinding (I076, I077).",
+      "Fact 2: PayPal Giving Fund retains exclusive legal control and may redirect funds (I078).",
+      "Fact 3: PayPal Giving Fund provides the donation receipt (I079)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.paypal.com/us/paypal-giving-fund/policies/donor-terms-of-service",
+      "https://www.paypal.com/us/paypal-giving-fund/policies/donor-terms-of-service"
+     ],
+     "subcategory": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "id": "src-2-1"
+    },
+    {
+     "name": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "facts": [
+      "Fact 1: YourCause is software, not a charity; donations are legally made to Blackbaud Giving Fund (I085).",
+      "Fact 2: Blackbaud Giving Fund issues the tax acknowledgment (I086)."
+     ],
+     "summary": "",
+     "links": [
+      "https://webfiles-sc1.blackbaud.com/files/support/helpfiles/npoconnect/content/npo-faq-about-blackbaud-giving-fund-bbgf.html",
+      "https://webfiles-sc1.blackbaud.com/files/support/helpfiles/npoconnect/content/npo-faq-about-blackbaud-giving-fund-bbgf.html"
+     ],
+     "subcategory": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "id": "src-2-2"
+    },
+    {
+     "name": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "facts": [
+      "Fact 1: Donations are first made to Every.org as recipient 501(c)(3); recommended nonprofits should not issue tax receipts (I088, I089)."
+     ],
+     "summary": "",
+     "links": [
+      "https://support.every.org/hc/en-us/articles/5711616989843-How-do-we-record-and-acknowledge-donations-received-from-Every-org-donors",
+      "https://support.every.org/hc/en-us/articles/5711616989843-How-do-we-record-and-acknowledge-donations-received-from-Every-org-donors"
+     ],
+     "subcategory": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "id": "src-2-3"
+    },
+    {
+     "name": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "facts": [
+      "Fact 1: Groundswell Charitable Foundation holds DAF accounts and receives contributions directly (I092).",
+      "Fact 2: Groundswell's tax receipt covers contributions to the Foundation regardless of downstream distribution timing (I093)."
+     ],
+     "summary": "",
+     "links": [
+      "https://helpcenter.groundswell.io/article/169-finance-faqs",
+      "https://helpcenter.groundswell.io/article/169-finance-faqs"
+     ],
+     "subcategory": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+     "id": "src-2-4"
+    },
+    {
+     "name": "3.3 Benevity partner foundations (Step 6b)",
+     "facts": [
+      "Fact 1: A selected foundation receives funds directly; charitable donations are not received by Benevity Inc. at any point (I-S059).",
+      "Fact 2: Each foundation \"takes full legal ownership and control of, and exercises discretion and variance power over,\" donation funds as of the donation date (I-S059).",
+      "Fact 3: The foundation receives donor preferences and/or advice and disburses to charities; Benevity prepares and sends foundation tax receipts as service provider (I-S059)."
+     ],
+     "summary": "",
+     "links": [
+      "https://b-hive.benevity.com/hc/en-us/articles/4405870248468-The-disbursing-charitable-foundations",
+      "https://b-hive.benevity.com/hc/en-us/articles/4405870248468-The-disbursing-charitable-foundations"
+     ],
+     "subcategory": "3.3 Benevity partner foundations (Step 6b)",
+     "id": "src-2-5"
+    },
+    {
+     "name": "Daffy Member Agreement — https://www.daffy.org/legal/agreement",
+     "facts": [
+      "Fact 1: Contributions are unconditional and irrevocable charitable donations to Daffy Charitable Fund (I-S060).",
+      "Fact 2: Daffy Charitable Fund retains exclusive legal control over all assets; members recommend grants approved at Daffy's sole discretion (I-S060).",
+      "Fact 3: Donors are eligible for a tax deduction only when contributing to Daffy, not when a donation is recommended to a charity (I-S060).",
+      "Fact 4: For third-party contributions, the originating donor receives the receipt (I-S060)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.daffy.org/legal/agreement"
+     ],
+     "subcategory": "3.4 Daffy Charitable Fund (Step 6b)",
+     "id": "src-2-6"
+    },
+    {
+     "name": "3.4 Daffy Charitable Fund (Step 6b)",
+     "facts": [
+      "Fact 1: Assets are held in the name of Daffy Charitable Fund, which retains ultimate authority and final control (I-S061)."
+     ],
+     "summary": "",
+     "links": [
+      "https://help.daffy.org/en/articles/9047937-in-what-name-are-daffy-portfolio-assets-held",
+      "https://www.daffy.org/legal/agreement"
+     ],
+     "subcategory": "3.4 Daffy Charitable Fund (Step 6b)",
+     "id": "src-2-7"
+    }
+   ]
+  },
+  {
+   "name": "4. Payroll and workplace channels",
+   "sources": [
+    {
+     "name": "4.1 After-tax voluntary remittance analogue",
+     "facts": [
+      "Fact 1: Voluntary employee assignments paying a donee or third party for the employee's benefit are permissible when the employer derives no profit (I123, I124).",
+      "Fact 2: The §170 payroll rule uses employer withholding records plus a donee-prepared or donee-directed pledge document (I030)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/cfr/text/29/531.40",
+      "https://www.law.cornell.edu/cfr/text/26/1.170A-13",
+      "https://www.law.cornell.edu/cfr/text/26/1.170A-13"
+     ],
+     "subcategory": "4.1 After-tax voluntary remittance analogue",
+     "id": "src-3-0"
+    }
+   ]
+  },
+  {
+   "name": "5. Payment custody, settlement, reversibility, and fees",
+   "sources": [
+    {
+     "name": "Stripe ACH Direct Debit — https://docs.stripe.com/payments/ach-direct-debit",
+     "facts": [
+      "Fact 1: ACH can take up to four business days for success/failure acknowledgment and is not guaranteed (I098, I099).",
+      "Fact 2: Personal-account ACH debits can be disputed for up to 60 calendar days; successful disputes are final and invalidate the payment (I100, I101)."
+     ],
+     "summary": "",
+     "links": [
+      "https://docs.stripe.com/payments/ach-direct-debit",
+      "https://docs.stripe.com/payments/ach-direct-debit"
+     ],
+     "subcategory": "5.1 ACH lifecycle",
+     "id": "src-4-0"
+    },
+    {
+     "name": "PayPal Giving Fund Donor Terms; Every.org acknowledgment instructions",
+     "facts": [
+      "Fact 1: Partner platforms may deduct processing or platform fees (I080).",
+      "Fact 2: Every.org instructs nonprofits to acknowledge the full amount before fees (I090)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.paypal.com/us/paypal-giving-fund/policies/donor-terms-of-service"
+     ],
+     "subcategory": "5.2 Fees and gross-versus-net",
+     "id": "src-4-1"
+    },
+    {
+     "name": "5.3 Merchant descriptor",
+     "facts": [
+      "Fact 1: With an aggregator, a card statement descriptor may name the platform rather than the nonprofit (I102).",
+      "Fact 2: Platforms may batch under their own merchant category codes (I103)."
+     ],
+     "summary": "",
+     "links": [
+      "https://stripe.com/resources/more/charity-payment-processing-explained",
+      "https://stripe.com/resources/more/charity-payment-processing-explained"
+     ],
+     "subcategory": "5.3 Merchant descriptor",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "6. Acknowledgments and practitioner proposals",
+   "sources": [
+    {
+     "name": "6.1 Adjacent §170 substantiation",
+     "facts": [
+      "Fact 1: Monetary gifts require a bank record or donee communication showing organization, date, and amount (I047).",
+      "Fact 2: §170(f)(8) requires contemporaneous written acknowledgment from the donee for contributions of $250 or more (I027)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/170",
+      "https://www.irs.gov/charities-non-profits/substantiating-charitable-contributions",
+      "https://www.irs.gov/charities-non-profits/substantiating-charitable-contributions"
+     ],
+     "subcategory": "6.1 Adjacent §170 substantiation",
+     "id": "src-5-0"
+    },
+    {
+     "name": "6.2 Practitioner intake recommendations",
+     "facts": [
+      "Fact 1: Pending definitive guidance, Brownstein recommends SGOs consider implementing intake controls for identity, TIN, State, payment method, and expected State credit (I131)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.bhfs.com/insight/federal-scholarship-tax-credit-qa-guide/",
+      "https://www.bhfs.com/insight/federal-scholarship-tax-credit-qa-guide/"
+     ],
+     "subcategory": "6.2 Practitioner intake recommendations",
+     "id": "src-5-1"
+    }
+   ]
+  },
+  {
+   "name": "7. Preparer, tax-software, and §7216 boundary",
+   "sources": [
+    {
+     "name": "26 U.S.C. §7216; Treas. Reg. §301.7216-3; IRS §7216 FAQ — https://www.law.cornell.edu/uscode/text/26/7216; https://www.irs.gov/tax-professionals/section-7216-frequently-asked-questions",
+     "facts": [
+      "Fact 1: Preparers may not disclose or use return information without written consent except as authorized (I111, I112).",
+      "Fact 2: Conditioning services on consent makes consent involuntary (I113).",
+      "Fact 3: Software developers and electronic return originators are tax return preparers for §7216 purposes (I118).",
+      "Fact 4: Preparers may not request unrelated-solicitation consent after the completed return is presented for signature (I119)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/7216",
+      "https://www.irs.gov/tax-professionals/section-7216-frequently-asked-questions",
+      "https://www.irs.gov/tax-professionals/section-7216-frequently-asked-questions"
+     ],
+     "subcategory": "",
+     "id": "src-6-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "A channel needs rail-specific evidence states, not one \"donation complete\" status",
+   "text": "",
+   "tags": [],
+   "restsOn": "I002, I003, I049–I051, I098–I101, I014, I015. No retained §25F authority selects a controlling payment event or failed-payment effect.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-1"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "\"Workplace giving\" and charitable-platform labels do not identify the legal recipient",
+   "text": "",
+   "tags": [],
+   "restsOn": "I030, I032, I060, I067, I076, I078–I079, I085–I086, I092; Step 6b adds Benevity and Daffy patterns.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-7",
+    "src-2-5",
+    "src-2-6"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Control evidence screens recipient substitution, but does not prove §25F qualification",
+   "text": "",
+   "tags": [],
+   "restsOn": "I049–I051, I060, I067, I076–I079, I088–I089, I013. ### Routing, software, and governance under uncertainty",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "State designation is a routing attribute, not a beneficiary-selection interface",
+   "text": "",
+   "tags": [],
+   "restsOn": "I002–I004, I012. Rev. Proc. 2026-6 scope is state election only (I018–I019), not pooled-account treatment.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Tax software's safest current role is a consent-governed handoff, not a custody conclusion",
+   "text": "",
+   "tags": [],
+   "restsOn": "I002, I111–I114, I118–I119, I006, I013, I015.",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Parameterization preserves governance under uncertainty; it does not prove compliance",
+   "text": "",
+   "tags": [],
+   "restsOn": "I006, I013–I015, I017, I131; Priority Guidance Plan item 20 still lists §25F contribution-level guidance pending. ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-1"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Validated",
+   "assertion": "An SGO building §25F rails should treat initial donee, redirection rights, and evidence-chain access as a contract-verified onboarding gate that blocks integration until evidenced — not as a branding question answered by a partner's 501(c)(3) status or \"workplace giving / donation platform\" label.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current charitable-platform market practice, where a partner's charitable status and giving branding are treated as sufficient for integration.",
+   "nonObviousAngle": "",
+   "elaboration": "Payments and fintech long ago learned that counterparty self-description is insufficient; onboarding gates on verified structural facts. The same discipline applies here because retained first-party terms show that \"donation platform\" and \"workplace giving\" routinely mean the platform charity — not the downstream nonprofit or listed SGO — is the legal donee and receipt issuer. PayPal Giving Fund receives donations, retains exclusive legal control, and issues its own receipt while the donor's charity designation is advisory only. Blackbaud/YourCause routes gifts legally to Blackbaud Giving Fund, which issues the acknowledgment. Every.org is the initial recipient 501(c)(3) and instructs recommended nonprofits not to issue tax receipts. Groundswell Charitable Foundation holds company and employee DAF accounts and receives contributions directly. Step 6b deepening confirmed the same pattern on Benevity partner foundations (initial donee with full legal ownership, control, and variance power; Benevity prepares foundation receipts as service provider) and Daffy Charitable Fund (irrevocable contributions; exclusive legal control; recommend-only grants approved at Daffy's sole discretion; member deduction and receipt at fund contribution, not downstream grant). Agency doctrine supports screening on control and facts, not labels, but proven agency is a disqualification screen — not a §25F safe harbor. Passing this gate moves a rail from \"structurally disqualified/unresolved\" to counsel review; it does not certify §25F qualification, and failing it is a stop signal, not proof of a blanket ban.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Disconfirmed if a representative pull of first-party workplace/giving-fund terms shows the label reliably entails the listed SGO as initial donee with no upstream recipient substitution, or if final §25F guidance blesses a defined federated look-through or names a conduit safe harbor (Rev. Proc. 2026-6 does neither).",
+   "howToResolve": "Pull and counsel-review first-party terms for target vendors (including unopened rails: Gusto, FrontStream, Paychex, Benevity End User Terms); monitor Notice 2025-70 §4.03 fundraising-organization and §4.05 substantiation rulemaking — https://www.irs.gov/pub/irs-drop/n-25-70.pdf — without inferring look-through from comments alone.",
+   "validation": "Test 1 — market gap confirmed (supported-but-unadopted diligence gap; aggregate PASS). Test 2 — crux extracted (first-party terms can show non-SGO initial donee and upstream control); retreat-resistant (passing does not claim qualification; failing does not claim ban); reach demonstrated (any branded giving rail with different contract allocation). Test 3 — HOLDS-ESTABLISHED on expanded first-party terms (PPGF, Blackbaud/YourCause, Every.org, Groundswell, Benevity, Daffy; Step 6b reconfirmed 2026-07-16). Value: [Val 90 | ltv3 use3 nov2 gap3 aud3 dep2] ---",
+   "testing": {
+    "test1": "market gap confirmed (supported-but-unadopted diligence gap",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED on expanded first-party terms (PPGF, Blackbaud/YourCause, Every"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Brownstein National Tax Policy Group",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Value",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Edward Waters",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Ward L. Thomas",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "EFTC editorial team",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Jake Wood",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Ruth Rivera Huetter & Bill Brockner",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Jonathan L. Pompan",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Ellen Aprill",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "SGO operators and platform partners evaluating distribution rails: payroll providers, workplace-giving vendors, payment processors, banks and wallets, donor-advised funds, paid tax preparers, and tax-software publishers. Secondary users: employers, congregations, schools, and community organizations that might embed redirection without breaking recipient-of-record or substantiation rules.",
+ "map": [
+  {
+   "component": "Questions",
+   "detail": "What makes a contribution “to” the listed SGO versus an intermediary? When does custody break qualification?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Federal tax law, charitable contribution substantiation, nonprofit law."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Restricted-fund accounting, state SGO listing administration."
+  },
+  {
+   "component": "Questions",
+   "detail": "When is an intermediary a mere conduit vs principal? How do DAFs, community foundations, and giving platforms differ?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Trust and agency law, charitable solicitation regulation, UPMIFA."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Fintech charitable wrappers, crowdfunding platform rules."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which payroll deduction and workplace-giving models deliver cash to the SGO with a valid acknowledgment? What employer roles are permissible?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Payroll operations, workplace giving, employee benefits."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "United Way-style intermediaries, corporate matching programs."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can card, ACH, RTP, or wallet flows preserve cash contributions and receipts? Where do fees or float create legal risk?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Payments law, banking regulation, money transmission."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Charitable round-ups, open banking, know-your-customer controls."
+  },
+  {
+   "component": "Questions",
+   "detail": "Why do DAF grants fail §25F credit tests? What parallel §170 channels remain?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "DAF regulation, §170 vs §25F interaction, tax planning."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Major-donor philanthropy operations."
+  },
+  {
+   "component": "Questions",
+   "detail": "What may preparers and publishers transmit, store, or attest to without altering the qualified gift? How do professional responsibility rules bind them?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax-practice regulation, software distribution, preparer liability."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Electronic return originator rules, MeF integration patterns."
+  },
+  {
+   "component": "Questions",
+   "detail": "Who must issue the controlling acknowledgment? What content and timing satisfy substantiation?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "IRS substantiation rules, audit evidence design."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Receipt engineering, document retention systems."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which channel fees impermissibly reduce the gift or create private benefit? How do platform compensation agreements interact with SGO rules?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Nonprofit compensation, charitable solicitation cost disclosure."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Payment-network interchange, referral fee regulation."
+  },
+  {
+   "component": "Questions",
+   "detail": "What taxpayer data may channels share with SGOs, employers, or preparers? What consent is required?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Privacy law, tax confidentiality, data governance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Financial data aggregation, GLBA and state privacy statutes."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which incumbent platforms are legally compatible vs require greenfield direct-to-SGO design?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Platform strategy, channel economics, partnership law."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Embedded finance, standards competition, regulatory moats."
+  }
+ ],
+ "obviousBaseline": [
+  "1. Use a generic workplace-giving or DAF rail because it already collects charitable donations. 2. Treat any card, ACH, or payroll payment that eventually reaches an SGO as a qualified §25F contribution. 3. Treat a tax-software prompt or platform receipt as enough documentation without mapping the initial donee, legal control, payment finality, and acknowledgment chain."
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "26 U.S.C. §25F — https://www.law.cornell.edu/uscode/text/26/25F",
+    "category": "1. Qualified contribution, listing, and open §25F implementation",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Notice 2025-70 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+    "category": "1. Qualified contribution, listing, and open §25F implementation",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Rev. Proc. 2026-6 — https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+    "category": "1. Qualified contribution, listing, and open §25F implementation",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS EO CPE Topic C — https://www.irs.gov/pub/irs-tege/eotopicc02.pdf",
+    "category": "2. Legal donee, agency, and conduit boundary",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS EO CPE Topic E — https://www.irs.gov/pub/irs-tege/eotopice96.pdf",
+    "category": "2. Legal donee, agency, and conduit boundary",
+    "factCount": 3
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "3.1 DAF legal-control model",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 3
+   },
+   {
+    "id": "src-2-2",
+    "type": "source",
+    "tier": 1,
+    "label": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-3",
+    "type": "source",
+    "tier": 1,
+    "label": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-4",
+    "type": "source",
+    "tier": 1,
+    "label": "3.2 PayPal Giving Fund, Blackbaud/YourCause, Every.org, Groundswell",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-5",
+    "type": "source",
+    "tier": 1,
+    "label": "3.3 Benevity partner foundations (Step 6b)",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 3
+   },
+   {
+    "id": "src-2-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Daffy Member Agreement — https://www.daffy.org/legal/agreement",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 4
+   },
+   {
+    "id": "src-2-7",
+    "type": "source",
+    "tier": 1,
+    "label": "3.4 Daffy Charitable Fund (Step 6b)",
+    "category": "3. DAF and giving-fund recipient substitution",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "4.1 After-tax voluntary remittance analogue",
+    "category": "4. Payroll and workplace channels",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Stripe ACH Direct Debit — https://docs.stripe.com/payments/ach-direct-debit",
+    "category": "5. Payment custody, settlement, reversibility, and fees",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "PayPal Giving Fund Donor Terms; Every.org acknowledgment instructions",
+    "category": "5. Payment custody, settlement, reversibility, and fees",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "5.3 Merchant descriptor",
+    "category": "5. Payment custody, settlement, reversibility, and fees",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "6.1 Adjacent §170 substantiation",
+    "category": "6. Acknowledgments and practitioner proposals",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "6.2 Practitioner intake recommendations",
+    "category": "6. Acknowledgments and practitioner proposals",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "26 U.S.C. §7216; Treas. Reg. §301.7216-3; IRS §7216 FAQ — https://www.law.cornell.edu/uscode/text/26/7216; https://www.irs.gov/tax-professionals/section-7216-frequently-asked-questions",
+    "category": "7. Preparer, tax-software, and §7216 boundary",
+    "factCount": 4
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "A channel needs rail-specific evidence states, not one \"donation complete\" status",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Workplace giving\" and charitable-platform labels do not identify the legal recipient",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Control evidence screens recipient substitution, but does not prove §25F qualification",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "State designation is a routing attribute, not a beneficiary-selection interface",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Tax software's safest current role is a consent-governed handoff, not a custody conclusion",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Parameterization preserves governance under uncertainty; it does not prove compliance",
+    "num": 6
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "An SGO building §25F rails should treat initial donee, redirection rights, and evidence-ch",
+    "num": 1,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "ECCA Intermediary Channel Legality"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-5-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-2-7",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-5",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-6",
+    "to": "i2"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i6"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 20,
+  "facts": 51,
+  "insights": 6,
+  "spovs": 1,
+  "experts": 9,
+  "tiers": {
+   "Validated": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "ecca-universal-tax-redirection",
+  "title": "ECCA Universal Tax Redirection"
+ }
+}

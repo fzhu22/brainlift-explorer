@@ -1,0 +1,1502 @@
+{
+ "slug": "ecca-tax-redirection-campaign",
+ "folder": "ecca-tax-redirection-campaign",
+ "title": "ECCA Tax-Redirection Campaign",
+ "headline": "Open with tax relevance; close only after the donor understands the cash and credit.",
+ "owners": "Autonomous multi-agent BrainLift system — fast mode (bounded research breadth; same citation, originality, and SPOV gates as deep mode). Cross-family panel: researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge (GPT-5.6 Terra, Composer 2.5, Grok 4.5, Claude Opus 4.8); citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, spov-spikiness-testers (Composer 2.5 + Grok 4.5), editor (Composer 2.5). Parent lineage: Sibling to ecca-universal-tax-redirection. That run’s legal and product fences—current ca",
+ "purpose": {
+  "northStar": "This BrainLift answers how an SGO growth and communications team should design a first-donor acquisition campaign for Section 25F (Federal Scholarship Tax Credit)—positioning, message architecture, messenger rules, funnel placement, and interactive assistance—that can persuade eligible, tax-liable adults in participating States who are not current school-choice donors to make a first current cash contribution to a listed Scholarship Granting Organization (SGO) and later claim the credit, without misleading them about benefit amount, cash timing, State-credit offsets, or legal mechanics. Because no live §25F campaign conversion, comprehension, messenger, or assistant outcomes exist before the 2027 credit year, the deliverable is a depth-gated menu of seven Weak, candidate-valid campaign stances—each with a falsifiable experiment—not a proven playbook. Every stance passes spikiness and depth gates but carries Test 3 verdicts of PARTLY-SUPPORTED/CONTESTED; none earns Validated, Strong, or Promising tier.",
+  "inScope": [
+   "Campaign positioning, creative selection, funnel placement, modular message architecture, messenger governance, segment sequencing, and deterministic eligibility assistance for first-time §25F donors.",
+   "Inherited legal fences: 29 participating jurisdictions in the official IRS snapshot as of July 6, 2026; conservative $1,700-per-return planning posture where MFJ remains bindingly unresolved; no universal $1,700, $3,400, “no-cost,” automatic tax redirect, or guaranteed benefit claims.",
+   "Transfer evidence from charitable giving, tax salience, administrative burden, AI persuasion, and State-program analogues—always tagged and bounded, never treated as §25F outcomes.",
+   "Concrete, buildable campaign systems mappable to preregistered experiments resolving by December 31, 2027."
+  ],
+  "outOfScope": [
+   "Whether school-choice tax credits are desirable public policy.",
+   "Parent-product features already gated in ecca-universal-tax-redirection (net-benefit computation service, verified contribution scorecard, consent orchestrator, claim-realization handoff).",
+   "Payroll auto-enrollment, W-4-as-funding-rail, or any mechanism that removes separate cash payment authorization (protocol decoy D-WRONG: Test 3 REFUTED).",
+   "Live §25F CAC, claim-realization, or retention forecasts from ordinary-charity or State-program analogues.",
+   "Generic “campaigns should be accurate” truisms (decoy D-OBVIOUS: Test 1 FAIL)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "1. Legal and economic message substrate",
+   "sources": [
+    {
+     "name": "1.1 Official §25F eligibility and benefit limits",
+     "facts": [
+      "Beginning January 1, 2027, individual taxpayers may claim a nonrefundable Federal Scholarship Tax Credit of up to $1,700 for certain cash contributions to listed SGOs (C-F084, C-F088) [official].",
+      "A participating State must provide an SGO list before a taxpayer can determine that a contribution is to a listed SGO and claim the federal credit (C-F085) [official].",
+      "Under “Participating states for 2027 (as of July 6, 2026),” the IRS page lists 29 jurisdictions (C-F086) [official] [date-specific: 2026-07-06].",
+      "The federal credit is reduced dollar-for-dollar by a State tax credit on the same contribution (C-F106, C-F109, C-F113, C-F119)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "1.1 Official §25F eligibility and benefit limits",
+     "id": "src-0-0"
+    },
+    {
+     "name": "1.2 Unresolved and versioned conditions",
+     "facts": [
+      "Whether married couples filing jointly are limited to $1,700 or can claim $3,400 is an open question awaiting Treasury guidance (C-F104) [operator-claim].",
+      "One practitioner source recommends planning conservatively at $1,700 per return (C-F112) [operator/advocacy-copy].",
+      "Another operator page claims $3,400 for married couples filing jointly and to “stack both credits” (C-F118) [operator/advocacy-copy] FENCE-CONFLICTING.",
+      "Operator claims of “no-cost,” “redirect,” and W-4-based paycheck access appear in market copy (C-F099, C-F103, C-F114) [operator-claim] — not established mechanics.",
+      "Form W-4 addresses withholding estimation, not authorized SGO funding (C-F092) [official]."
+     ],
+     "summary": "",
+     "links": [
+      "https://eftccredit.com/",
+      "https://www.archerlaw.com/en/blogs/your-campus-counsel/understanding-the-new-federal-tax-credit-for-k-12-scholarship-donations",
+      "https://www.schoolchoiceusa.org/blog/federal-education-freedom-tax-credit-2026",
+      "https://eftccredit.com/"
+     ],
+     "subcategory": "1.2 Unresolved and versioned conditions",
+     "id": "src-0-1"
+    }
+   ]
+  },
+  {
+   "name": "2. Mental accounting, salience, and cash timing",
+   "sources": [
+    {
+     "name": "2.1 Salience and reference points",
+     "facts": [
+      "Posting tax-inclusive prices reduced demand by 8% in a grocery field experiment (C-F001) [transfer].",
+      "Consumers underreact to less-salient taxes (C-F002).",
+      "People evaluate outcomes against reference points; losses weigh more heavily than gains (C-F003–C-F004).",
+      "Mental accounting organizes and evaluates financial activities (C-F005–C-F006)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.aeaweb.org/articles?id=10.1257/aer.99.4.1145",
+      "https://www.jstor.org/stable/1914185",
+      "https://www.jstor.org/stable/2666960",
+      "https://www.aeaweb.org/articles?id=10.1257/aer.99.4.1145"
+     ],
+     "subcategory": "2.1 Salience and reference points",
+     "id": "src-1-0"
+    },
+    {
+     "name": "2.2 Match, rebate, and delayed-credit asymmetry",
+     "facts": [
+      "Matching generated more giving than cost-equivalent rebates when awareness was controlled (C-F025–C-F026).",
+      "Karlan & List found match lifts in prior-donor direct mail (C-F027–C-F029); BIT found no statistically significant match effects in two field experiments (C-F031) [transfer].",
+      "Respondents judged match-framed gifts more generous than rebate-framed gifts (C-F020–C-F021)."
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1016/j.socec.2016.04.016",
+      "https://www.aeaweb.org/articles?id=10.1257/aer.97.5.1774",
+      "https://www.bi.team/wp-content/uploads/2015/08/NSM-Paper-WP-1.pdf",
+      "https://doi.org/10.1016/j.socec.2016.04.016"
+     ],
+     "subcategory": "2.2 Match, rebate, and delayed-credit asymmetry",
+     "id": "src-1-1"
+    }
+   ]
+  },
+  {
+   "name": "3. Charitable motivation and tax-price",
+   "sources": [
+    {
+     "name": "3.1 Mission, warm glow, and crowd-out",
+     "facts": [
+      "Donors value their own contribution as well as the public good—“impure altruism” (C-F009–C-F010).",
+      "Government support can crowd out charitable revenue, though quality signaling can crowd in (C-F013–C-F015)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.journals.uchicago.edu/doi/10.1086/261738",
+      "https://econweb.ucsd.edu/~jandreon/Publications/Handbook%20of%20Public%202013%20Ch%201.pdf",
+      "https://www.journals.uchicago.edu/doi/10.1086/261738"
+     ],
+     "subcategory": "3.1 Mission, warm glow, and crowd-out",
+     "id": "src-2-0"
+    },
+    {
+     "name": "3.2 Perceived generosity under subsidies",
+     "facts": [
+      "Rebates were seen as rewarding the donor more than matches (C-F020–C-F021).",
+      "Thank-you gifts can reduce giving by creating reward ambiguity (C-F057–C-F058)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.sjdm.org/~baron/journal/22/220516a/jdm220516a.pdf",
+      "https://doi.org/10.1016/j.joep.2012.05.002",
+      "https://doi.org/10.1016/j.joep.2012.05.002"
+     ],
+     "subcategory": "3.2 Perceived generosity under subsidies",
+     "id": "src-2-1"
+    }
+   ]
+  },
+  {
+   "name": "4. Framing, narrative, and the effectiveness paradox",
+   "sources": [
+    {
+     "name": "4.1 Giving versus taking frames; analytic override",
+     "facts": [
+      "A “taking” frame generated more donations than a “giving” frame in a student experiment; the gap shrank with more information under the giving frame (C-F018–C-F019).",
+      "Statistical information alongside an identifiable victim reduced giving relative to the victim alone (C-F054–C-F056)."
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1371/journal.pone.0288400",
+      "https://doi.org/10.1016/j.obhdp.2006.01.005",
+      "https://doi.org/10.1016/j.obhdp.2006.01.005"
+     ],
+     "subcategory": "4.1 Giving versus taking frames; analytic override",
+     "id": "src-3-0"
+    },
+    {
+     "name": "4.2 Effectiveness paradox",
+     "facts": [
+      "Perceived effectiveness correlates with giving (r = 0.42 measured), but manipulated effectiveness information yielded r = 0.03, non-significant (C-F059–C-F060).",
+      "Meta-review reports small pooled intervention effects and high heterogeneity (C-F038, C-F043)."
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1038/s41467-026-70230-8",
+      "https://doi.org/10.1007/s11266-022-00499-y",
+      "https://doi.org/10.1038/s41467-026-70230-8"
+     ],
+     "subcategory": "4.2 Effectiveness paradox",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "5. Social norms, defaults, and backfires",
+   "sources": [
+    {
+     "name": "5.1 Social information",
+     "facts": [
+      "Guess-then-norm treatment beat descriptive norms in one field experiment (C-F044–C-F045).",
+      "Meta-analysis found positive norm–giving association, but effects appeared only in published, non-preregistered studies (C-F046–C-F048).",
+      "Systematic review found several null or negative social-information effects (C-F049–C-F050)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/96fd08f5-fb43-43db-bd3f-45c6137d3a8d-kwp-2058.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/41230884/",
+      "https://doi.org/10.1177/0899764019869537",
+      "https://doi.org/10.1177/0899764019869537"
+     ],
+     "subcategory": "5.1 Social information",
+     "id": "src-4-0"
+    },
+    {
+     "name": "5.2 Defaults and pressure",
+     "facts": [
+      "Social pressure affected door-to-door giving (C-F011–C-F012)—not tax-credit evidence.",
+      "Defaults shifted individual choices but did not increase aggregate donations; higher defaults can lose donors (C-F051–C-F053)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.nber.org/papers/w15629",
+      "https://docs.iza.org/dp8680.pdf",
+      "https://www.nber.org/papers/w15629"
+     ],
+     "subcategory": "5.2 Defaults and pressure",
+     "id": "src-4-1"
+    }
+   ]
+  },
+  {
+   "name": "6. Administrative burden: information versus assistance",
+   "sources": [
+    {
+     "name": "6.1 Learning costs and null low-touch outreach",
+     "facts": [
+      "Administrative burden includes learning, compliance, and psychological costs (C-F061–C-F062).",
+      "Six preregistered EITC experiments found no evidence that varying low-touch message content changed claiming (C-F063–C-F064).",
+      "Mailing, simplification, and benefit salience increased EITC claiming in another IRS setting (C-F065–C-F066)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.russellsage.org/publications/administrative-burden",
+      "https://www.aeaweb.org/articles?id=10.1257/pol.20200603",
+      "https://www.aeaweb.org/articles?id=10.1257/aer.20121493",
+      "https://www.aeaweb.org/articles?id=10.1257/pol.20200603"
+     ],
+     "subcategory": "6.1 Learning costs and null low-touch outreach",
+     "id": "src-5-0"
+    },
+    {
+     "name": "[Samek & Longfield (2023)](https://doi.org/10.1257/app.20210068)",
+     "facts": [
+      "Thank-you calls and enhanced scripts had precisely estimated null retention effects (~500,000 new donors) (C-F067–C-F069)."
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1257/app.20210068",
+      "https://doi.org/10.1257/app.20210068"
+     ],
+     "subcategory": "6.2 Retention null",
+     "id": "src-5-1"
+    }
+   ]
+  },
+  {
+   "name": "7. Source credibility, trust, and polarization",
+   "sources": [
+    {
+     "name": "7.1 Credibility and FTC governance",
+     "facts": [],
+     "summary": "",
+     "links": [
+      "https://www.jstor.org/stable/2745952",
+      "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+     ],
+     "subcategory": "7.1 Credibility and FTC governance",
+     "id": "src-6-0"
+    },
+    {
+     "name": "7.1 Credibility and FTC governance",
+     "facts": [],
+     "summary": "",
+     "links": [
+      "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+     ],
+     "subcategory": "7.1 Credibility and FTC governance",
+     "id": "src-6-1"
+    },
+    {
+     "name": "7.2 Political identity",
+     "facts": [
+      "Match effect stronger in “red” States in one prior-donor political-charity study (C-F030)—not §25F first-time donors.",
+      "Schilling publicly framed the credit as broadly available and “additive” to public education funding (ES010–ES011)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.aeaweb.org/articles?id=10.1257/aer.97.5.1774",
+      "https://www.aeaweb.org/articles?id=10.1257/aer.97.5.1774"
+     ],
+     "subcategory": "7.2 Political identity",
+     "id": "src-6-2"
+    }
+   ]
+  },
+  {
+   "name": "8. Current §25F and State-analogue campaign language",
+   "sources": [
+    {
+     "name": "8.1 Federal market frames",
+     "facts": [
+      "ACE markets a “no-cost vehicle” (C-F099) [operator-claim].",
+      "eftccredit.com: “redirect what they would otherwise owe” (C-F103); “Up to $1,700 of federal tax you already owe, redirected” (C-F110) [operator/advocacy-copy].",
+      "EdChoice survey: 38% of parents and 20% of adults “very or extremely likely to donate”; only 14% of adults heard “a lot” about it (C-F120–C-F121) [survey; stated-intent] — not conversion.",
+      "eftccredit.com rebuttal: finding donors “costs real dollars the credit does not reimburse” (C-F116) [practitioner-opinion]."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.acescholarships.org/eftc/",
+      "https://eftccredit.com/",
+      "https://www.edchoice.org/federal-tax-credit-for-scholarships/",
+      "https://eftccredit.com/"
+     ],
+     "subcategory": "8.1 Federal market frames",
+     "id": "src-7-0"
+    },
+    {
+     "name": "8.2 State-program analogues",
+     "facts": [
+      "Georgia GOAL: “cost-free way” and redirect state taxes language (C-F128–C-F129) [analogue] [operator-claim].",
+      "Arizona Giving Day: “MATCH ALL DONATIONS” on a specified date (C-F134) [analogue].",
+      "State programs can exhaust annual allotments rapidly (C-F080) [analogue]."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.goalscholarship.org/about_goal/page/frequently-asked-questions",
+      "https://arizonatuitionconnection.com/tax-credit-giving-day-2026/",
+      "https://www.goalscholarship.org/about_goal/page/frequently-asked-questions"
+     ],
+     "subcategory": "8.2 State-program analogues",
+     "id": "src-7-1"
+    }
+   ]
+  },
+  {
+   "name": "9. Channel, acquisition cost, and retention",
+   "sources": [
+    {
+     "name": "9.1 Paid versus owned channels",
+     "facts": [
+      "Jodice targets ~$340 per $1,700 donation via $1:$5 ratio; says CAC too early to pinpoint (ES001–ES002; C-F117) [estimate] [practitioner-opinion].",
+      "Blew estimated ~$100 per donor via reporter paraphrase (ES003) [estimate].",
+      "Bradford: “ten percent is not a lot… to scale the program up a ton quickly” (ES006) [practitioner-opinion]."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/",
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+      "https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+     ],
+     "subcategory": "9.1 Paid versus owned channels",
+     "id": "src-8-0"
+    },
+    {
+     "name": "9.2 Evidence ceiling",
+     "facts": [
+      "Charitable interventions show small average effects and high heterogeneity (C-F038, C-F043, C-F144).",
+      "Ordinary-charity channel findings cannot forecast §25F acquisition or renewal."
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1007/s11266-022-00499-y",
+      "https://www.bi.team/wp-content/uploads/2015/08/NSM-Paper-WP-1.pdf",
+      "https://doi.org/10.1007/s11266-022-00499-y"
+     ],
+     "subcategory": "9.2 Evidence ceiling",
+     "id": "src-8-1"
+    }
+   ]
+  },
+  {
+   "name": "10. Timing and truthful urgency",
+   "sources": [
+    {
+     "name": "[IRS Form 1040-ES (2026)](https://www.irs.gov/pub/irs-pdf/f1040es.pdf); [Media Cause year-end trends (2025)](https://mediacause.com/year-end-fundraising-trends-insights-what-we-learned-from-2025/) [pr",
+     "facts": [
+      "Estimated-tax due dates: April 15, June 15, September 15, 2026; January 15, 2027 (C-F091) [official].",
+      "Ordinary fundraising concentrates at year-end (C-F072) [estimate]."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/f1040es.pdf",
+      "https://mediacause.com/year-end-fundraising-trends-insights-what-we-learned-from-2025/",
+      "https://www.irs.gov/pub/irs-pdf/f1040es.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-9-0"
+    }
+   ]
+  },
+  {
+   "name": "11. AI personalization, consent, and message governance",
+   "sources": [
+    {
+     "name": "11.1 Mixed AI persuasion evidence",
+     "facts": [
+      "Preprints report conversational persuasion effects under study conditions (C-F135–C-F140) [preprint-unreviewed].",
+      "Meta-analysis: no significant overall LLM-vs-human persuasion advantage (C-F141).",
+      "Personality-matching effects inconsistent; donation topic favored high-agreeableness framing broadly (C-F146–C-F147).",
+      "SimplyGiv AI launch claims outreach recommendations without audited conversion results (C-F143) [operator-claim] [release-note]."
+     ],
+     "summary": "",
+     "links": [
+      "https://arxiv.org/abs/2606.16475",
+      "https://arxiv.org/abs/2604.04263",
+      "https://www.nature.com/articles/s41598-025-30783-y",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12900667/",
+      "https://arxiv.org/abs/2604.04263"
+     ],
+     "subcategory": "11.1 Mixed AI persuasion evidence",
+     "id": "src-10-0"
+    },
+    {
+     "name": "11.2 Disclosure insufficiency",
+     "facts": [
+      "Sponsorship disclosure did not eliminate persuasion effect in one commercial-AI experiment (C-F139) [preprint-unreviewed].",
+      "Salvi argued structural separation and external audit are needed beyond labels (ES017)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+     ],
+     "subcategory": "11.2 Disclosure insufficiency",
+     "id": "src-10-1"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "“Redirect” is a bounded acquisition metaphor, not a benefit representation",
+   "text": "“Redirect” is a bounded acquisition metaphor, not a benefit representation. Cross-domain bridge: Tax-law disclosure and household cash timing; mental accounting and tax salience; campaign-funnel placement. Established evidence: Section 25F requires qualifying current cash contributions and provides a nonrefundable credit subject to participation and benefit constraints ([IRS FSTC page](https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc); C-F084–C-F090). Current market copy uses “redirect” and related language, including operator statements that collide with cash and withholding fences (C-F099, C-F103, C-F110, C-F114; ES007–ES009). Mental accounting and tax-salience research establishes that framing can matter, not that this wording retags a §25F decision (C-F001–C-F006, C-F018–C-F019). Campaign hypothesis: “Redirect” may be tested only as a top-of-funnel invitation for adults who already expect to owe tax. It must never appear as a mid-funnel or checkout representation of the person’s benefit. Within one step of any contribution ask, the campaign must hand off to versioned cash-now, usable-benefit, same-gift-offset, MFJ-unresolved, and cannot_estimate states—subordinate to the parent Truth-in-Redirect Copy Policy.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-0",
+    "src-7-0",
+    "src-8-1",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Tax and mission modules address different uncertainties, but only randomized order can identify segment-specific winners",
+   "text": "Tax and mission modules address different uncertainties, but only randomized order can identify segment-specific winners. Cross-domain bridge: Tax-price and mental-account framing; warm-glow and gift identity; message sequencing and heterogeneity. Established evidence: Reference points and mental accounts shape evaluation (C-F003–C-F006). Rebate framing can reduce perceived generosity relative to matching (C-F020–C-F021). Current operators use both tax-first and mission-first language as advocacy positions, not outcome evidence (ES007–ES012). Campaign hypothesis: Separate tax and mission modules, randomize order, and test heterogeneity by tax literacy, cash resilience, mission affinity, channel warmth, and political identity. The fused “headline plus mission” message is the baseline to beat—not a universal winner.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-0",
+    "src-2-1",
+    "src-6-2",
+    "src-8-1",
+    "src-10-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Proof, story, and tax disclosure are distinct modules whose order must be tested",
+   "text": "Proof, story, and tax disclosure are distinct modules whose order must be tested. Cross-domain bridge: Credence-good legitimacy; charitable motivation and identifiable-beneficiary effects; information architecture. Established evidence: Source credibility affects message evaluation but is not evidence of contribution completion (C-F016–C-F017). Effectiveness information has a near-null experimental average despite correlation between perceived effectiveness and giving (C-F059–C-F060; [Hornsey et al., 2026](https://doi.org/10.1038/s41467-026-70230-8)). Statistical information combined with an identifiable beneficiary can reduce giving (C-F054–C-F056; [Small et al., 2007](https://doi.org/10.1016/j.obhdp.2006.01.005)). Grace Adams’s interpretation remains attributed opinion only (ES022–ES023). Campaign hypothesis: Treat legitimacy proof, beneficiary story, and tax disclosure as separable modules; test order factorially. No universal proof-first or story-first winner is established.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-8-1",
+    "src-3-0",
+    "src-4-0",
+    "src-2-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "The campaign’s acquisition task is qualified cash-contribution completion, with claim readiness and renewal measured lat",
+   "text": "The campaign’s acquisition task is qualified cash-contribution completion, with claim readiness and renewal measured later as separate events. Cross-domain bridge: Administrative burden; payment and receipt workflow; campaign measurement. Established evidence: Administrative burdens include learning, compliance, and psychological costs ([Herd & Moynihan, 2018](https://www.russellsage.org/publications/administrative-burden); C-F061–C-F062). Low-touch Earned Income Tax Credit (EITC) message variations did not change filing or claiming ([Linos et al., 2022](https://www.aeaweb.org/articles?id=10.1257/pol.20200603); C-F063–C-F064), while simplification and salience affected claiming in another IRS setting ([Bhargava & Manoli, 2015](https://www.aeaweb.org/articles?id=10.1257/aer.20121493); C-F065–C-F066). Thank-you calls showed null retention ([Samek & Longfield, 2023](https://doi.org/10.1257/app.20210068); C-F067–C-F069). Campaign hypothesis: The campaign-specific unit of work is qualified cash-contribution completion (eligibility gate, explicit payment consent, receipt capture). Claim readiness and renewal are separately scored events; gratitude activity must not be counted as retention success.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-5-1",
+    "src-0-0",
+    "src-8-1",
+    "src-9-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Relational messengers change legitimacy and coercion risk together, so a Messenger Contract is a testable campaign contr",
+   "text": "Relational messengers change legitimacy and coercion risk together, so a Messenger Contract is a testable campaign control. Cross-domain bridge: Source credibility; social pressure and reactance; partner-channel governance. Established evidence: Social pressure affected giving in one field setting ([DellaVigna, List & Malmendier, 2012](https://www.nber.org/papers/w15629); C-F011–C-F012)—not tax-credit evidence. Defaults and social information are heterogeneous and can be null or negative (C-F044–C-F053). Federal Trade Commission (FTC) guidance requires truthful endorsements and material-connection disclosure (C-F145). §25F CAC figures are unobserved estimates (C-F116–C-F117; ES001–ES006). Campaign hypothesis: Disclose messenger relationship and SGO interest; provide prominent “not now”; prohibit contribution defaults; use norm claims only when local and verifiable. No evidence yet that owned channels reduce §25F CAC or outperform paid acquisition.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-1",
+    "src-4-0",
+    "src-8-0",
+    "src-6-1",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Section 25F’s objective legal-state variables are a more testable personalization basis than inferred psychographics",
+   "text": "Section 25F’s objective legal-state variables are a more testable personalization basis than inferred psychographics. Cross-domain bridge: Legal-state computation; AI and personalization evidence; consent and audit governance. Established evidence: Decision-relevant variables include participation and listed-SGO status, current cash contribution, residual liability, same-gift State-credit treatment, and unresolved MFJ treatment (C-F084–C-F090, C-F104–C-F119). Meta-analysis found no overall large-language-model (LLM) versus human persuasion advantage (C-F141). Personality-matching results are inconsistent (C-F146–C-F147). Commercial-AI preprints and expert signals support caution about illegible persuasion (C-F138–C-F140; ES014–ES021) [preprint-unreviewed] where tagged. Campaign hypothesis: Personalization should be deterministic and versioned around declared legal-state variables; assistant must display rules, return cannot_estimate when inputs are unknown, retain audit logs, and be tested against non-AI controls—not psychographic optimization.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-10-0",
+    "src-0-1",
+    "src-8-1",
+    "src-8-0",
+    "src-3-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Urgency is permissible only when it names a real, source-bound constraint; State cap scarcity cannot be imported",
+   "text": "Urgency is permissible only when it names a real, source-bound constraint; State cap scarcity cannot be imported. Cross-domain bridge: Federal and State tax-program mechanics; campaign urgency practices; truthful-advertising governance. Established evidence: State tax-credit programs can have allocation caps, deadlines, and rapid exhaustion (C-F074, C-F080, C-F124–C-F125) [analogue]. Estimated-tax dates are real calendar events (C-F091). “Federally uncapped” remains attributed market copy, not a universal operating guarantee (C-F119). Campaign hypothesis: Use urgency only when identifying the actual constraint, authoritative source, affected audience, and expiry. This is governance insight, not a claim that decision-moment messaging raises §25F conversion.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-7-0",
+    "src-8-1",
+    "src-10-0",
+    "src-0-1",
+    "src-6-1"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Weak",
+   "assertion": "If an ad converts more people but leaves them less informed, kill it.",
+   "feature": "Comprehension Gate (within Informed-Conversion Firewall).",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current campaign practice optimizes clicks and conversions while treating cost, timing, and benefit accuracy as fine print or compliance review.",
+   "nonObviousAngle": "Legally material comprehension becomes a veto on creative selection—not a disclaimer appended after the winning ad ships. Conversion cannot rescue an arm that fails the fixed cash-and-benefit quiz.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Select the highest-converting arm and append disclosures → allow comprehension to veto the highest-converting arm. Why worth testing: Hackenburg et al. report a persuasion–accuracy tradeoff in adjacent domains, and operator copy routinely promises frictionless benefit—but no primary evidence establishes whether conversion-winning §25F creative underperforms comprehension-gated arms by the preregistered ≥5 percentage-point margin.",
+   "audienceFit": "Protects first-time non-donors who must understand the current cash outlay before consenting; directly governs SGO growth-team creative selection.",
+   "prediction": "By 2027-12-31, at least one conversion-winning arm will score ≥5 percentage points lower on the fixed material-mechanics comprehension test than the comprehension-gated arm in a predeclared eligible segment. Disconfirmer: every conversion-winning arm remains within 5 points of the highest-comprehension arm across all predeclared segments.",
+   "howToResolve": "Preregistered Comprehension Gate experiment on campaign creative arms.",
+   "validation": "Test 1 — WEAK (Composer: WEAK; Grok: PASS — mixed on conversion-first norms vs. ethics overlap). Test 2 — Crux: conversion winner ≥5 pp lower on fixed comprehension test; Retreat: PASS; Reach: PASS (employer-benefit enrollment must reject higher-enrollment layouts that lower comprehension); Originality: incremental creative veto atop parent copy controls. Test 3 — PARTLY-SUPPORTED/CONTESTED — [Hackenburg et al., Science (2025)](https://doi.org/10.1126/science.aea3884) is distant transfer; no §25F campaign or 5 pp threshold in primary evidence. Missing direct evidence: head-to-head §25F creative comprehension comparison at the stated margin. Value: [Val 67 | ltv1 use3 nov2 gap2 aud2 dep2] ---",
+   "testing": {
+    "test1": "WEAK (Composer: WEAK",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [Hackenburg et al"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Weak",
+   "assertion": "The tax helper must be allowed to say, “I can’t tell yet.”",
+   "feature": "Source-Bound Eligibility Assistant.",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current conversational assistants are designed to answer continuously, personalize persuasion, and close the donation rather than expose uncertainty.",
+   "nonObviousAngle": "Interactive help should be a deterministic decision aid that stops rather than a persuasive chatbot that fills gaps with confident copy—especially when MFJ treatment, offsets, or liability are unknown.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Use generative conversation to keep the donor moving → use deterministic rules that can stop, disclose uncertainty, and refuse to estimate. Why worth testing: Salvi and Hackenburg document accuracy costs of persuasion in adjacent settings, but no head-to-head comparison tests whether a cannot_estimate assistant beats a generative one on §25F scenario classification.",
+   "audienceFit": "Protects first-time donors confronting unresolved MFJ treatment, unknown offsets, incomplete State or list information, or uncertain liability.",
+   "prediction": "By 2027-12-31, the deterministic assistant will exceed the persuasive generative assistant by ≥5 percentage points on correct classification across a locked bank of scripted §25F legal-state scenarios, within overconfidence and pressure thresholds. Disconfirmer: generative assistant matches or exceeds within 5 points while staying inside both harm thresholds.",
+   "howToResolve": "Locked scenario-bank assistant A/B.",
+   "validation": "Test 1 — PASS (Composer: PASS; Grok: PASS — uncertainty under-shipped in conversion-oriented tax UX). Test 2 — Crux: deterministic assistant ≥5 pp better on locked §25F scenario classification; Retreat: PASS; Reach: PASS (voice and multilingual live-chat must stop at cannot_estimate); Originality: distinct assistant-stop behavior vs. parent calculation states. Test 3 — PARTLY-SUPPORTED/CONTESTED — [Salvi et al. (2026)](https://arxiv.org/abs/2604.04263) and persuasion literature support caution; no §25F assistant comparison or 5 pp margin. Missing direct evidence: §25F deterministic-vs-generative assistant trial. Value: [Val 67 | ltv1 use3 nov2 gap3 aud1 dep2] ---",
+   "testing": {
+    "test1": "PASS (Composer: PASS",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [Salvi et al"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "Put the story, the proof, and the tax math on separate screens.",
+   "feature": "Modular Story–Proof–Tax Sequencer (modular builder component).",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current campaigns combine beneficiary story, impact statistics, trust proof, and tax-credit headline in one information-heavy appeal.",
+   "nonObviousAngle": "Proof, story, and tax disclosure are distinct functions whose integration can suppress sympathy or obscure mechanics; separation makes interference empirically falsifiable rather than buried in one “more information” block.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Stack every persuasive element into one hero section → separate modules and test their order independently. Why worth testing: Small et al. show analytic information can reduce giving beside identifiable victims, but multi-screen sequencing for §25F tax recall at a ≥5 pp margin is unestablished.",
+   "audienceFit": "Addresses first-time donors who need both voluntary mission motive and accurate tax understanding without one module suppressing the other.",
+   "prediction": "By 2027-12-31, at least one separated sequence will exceed the integrated control by ≥5 percentage points on correct tax-mechanics recall without reducing beneficiary sympathy by >0.2 standard deviations. Disconfirmer: no separated sequence clears the 5-point margin, or sympathy guardrail is breached.",
+   "howToResolve": "Preregistered modular factorial experiment.",
+   "validation": "Test 1 — WEAK (Composer: WEAK; Grok: WEAK — partial UX gap, not sharp doctrine). Test 2 — Crux: separated sequence ≥5 pp tax recall vs. integrated; Retreat: PASS; Reach: WEAK (CPA scripts, screen-reader, and voice-only flows unspecified); Originality: incremental module experiment. Test 3 — PARTLY-SUPPORTED/CONTESTED — [Small, Loewenstein & Slovic (2007)](https://doi.org/10.1016/j.obhdp.2006.01.005) ≠ multi-screen sequencing; 5 pp / 0.2 SD unestablished. Missing direct evidence: §25F modular screen separation trial. Value: [Val 67 | ltv1 use3 nov3 gap2 aud1 dep1] ---",
+   "testing": {
+    "test1": "WEAK (Composer: WEAK",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [Small, Loewenstein & Slovic (2007)](https://doi"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "When a school, boss, or church makes the ask, “no thanks” must be as easy to click as “donate.”",
+   "feature": "Messenger Contract.",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current warm-channel fundraising uses relational authority, suggested amounts, implied norms, and weak or hidden refusal paths.",
+   "nonObviousAngle": "Relational messengers change legitimacy and coercion risk together; equal-weight refusal is a testable control, not politeness—social pressure can move giving without improving voluntary comprehension.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Use familiarity and social proof to push action → bind every relational ask to disclosure, equal refusal, active choice, and verified norms. Why worth testing: DellaVigna et al. establish social pressure in one charitable field setting, but equal-refusal user experience for §25F warm channels at ≥0.2 SD voluntariness gain is untested.",
+   "audienceFit": "Protects eligible first-time donors reached through schools, employers, congregations, parents, or alumni where refusal may feel socially costly.",
+   "prediction": "By 2027-12-31, the Messenger Contract arm will improve perceived voluntariness by ≥0.2 standard deviations over an unconstrained relational ask without breaching pressure, reactance, or complaint guardrails. Disconfirmer: improvement <0.2 SD, or guardrails breached.",
+   "howToResolve": "Preregistered warm-channel messenger experiment.",
+   "validation": "Test 1 — WEAK (Composer: WEAK; Grok: PASS — mixed on equal-refusal gap). Test 2 — Crux: Messenger Contract ≥0.2 SD perceived voluntariness; Retreat: PASS; Reach: PASS (peer-to-peer text and employer portals); Originality: incremental relational-pressure control. Test 3 — PARTLY-SUPPORTED/CONTESTED — [DellaVigna, List & Malmendier (2012)](https://www.nber.org/papers/w15629) ≠ equal-refusal UX; 0.2 SD margin unestablished. Missing direct evidence: §25F warm-channel equal-refusal experiment. Value: [Val 62 | ltv1 use3 nov2 gap2 aud1 dep2] ---",
+   "testing": {
+    "test1": "WEAK (Composer: WEAK",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [DellaVigna, List & Malmendier (2012)](https://www"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "Stop hunting for one slogan; sequence tax and mission by the segment.",
+   "feature": "Segment-Randomized Sequencing Engine (within Modular Story–Proof–Tax Sequencer).",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current campaigns send one fused tax-and-mission message to the entire audience.",
+   "nonObviousAngle": "Tax and mission modules address different uncertainties (cash/eligibility vs. motive); heterogeneity in preferred order is the empirical claim—not that either order wins universally.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Find one universal hero message → preregister segment interactions and let qualified-completion evidence choose the sequence. Why worth testing: Operators disagree on tax-first versus mission-first framing, but opposite-order segment winners at >10% relative lift among comprehension-qualified participants are not established.",
+   "audienceFit": "Tests differences among declared liability bands, cash-timing states, tax literacy, prior charitable behavior, and channel warmth without claiming universal donor psychology.",
+   "prediction": "By 2027-12-31, ≥2 predeclared segments will show opposite preferred Tax→Mission vs. Mission→Tax orders, each winner beating the alternative by >10% relatively among comprehension-qualified participants. Disconfirmer: one order dominates every segment, or no segment clears the 10% margin.",
+   "howToResolve": "Segment-Randomized Sequencing Engine cohort.",
+   "validation": "Test 1 — WEAK (Composer: WEAK; Grok: PASS). Test 2 — Crux: ≥2 segments with opposite order winners >10% relatively; Retreat: PASS; Reach: PASS (new language channels cannot inherit foreign orders without local evidence); Originality: incremental heterogeneity claim. Test 3 — PARTLY-SUPPORTED/CONTESTED — [Keser, Kliemt & Späth (2023)](https://doi.org/10.1371/journal.pone.0288400) and heterogeneity literature ≠ opposite-order segment effects at stated threshold. Missing direct evidence: §25F segment order interaction trial. Value: [Val 62 | ltv1 use3 nov2 gap2 aud1 dep2] ---",
+   "testing": {
+    "test1": "WEAK (Composer: WEAK",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [Keser, Kliemt & Späth (2023)](https://doi"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "Personalize from declared tax facts, never inferred personality.",
+   "feature": "Legal-State Message Router (within Source-Bound Eligibility Assistant).",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current fundraising technology increasingly promotes AI-generated psychographic or personality-matched donor messaging.",
+   "nonObviousAngle": "§25F already supplies auditable legal-state variables; routing from declared participation, list status, liability, offset, and MFJ uncertainty beats opaque trait inference for comprehension—not for engagement.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Infer donor personality and optimize persuasion → route copy deterministically from declared, decision-relevant legal variables. Why worth testing: Statute defines relevant variables and personality-matching evidence is inconsistent, but head-to-head legal-state versus personality routing on comprehension at ≥5 pp is unestablished.",
+   "audienceFit": "Matches first-time donors’ actual eligibility and benefit uncertainty while avoiding covert trait inference.",
+   "prediction": "By 2027-12-31, legal-state routing will beat personality-matched routing by ≥5 percentage points on the fixed cash-and-benefit comprehension test without greater overconfidence. Disconfirmer: personality matching equals or exceeds within 5 points without increasing overconfidence.",
+   "howToResolve": "Preregistered routing A/B.",
+   "validation": "Test 1 — WEAK (Composer: WEAK; Grok: PASS). Test 2 — Crux: legal-state routing ≥5 pp comprehension vs. personality routing; Retreat: PASS; Reach: PASS (high-net-worth donors routed from declared facts, not persona); Originality: distinct routing rule. Test 3 — PARTLY-SUPPORTED/CONTESTED — [26 U.S.C. §25F](https://uscode.house.gov/view.xhtml?edition=prelim&num=0&req=granuleid%3AUSC-prelim-title26-section25F) supports legal relevance; [Xu, Zhou & Zhao (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12900667/) cuts against reliable personality matching; no head-to-head comparison. Missing direct evidence: legal-state vs. personality routing comprehension trial. Value: [Val 62 | ltv1 use3 nov2 gap2 aud1 dep2] ---",
+   "testing": {
+    "test1": "WEAK (Composer: WEAK",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [26 U"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "Use “redirect” to earn attention, never to close the gift.",
+   "feature": "Funnel-Position Linter (within Informed-Conversion Firewall).",
+   "featureGroup": "",
+   "spikyRelativeTo": "Current operator and advocacy campaigns repeat “redirect,” “choose where your taxes go,” and cost-framed language through the donation ask and checkout.",
+   "nonObviousAngle": "“Redirect” may work as a bounded acquisition metaphor for people who expect tax liability, but funnel position—not wording alone—determines whether it becomes a false benefit representation at checkout.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "Use “redirect” as the through-funnel benefit promise → confine it to acquisition and replace it with literal cash-and-benefit language before the ask. Why worth testing: Salience and mental-accounting evidence show framing can matter, but funnel-position “redirect” rules for §25F cash-timing comprehension at ≥5 pp are unestablished.",
+   "audienceFit": "Applies to eligible adults who expect tax liability but may mistake a later credit for an immediate transfer or funding rail.",
+   "prediction": "By 2027-12-31, bounded top-of-funnel “redirect” followed by mandatory handoff will outperform redirect-through-checkout copy by ≥5 percentage points on cash-timing comprehension. Disconfirmer: difference below 5 points in every predeclared affected segment.",
+   "howToResolve": "Preregistered funnel-position experiment.",
+   "validation": "Test 1 — PASS (Composer: PASS; Grok: PASS — supported-but-under-adopted redirect-placement gap). Test 2 — Crux: bounded redirect + handoff ≥5 pp cash-timing comprehension vs. redirect-through-checkout; Retreat: PASS; Reach: PASS (radio/podcast close cannot use “redirect” without handoff); Originality: incremental funnel rule adjacent to parent Truth-in-Redirect Copy Policy. Test 3 — PARTLY-SUPPORTED/CONTESTED — [Chetty, Looney & Kroft (2009)](https://www.aeaweb.org/articles?id=10.1257/aer.99.4.1145) is remote from funnel-position; 5 pp margin unestablished. Missing direct evidence: §25F funnel-position comprehension trial. Value: [Val 60 | ltv1 use3 nov1 gap2 aud2 dep2] ---",
+   "testing": {
+    "test1": "PASS (Composer: PASS",
+    "test2": "",
+    "test3": "PARTLY-SUPPORTED/CONTESTED — [Chetty, Looney & Kroft (2009)](https://www"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Kobi Hackenburg",
+   "who": "",
+   "focus": "Conversational AI persuasion; fact density versus personalization; real-world transfer limits. -",
+   "whyFollow": "His public work argues truthful fact-density dominates psychographic personalization and he explicitly cautions against extending lab results to consequential cash decisions—directly relevant to any AI-assisted §25F campaign. -",
+   "where": "https://www.oii.ox.ac.uk/oxford-researchers-reveal-how-conversational-ai-can-change-political-opinions/"
+  },
+  {
+   "name": "Francesco Salvi",
+   "who": "",
+   "focus": "Commercial AI persuasion, illegible personalization, structural separation and audit beyond disclosure labels. -",
+   "whyFollow": "He warns that personalized AI influence can be nearly invisible (~9% detected intent in his study context) and that “sponsored” labels do not fix it—the sharpest current signal on the personalization-versus-consent line for tax-sensitive assistance. -",
+   "where": "https://www.repubblica.it/tecnologia/2026/04/17/news/pubblicita_in_chatgpt_cosa_svela_il_primo_studio_sulla_persuasione_commerciale_dell_ia_generativa-425289180/"
+  },
+  {
+   "name": "Brian Jodice",
+   "who": "",
+   "focus": "§25F donor-acquisition economics; paid national awareness campaign scale. -",
+   "whyFollow": "Public voice of the largest §25F donor-recruitment effort; his industry-standard ratio target ($1 spend to $5 raised → ~$340 per $1,700 donation) defines the paid-acquisition pole while he simultaneously says CAC is too early to pinpoint. -",
+   "where": "https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+  },
+  {
+   "name": "Lauren May",
+   "who": "",
+   "focus": "Tax-first “redirect,” paycheck, and withholding-adjustment donor messaging. -",
+   "whyFollow": "Articulates the operator framing that collides with cash-timing and W-4 fences—essential adversarial signal for funnel-position and comprehension experiments, not authority on mechanics. -",
+   "where": "https://www.edchoice.org/2026-what-the-federal-tax-credit-for-scholarships-means-for-families/"
+  },
+  {
+   "name": "Jim Blew",
+   "who": "",
+   "focus": "Lower-end acquisition-cost estimate; marketing spend as movement-building. -",
+   "whyFollow": "Supplies the ~$100-per-donor counter-estimate and a distinct rationale for spend, decorrelating from AFC’s ratio target. -",
+   "where": "https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+  },
+  {
+   "name": "Matthew Hornsey",
+   "who": "",
+   "focus": "Gap between perceived effectiveness and experimental effectiveness information in charitable giving. -",
+   "whyFollow": "Load-bearing for modular proof/story separation—experimental effectiveness provision had near-null average effect despite strong observational correlation (C-F059–C-F060). -",
+   "where": "https://doi.org/10.1038/s41467-026-70230-8"
+  },
+  {
+   "name": "Deborah Small",
+   "who": "",
+   "focus": "Identifiable victim effects; analytic override reducing sympathy and giving. -",
+   "whyFollow": "Core academic anchor for separating story from statistical proof in campaign modules—statistical information beside identifiable victims reduced giving (C-F054–C-F056). -",
+   "where": "https://doi.org/10.1016/j.obhdp.2006.01.005"
+  },
+  {
+   "name": "Stefano DellaVigna",
+   "who": "",
+   "focus": "Social pressure in charitable giving; behavioral public economics. -",
+   "whyFollow": "Field evidence that social pressure moves door-to-door giving supports treating relational messengers as coercion-risk variables, not pure trust assets (C-F011–C-F012)—transfer only, not §25F. -",
+   "where": "https://www.nber.org/papers/w15629"
+  },
+  {
+   "name": "Anya Samek",
+   "who": "",
+   "focus": "Donor retention; null effects of thank-you outreach. -",
+   "whyFollow": "Large RCT found precisely null retention from thank-you calls—guards against treating post-gift gratitude sequences as campaign success (C-F067–C-F069); renewal must be measured separately from acquisition. -",
+   "where": "https://doi.org/10.1257/app.20210068"
+  },
+  {
+   "name": "Pamela Herd & Donald Moynihan",
+   "who": "",
+   "focus": "Administrative burden—learning, compliance, and psychological costs of program take-up. -",
+   "whyFollow": "Framework for why awareness alone may fail while assisted completion paths matter; directly informs campaign completion-system design versus impression metrics (C-F061–C-F062). -",
+   "where": "https://www.russellsage.org/publications/administrative-burden"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "What campaign positioning, message architecture, messenger, channel, and conversion path can persuade eligible, tax-liable adults in participating States who are not current school-choice donors to make a first cash contribution to a listed SGO and later claim Section 25F—without misleading them about benefit amount, cash timing, State-credit offsets, or legal mechanics?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Base disciplines",
+   "detail": "Tax law, public finance, household finance, accounting."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Fintech disclosure, benefit take-up, administrative burden."
+  },
+  {
+   "component": "Questions",
+   "detail": "What benefit can be represented truthfully? How do current cash timing, carryforward, State offsets, and uncertainty change persuasion?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Behavioral economics, judgment and decision-making, cognitive psychology."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Mental accounting, present bias, loss aversion, salience, ambiguity aversion, reactance, choice overload."
+  },
+  {
+   "component": "Questions",
+   "detail": "Does “redirect taxes” activate a different mental account from “donate”? Which frictions protect consent, and which merely suppress action?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Philanthropy research, public economics, social psychology."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Warm glow, altruism, identity, efficacy, overhead aversion, donor retention, moral licensing."
+  },
+  {
+   "component": "Questions",
+   "detail": "Is the tax credit the reason to act, permission to act, or post-hoc justification? Does leading with tax crowd out mission motivation?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Communication science, persuasion, consumer behavior."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Gain/loss framing, narrative transportation, construal level, fluency, inoculation, commitment/consistency."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which slogan and proof order move a first-time non-donor without creating false certainty?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Trust research, credence-good theory, risk communication."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Misinformation correction, fraud warnings, institutional legitimacy, political polarization."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which messenger is believed—SGO, CPA, employer, parent, school, State, or IRS? What proof should appear before the ask?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Social psychology, sociology, diffusion of innovations."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Peer effects, descriptive/injunctive norms, community organizing, referral loops, network homophily."
+  },
+  {
+   "component": "Questions",
+   "detail": "Whose participation is persuasive, and when does social proof backfire or polarize?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax compliance, administrative science, human-computer interaction."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Filing-season salience, refund expectations, preparer influence, prefill, reminders, implementation intentions."
+  },
+  {
+   "component": "Questions",
+   "detail": "Should the campaign acquire before contribution, assist after contribution, or separate those funnels?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Marketing science, funnel design, lifecycle marketing."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Employer benefits, payroll communications, direct response, CRM, landing-page optimization, community partnerships."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which channels fit which audience state? What handoff, calculator, proof, and consent sequence should each channel use?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Causal inference, market segmentation, distributional economics."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Liquidity constraints, tax literacy, language access, digital access, ideology, parent/non-parent identity."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which effects vary by usable-credit band, cash resilience, filing complexity, political identity, and prior charitable behavior?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Experimental design, causal measurement, marketing analytics."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Adaptive testing, heterogeneous treatment effects, dark-pattern governance, FTC endorsement rules."
+  },
+  {
+   "component": "Questions",
+   "detail": "What is the primary outcome—qualified contribution, comprehension, claim realization, retention, or verified redirected dollars? Which persuasive tactics are unacceptable even if conversion rises?"
+  }
+ ],
+ "obviousBaseline": [
+  "The shallow baseline is: headline a dollar-for-dollar credit of up to $1,700; explain that scholarships help children; add social proof, reminders, and a simple donation button."
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "1.1 Official §25F eligibility and benefit limits",
+    "category": "1. Legal and economic message substrate",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "1.2 Unresolved and versioned conditions",
+    "category": "1. Legal and economic message substrate",
+    "factCount": 5
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "2.1 Salience and reference points",
+    "category": "2. Mental accounting, salience, and cash timing",
+    "factCount": 4
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "2.2 Match, rebate, and delayed-credit asymmetry",
+    "category": "2. Mental accounting, salience, and cash timing",
+    "factCount": 3
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "3.1 Mission, warm glow, and crowd-out",
+    "category": "3. Charitable motivation and tax-price",
+    "factCount": 2
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "3.2 Perceived generosity under subsidies",
+    "category": "3. Charitable motivation and tax-price",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "4.1 Giving versus taking frames; analytic override",
+    "category": "4. Framing, narrative, and the effectiveness paradox",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "4.2 Effectiveness paradox",
+    "category": "4. Framing, narrative, and the effectiveness paradox",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "5.1 Social information",
+    "category": "5. Social norms, defaults, and backfires",
+    "factCount": 3
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "5.2 Defaults and pressure",
+    "category": "5. Social norms, defaults, and backfires",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "6.1 Learning costs and null low-touch outreach",
+    "category": "6. Administrative burden: information versus assistance",
+    "factCount": 3
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "[Samek & Longfield (2023)](https://doi.org/10.1257/app.20210068)",
+    "category": "6. Administrative burden: information versus assistance",
+    "factCount": 1
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "7.1 Credibility and FTC governance",
+    "category": "7. Source credibility, trust, and polarization",
+    "factCount": 0
+   },
+   {
+    "id": "src-6-1",
+    "type": "source",
+    "tier": 1,
+    "label": "7.1 Credibility and FTC governance",
+    "category": "7. Source credibility, trust, and polarization",
+    "factCount": 0
+   },
+   {
+    "id": "src-6-2",
+    "type": "source",
+    "tier": 1,
+    "label": "7.2 Political identity",
+    "category": "7. Source credibility, trust, and polarization",
+    "factCount": 2
+   },
+   {
+    "id": "src-7-0",
+    "type": "source",
+    "tier": 1,
+    "label": "8.1 Federal market frames",
+    "category": "8. Current §25F and State-analogue campaign language",
+    "factCount": 4
+   },
+   {
+    "id": "src-7-1",
+    "type": "source",
+    "tier": 1,
+    "label": "8.2 State-program analogues",
+    "category": "8. Current §25F and State-analogue campaign language",
+    "factCount": 3
+   },
+   {
+    "id": "src-8-0",
+    "type": "source",
+    "tier": 1,
+    "label": "9.1 Paid versus owned channels",
+    "category": "9. Channel, acquisition cost, and retention",
+    "factCount": 3
+   },
+   {
+    "id": "src-8-1",
+    "type": "source",
+    "tier": 1,
+    "label": "9.2 Evidence ceiling",
+    "category": "9. Channel, acquisition cost, and retention",
+    "factCount": 2
+   },
+   {
+    "id": "src-9-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[IRS Form 1040-ES (2026)](https://www.irs.gov/pub/irs-pdf/f1040es.pdf); [Media Cause year-end trends (2025)](https://mediacause.com/year-end-fundraising-trends-insights-what-we-learned-from-2025/) [pr",
+    "category": "10. Timing and truthful urgency",
+    "factCount": 2
+   },
+   {
+    "id": "src-10-0",
+    "type": "source",
+    "tier": 1,
+    "label": "11.1 Mixed AI persuasion evidence",
+    "category": "11. AI personalization, consent, and message governance",
+    "factCount": 4
+   },
+   {
+    "id": "src-10-1",
+    "type": "source",
+    "tier": 1,
+    "label": "11.2 Disclosure insufficiency",
+    "category": "11. AI personalization, consent, and message governance",
+    "factCount": 2
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "“Redirect” is a bounded acquisition metaphor, not a benefit representation",
+    "num": 1
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Tax and mission modules address different uncertainties, but only randomized order can identify segment-specific winners",
+    "num": 6
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Proof, story, and tax disclosure are distinct modules whose order must be tested",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "The campaign’s acquisition task is qualified cash-contribution completion, with claim readiness and renewal measured lat",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Relational messengers change legitimacy and coercion risk together, so a Messenger Contract is a testable campaign contr",
+    "num": 4
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Section 25F’s objective legal-state variables are a more testable personalization basis than inferred psychographics",
+    "num": 7
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Urgency is permissible only when it names a real, source-bound constraint; State cap scarcity cannot be imported",
+    "num": 5
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "If an ad converts more people but leaves them less informed, kill it.",
+    "num": 1,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "The tax helper must be allowed to say, “I can’t tell yet.”",
+    "num": 2,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Put the story, the proof, and the tax math on separate screens.",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "When a school, boss, or church makes the ask, “no thanks” must be as easy to click as “don",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Stop hunting for one slogan; sequence tax and mission by the segment.",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Personalize from declared tax facts, never inferred personality.",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Use “redirect” to earn attention, never to close the gift.",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "What campaign positioning, message architecture, messenger, channel, and conversion path can persuade eligible, tax-liable adults in participating States who are not current school-choice donors to make a first cash contribution to a listed SGO and later claim Section 25F—without misleading them about benefit amount, cash timing, State-credit offsets, or legal mechanics?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-7-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-8-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-6-2",
+    "to": "i6"
+   },
+   {
+    "from": "src-8-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-10-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-8-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-8-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-9-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-10-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-8-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-8-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-7-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-8-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-10-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-6-1",
+    "to": "i5"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s5"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s6"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s7"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 22,
+  "facts": 55,
+  "insights": 7,
+  "spovs": 7,
+  "experts": 10,
+  "tiers": {
+   "Weak": 7
+  }
+ },
+ "children": [],
+ "parent": null
+}

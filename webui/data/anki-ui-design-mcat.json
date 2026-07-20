@@ -1,0 +1,775 @@
+{
+ "slug": "anki-ui-design-mcat",
+ "folder": "anki-ui-design-mcat",
+ "title": "Anki's UI, Choice by Tiny Choice: What to Change for the MCAT (and What to Leave Alone)",
+ "headline": "Most of Anki's tiny UI choices are already right for a high-volume reviewer, and the grounded fixes are narrow: a colorblind-safe pass-or-fail cue on the grading buttons, reading-grade typography on long cards, and a lower-glare off-white surface, not a blue tint, not dark-by-default, and not animation.",
+ "owners": "Franklin Zhu. Produced by the autonomous multi-agent BrainLift pipeline. This is the deep, micro-interaction version: three cross-family research passes (an exact inventory of Anki's UI values from source and docs, the visual-perception and reading-UX literature, and the long-session ergonomics and anxiety literature), a citation gate, synthesis, an isolated critique round, and the three-test protocol with a decoy. The prior higher-level version is preserved as brainlift-v1-highlevel.md; full artifacts are in this folder.",
+ "purpose": {
+  "northStar": "This examines Anki's interface at the level of individual design decisions, the kind the user asked about with \"why is Anki white and not light blue,\" and evaluates each tiny visual and interaction choice against HCI, perception, and reading research, specifically for MCAT students. It answers two questions per choice: why is it that way, and should it change for this audience? A central, honest finding runs through it: at the volume and expertise a premed reaches, many of Anki's spartan choices are near-optimal, and several intuitive \"improvements\" would actively hurt, so this is as much a map of what to leave alone as what to change.",
+  "inScope": [
+   "Background color and luminance, contrast, typography (font, size, alignment, line length, spacing), the grading-button affordance and color, the reveal micro-interaction and animation, the timer and due counts, feedback (sound and haptics), flags and palette, and information density, on desktop and phone."
+  ],
+  "outOfScope": [
+   "The scheduling engine and the learning-science of spacing (sibling runs), and full visual mockups."
+  ],
+  "audience": "MCAT students are high-ability, high-prior-knowledge, deadline-driven adults who do multi-hour, high-volume sessions for months, on desktop and phone, with heavy reading for CARS. That profile is decisive: micro-frictions compound across thousands of reviews, experts suffer from added guidance and decoration (the expertise-reversal effect), glare and readability matter over long sessions, and this is a high-working-memory population that is disproportionately prone to choking under pressure."
+ },
+ "dok2": [
+  {
+   "name": "A. Anki's exact UI values and rationale",
+   "sources": [
+    {
+     "name": "Anki manual and source (styling, deck-options, preferences; qt scss _vars; AnkiDroid redesign)",
+     "facts": [
+      "card default is white/black, arial 20px, center; app chrome day #ececec, night #2f2f31; counts blue/burnt-orange/green with no colorblind review; desktop grading buttons neutral (AnkiMobile colors them; AnkiDroid 2025 colors them plus wrong-left/correct-right, icons fade ~500ms); reveal instant, Reduce Motion/Minimalist opt-in, Auto Advance off; on-screen timer off by default; no default desktop sound/haptics."
+     ],
+     "summary": "the choices are a simplicity-and-speed default set, near-optimal for a power user, with the neutral grading buttons the clear exception.",
+     "links": [
+      "https://docs.ankiweb.net/templates/styling.html",
+      "https://forums.ankiweb.net/t/new-study-screen-official-thread/67394"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    }
+   ]
+  },
+  {
+   "name": "B. Color, contrast, and polarity",
+   "sources": [
+    {
+     "name": "Piepenbrock/Buchner 2013/2014; Aleman, Wang & Schaeffel 2018; Mehta & Zhu 2009 with Steele and Gnambs; WCAG; AAO; Cochrane 2023",
+     "facts": [
+      "positive polarity beats negative for acuity and the advantage grows as text shrinks; black-on-white thins the choroid ~16um while white-on-black thickens it ~10um; color-and-cognition effects (d~0.57-0.64) failed to replicate and a meta found no robust red effect; WCAG contrast is luminance-based; blue light is not the established strain cause and blue-filter glasses show no benefit."
+     ],
+     "summary": "keep a light, high-contrast default and reduce luminance rather than change hue; treat color as caution, not a lever.",
+     "links": [
+      "https://doi.org/10.1177/0018720813515509",
+      "https://doi.org/10.1038/s41598-018-28904-x",
+      "https://doi.org/10.3758/s13423-020-01772-1"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    }
+   ]
+  },
+  {
+   "name": "C. Typography and reading",
+   "sources": [
+    {
+     "name": "Rello et al. 2016; Dyson & Haselgrove 2001; Shaikh & Chaparro 2005; Ling & van Schaik 2007; Clinton 2019",
+     "facts": [
+      "font size is a large readability effect (18pt+ better, 10-12pt worse); 55 cpl gave the best comprehension while ~95 cpl was fastest with no comprehension gain; left-aligned beats justified for performance; screen reading trails paper for expository text (g=-0.25, expository -0.32)."
+     ],
+     "summary": "left-align, size- and length-controlled, moderately-spaced text for long and CARS-style cards.",
+     "links": [
+      "https://doi.org/10.1145/2858036.2858204",
+      "https://doi.org/10.1006/ijhc.2001.0458",
+      "https://doi.org/10.1111/1467-9817.12269"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    }
+   ]
+  },
+  {
+   "name": "D. Motion, response time, feedback, and density",
+   "sources": [
+    {
+     "name": "Doherty & Thadani 1982; RAIL; Tversky et al. 2002; NN/g; Burke et al. 2006; Kalyuga/expertise reversal; Hick 1952",
+     "facts": [
+      "sub-400ms response keeps users engaged and 100ms acknowledges a tap; animation does not aid learning of static content and above 500ms drags; multimodal feedback improves reaction time but not error rate, with haptics best under workload; guidance and decoration become extraneous load for experts; choice time rises with options but reverses for practiced power users."
+     ],
+     "summary": "keep it instant and dense, add feedback only where it helps, and do not decorate a high-frequency expert interaction.",
+     "links": [
+      "https://doi.org/10.1006/ijhc.2002.1017",
+      "https://doi.org/10.1145/1180995.1181017",
+      "https://doi.org/10.1037/a0022243"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    }
+   ]
+  },
+  {
+   "name": "E. Eye strain, anxiety, and the audience",
+   "sources": [
+    {
+     "name": "Ahmed 2023 and the PMID 37866176 review; AAO; Johnson & Rosenfield 2023; Beilock & DeCaro 2007; Ghibellini & Meier 2025",
+     "facts": [
+      "digital eye strain affects ~66-76% of students, driven by glare, luminance, contrast, and reduced b"
+     ],
+     "summary": "target glare and readability for long sessions, and treat anxiety-driven UI changes as delicate, tested options for this high-WM population.",
+     "links": [
+      "https://doi.org/10.1038/s41598-023-28750-6",
+      "https://doi.org/10.1037/0278-7393.33.6.983",
+      "https://doi.org/10.1057/s41599-025-05000-w"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "At MCAT review volumes, Anki's spartan, instant, high-contrast, dense interface sits close to the empirically-supported ",
+   "text": "At MCAT review volumes, Anki's spartan, instant, high-contrast, dense interface sits close to the empirically-supported optimum, so the default should be to keep it, not modernize it. Rests on: Doherty; Tversky; the expertise-reversal effect; Hick's-law reversal for experts.",
+   "tags": [],
+   "restsOn": "Doherty; Tversky; the expertise-reversal effect; Hick's-law reversal for experts.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0",
+    "src-4-0",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "A fixed reveal animation across thousands of daily reviews costs minutes a day with no comprehension benefit and habitua",
+   "text": "A fixed reveal animation across thousands of daily reviews costs minutes a day with no comprehension benefit and habituates into noise or latency, making it the clearest case where a prettier change is wrong for the audience. Rests on: the animation arithmetic; Tversky; habituation research.",
+   "tags": [],
+   "restsOn": "the animation arithmetic; Tversky; habituation research.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Four neutral look-alike buttons where only Again fails force reading and enable Hard-misuse, and a colorblind-safe pass-",
+   "text": "Four neutral look-alike buttons where only Again fails force reading and enable Hard-misuse, and a colorblind-safe pass-or-fail cue, already shipping on AnkiDroid, fixes it. Rests on: color-coding when the scheme is known; red-stop semantics; the AnkiDroid redesign.",
+   "tags": [],
+   "restsOn": "color-coding when the scheme is known; red-stop semantics; the AnkiDroid redesign.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "The centered, unconstrained, 20px default hurts long and CARS-style cards, where alignment, line length, spacing, and si",
+   "text": "The centered, unconstrained, 20px default hurts long and CARS-style cards, where alignment, line length, spacing, and size measurably help. Rests on: Rello; Dyson & Haselgrove; Ling & van Schaik; the screen-inferiority and scrolling findings.",
+   "tags": [],
+   "restsOn": "Rello; Dyson & Haselgrove; Ling & van Schaik; the screen-inferiority and scrolling findings.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "The strain lever is luminance and glare, not hue or blue light, so the grounded move is a lower-luminance off-white defa",
+   "text": "The strain lever is luminance and glare, not hue or blue light, so the grounded move is a lower-luminance off-white default plus a real dark option, with light mode kept default for acuity. Rests on: positive polarity; CVS causes; the Cochrane blue-filter null; astigmatism halation and the choroid finding.",
+   "tags": [],
+   "restsOn": "positive polarity; CVS causes; the Cochrane blue-filter null; astigmatism halation and the choroid finding.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Hiding the count and adding streaks are not supported: timer and count effects are mixed, the Zeigarnik basis failed to ",
+   "text": "Hiding the count and adding streaks are not supported: timer and count effects are mixed, the Zeigarnik basis failed to replicate, and gamification can backfire for the high-working-memory students most prone to choking. Rests on: the contested timer literature; Zeigarnik non-replication; Beilock; the gamification metas.",
+   "tags": [],
+   "restsOn": "the contested timer literature; Zeigarnik non-replication; Beilock; the gamification metas.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Every micro-change plausibly affects comfort, speed, or error, but the tie to a higher MCAT score is unproven, so each i",
+   "text": "Every micro-change plausibly affects comfort, speed, or error, but the tie to a higher MCAT score is unproven, so each is an instrumented bet with an A/B as its resolver.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Give the grading buttons a colorblind-safe pass-or-fail cue (color, icon, and position), with red reserved for Again, instead of four neutral look-alikes.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "Anki's desktop default. Changes which choice: the neutral grading-button styling.",
+   "nonObviousAngle": "",
+   "elaboration": "Four identical buttons where only Again is a failure force the user to read the labels every rep and let Hard masquerade as a neutral middle option, which is the root of the Hard-as-pass habit that corrupts scheduling. Color coding speeds recognition when the scheme is known, red carries a strong stop-and-error association, and the cue must be redundant (icon and position, not color alone) to survive color-vision deficiency. This is not speculative: AnkiMobile already colors the buttons and AnkiDroid's 2025 redesign added exactly this pass-or-fail signaling.",
+   "whyItWins": "Four identical buttons where only Again is a failure force the user to read the labels every rep and let Hard masquerade as a neutral middle option, which is the root of the Hard-as-pass habit that corrupts scheduling. Color coding speeds recognition when the scheme is known, red carries a strong stop-and-error association, and the cue must be redundant (icon and position, not color alone) to survive color-vision deficiency. This is not speculative: AnkiMobile already colors the buttons and AnkiDroid's 2025 redesign added exactly this pass-or-fail signaling.",
+   "statusQuo": "",
+   "audienceFit": "Strong. The Hard-misuse habit is documented among premeds, and a pattern-matchable cue removes read-time from thousands of daily reps.",
+   "prediction": "A pass-or-fail cue lowers the Hard-misuse rate and per-card decision time versus neutral buttons; if neither moves, it is cosmetic.",
+   "howToResolve": "Instrument misuse rate and decision time under both designs.",
+   "validation": "Test 1 spiky vs the desktop default; Test 2 crux holds with reach to any self-graded SRS; Test 3 HOLDS-PENDING (color-coding and red-stop established; AnkiDroid convergent).",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds with reach to any self-graded SRS",
+    "test3": "HOLDS-PENDING (color-coding and red-stop established"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Change the default card typography for text-heavy cards to left-aligned, roughly 18 to 22 pixels, line height near 1.4 to 1.5, and a line length capped around 55 to 70 characters.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "the centered, unconstrained, 20px Arial default. Changes which choice: card typography.",
+   "nonObviousAngle": "",
+   "elaboration": "The centered default with no line-length or line-height limit is fine for a three-word cloze but hurts the long, text-heavy cards common in MCAT decks and any CARS-style reading. Larger size improves comprehension and fixation (font size is a large effect, with 18 point and up better and 10 to 12 point worse), left alignment beats justified and centered for reading and visual search, a line length around 55 characters gave the best comprehension in controlled reading, and moderate line spacing beats cramped or loose extremes. Screen reading already carries a small comprehension penalty for expository text, so these settings matter most exactly where MCAT content is hardest.",
+   "whyItWins": "The centered default with no line-length or line-height limit is fine for a three-word cloze but hurts the long, text-heavy cards common in MCAT decks and any CARS-style reading. Larger size improves comprehension and fixation (font size is a large effect, with 18 point and up better and 10 to 12 point worse), left alignment beats justified and centered for reading and visual search, a line length around 55 characters gave the best comprehension in controlled reading, and moderate line spacing beats cramped or loose extremes. Screen reading already carries a small comprehension penalty for expository text, so these settings matter most exactly where MCAT content is hardest.",
+   "statusQuo": "",
+   "audienceFit": "Strong for text-heavy and reading cards; neutral for short clozes, so it should trigger on long content.",
+   "prediction": "Reading-grade typography beats the centered default on comprehension and speed for long cards at equal content; if it only helps short cards, the change is minor.",
+   "howToResolve": "A reading comprehension and time comparison on long cards across the two templates.",
+   "validation": "Test 1 spiky vs the centered default; Test 2 crux holds with reach to any long-text card; Test 3 HOLDS-PENDING (Rello; Dyson & Haselgrove; Ling & van Schaik established; MCAT-card magnitude pends).",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds with reach to any long-text card",
+    "test3": "HOLDS-PENDING (Rello"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Keep the reveal instant and the layout dense, and resist adding animation, whitespace, or decorative polish.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "the ed-tech and designer market that equates \"better UI\" with motion and polish. Changes which choice: none; it defends the instant, dense design against pressure to change it.",
+   "nonObviousAngle": "",
+   "elaboration": "For a user doing thousands of identical interactions a day, instant response is close to optimal (the Doherty threshold and the sub-100ms feedback guidance), animation does not aid this kind of learning, and a fixed 300ms reveal animation across a few thousand reviews costs roughly 5 to 15 minutes a day of pure waiting that a novice would never notice. Added guidance and decoration become extraneous load for an expert (the expertise-reversal effect), and density is efficiency, not clutter, for a power user. The obvious \"modernize it\" instinct is the wrong one here.",
+   "whyItWins": "For a user doing thousands of identical interactions a day, instant response is close to optimal (the Doherty threshold and the sub-100ms feedback guidance), animation does not aid this kind of learning, and a fixed 300ms reveal animation across a few thousand reviews costs roughly 5 to 15 minutes a day of pure waiting that a novice would never notice. Added guidance and decoration become extraneous load for an expert (the expertise-reversal effect), and density is efficiency, not clutter, for a power user. The obvious \"modernize it\" instinct is the wrong one here.",
+   "statusQuo": "",
+   "audienceFit": "Strong, and decisive: this is the high-volume expert for whom motion and padding are a tax.",
+   "prediction": "Adding reveal animation or extra whitespace does not improve, and measurably slows, high-volume review; if it clearly helps throughput or retention, the restraint was wrong.",
+   "howToResolve": "A throughput and retention A/B of an animated or padded variant against the instant, dense default.",
+   "validation": "Test 1 spiky vs the market; Test 2 crux holds (the time arithmetic is non-retreatable) with reach to any expert high-frequency tool; Test 3 HOLDS-PENDING (Doherty, Tversky, expertise reversal established).",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds (the time arithmetic is non-retreatable) with reach to any expert high-frequency tool",
+    "test3": "HOLDS-PENDING (Doherty, Tversky, expertise reversal established)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "Default to a lower-luminance off-white surface with near-black high-contrast text and keep light mode the default, shipping a real dark-mode option; do not adopt a blue tint or a dark default.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "both the pure-white default and the intuitive \"make it dark or blue to reduce strain\" move. Changes which choice: the pure-white card background.",
+   "nonObviousAngle": "",
+   "elaboration": "This is the researched answer to the white-versus-blue question. Glare over long sessions is driven by luminance, not hue, so reducing a blinding pure-white to a soft off-white helps, while keeping contrast high because low contrast is what clearly harms reading. Light mode should stay the default because positive polarity wins acuity and the advantage grows as text shrinks, dark mode helps only in bright ambient light and harms the roughly 40 percent of people with astigmatism through halation, and blue light is not the established cause of digital eye strain (blue-filter glasses show no benefit). A blue or colored tint has weak, contested support and should not be the default.",
+   "whyItWins": "This is the researched answer to the white-versus-blue question. Glare over long sessions is driven by luminance, not hue, so reducing a blinding pure-white to a soft off-white helps, while keeping contrast high because low contrast is what clearly harms reading. Light mode should stay the default because positive polarity wins acuity and the advantage grows as text shrinks, dark mode helps only in bright ambient light and harms the roughly 40 percent of people with astigmatism through halation, and blue light is not the established cause of digital eye strain (blue-filter glasses show no benefit). A blue or colored tint has weak, contested support and should not be the default.",
+   "statusQuo": "",
+   "audienceFit": "Strong on the luminance and light-default parts, which help everyone in long sessions; the near-black-versus-pure-black and any specific hue are the weaker pieces.",
+   "prediction": "A reduced-luminance off-white lowers reported glare and fatigue in long sessions without hurting reading, while a dark default or blue tint does not beat it on acuity; if pure white is no worse for comfort, the change is cosmetic.",
+   "howToResolve": "A long-session comfort and reading A/B across pure white, off-white, blue-tinted, and dark surfaces.",
+   "validation": "Test 1 spiky against both the white default and the dark/blue intuition; Test 2 crux holds on the luminance-not-hue framing; Test 3 HOLDS-PENDING for luminance and the light default, with hue and exact contrast the contested pieces.",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds on the luminance-not-hue framing",
+    "test3": "HOLDS-PENDING for luminance and the light default, with hue and exact contrast the contested pieces"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "Offer a subtle mobile haptic confirmation on grading, off by default, and keep audio off.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "the no-feedback default. Changes which choice: the absence of native feedback on mobile.",
+   "nonObviousAngle": "",
+   "elaboration": "On a phone, where review competes with visual load and small targets, a light haptic confirmation on grading can reassure without requiring a glance, whereas repeated audio is mostly unwanted. The evidence is honest about the limit: haptics help most for target acquisition and under workload, not for simple taps, so this is a modest, opt-in comfort feature, not a performance lever.",
+   "whyItWins": "On a phone, where review competes with visual load and small targets, a light haptic confirmation on grading can reassure without requiring a glance, whereas repeated audio is mostly unwanted. The evidence is honest about the limit: haptics help most for target acquisition and under workload, not for simple taps, so this is a modest, opt-in comfort feature, not a performance lever.",
+   "statusQuo": "",
+   "audienceFit": "Fits on-the-go phone review; the benefit for a simple tap is small, which is why it is Weak and off by default.",
+   "prediction": "Optional haptic confirmation improves mobile grading confidence or reduces glance-backs without slowing taps; if it changes nothing or annoys, leave it off.",
+   "howToResolve": "A mobile A/B on confidence, glance behavior, and speed.",
+   "validation": "Test 1 spiky vs the no-feedback default; Test 2 crux holds conditionally; Test 3 PARTLY-SUPPORTED (Burke; Zhang & Harrison: haptics help targets, not simple taps).",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds conditionally",
+    "test3": "PARTLY-SUPPORTED (Burke"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "Treat the due count as an optional, calmer presentation to test, not a number to hide by default.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "both the raw-count default and the naive \"hide the scary number\" redesign. Changes which choice: the always-visible due counts.",
+   "nonObviousAngle": "",
+   "elaboration": "The intuitive fix is to hide or soften the backlog to reduce anxiety, but that is not supported: timer and count effects on anxiety are mixed and individually moderated, some visible timers reduce anticipatory anxiety, and the Zeigarnik \"unfinished tasks nag at you\" basis for the fear failed to replicate. Because this is a high-working-memory population that is disproportionately prone to choking under pressure, a calmer, action-oriented framing is worth offering, but as a tested option, not a forced default.",
+   "whyItWins": "The intuitive fix is to hide or soften the backlog to reduce anxiety, but that is not supported: timer and count effects on anxiety are mixed and individually moderated, some visible timers reduce anticipatory anxiety, and the Zeigarnik \"unfinished tasks nag at you\" basis for the fear failed to replicate. Because this is a high-working-memory population that is disproportionately prone to choking under pressure, a calmer, action-oriented framing is worth offering, but as a tested option, not a forced default.",
+   "statusQuo": "",
+   "audienceFit": "Plausible for anxious users, unproven in general, which is why it is Weak and opt-in.",
+   "prediction": "A calmer count framing reduces anxiety for some users without hurting adherence; if it either fails to reduce anxiety or lowers adherence, drop it.",
+   "howToResolve": "An A/B on anxiety and adherence with framing as the manipulated variable.",
+   "validation": "Test 1 spiky against both the raw count and the naive hide; Test 2 crux holds only with the option-not-default scoping; Test 3 PARTLY-SUPPORTED and CONTESTED (timer-anxiety mixed; Zeigarnik non-replication).",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds only with the option-not-default scoping",
+    "test3": "PARTLY-SUPPORTED and CONTESTED (timer-anxiety mixed"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "Run an accessibility pass on the count and flag palette with redundant, non-color coding.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "the un-vetted default palette. Changes which choice: the count and flag colors.",
+   "nonObviousAngle": "",
+   "elaboration": "The blue-orange-green counts and seven flag colors carry no documented colorblindness review, and maintainers have flagged some hues as ambiguous. Color coding works when it is redundant with shape, icon, or label, and WCAG contrast is defined on luminance precisely because hue is unreliable for many color-vision deficiencies, so adding a non-color channel preserves the signal for affected users.",
+   "whyItWins": "The blue-orange-green counts and seven flag colors carry no documented colorblindness review, and maintainers have flagged some hues as ambiguous. Color coding works when it is redundant with shape, icon, or label, and WCAG contrast is defined on luminance precisely because hue is unreliable for many color-vision deficiencies, so adding a non-color channel preserves the signal for affected users.",
+   "statusQuo": "",
+   "audienceFit": "A one-time accessibility gain for the color-vision-deficient share of a large population; low risk.",
+   "prediction": "Redundant coding preserves count and flag discriminability for color-vision-deficient users; if the current palette is already discriminable, the change is minor.",
+   "howToResolve": "A discriminability check with color-vision-deficient users and simulators.",
+   "validation": "Test 1 spiky vs the un-vetted palette; Test 2 crux holds with reach to any color-coded UI; Test 3 PARTLY-SUPPORTED (color-coding-needs-redundancy and WCAG hue-independence established).",
+   "testing": {
+    "test1": "",
+    "test2": "crux holds with reach to any color-coded UI",
+    "test3": "PARTLY-SUPPORTED (color-coding-needs-redundancy and WCAG hue-independence established)"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": false
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": false
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "MCAT students are high-ability, high-prior-knowledge, deadline-driven adults who do multi-hour, high-volume sessions for months, on desktop and phone, with heavy reading for CARS. That profile is decisive: micro-frictions compound across thousands of reviews, experts suffer from added guidance and decoration (the expertise-reversal effect), glare and readability matter over long sessions, and this is a high-working-memory population that is disproportionately prone to choking under pressure.",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Anki manual and source (styling, deck-options, preferences; qt scss _vars; AnkiDroid redesign)",
+    "category": "A. Anki's exact UI values and rationale",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Piepenbrock/Buchner 2013/2014; Aleman, Wang & Schaeffel 2018; Mehta & Zhu 2009 with Steele and Gnambs; WCAG; AAO; Cochrane 2023",
+    "category": "B. Color, contrast, and polarity",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Rello et al. 2016; Dyson & Haselgrove 2001; Shaikh & Chaparro 2005; Ling & van Schaik 2007; Clinton 2019",
+    "category": "C. Typography and reading",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Doherty & Thadani 1982; RAIL; Tversky et al. 2002; NN/g; Burke et al. 2006; Kalyuga/expertise reversal; Hick 1952",
+    "category": "D. Motion, response time, feedback, and density",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Ahmed 2023 and the PMID 37866176 review; AAO; Johnson & Rosenfield 2023; Beilock & DeCaro 2007; Ghibellini & Meier 2025",
+    "category": "E. Eye strain, anxiety, and the audience",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "At MCAT review volumes, Anki's spartan, instant, high-contrast, dense interface sits close to the empirically-supported ",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "A fixed reveal animation across thousands of daily reviews costs minutes a day with no comprehension benefit and habitua",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Four neutral look-alike buttons where only Again fails force reading and enable Hard-misuse, and a colorblind-safe pass-",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "The centered, unconstrained, 20px default hurts long and CARS-style cards, where alignment, line length, spacing, and si",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "The strain lever is luminance and glare, not hue or blue light, so the grounded move is a lower-luminance off-white defa",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Hiding the count and adding streaks are not supported: timer and count effects are mixed, the Zeigarnik basis failed to ",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Every micro-change plausibly affects comfort, speed, or error, but the tie to a higher MCAT score is unproven, so each i",
+    "num": 7
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Give the grading buttons a colorblind-safe pass-or-fail cue (color, icon, and position), w",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Change the default card typography for text-heavy cards to left-aligned, roughly 18 to 22 ",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Keep the reveal instant and the layout dense, and resist adding animation, whitespace, or ",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Default to a lower-luminance off-white surface with near-black high-contrast text and keep",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Offer a subtle mobile haptic confirmation on grading, off by default, and keep audio off.",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Treat the due count as an optional, calmer presentation to test, not a number to hide by d",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Run an accessibility pass on the count and flag palette with redundant, non-color coding.",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Anki's UI, Choice by Tiny Choice: What to Change for the MCAT (and What to Leave Alone)"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-3-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i7"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "i1",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "i1",
+    "to": "s4"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "i4",
+    "to": "s5"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s6"
+   },
+   {
+    "from": "i5",
+    "to": "s6"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s7"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 5,
+  "facts": 5,
+  "insights": 7,
+  "spovs": 7,
+  "experts": 0,
+  "tiers": {
+   "Strong": 4,
+   "Weak": 3
+  }
+ },
+ "children": [],
+ "parent": null
+}

@@ -1,0 +1,1002 @@
+{
+ "slug": "ecca-lawful-liquidity-synchronization",
+ "folder": "ecca-lawful-liquidity-synchronization",
+ "title": "ECCA Lawful Liquidity Synchronization",
+ "headline": "Cash-first §25F donations; dual-clock household views; W-4 is optional estimation only.",
+ "owners": "Autonomous multi-agent BrainLift system (researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge, citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor). Child lineage: Depth 1; parent = ecca-universal-tax-redirection.",
+ "purpose": {
+  "northStar": "This BrainLift answers what lawful product posture can help U.S. individual taxpayers in participating states synchronize the cash burden of a Section 25F (Federal Scholarship Tax Credit) contribution with the delayed, nonrefundable tax benefit—without misrepresenting liability, creating impermissible consumer-credit risk, or claiming an IRS- or Treasury-authorized payroll, withholding, advance, escrow, bridge, or intermediary synchronization rail that the citation-gated record does not establish. The gated evidence supports informational separation of wage-withholding timing from estimated-tax timing, optional and prospective-only general Form W-4 (Employee's Withholding Certificate) estimation with explicit penalty exposure, and a cash-first donation default with neutral disclosure—not a guaranteed same-year liquidity feature, not contribution-size advice, and not funds movement dressed as \"synchronization.\"",
+  "inScope": [
+   "Federal withholding (Form W-4 Step 3), estimated-tax timing (Form 1040-ES, Form 2210, IRS Direct Pay), and household combined-liability mechanics as they affect when a taxpayer can lawfully understand cash outlay versus usable nonrefundable credit.",
+   "After-tax payroll giving and payment-settlement patterns as operational analogues only—not §25F authorization.",
+   "Household liquidity segmentation (Federal Reserve Survey of Household Economics and Decisionmaking (SHED), Office of Financial Research (OFR)) as feasibility priors, not individualized recommendations.",
+   "Consumer-finance boundaries (Consumer Financial Protection Bureau (CFPB) Covered earned-wage access (EWA) advisory opinion, Regulation E, Regulation Z) as negative templates for expected-credit advances.",
+   "Buildable, informational product features: dual-clock household estimator, optional W-4 explainer module, cash-first default with timing-and-liquidity disclosure.",
+   "Explicit retention of open items: no §25F-authorized rail; married-filing-jointly (MFJ) aggregate cap unsettled (LES006 assumption flag only); final §25F substantiation and correction rules pending."
+  ],
+  "outOfScope": [
+   "Whether §25F is good public policy.",
+   "State-credit stacking and usable-credit denominator math (sibling child ecca-usable-credit-denominator).",
+   "Intermediary legal recipient and receipt models (sibling child ecca-intermediary-channel-legality).",
+   "IRS donor-ID, portal, and reporting architecture (deferred parent candidate).",
+   "SGO scholarship throughput and operating economics (sibling child ecca-sgo-throughput-economics).",
+   "Financing products assumed lawful without independent consumer-finance verification; this BrainLift does not decide whether a separately structured advance could be lawful under other law."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "1. Gift-before-credit timing and §25F implementation state",
+   "sources": [
+    {
+     "name": "[26 U.S.C. §25F](https://www.law.cornell.edu/uscode/text/26/25F); [IRS FSTC page](https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc); [Notice ",
+     "facts": [
+      "Section 25F allows a credit equal to qualified cash contributions during the taxable year, capped at $1,700; unused credit may carry forward up to five years; applicable to taxable years ending after December 31, 2026. (26 U.S.C. §25F, 2026 — https://www.law.cornell.edu/uscode/text/26/25F) [L007–L013]",
+      "Notice 2025-70 describes a nonrefundable credit, requests comments on substantiation and donor information, and states Treasury/IRS intend proposed regulations. (IRS, 2025 — https://www.irs.gov/irb/2025-50_irb) [L019–L022]",
+      "AFC states donate-first, credit-at-filing cash flow as operator narrative. [advocacy-operator] (AFC, 2026 — https://afcscholarshipfund.org/blog/treasury-just-released-major-guidance-on-the-education-freedom-tax-credit-heres-what-it-actually-means) [L001]"
+     ],
+     "summary": "- The credit attaches to completed in-year cash contributions while financial benefit flows through tax liability and possible carryforward; no cited primary source authorizes advance, escrow, payroll, or intermediary synchronization. [L007, L009, L011, L019, L022]",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/irb/2025-50_irb",
+      "https://afcscholarshipfund.org/blog/treasury-just-released-major-guidance-on-the-education-freedom-tax-credit-heres-what-it-actually-means",
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.irs.gov/irb/2025-50_irb",
+      "https://afcscholarshipfund.org/blog/treasury-just-released-major-guidance-on-the-education-freedom-tax-credit-heres-what-it-actually-means",
+      "https://www.law.cornell.edu/uscode/text/26/25F"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    }
+   ]
+  },
+  {
+   "name": "2. W-4 withholding mechanics, estimation, and penalty exposure",
+   "sources": [
+    {
+     "name": "[IRS Form W-4 (2026)](https://www.irs.gov/pub/irs-pdf/fw4.pdf); [IRS Publication 505](https://www.irs.gov/pub/irs-pdf/p505.pdf); [IRS Topic 753](https://www.irs.gov/taxtopics/tc753); [26 U.S.C. §6682]",
+     "facts": [
+      "Form W-4 Step 3 permits estimates of eligible credits; instructions warn of tax due and penalty if too little is withheld. (IRS, 2026 — https://www.irs.gov/pub/irs-pdf/fw4.pdf) [L112]",
+      "Publication 505: projected credits through Step 3; insufficient withholding creates tax due and penalties. (IRS, 2026 — https://www.irs.gov/pub/irs-pdf/p505.pdf) [L121, L068, L066]",
+      "Replacement W-4 effective no later than first payroll period ending 30+ days after receipt; cannot change earlier periods. (IRS Pub 15 / Topic 753 — https://www.irs.gov/taxtopics/tc753) [L115, L119]",
+      "§6682(a): $500 civil penalty for decrease in chapter 24 withholding with no reasonable basis; §6682(b) discretionary waiver. (26 U.S.C. §6682 — https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section6682&num=0&edition=prelim)",
+      "EFTC guide: donor may adjust W-4 to \"recover\" expected credit across paychecks. [practitioner-opinion] [not-a-§25F-specific-authorized-rail] (eftccredit.com, 2026 — https://eftccredit.com/learn/eftc-guide-for-cpas) [LES004]",
+      "EFTC guide: MFJ cap unsettled ($1,700 vs. $3,400 readings). [practitioner-opinion] [LES006]"
+     ],
+     "summary": "- W-4 is an individual prospective estimation instrument with delayed effect and penalty exposure—not an operator §25F rail or liquidity guarantee. [L112, L115, L121, L066, LES004]",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+      "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+      "https://www.irs.gov/taxtopics/tc753",
+      "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section6682&num=0&edition=prelim",
+      "https://eftccredit.com/learn/eftc-guide-for-cpas",
+      "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+      "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+      "https://www.irs.gov/taxtopics/tc753",
+      "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section6682&num=0&edition=prelim",
+      "https://eftccredit.com/learn/eftc-guide-for-cpas",
+      "https://www.irs.gov/pub/irs-pdf/fw4.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    }
+   ]
+  },
+  {
+   "name": "3. Estimated-tax mechanics and two-clock timing",
+   "sources": [
+    {
+     "name": "[IRS Publication 505](https://www.irs.gov/pub/irs-pdf/p505.pdf); [Form 2210 instructions](https://www.irs.gov/pub/irs-pdf/i2210.pdf); [26 U.S.C. §6654(g)](https://www.law.cornell.edu/uscode/text/26/66",
+     "facts": [
+      "Withholding generally treated one-fourth on each estimated due date unless actual dates elected on Form 2210; estimated payments credited when paid. (Form 2210 / §6654(g) — https://www.irs.gov/pub/irs-pdf/i2210.pdf) [L113, L166]",
+      "Annualized-income installment method for uneven income. (Pub 505 — https://www.irs.gov/pub/irs-pdf/p505.pdf) [L129]",
+      "Direct Pay: change/cancel scheduled estimated payment within two days of scheduled date. (IRS — https://www.irs.gov/payments/direct-pay) [L167]"
+     ],
+     "summary": "- Wage filers and estimated-tax filers face materially different timing systems; mixed-income households need both clocks preserved. [L113, L166, L129, L167]",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+      "https://www.irs.gov/pub/irs-pdf/i2210.pdf",
+      "https://www.law.cornell.edu/uscode/text/26/6654",
+      "https://www.irs.gov/payments/direct-pay",
+      "https://www.irs.gov/pub/irs-pdf/i2210.pdf",
+      "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+      "https://www.irs.gov/payments/direct-pay",
+      "https://www.irs.gov/pub/irs-pdf/i2210.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    }
+   ]
+  },
+  {
+   "name": "4. Payroll giving operations (analogue only)",
+   "sources": [
+    {
+     "name": "[Benevity payroll donation process](https://b-hive.benevity.com/hc/en-us/articles/48194398193812-understanding-the-payroll-donation-process); [IRS Publication 526](https://www.irs.gov/pub/irs-pdf/p526",
+     "facts": [
+      "Benevity: freeze → deduction file → Success File; unpaid leave/insufficient earnings can fail deductions. (Benevity — https://b-hive.benevity.com/hc/en-us/articles/48194398193812-understanding-the-payroll-donation-process) [L180, L181]",
+      "§25F credits not taken into account under §170. (26 U.S.C. §25F — https://www.law.cornell.edu/uscode/text/26/25F) [L010]"
+     ],
+     "summary": "- Ordinary payroll giving demonstrates instruction-versus-completion separation; it does not establish §25F qualification or substantiation rules. [L180, L181, L010, L187]",
+     "links": [
+      "https://b-hive.benevity.com/hc/en-us/articles/48194398193812-understanding-the-payroll-donation-process",
+      "https://www.irs.gov/pub/irs-pdf/p526.pdf",
+      "https://b-hive.benevity.com/hc/en-us/articles/48194398193812-understanding-the-payroll-donation-process",
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://b-hive.benevity.com/hc/en-us/articles/48194398193812-understanding-the-payroll-donation-process"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    }
+   ]
+  },
+  {
+   "name": "5. Household liquidity and nonrefundable-credit boundaries",
+   "sources": [
+    {
+     "name": "[Federal Reserve SHED](https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm); [OFR liquidity brief](https://www.financialresearch.gov/b",
+     "facts": [
+      "SHED: 12% could not pay $400 by any means; 18% largest emergency expense covered by less than $100 from savings. (Federal Reserve, 2026) [L199, L200]",
+      "OFR: >25% of liquidity-constrained group could cover one month or less of expenditures. (OFR — https://www.financialresearch.gov/briefs/files/Ofrbrief-24-03-household-liquidity-measurement-a-new-approach.pdf) [L203]",
+      "Nonrefundable credit: no leftover refund once liability zero. (IRS — https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds) [L052]",
+      "§25F five-year carryforward; FIFO use. (26 U.S.C. §25F) [L011]"
+     ],
+     "summary": "- Delayed nonrefundable benefit has unequal cash burden across segments; carryforward mitigates unused credit timing but does not fund present contribution. [L052, L011, L199–L203]",
+     "links": [
+      "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm",
+      "https://www.financialresearch.gov/briefs/files/Ofrbrief-24-03-household-liquidity-measurement-a-new-approach.pdf",
+      "https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds",
+      "https://www.financialresearch.gov/briefs/files/Ofrbrief-24-03-household-liquidity-measurement-a-new-approach.pdf",
+      "https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds",
+      "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    }
+   ]
+  },
+  {
+   "name": "6. Bridge products and Covered-EWA boundary",
+   "sources": [
+    {
+     "name": "[CFPB Covered-EWA advisory opinion](https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23735.htm); [Regulation E](https://www.consumerfinance.gov/rules-policy/regulations/1005); [Regulation Z",
+     "facts": [
+      "Covered EWA: accrued wages from payroll data, payroll-process collection, no recourse, no credit-risk assessment; opinion does not decide non-covered products or other laws. (CFPB, 2025 — https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23735.htm) [L222, L225, L228, L229]",
+      "Reg E covers EFT disclosures, error resolution, cancellation; Reg Z covers consumer credit. [L213, L217]"
+     ],
+     "summary": "- Expected §25F credit is not accrued wages; EWA non-credit treatment does not transport to expected-credit advances; money-moving products need independent consumer-finance analysis. [L222–L229]",
+     "links": [
+      "https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23735.htm",
+      "https://www.consumerfinance.gov/rules-policy/regulations/1005",
+      "https://www.consumerfinance.gov/rules-policy/regulations/1026",
+      "https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23735.htm",
+      "https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23735.htm"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    }
+   ]
+  },
+  {
+   "name": "7. State analogue and advice-boundary materials",
+   "sources": [
+    {
+     "name": "[Arizona STO4KIDZ payroll withholding](https://sto4kidz.org/donors/payroll-withholding); [IRS Circular 230](https://www.irs.gov/pub/irs-pdf/pcir230.pdf)",
+     "facts": [
+      "Arizona: voluntary employer participation, quarterly remittance, per-pay-period caps—state program, not §25F authority. [adjacent-analogue-not-§25F-authority] [L079–L082]",
+      "Circular 230: rules for practice before IRS; contingent-fee/guarantee limits for practitioners. [L254, L256, L257]"
+     ],
+     "summary": "- Arizona supplies a question-list for hypothetical withholding-redirection design; Circular 230 is practitioner-bound claim-prudence analogue for operators. [L079–L082, L254–L257]",
+     "links": [
+      "https://sto4kidz.org/donors/payroll-withholding",
+      "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+      "https://sto4kidz.org/donors/payroll-withholding"
+     ],
+     "subcategory": "",
+     "id": "src-6-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "General tax estimation is prospective and conditional, never a §25F payment rail",
+   "text": "General tax estimation is prospective and conditional, never a §25F payment rail. Form W-4 Step 3 permits credit estimates that increase future pay but expose taxpayers to tax due and penalties, including section 6682's $500 civil penalty for a no-reasonable-basis decrease in chapter 24 withholding (discretionary waiver under §6682(b)); replacement W-4s are prospective and cannot alter earlier withholding. No final §25F-specific W-4 authorization exists; LES004 is single-source practitioner opinion. Facts: L112, L121, L066, L068, L115, L119, LES004.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-0",
+    "src-5-0",
+    "src-2-0",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Separate neutral cash-donation disclosures from optional general tax-estimation information",
+   "text": "Separate neutral cash-donation disclosures from optional general tax-estimation information. Circular 230 governs practice before the IRS and binds practitioners, not every operator; it supports claim-prudence analogy only. Keep donation default distinct from optional estimation that shows assumptions and uncertainty without guaranteeing outcome, reimbursing failed estimates, or routing users. Facts: L254, L256, L257, L019, L022.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-6-0",
+    "src-3-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Withholding and estimated tax have different timing rules, so explanations must preserve both clocks",
+   "text": "Withholding and estimated tax have different timing rules, so explanations must preserve both clocks. Withholding is generally deemed paid ratably across estimated-tax due dates unless actual dates are elected; estimated payments count when paid; Direct Pay permits near-term cancellation of scheduled estimated payments. Tools must not collapse these into one narrative or auto-route users. Facts: L113, L166, L129, L167.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Liquidity is a segment prior; the safe default is a separate cash donation, not a financing decision",
+   "text": "Liquidity is a segment prior; the safe default is a separate cash donation, not a financing decision. Nonrefundable credits yield no leftover refund once liability is zero; carryforward defers unused credit but does not fund the current contribution. SHED/OFR statistics are population priors on feasibility, not willingness or individualized advice. Facts: L052, L011, L199, L200, L203.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-0",
+    "src-3-0",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Enrollment, deduction, remittance, and evidence are distinct events",
+   "text": "Enrollment, deduction, remittance, and evidence are distinct events. Payroll-giving platforms separate instruction from successful deduction and later remittance; §25F requires cash to an eligible SGO and is de-linked from section 170, so Publication 526 records are operational analogues only. Facts: L180, L181, L009, L010, L187.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-0",
+    "src-3-0",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Covered EWA is a boundary condition, not a template for expected-credit finance",
+   "text": "Covered EWA is a boundary condition, not a template for expected-credit finance. Covered-EWA non-credit treatment requires accrued wages, payroll-data confirmation, payroll collection, and no recourse; an expected §25F outcome cannot inherit that treatment by label. Facts: L222, L225, L228, L229, L213, L217.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-3-0",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Payment-error handling and contribution rescission are separate, unresolved questions",
+   "text": "Payment-error handling and contribution rescission are separate, unresolved questions. Regulation E and Publication 526 identify a design tension only; neither settles §25F cancellation, refund, or credit qualification. Facts: L213, L250, L252, L010, L019, L022.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-1-0",
+    "src-3-0",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Arizona supplies questions for a hypothetical withholding statute, not federal proof",
+   "text": "Arizona supplies questions for a hypothetical withholding statute, not federal proof. Arizona's state withholding-redirection program defines employer participation, remittance, and caps under state law; it highlights missing federal §25F authorization elements rather than filling them. Facts: L079, L080, L082, L009.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-6-0",
+    "src-4-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Validated",
+   "assertion": "For married and mixed-income (W-2 + Form 1099) households, a Section 25F informational experience must present wage-withholding timing and estimated-payment timing separately within a combined-liability view—not the single-filer, single-clock tool §25F-branded operators ship today.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice among §25F-branded operator content (for example, the EFTC practitioner guide's W-4 \"recover across paychecks\" framing and return-only explainers) that presents a single withholding clock and does not integrate estimated-tax timing for mixed wage + self-employment / MFJ households—not the mature generic estimated-tax ecosystem (Publication 505, Form 2210, IRS Tax Withholding Estimator, practitioner two-clock content such as CentSense) that already handles two clocks in general.",
+   "nonObviousAngle": "",
+   "elaboration": "Federal pay-as-you-go law treats employer withholding and taxpayer estimated payments as distinct methods with different timing rules: withholding is generally treated as paid one-fourth on each estimated-tax due date unless actual dates are elected on Form 2210, while estimated payments count when actually paid (26 U.S.C. §6654(g); Form 2210 instructions). Section 25F provides a nonrefundable credit capped at $1,700 per taxpayer per year, bounded by section 26(a) regular-tax liability; unused credit carries forward up to five years—it is deferred potential use, not current refundable liquidity (Notice 2025-70; 26 U.S.C. §25F(f)). A household with both wage income and nonwage income therefore faces two timing regimes against one combined liability headroom. Collapsing both into a single-clock, single-filer presentation misstates timing risk and liability-limited usable benefit for exactly the households most likely to have enough combined liability to use the credit. The product decision is informational architecture: preserve both clocks, show combined liability headroom, and flag the unsettled MFJ aggregate cap (LES006 is practitioner opinion only—plan at $1,700 until Treasury rules)—without recommending contribution size, routing, or funds movement.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "For defined mixed-income/MFJ cases, a two-clock combined-liability display yields a materially different timing and headroom picture than a single-clock §25F-branded tool. Disconfirmer: Final §25F guidance or timing rules make a single-filer, single-clock model produce the same informational result for these households, or generic and §25F-branded tools converge before measurement.",
+   "howToResolve": "Monitor Treasury/IRS final §25F guidance for MFJ cap resolution; optional household user-experience pilot comparing comprehension of dual-clock + liability-headroom view versus single-clock control among mixed-income donors.",
+   "validation": "Test 1 — PASS (market gap confirmed ×3; gap refined at Step 6b to §25F-branded tooling, not generic two-clock tools). Test 2 — PASS (crux: distinct timing + liability-limited nonrefundable credit; retreat-resistant; out-of-distribution reach to irregular 1099 + wage households). Test 3 — HOLDS-ESTABLISHED (Publication 505, Form 2210, §25F, §26(a), Notice 2025-70); Step 6b reconfirmed 2026-07-16. Value: [Val 86 | ltv3 use3 nov2 gap2 aud3 dep2] ---",
+   "testing": {
+    "test1": "PASS (market gap confirmed ×3",
+    "test2": "PASS (crux: distinct timing + liability-limited nonrefundable credit",
+    "test3": "HOLDS-ESTABLISHED (Publication 505, Form 2210, §25F, §26(a), Notice 2025-70)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Validated",
+   "assertion": "If any Form W-4 content is offered, it must be optional, general, prospective-only estimation—never marketed as a same-year \"cash-back\" or guaranteed liquidity feature, and never as an operator-run §25F withholding rail.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice—practitioner and operator instinct (LES004 [practitioner-opinion]) packages W-4 adjustment as a fast way to \"recover the credit across paychecks\"; Step 6b verified EFTC explicitly markets that paycheck route, strengthening the market frame without creating legal authority.",
+   "nonObviousAngle": "",
+   "elaboration": "Form W-4 Step 3 permits a taxpayer to enter estimates of eligible credits; doing so can increase future take-home pay but reduces any refund and cannot alter tax already withheld (Form W-4; Publication 505). A replacement Form W-4 generally takes effect no later than the first payroll period ending 30 or more days after submission (IRS Topic 753; Publication 15). Insufficient withholding can produce tax due plus penalties; section 6682(a) imposes a $500 civil penalty for a decrease in chapter 24 withholding with no reasonable basis, and section 6682(b) provides for discretionary waiver; willful falsity carries separate criminal exposure under section 7205 (Form W-4; 26 U.S.C. §§6682, 7205). No opened primary source mandates employer §25F withholding, operator-run §25F W-4 workflows, or retroactive §25F treatment (Notice 2025-70; IRS Federal Scholarship Tax Credit page). LES004 describes a hypothetical general W-4 pattern with guardrails; it is single-source practitioner opinion tagged [not-a-§25F-specific-authorized-rail] and cannot authorize an operator workflow or guarantee. The defensible product posture is to keep optional estimation architecturally separate from the cash-donation default, surface assumptions and penalty exposure, and forbid \"guaranteed,\" \"zero-cost,\" or paycheck-date/amount promises.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Through 2026, no primary authority authorizes an operator-run §25F W-4 rail or same-year cash guarantee; W-4 remains estimate-based and penalty-exposed. Disconfirmer: Enacted rule or final IRS/Treasury guidance makes §25F W-4 treatment retroactive, requires employer settlement, or authorizes an operator-administered §25F-specific withholding flow (even then, general mechanics would remain estimate-based unless separate guidance says otherwise).",
+   "howToResolve": "Track 2027 Form W-4 and final §25F withholding instructions; if §25F appears in W-4, re-verify that mechanics remain estimate-based and that no operator guarantee is authorized.",
+   "validation": "Test 1 — PASS (2/3 families clear gap; GPT WEAK on adoption depth). Test 2 — PASS (crux holds; cannot retreat to guarantee). Test 3 — HOLDS-ESTABLISHED (Form W-4, Publication 505, Notice 2025-70, Topic 753, §6682, §7205); Step 6b reconfirmed 2026-07-16. Value: [Val 79 | ltv3 use2 nov2 gap2 aud3 dep2] ---",
+   "testing": {
+    "test1": "PASS (2/3 families clear gap",
+    "test2": "PASS (crux holds",
+    "test3": "HOLDS-ESTABLISHED (Form W-4, Publication 505, Notice 2025-70, Topic 753, §6682, §7205)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Weak",
+   "assertion": "With no authorized §25F synchronization rail, the correct product default is cash-first donation paired with a neutral timing-and-liquidity disclosure—not a bridge, advance, or \"non-credit timing tool\" marketed against an expected §25F credit by analogy to Covered EWA or §25F itself.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "fintech and tax-preparation market instinct to close cash-timing gaps with refund-advance or EWA-styled bridge products branded as non-credit \"timing\" convenience (Test 1 WEAK: one cold-tester family disputed the market/legal premise; tier capped at Weak despite established crux).",
+   "nonObviousAngle": "",
+   "elaboration": "A material share of households cannot float even a small cash shock (SHED: 12% could not pay a $400 expense by any means; 18% could cover less than $100 from savings), so donation-first sequences have unequal real cost—but the adjacent legal shelter operators reach for, the CFPB Covered-EWA advisory opinion, attaches to accrued cash wages determined from payroll data with payroll-process collection and no recourse; an expected §25F credit is not accrued wages and the opinion expressly does not decide non-covered products or laws outside Regulation Z. Section 25F authorizes a credit for qualified cash contributions made during the taxable year; the statute contains no advance, escrow, intermediary, or payroll-collection mechanism (26 U.S.C. §25F; Notice 2025-70). Any product advancing money against an expected credit must be analyzed as an independent consumer-finance product. The bounded, buildable move is a cash-first default with a three-quantity disclosure card—current cash burden, liability-limited benefit, carryforward defers only—and a hard product rule against §25F-branded bridge features absent separately validated legal structure. This claim does not decide whether a separately lawful, independently regulated finance product could exist under other law.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "No cited Covered-EWA treatment or §25F authority permits representing an expected-credit advance as non-credit EWA or a §25F synchronization feature. Disconfirmer: Competent authority extends Covered-EWA-style non-credit treatment to expected tax-credit advances with the relevant legal consequence, or final §25F rules authorize such a rail.",
+   "howToResolve": "Monitor final §25F regulations and CFPB/Regulation Z developments; consumer-finance legal review for any proposed advance against expected credit.",
+   "validation": "Test 1 — WEAK (Grok PASS, Composer PASS, GPT FAIL on premise). Test 2 — PASS (bounded no-transport crux; retreat-resistant). Test 3 — HOLDS-ESTABLISHED (CFPB Covered-EWA opinion, §25F, Notice 2025-70). Value: [Val 76 | ltv1 use3 nov2 gap3 aud3 dep2] ---",
+   "testing": {
+    "test1": "WEAK (Grok PASS, Composer PASS, GPT FAIL on premise)",
+    "test2": "PASS (bounded no-transport crux",
+    "test3": "HOLDS-ESTABLISHED (CFPB Covered-EWA opinion, §25F, Notice 2025-70)"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "CFPB Office of Regulations",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Value",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "IRS Tax Withholding / Wage & Investment Division",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "IRS §25F / Federal Scholarship Tax Credit (FSTC) implementation team",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Neil Bhutta / Lisa Dettling (Federal Reserve Board)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Janet Holtzblatt (Urban Institute)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Zachary Weinstein (Goodwin)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Yisroel Kilstein, CPA (Roth&Co)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Ashling Preston (American Federation for Children)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "eftccredit.com / EFTC editorial team",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "U.S. individual taxpayers in participating states who want to redirect federal tax liability through §25F but face a cash-timing gap between contributing and realizing the nonrefundable credit. Priority segments: W-2 employees with payroll withholding, self-employed taxpayers using estimated taxes, married households with combined liability, liquidity-constrained taxpayers, and taxpayers whose preparers or employers might mediate timing. Secondary operators: payroll providers, employers, tax preparers, and payment platforms evaluating lawful synchronization rails.",
+ "map": [
+  {
+   "component": "Questions",
+   "detail": "When may a taxpayer lawfully reduce withholding or increase take-home pay in anticipation of a nonrefundable credit? What substantiation, employer notice, and year-end true-up rules apply?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Federal income-tax withholding, payroll tax law, Treasury regulations, tax administration."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Benefits administration, payroll operations, tax-preparer workflow design."
+  },
+  {
+   "component": "Questions",
+   "detail": "How do 1040-ES payments interact with a late-year or January contribution and a credit claimed on the following return? What safe-harbor and penalty rules constrain timing bets?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Estimated taxation, sole-proprietor cash management, tax penalty law."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Small-business banking, quarterly tax products, gig-economy payments."
+  },
+  {
+   "component": "Questions",
+   "detail": "What liquidity cost do taxpayers bear when contributing cash before realizing a nonrefundable credit? Which segments cannot float the gap?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Household finance, liquidity constraints, mental accounting, tax salience."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Earned-income-tax-credit timing, advance premium tax credits, refund-anticipation products, payroll-linked savings."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can after-tax payroll deductions lawfully route cash to an SGO? What employer-benefit, nondiscrimination, and substantiation rules govern the flow?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Payroll operations, workplace giving, employee benefits, charitable solicitation law."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Retirement auto-enrollment, commuter benefits, health savings account payroll flows."
+  },
+  {
+   "component": "Questions",
+   "detail": "When does timing assistance become impermissible lending, earned-wage access, or tax-refund lending? What consent and fee rules apply?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Consumer finance law, payment regulation, truth-in-lending, UDAP."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Buy-now-pay-later, earned-wage access, refund-transfer products, overdraft design."
+  },
+  {
+   "component": "Questions",
+   "detail": "How often do taxpayers misestimate usable credit or withholding adjustments? What correction paths exist when synchronization overshoots or undershoots?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax estimation, behavioral tax compliance, error remediation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Tax-prep software guardrails, safe-harbor messaging, financial coaching."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which payment rails preserve a timely cash contribution without creating constructive receipt or custody issues?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Payments, ACH and card settlement, charitable gift timing."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Escrow design, donor-advised-fund timing (as contrast), open banking."
+  },
+  {
+   "component": "Questions",
+   "detail": "What may an SGO, payroll vendor, or platform say about synchronization without crossing into unlicensed tax advice or guarantees?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax-practice regulation, nonprofit compliance, product disclaimers."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Robo-advice guardrails, fiduciary marketing, credence-good disclosure."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which taxpayers can use each synchronization path? Who is excluded by volatility, low liability, or banking access?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Distributional public finance, digital inclusion, consumer protection."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Unbanked access, language access, procedural burden research."
+  },
+  {
+   "component": "Questions",
+   "detail": "How should pilots measure successful synchronization, misestimation harm, and repeat participation without contaminating tax outcomes?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Experimental design, product analytics, causal inference."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Encouragement designs, stepped-wedge rollout, fraud and harm monitoring."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[26 U.S.C. §25F](https://www.law.cornell.edu/uscode/text/26/25F); [IRS FSTC page](https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc); [Notice ",
+    "category": "1. Gift-before-credit timing and §25F implementation state",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[IRS Form W-4 (2026)](https://www.irs.gov/pub/irs-pdf/fw4.pdf); [IRS Publication 505](https://www.irs.gov/pub/irs-pdf/p505.pdf); [IRS Topic 753](https://www.irs.gov/taxtopics/tc753); [26 U.S.C. §6682]",
+    "category": "2. W-4 withholding mechanics, estimation, and penalty exposure",
+    "factCount": 6
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[IRS Publication 505](https://www.irs.gov/pub/irs-pdf/p505.pdf); [Form 2210 instructions](https://www.irs.gov/pub/irs-pdf/i2210.pdf); [26 U.S.C. §6654(g)](https://www.law.cornell.edu/uscode/text/26/66",
+    "category": "3. Estimated-tax mechanics and two-clock timing",
+    "factCount": 3
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[Benevity payroll donation process](https://b-hive.benevity.com/hc/en-us/articles/48194398193812-understanding-the-payroll-donation-process); [IRS Publication 526](https://www.irs.gov/pub/irs-pdf/p526",
+    "category": "4. Payroll giving operations (analogue only)",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[Federal Reserve SHED](https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm); [OFR liquidity brief](https://www.financialresearch.gov/b",
+    "category": "5. Household liquidity and nonrefundable-credit boundaries",
+    "factCount": 4
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[CFPB Covered-EWA advisory opinion](https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23735.htm); [Regulation E](https://www.consumerfinance.gov/rules-policy/regulations/1005); [Regulation Z",
+    "category": "6. Bridge products and Covered-EWA boundary",
+    "factCount": 2
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "[Arizona STO4KIDZ payroll withholding](https://sto4kidz.org/donors/payroll-withholding); [IRS Circular 230](https://www.irs.gov/pub/irs-pdf/pcir230.pdf)",
+    "category": "7. State analogue and advice-boundary materials",
+    "factCount": 2
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "General tax estimation is prospective and conditional, never a §25F payment rail",
+    "num": 1
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Separate neutral cash-donation disclosures from optional general tax-estimation information",
+    "num": 8
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Withholding and estimated tax have different timing rules, so explanations must preserve both clocks",
+    "num": 2
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Liquidity is a segment prior; the safe default is a separate cash donation, not a financing decision",
+    "num": 4
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Enrollment, deduction, remittance, and evidence are distinct events",
+    "num": 3
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Covered EWA is a boundary condition, not a template for expected-credit finance",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Payment-error handling and contribution rescission are separate, unresolved questions",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Arizona supplies questions for a hypothetical withholding statute, not federal proof",
+    "num": 7
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "For married and mixed-income (W-2 + Form 1099) households, a Section 25F informational exp",
+    "num": 6,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "If any Form W-4 content is offered, it must be optional, general, prospective-only estimat",
+    "num": 3,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "With no authorized §25F synchronization rail, the correct product default is cash-first do",
+    "num": 1,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "ECCA Lawful Liquidity Synchronization"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-1-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i7"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s6"
+   },
+   {
+    "from": "i4",
+    "to": "s6"
+   },
+   {
+    "from": "i1",
+    "to": "s6"
+   },
+   {
+    "from": "i8",
+    "to": "s6"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s3"
+   },
+   {
+    "from": "i8",
+    "to": "s3"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i7",
+    "to": "s3"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i8",
+    "to": "s1"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 7,
+  "facts": 22,
+  "insights": 8,
+  "spovs": 3,
+  "experts": 10,
+  "tiers": {
+   "Validated": 2,
+   "Weak": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "ecca-universal-tax-redirection",
+  "title": "ECCA Universal Tax Redirection"
+ }
+}

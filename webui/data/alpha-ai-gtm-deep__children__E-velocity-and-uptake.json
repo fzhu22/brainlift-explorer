@@ -1,0 +1,187 @@
+{
+ "slug": "alpha-ai-gtm-deep/children/E-velocity-and-uptake",
+ "folder": "alpha-ai-gtm-deep/children/E-velocity-and-uptake",
+ "title": "Child E — Velocity-vs-Trust + Free-Benefit Uptake",
+ "headline": "\"Free\" is not an accelerant — it is a trust problem wearing a discount's clothing.",
+ "owners": "Autonomous multi-agent BrainLift; child of alpha-ai-gtm-deep (depth 1). Frame: market. Gate B applied.",
+ "purpose": {
+  "northStar": "The spec assumes 10,000 sign-ups fast because it's free. This child tests whether that premise holds. In scope: the velocity-vs-trust tension and realistic uptake. Out of scope: the funding mechanics (Child F).",
+  "inScope": [],
+  "outOfScope": []
+ },
+ "dok2": [],
+ "insights": [],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "\"Free\" does not convert fast — the binding constraint is trust and activation, not price or awareness; plan a multi-quarter trust ramp, not a viral flood.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "the near-universal provider/policymaker assumption that removing price drives fast uptake.",
+   "nonObviousAngle": "overlaps credence-goods economics (education quality is unverifiable, so decisions are slow and trust-gated) with hard free-benefit uptake data: Tennessee's ESA reached only 7.2% of ELIGIBLE families in year 3 and 29% of APPROVED families never used it; only ~15% of students with Khanmigo access actively engage. Free removes a barrier but does nothing for trust or activation — which are the actual constraints. Why it wins: no comparable free, ability-gated, parental-signup program has reached ~10k net-new fast; the closest analogs took years to a decade (RSM ~16y; QuestBridge ~two decades; Arizona ESA ~a decade to 12k). Signups are not enrollments, and enrollments are not activation.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "a free-signup awareness blast will NOT rapidly convert AND retain a large eligible base; the constraint is trust/activation. If a free blast converts+retains eligible families fast, it fails.",
+   "howToResolve": "",
+   "validation": "T1 PASS/PASS; T2 PASS; T3 HOLDS-ESTABLISHED (TN Comptroller ESA data; Khanmigo; RSM/QuestBridge/AZ velocity). Sources: TN Comptroller ESA snapshot - https://comptroller.tn.gov/content/dam/cot/orea/advanced-search/2026/ESASnapshot.pdf ; Khanmigo 15% engagement - https://www.edtechinnovationhub.com/news/only-15-percent-of-students-with-access-to-khanmigo ; RAND Arizona ESA - https://www.rand.org/pubs/research_reports/RRA3431-2.html",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": false
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": false
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "\"Free\" does not convert fast — the binding constraint is trust and activation, not price o",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Child E — Velocity-vs-Trust + Free-Benefit Uptake"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s1",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 0,
+  "facts": 0,
+  "insights": 0,
+  "spovs": 1,
+  "experts": 0,
+  "tiers": {
+   "Strong": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "alpha-ai-gtm-deep",
+  "title": "Alpha AI Go-To-Market (Deep): A Cross-Domain Strategy for Enrolling 10,000 Top-Percentile Families"
+ }
+}

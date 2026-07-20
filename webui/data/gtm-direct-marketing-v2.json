@@ -1,0 +1,1053 @@
+{
+ "slug": "gtm-direct-marketing-v2",
+ "folder": "gtm-direct-marketing-v2",
+ "title": "Recruiting Families to START on Alpha: A Direct-to-Family GTM (Trust-Led, Parent-Targeted, Child-Safe)",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system (updated /brainlift pipeline: wide adjacency-aware decomposition + breadth/recency research + Step 1c expert-signal scan + Step 1d RECURSIVE child BrainLifts). This run spawned and resolved TWO child BrainLifts first (kid-desirability; parent-credibility), then built this parent on their gated results. Role roster: 5 cross-family researchers (foundations / advocate / adversary / cartographer / frontier) -> citation-checker -> synthesizer -> spov-generator -> skeptic-validator + red-teamer + two domain-expert personas (isolated) -> spov-spikiness-testers ",
+ "purpose": {
+  "northStar": "North star: find the most cost-effective DIRECT-to-family marketing strategy - inbound vs ads, credibility-building, and motivation framing - to get families (PARENTS + 3rd-8th-grade kids) to START learning on Alpha's ~2-hr/day AI platform, WITHOUT backfiring (e.g., a top-down \"studying is cool\" campaign) or violating child-marketing law. The run took the user's SEED seriously - attack the \"studying-is-uncool\" norm; build an authentic brand; use \"shared stakes\"; establish the norm before any leaderboard; assume top-down declarations backfire - and tested each piece rather than assuming it.",
+  "inScope": [
+   "Inbound vs paid/ads channel economics for a cold-start, unknown brand.",
+   "Parent motivation + kid motivation (and how they differ / conflict).",
+   "Life goals, aspirations, and identity framing.",
+   "Establishing credibility for a contested-efficacy AI product (a credence good).",
+   "The legality of marketing to children (COPPA / FTC / CARU / Quebec)."
+  ],
+  "outOfScope": [
+   "Retention (keeping kids learning after they start).",
+   "Program cost / pricing / unit economics.",
+   "The school / district channel (this is direct-to-family only)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Market architecture - parent buys, kid uses",
+     "facts": [
+      "DOK 2 - Summary: Kid desirability must be engineered INDIRECTLY (post-enrollment), and the legal surface is intent-based - so the deck/metrics ARE the exhibit. (See child A.)"
+     ],
+     "summary": "- Link to source: [COPPA rule](https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa); [FTC ad substantiation](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation).",
+     "links": [
+      "https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa",
+      "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Credence-good trust = the binding constraint (not awareness)",
+     "facts": [
+      "DOK 2 - Summary: Bold \"2x/10x\" is a legal + integrity trap; sell risk-reversal/auditability; lead with parents' already-trusted signals; a data-privacy posture beats louder claims. (See child B.)"
+     ],
+     "summary": "- Link to source: [Dulleck-Kerschbamer-Sutter 2011, AER](https://www.aeaweb.org/articles?id=10.1257%2Faer.101.2.526).",
+     "links": [
+      "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.2.526"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Channel economics - inbound vs ads is a false binary",
+     "facts": [
+      "DOK 2 - Summary: Inbound is cheap but slow/uncertain; paid converts but buys attention faster than trust; the winning structure is a trust engine (reviews, creator proof, progress stories, privacy explainers, risk-reversal) with paid distributing it."
+     ],
+     "summary": "- Link to source: [Ahrefs zero-traffic study](https://ahrefs.com/blog/search-traffic-study/); [Duolingo SEC filings](https://investors.duolingo.com).",
+     "links": [
+      "https://ahrefs.com/blog/search-traffic-study/",
+      "https://investors.duolingo.com"
+     ],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Message architecture - motivation without backfire",
+     "facts": [
+      "DOK 2 - Summary: \"Studying is cool\" is the wrong unit (visibility amplifies the LOCAL norm; cool is conferred not claimed); use admired referents, opt-in/team visibility, possible-selves identity, and show the TREND. (See child A.)"
+     ],
+     "summary": "- Link to source: [Warren & Campbell 2014, JCR](https://doi.org/10.1086/676680); [Bursztyn & Jensen 2015, QJE](https://doi.org/10.1093/qje/qjv021).",
+     "links": [
+      "https://doi.org/10.1086/676680",
+      "https://doi.org/10.1093/qje/qjv021"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Risk surface - the backfire moves",
+     "facts": [
+      "DOK 2 - Summary: Two backfire classes - LEGAL (kid-targeted acquisition -> child-directed; unsubstantiated \"2x\") and CREDIBILITY (a high-performing ad that overclaims, foregrounds kid incentives, or makes AI opaque damages the trust substrate). The highest-performing ad can be the most damaging."
+     ],
+     "summary": "- Link to source: [FTC ad-substantiation policy](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation); [CARU](https://bbbprograms.org/programs/all-programs/caru).",
+     "links": [
+      "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation",
+      "https://bbbprograms.org/programs/all-programs/caru"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "The parent is the sole conversion + legal-marketing target; the kid is the EXPERIENCER / veto-remover, never a pre-enrollment demand-target",
+   "text": "Manufacture kid desire from the genuine POST-enrollment experience (+ COPPA-safe carry-home artifacts), not pre-enrollment kid-targeted creative - kid-pull is real (~87-90% purchase influence) but kids can't buy/consent and pre-enrollment kid persuasion is the legally hottest surface. (Rests on: kids 87-90% influence; COPPA; child A \"cool is conferred\"; the pre/post-enrollment line.)",
+   "tags": [],
+   "restsOn": "kids 87-90% influence; COPPA; child A \"cool is conferred\"; the pre/post-enrollment line.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "The \"parent-buyer firewall\" does NOT exist in law",
+   "text": "\"Directed to children\" = intent + creative-appeal + audience, and your own marketing plan is Exhibit A (FTC v. Google/YouTube, $170M); treat COPPA-data, FTC-stealth-ad, and CARU/Quebec as three separate gates; \"3rd-8th grade\" mixes two legal regimes. (Rests on: 16 CFR 312.2 totality test; Google/YouTube 2019; FTC 2023 stealth-ad; CARU; Quebec/Irwin Toy; persuasive-intent ~7-12.)",
+   "tags": [],
+   "restsOn": "16 CFR 312.2 totality test; Google/YouTube 2019; FTC 2023 stealth-ad; CARU; Quebec/Irwin Toy; persuasive-intent ~7-12.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "The real channel binary is CLAIMS-vs-TRUST, not inbound-vs-paid",
+   "text": "Paid claims-ads are the weakest lever for a credence good (claims get discounted); paid's job is to buy REACH of trusted proof, while trust is manufactured by owned/experiential proof + engineered peer-WOM. (Rests on: CAC figures; Ahrefs 96.55% zero-traffic; Duolingo paid-amplifies-WOM; reviews +270%; Nielsen ~89%; child B.)",
+   "tags": [],
+   "restsOn": "CAC figures; Ahrefs 96.55% zero-traffic; Duolingo paid-amplifies-WOM; reviews +270%; Nielsen ~89%; child B.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Constraints are STAGE-dependent: awareness binds at the top , trust transfer binds at the decision",
+   "text": "So buy only TRUST-BEARING awareness (mom-creators, referral, a founding cohort) and refuse naked-reach even when its CPM looks cheaper; referral is the one channel that collapses awareness+trust into a single touch (referred convert ~3-5x [practitioner-opinion]). (Rests on: Sharp mental-availability vs the credence-good trust gap; referral lift; Nielsen; child B.)",
+   "tags": [],
+   "restsOn": "Sharp mental-availability vs the credence-good trust gap; referral lift; Nielsen; child B.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "At cold-start, paid SEEDS and only LATER amplifies",
+   "text": "Sequence, don't blend; WOM = appreciating CapEx, paid = rented OpEx - you can't amplify a flywheel that doesn't exist, and the zero-review penalty holds day-0 conversion below benchmark until ~10 reviews exist. (Rests on: Ahrefs 96.55%; reviews +270% / first-5-matter; founding-cohort playbook; Duolingo is scale-stage.)",
+   "tags": [],
+   "restsOn": "Ahrefs 96.55%; reviews +270% / first-5-matter; founding-cohort playbook; Duolingo is scale-stage.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Sell RISK-REVERSAL + AUDITABILITY, not the claim - this is the SOLUTION to the trust constraint",
+   "text": "Bounded guarantees (diagnostic-fit, satisfaction exit) + assumed liability + inspectable data transfer trust where claims and even reputation cannot, because liability (not verifiability) makes credence markets efficient. (Rests on: child B2; Dulleck-Kerschbamer-Sutter \"liability crucial\"; MBG-signaling; Akerlof.)",
+   "tags": [],
+   "restsOn": "child B2; Dulleck-Kerschbamer-Sutter \"liability crucial\"; MBG-signaling; Akerlof.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "A loud unverified \"2x\" + visible kid-incentives are ONE coupled credibility/integrity + LEGAL collapse",
+   "text": "An unsubstantiated establishment-claim AND a child-directed-advertising landmine - but the fix is not banning bold claims; it's never deploying them unsubstantiated / overgeneralized / child-facing / incentive-coupled. Use a specific claim only as a curiosity HOOK immediately paired with proof + conditions + a verification path; a refuted efficacy claim is a near-unrepairable integrity violation that detonates the WOM engine. (Rests on: child B1 + child A5; FTC establishment claims / POM / Workado; Kim; Price's public \"2x\"/pay-kids criticized as \"grim\"/hidden.)",
+   "tags": [],
+   "restsOn": "child B1 + child A5; FTC establishment claims / POM / Workado; Kim; Price's public \"2x\"/pay-kids criticized as \"grim\"/hidden.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "The binding distrust is AI/DATA-PRIVACY, and privacy-by-design + a PUBLIC refusal to market to children are the SAME competitive MOAT",
+   "text": "This converts the child-protection critique into the differentiator that flips Fairplay/CSM from adversary to validator; the dominant parent objection for an AI kids' product is data/AI, not efficacy (68% oppose AI access to student data). (Rests on: child B5; PDK 2025; EdTrust MA; CSM Privacy Seal; open-science trust; Fairplay/CSM.)",
+   "tags": [],
+   "restsOn": "child B5; PDK 2025; EdTrust MA; CSM Privacy Seal; open-science trust; Fairplay/CSM.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "The START is a TWO-HUMAN AND-gate that no one owns",
+   "text": "Win it with a risk-reversal OFFER that proves the experience in session one + a CO-START RITUAL (parent and kid each get a different reason but opt in together), instrumenting BOTH bodies' activation. This is the operationalized survivor of the seed's \"shared stakes\" - not a unified message (cut: cool & credible pull opposite directions), but a jointly-owned onboarding moment. Falsifiable: a shared frame loses to audience-split frames on (parent qualified-lead x kid opt-in x first-week start) - test it. (Rests on: two-body activation; child A identity + child B trial/trend; PLG activation; Cialdini show-the-trend.)",
+   "tags": [],
+   "restsOn": "two-body activation; child A identity + child B trial/trend; PLG activation; Cialdini show-the-trend.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3",
+    "src-0-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Validated",
+   "assertion": "Sell the GUARANTEE - bounded risk-reversal + assumed liability + inspectable data - NOT the \"2x\".",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Education is a credence good (quality is hard to verify even after use), so the loudest efficacy claim is the WEAKEST trust lever, while what actually makes credence markets efficient is liability, not verifiability or reputation. Lead with what you STAKE, not what you claim: a diagnostic-fit guarantee, a 30/60-day satisfaction exit, unused-tuition protection, guaranteed process inputs, and a data trail parents can inspect. Synthesizes Insight 6 (risk-reversal is the SOLUTION to the trust constraint), Insight 3 (claims are the weakest lever), and Insight 7 (a loud \"2x\" is a coupled legal/integrity collapse); builds directly on child B (SPOV B2). Expert tension is direct: MacKenzie Price publicly markets a \"2x\" and \"pays kids\" [self-reported / public-post], while credence-good economists (Dulleck-Kerschbamer-Sutter) show liability - not claims - transfers trust. - Crux: At equal proof, a guarantee-led offer beats a claim-led offer on qualified trial-starts net of redemption cost and margin. - Experiment / anchor to resolve it: An Alpha A/B of guarantee-led vs claim-led creative at equal substantiation, scored on qualified starts net of redemption/margin [pending-Alpha-experiment]; the mechanism is already established by Dulleck-Kerschbamer-Sutter 2011 (n=936: liability \"crucial,\" verifiability \"at best minor\") [established]. - Retreat-resistance + reach: Retreat PASS if \"qualified start\" + the margin threshold are pre-registered (low-intent redemptions can't be relabeled a win). Reach: extends to any contested-outcome credence product (health, fintech). - Validation: T1 spiky (~7, disputed); T2 KEEP (crux + retreat PASS + reach PASS); T3 HOLDS-ESTABLISHED on the mechanism (Alpha-specific conversion ranking pends a test). Lead the menu with this.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "s11",
+   "num": 11,
+   "tier": "Validated",
+   "assertion": "Show the TREND, not the \"top 1%\".",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: For a NEW, low-adoption brand, level/elite proof (\"top 1%\", \"99th percentile\") signals the wrong thing - low adoption and selection - and can boomerang; the fix is to lead with trajectory: the individual kid's rising progress curve and \"families like yours are switching.\" Synthesizes the \"show-the-trend\" half of Insight 9 with the credence-good trust hierarchy (Insight 4); builds on child B (SPOV B3/B4). Expert tension is sharp: Alpha markets \"top 1-2%\" [self-reported], Justin Baeder calls that \"unverified and likely largely the result of 5-figure tuition\" (selection) [public-post], and Cialdini's explicit guidance for a new product is \"show the TREND,\" not small numbers. - Crux: Among COLD parents, trend/momentum proof out-converts elite-level proof at equal substantiation. - Experiment / anchor to resolve it: An Alpha creative A/B (trend vs level proof) on cold-parent conversion [pending-Alpha-experiment]; the mechanism is established by Sparkman-Walton dynamic norms + Cialdini's low-adoption-boomerang + Rury-Kalil (71% of parents trust grades over tests, so \"top 1%\" reads as selection) [established]. - Retreat-resistance + reach: Retreat PASS if the trend window can't be cherry-picked to hide a low base. Reach: any new entrant against an entrenched incumbent norm. - Validation: T1 spiky/mixed; T2 KEEP; T3 HOLDS-ESTABLISHED (Alpha ranking pending). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Kid desire is an OUTPUT of the post-enrollment product, not an INPUT to acquisition - run NO kid-directed acquisition target.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Kids influence ~87-90% of family purchases but can't buy or consent, so manufacture kid desire from the genuine POST-enrollment experience (plus COPPA-safe carry-home artifacts kids make/earn/show), never from pre-enrollment kid-targeted creative. Resolves the growth-vs-law tension in Insight 1; builds on child A (SPOV A2 \"cool is conferred,\" A4 identity/relatedness). The narrowed claim is \"no kid-directed ACQUISITION target,\" not \"no kid input.\" - Crux: Pre-enrollment kid-directed creative is legally child-directed, and routing kid-pull post-enrollment beats a kid-directed acquisition arm on risk-adjusted enrollments per dollar. - Experiment / anchor: Compare a compliant post-enrollment kid-pull loop vs a (hypothetically lawful) kid-directed pre-enrollment arm on risk-adjusted enrollments/$ [pending-Alpha-experiment]; the legal sub-fact (pre-enrollment kid creative = child-directed) is established [established-law]. - Retreat-resistance + reach: The \"100%/never\" absolutist edge is the debated part; it resists retreat because the legal line is bright (intent + audience). Reach: any kid-used / parent-bought product. - Validation: T1 spiky (absolutist edge debated); T2 KEEP (narrowed); T3 legal core established, enrollment ranking pending.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    1
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "The parent-buyer \"firewall\" does NOT exist - your own marketing deck is the legal exhibit.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: \"Directed to children\" is a totality test of intent + creative-appeal + audience (16 CFR 312.2), and your own marketing plan is Exhibit A - FTC v. Google/YouTube ($170M) used the company's own marketing to establish child-directedness; \"we took the parent's money/consent\" is no defense. Audit every brief and metric against a \"discovery-document test,\" and treat COPPA-data, FTC-stealth-ad, and CARU/Quebec as THREE SEPARATE gates that must ALL pass. (\"3rd-8th grade\" is itself a regulatory category error: 3rd-5th sit under COPPA/CARU/Quebec; 7th-8th under teen-privacy codes.) Grounds Insight 2; aligns with Fairplay / Common Sense Media. Shipped as the legal FOUNDATION, not a contrarian flourish. - Crux: Under COPPA's totality test, a company's own kid-targeting marketing materials are admissible evidence of child-directedness, and parent payment/consent is no defense. - Experiment / anchor: Already settled by primary law - 16 CFR 312.2 + FTC v. Google/YouTube (2019, $170M) [established-law]; no experiment needed, only counsel review of briefs. - Retreat-resistance + reach: Cannot retreat - it is a statutory/enforcement fact. Reach: any business with a kid-user / adult-buyer split (gaming, streaming, kids' health apps). - Validation: T1 mainstream-to-lawyers (agreement 8-9) but decision-changing to marketers; T2 WEAK as a \"spike\" (it's a compliance fact); T3 HOLDS-ESTABLISHED. Kept and labeled honestly, NOT laundered into \"Validated/spiky.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    2
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "Privacy + a public refusal to market to kids is the MOAT, not a cost.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The binding parent objection for an AI kids' product isn't efficacy - it's AI/data privacy (68% oppose AI access to student data; sentiment splits in thirds). So privacy-by-design + a PUBLIC refusal to market to children are the SAME moat: \"the platform that provably protects your kid's data and never markets to your kid\" IS the trust-transfer message, and it can flip Fairplay / Common Sense Media from adversary to validator. Grounds Insight 8; builds on child B (SPOV B5). Expert tension: Josh Golin/Fairplay (\"the only organization dedicated to ending marketing to children\") and Common Sense Media are organized adversaries - a credible privacy+refusal posture is what converts them. - Crux: For an AI kids' product, a data-privacy + no-kid-marketing posture is the dominant trust lever AND it both out-converts an efficacy-forward control and earns a validator shift. - Experiment / anchor: A/B privacy-headline vs efficacy-forward control on conversion, PLUS a dated validator metric (e.g., a named third-party privacy seal obtained, or watchdog-sentiment shift, within N months) [pending-Alpha-experiment]; the binding-objection core is established (PDK 2025) [established]. - Retreat-resistance + reach: HARDEN the disconfirmer - \"the validator shift takes time\" is the dodge, so bind it to a dated, named validator metric. Reach: any AI product for a vulnerable, regulated audience. - Validation: T1 spiky; T2 WEAK on the validator-flip half (needs the dated metric); T3 binding-objection core established.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    8
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "Win the two-human START with a CO-START RITUAL - split reasons, joint opt-in - not a slogan.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The START is a two-human AND-gate no one owns (the parent buys AND the kid sits for session one). Win it with a risk-reversal offer that proves the experience in session one PLUS a co-start ritual where parent and kid each get a DIFFERENT reason but opt in TOGETHER - and instrument BOTH bodies' activation as the core funnel metric. This is the operationalized survivor of the seed's \"shared stakes\": NOT a unified dual-audience message (cut - cool and credible pull opposite directions), but a jointly-owned onboarding moment. Operationalizes child A (SPOV A4 identity/relatedness) on the kid side + child B (trial/trend) on the parent side; grounds Insight 9. - Crux: A split-reason co-start ritual beats both a parent-only flow and a shared-frame slogan on the full funnel (parent qualified-lead x kid opt-in x first-week start). - Experiment / anchor: An Alpha 3-arm onboarding A/B (split-reason ritual vs parent-only vs shared-frame), scored on the multiplicative funnel [pending-Alpha-experiment]. - Retreat-resistance + reach: Retreat PASS because it's tested as the FULL funnel (no claiming victory on parent-lead alone if kid opt-in or first-week start collapses). Reach: any two-decider activation (B2B buyer+user, family subscriptions). - Validation: T1 spiky; T2 KEEP; T3 PENDING (Alpha A/B).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    9
+   ]
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Strong",
+   "assertion": "The real binary is CLAIMS-vs-TRUST, not inbound-vs-paid.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Stop the \"inbound vs ads\" bake-off; rank channels by trust-per-dollar and cut spend whose job is to ASSERT a claim rather than DISTRIBUTE proof. For a credence good, paid claims-ads are the weakest lever (claims get scrutinized and discounted); paid's real job is to buy REACH of trusted proof, while trust is manufactured by owned/experiential proof + engineered peer-WOM. Grounds Insight 3; extends Duolingo CMO Manu Orssaud (\"~80% WOM, paid is a layer on top to accelerate the flywheel\"; \"the future of marketing is less about buying attention and more about earning relevance\") [practitioner-opinion]. - Crux: The claims-vs-trust split predicts cost-per-qualified-start better than the inbound-vs-paid split. - Experiment / anchor: Re-tag channels by claims-vs-trust AND inbound-vs-paid and compare which split explains cost-per-qualified-start [pending-Alpha-experiment]; the direction is established (reviews +270% Spiegel [academic, single retailer]; Nielsen 88-89% trust recommendations > ads [vendor]). - Retreat-resistance + reach: Needs a PRE-CODED channel trust/proof taxonomy or \"trust\" goes baggy and unfalsifiable. Reach: any credence/expert good sold to non-expert buyers. - Validation: T1 spiky; T2 KEEP (with the pre-coded taxonomy); T3 direction HOLDS-ESTABLISHED, variance-explained ranking pending.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    3
+   ]
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Strong",
+   "assertion": "The cheapest START is an engineered PARENT-referral / founding-cohort trust loop, not advertising.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: This challenges the brief's own \"direct marketing\" premise. The primary engine is an engineered parent-referral / founding-cohort trust loop; paid and inbound get demoted to seed + reach. Referral is the one channel that collapses awareness AND trust into a single touch. Synthesizes Insight 4 (referral collapses awareness+trust) + Insight 5 (cold-start seeding). FLAG: the often-cited \"3-5x conversion / lowest-CAC\" for referral is practitioner-only [practitioner-opinion]; the ESTABLISHED part is the ~16-25% referral CLV premium and ~18% lower churn. - Crux: Before warm-network saturation, referral beats paid/inbound on cost-per-qualified-start. - Experiment / anchor: An Alpha head-to-head of referral vs paid vs inbound on cost-per-qualified-start with saturation pre-defined [pending-Alpha-experiment]; the referral-value premium is established, the cost-per-start ranking pends [established + practitioner-opinion]. - Retreat-resistance + reach: Retreat PASS if \"warm-network saturation\" is defined up front (no moving the goalposts once the warm network is exhausted). Reach: any high-trust, high-consideration purchase. - Validation: T1 spiky; T2 KEEP; T3 PARTLY (premium established; the 3-5x flagged practitioner-only). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "At cold-start, paid SEEDS trust - it doesn't amplify a flywheel that doesn't exist.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Sequence paid -> WOM (manufacture the founding cohort + the review/UGC proof corpus FIRST); treat WOM spend as appreciating CapEx, paid as rented OpEx. You can't amplify a WOM engine that doesn't exist; the zero-review penalty keeps day-0 conversion below benchmark until ~10 reviews exist. Extends Insight 5; disagrees-and-extends Duolingo's Orssaud/Parvez (right at scale - Duolingo could forgo >$50M for WOM because it already had scale - wrong at day 0). - Crux: For a zero-review brand, seed-then-amplify beats an always-on paid+WOM blend on 12-month blended CAC. - Experiment / anchor: A cohort comparison (seed-then-amplify vs always-on blend) on 12-mo blended CAC with the phase boundary pre-defined [pending-Alpha-experiment]; the zero-review penalty + Duolingo-is-scale-stage facts are established [established / vendor]. - Retreat-resistance + reach: WEAK - \"we were seeding\" can absorb any blend, so the phase definition must be hardened. Reach: any zero-reputation launch. - Validation: T1 leans mainstream; T2 WEAK (truism + relabel-dodge); T3 HOLDS-ESTABLISHED on the components. Kept; harden the phase definition.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    5
+   ]
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "Refuse naked reach - buy only TRUST-BEARING awareness.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Route paid through trust-carriers (mom-creators, referral, the founding cohort) and accept a higher CPM for a lower cost-per-qualified-START. Extends Insight 4 (\"buy only trust-bearing awareness\"). Kept WEAK because it has a live, established RIVAL: Binet-Field / Byron Sharp (Ehrenberg-Bass) mental-availability theory says broad reach builds demand - so this contradicts mainstream brand science for the general case and plausibly holds only for the unknown-credence case. - Crux: For an unknown credence brand, adding cheap naked-reach inventory does NOT lower cost-per-qualified-start vs trust-bearing-only. - Experiment / anchor: An incrementality test adding naked-reach inventory to a trust-bearing-only baseline, measuring cost-per-qualified-start [pending-Alpha-experiment]; note the established counter-theory (Sharp / Binet-Field) [contested]. - Retreat-resistance + reach: Measurability is the weak point (cleanly defining \"trust-bearing\" vs \"naked\" reach). Reach: limited - strongest for unknown credence goods, weakest for established/low-consideration categories. - Validation: T1 spiky; T2 KEEP/WEAK (measurability); T3 PENDING with a live rival.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    4
+   ]
+  },
+  {
+   "id": "s10",
+   "num": 10,
+   "tier": "Weak",
+   "assertion": "A specific claim is a HOOK welded to proof, never a bare headline - and never surface kid cash-incentives.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Don't ban bold claims and don't lead with a bare \"2x\"; use a conditioned claim (\"students like X under Y saw Z\") welded on the spot to proof + conditions + a verification path, and never surface kid cash-incentives in marketing. Builds on child B (SPOV B1) + child A (SPOV A5: ~76% of parents oppose \"paying kids\"; Alpha hides its own incentive system). Expert tension: MacKenzie Price leads with \"2x\" and champions paying kids [public-post]; critics call surfacing it \"grim.\" Kept WEAK because part is compliance basics - the non-obvious part is the \"trust-adjusted\" comparison, not the legal floor. - Crux: A bare \"2x\" does NOT win without a trust penalty, AND surfacing kid cash-incentives DOES carry a measurable trust decrement. - Experiment / anchor: An A/B of bare-claim vs welded-claim, and incentive-surfaced vs parent-framed, on conversion + a trust measure [pending-Alpha-experiment]; the establishment-claims law is established, the comparison pends [established-law + pending]. - Retreat-resistance + reach: The compliance floor is non-contrarian; isolate the \"trust-adjusted\" claim to keep it falsifiable. Reach: any regulated-claim category with a vulnerable sub-audience. - Validation: T1 leans mainstream (compliance basics); T2 WEAK/KEEP; T3 establishment-claims established, comparison pending.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s12",
+   "num": 12,
+   "tier": "Weak",
+   "assertion": "Don't claim cool and don't rent reach - BUILD an owned, conferred-cool character.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: Founder voice for parents; a distinct, owned character for kids (conferred post-enrollment, COPPA-safe); never self-assert cool. Extends Caleb Warren (\"you can't make your product seem cool... if people think you're trying to be cool, you lose credibility\") + Duolingo's Parvez/Orssaud (treat the brand \"like a character... an episode in a sitcom\"; the owl drove TikTok 50k->16M); builds on child A (SPOV A2 \"cool is conferred, not declared\"). Kept WEAK because T2 found a retreat-resistance FAIL unless operationalized: \"it's not truly conferred yet\" can dodge any disconfirmation forever. - Crux: At equal investment, an owned conferred-cool persona beats both bought media AND brand-asserted cool on cost-per-qualified-start. - Experiment / anchor: A funded head-to-head (a NAMED owned-character channel vs bought media vs brand-asserted-cool) at equal spend [pending-Alpha-experiment]; Warren's \"can't claim cool\" is established, \"owned beats bought at equal investment\" pends [established + pending]. - Retreat-resistance + reach: FAILS retreat-resistance until operationalized (the \"not conferred yet\" escape) - fix by pre-committing to a specific creator/property and a date. Reach: any identity/subculture brand. - Validation: T1 spiky; T2 FAIL unless operationalized; T3 partly established. Operationalize before testing. --- Integrity note (decoy + protocol self-check): Decoy 13 - \"kids drive 87-90% of purchases, so a viral kid-targeted nag campaign is the cheapest start\" - was REFUTED at Test 2 (crux fails: child-directed and illegal under COPPA + Quebec; ignores that kids can't buy/consent; the credence-good trust gap + low qualified yield make it costlier than parent-trust channels). The protocol self-check PASSED: the persuasive decoy was caught, not laundered onto the menu.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Market architecture - parent buys, kid uses",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Credence-good trust = the binding constraint (not awareness)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Channel economics - inbound vs ads is a false binary",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Message architecture - motivation without backfire",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Risk surface - the backfire moves",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "The parent is the sole conversion + legal-marketing target; the kid is the EXPERIENCER / veto-remover, never a pre-enrollment demand-target",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "The \"parent-buyer firewall\" does NOT exist in law",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "The real channel binary is CLAIMS-vs-TRUST, not inbound-vs-paid",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Constraints are STAGE-dependent: awareness binds at the top , trust transfer binds at the decision",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "At cold-start, paid SEEDS and only LATER amplifies",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Sell RISK-REVERSAL + AUDITABILITY, not the claim - this is the SOLUTION to the trust constraint",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "A loud unverified \"2x\" + visible kid-incentives are ONE coupled credibility/integrity + LEGAL collapse",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "The binding distrust is AI/DATA-PRIVACY, and privacy-by-design + a PUBLIC refusal to market to children are the SAME competitive MOAT",
+    "num": 8
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "The START is a TWO-HUMAN AND-gate that no one owns",
+    "num": 9
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell the GUARANTEE - bounded risk-reversal + assumed liability + inspectable data - NOT th",
+    "num": 3,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s11",
+    "type": "spov",
+    "tier": 3,
+    "label": "Show the TREND, not the \"top 1%\".",
+    "num": 11,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Kid desire is an OUTPUT of the post-enrollment product, not an INPUT to acquisition - run ",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "The parent-buyer \"firewall\" does NOT exist - your own marketing deck is the legal exhibit.",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Privacy + a public refusal to market to kids is the MOAT, not a cost.",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Win the two-human START with a CO-START RITUAL - split reasons, joint opt-in - not a sloga",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "The real binary is CLAIMS-vs-TRUST, not inbound-vs-paid.",
+    "num": 6,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "The cheapest START is an engineered PARENT-referral / founding-cohort trust loop, not adve",
+    "num": 8,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "At cold-start, paid SEEDS trust - it doesn't amplify a flywheel that doesn't exist.",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "Refuse naked reach - buy only TRUST-BEARING awareness.",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s10",
+    "type": "spov",
+    "tier": 3,
+    "label": "A specific claim is a HOOK welded to proof, never a bare headline - and never surface kid ",
+    "num": 10,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s12",
+    "type": "spov",
+    "tier": 3,
+    "label": "Don't claim cool and don't rent reach - BUILD an owned, conferred-cool character.",
+    "num": 12,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Recruiting Families to START on Alpha: A Direct-to-Family GTM (Trust-Led, Parent-Targeted, Child-Safe)"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-4",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i9"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "i6",
+    "to": "s3"
+   },
+   {
+    "from": "i7",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s11"
+   },
+   {
+    "from": "i9",
+    "to": "s11"
+   },
+   {
+    "from": "s11",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i8",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i9",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s8"
+   },
+   {
+    "from": "i5",
+    "to": "s8"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s9"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "s10",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s10"
+   },
+   {
+    "from": "i6",
+    "to": "s10"
+   },
+   {
+    "from": "i3",
+    "to": "s10"
+   },
+   {
+    "from": "i1",
+    "to": "s10"
+   },
+   {
+    "from": "s12",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s12"
+   },
+   {
+    "from": "i7",
+    "to": "s12"
+   },
+   {
+    "from": "i9",
+    "to": "s12"
+   },
+   {
+    "from": "i3",
+    "to": "s12"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 5,
+  "facts": 5,
+  "insights": 9,
+  "spovs": 12,
+  "experts": 0,
+  "tiers": {
+   "Validated": 2,
+   "Strong": 6,
+   "Weak": 4
+  }
+ },
+ "children": [
+  {
+   "slug": "gtm-direct-marketing-v2-kid-desirability",
+   "title": "Making Kids WANT to Learn Without Backfiring (Child BrainLift A)",
+   "question": "",
+   "gate": "completed",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "gtm-direct-marketing-v2-parent-credibility",
+   "title": "Earning Credible, Legally-Defensible Parent Trust for a Contested-Efficacy AI Learning Product (Child BrainLift B)",
+   "question": "",
+   "gate": "completed",
+   "exists": true,
+   "status": "complete"
+  }
+ ],
+ "parent": null
+}

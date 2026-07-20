@@ -1,0 +1,1755 @@
+{
+ "slug": "ecca-universal-tax-redirection",
+ "folder": "ecca-universal-tax-redirection",
+ "title": "ECCA Universal Tax Redirection",
+ "headline": "Default to net-benefit math, explicit cash consent, and verified routing—not automatic funding.",
+ "owners": "Autonomous multi-agent BrainLift system (researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge, researcher-market [not spawned — no product doc], citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor). Parent lineage: Depth 0. Child BrainLifts consumed as high-authority inputs: ecca-usable-credit-denominator, ecca-lawful-liquidity-synchronization, ecca-intermediary-channel-legality, ecca-sgo-throughput-economics. Deferred chi",
+ "purpose": {
+  "northStar": "This BrainLift answers how a Scholarship Granting Organization (SGO) and its operator systems can make lawful redirection of existing federal income-tax liability through Section 25F (Federal Scholarship Tax Credit) the default annual action for eligible taxpayers in participating States—without inventing an unauthorized funding rail. \"Without additional out-of-pocket giving\" means redirecting expected net tax liability, not increasing total charitable expenditure; under verified authority, a current cash contribution is still required, and no product may describe that cash timing as costless or automatic. Because no verified §25F-specific mechanism erases the initial cash outlay, the lawful product default is accurate net-benefit computation (versioned zero / partial / full / cannot_estimate after residual liability and same-gift State offset), explicit contribution authorization, verified routing and documentation, and assisted claim realization—not automatic funding, payroll settlement, or \"no-cost\" messaging. The menu below is a depth-gated set of candidate-valid stances for a human to choose and test; none is proven as the single right architecture.",
+  "inScope": [
+   "§25F mechanics, implementation uncertainty, and the 29-State Advance Election snapshot as of July 6, 2026.",
+   "Eligible-taxpayer segmentation, usable-credit estimation, and same-gift State-credit offset treatment.",
+   "Cash-flow, withholding, payroll, and filing-season timing within legal fences.",
+   "Tax preparers, tax software, payroll providers, employers, charitable platforms, and payment processors as distribution candidates—after contract and operational-flow diligence.",
+   "Choice architecture, defaults, reminders, and annual renewal where consent and disclosure fences are preserved.",
+   "Contribution, receipt, filing, correction, carryforward, and audit workflows.",
+   "SGO operating capacity, acquisition governance, and measurement of verified redirected dollars.",
+   "Concrete, buildable features for eligible taxpayers and the intermediaries that can make redirection routine."
+  ],
+  "outOfScope": [
+   "Whether school-choice tax credits are desirable public policy.",
+   "Requiring donors to increase total charitable expenditure or treating incremental total giving as the North Star.",
+   "Earmarking a contribution for a named child, donor family, school, or cohort.",
+   "Any tax-avoidance mechanism not supported by enacted law.",
+   "Unlicensed individual tax advice, an SGO guarantee of tax eligibility, or a financing product assumed legal without specific verification.",
+   "Revived rejected architectures (intermediary CH2 timing mandate; throughput/preparer CH4 preparer-only mandate; P4/P7/P10/P12 survivor claims)."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "1. Legal eligibility and program implementation",
+   "sources": [
+    {
+     "name": "1.1 Enacted §25F mechanics",
+     "facts": [
+      "Fact 1: Section 25F allows U.S. citizens or residents a credit for qualified cash contributions; donor eligibility does not require residence in the listing State. (U.S. Congress / OLRC, 2025–2026 — https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)",
+      "Fact 2: The credit allowed to any taxpayer for any taxable year may not exceed $1,700. (26 U.S.C. §25F — https://www.law.cornell.edu/uscode/text/26/25F)",
+      "Fact 3: The otherwise allowable federal credit is reduced dollar-for-dollar by any State tax credit allowed on the same qualified contributions. (26 U.S.C. §25F(b)(2) — https://www.law.cornell.edu/uscode/text/26/25F)",
+      "Fact 4: A qualified contribution is cash to a listed SGO used for eligible-student scholarships solely within the listing State; §170 deduction is barred for credited contributions. (26 U.S.C. §25F — https://www.law.cornell.edu/uscode/text/26/25F)",
+      "Fact 5: Unused credit may be carried forward up to five years, first-in-first-out; the 90% scholarship-spend rule is an allocation requirement, not throughput evidence. (26 U.S.C. §25F — https://www.law.cornell.edu/uscode/text/26/25F)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+     ],
+     "subcategory": "1.1 Enacted §25F mechanics",
+     "id": "src-0-0"
+    },
+    {
+     "name": "1.2 Implementation uncertainty and State participation",
+     "facts": [
+      "Fact 1: Treasury and IRS intend proposed regulations; Notice requests comments on State lists, separate accounts, multistate treatment, State-credit offsets, substantiation, and enforcement—none final. (IRS, 2025 — https://www.irs.gov/pub/irs-drop/n-25-70.pdf)",
+      "Fact 2: Rev. Proc. 2026-6 is the exclusive 2027 Advance Election procedure; perfection requires a future State SGO list. (IRS, 2025 — https://www.irs.gov/pub/irs-drop/rp-26-06.pdf)",
+      "Fact 3: IRS states taxpayers beginning January 1, 2027 \"may be able to claim\" the credit for certain cash contributions up to $1,700. (IRS FSTC, updated 2026-07-07 — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc)",
+      "Fact 4: 29 States had 2027 Advance Elections as of July 6, 2026 (dated snapshot, not perfected participation): Alabama, Alaska, Arkansas, Colorado, Florida, Georgia, Idaho, Indiana, Iowa, Kansas, Louisiana, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, North Dakota, North Carolina, Ohio, Oklahoma, South Carolina, South Dakota, Tennessee, Texas, Utah, Virginia, West Virginia, Wyoming. (IRS FSTC, 2026-07-06 — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc)",
+      "Fact 5: GF001, GF003 relay Treasury preview timing [nonprimary-secondary-press]—proposed regulations by end-September 2026; reliance for TY2027. (CPA Practice Advisor, 2026-06-17 — https://www.cpapracticeadvisor.com/2026/06/17/treasury-department-says-expect-guidance-soon-on-new-scholarship-tax-credit/185366/)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/rp-26-06.pdf",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.cpapracticeadvisor.com/2026/06/17/treasury-department-says-expect-guidance-soon-on-new-scholarship-tax-credit/185366/",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf"
+     ],
+     "subcategory": "1.2 Implementation uncertainty and State participation",
+     "id": "src-0-1"
+    },
+    {
+     "name": "01c-expert-signals.md (ES001–ES045)",
+     "facts": [
+      "Fact 1: ES001–ES007 (KPMG) relay Treasury preview on donor numbers, 90% safe harbor, multistate accounts, audits, portal—[nonfinal-preview]. (KPMG, 2026-06-12 — https://kpmg.com/us/en/taxnewsflash/news/2026/06/treasury-previews-sgo-tax-credits.html)",
+      "Fact 2: ES012, ES018 (NEA, Sapirie) articulate same-gift reduction, $1,700 cap, §170 bar—consistent with statute. (NEA, 2025-12-26; Forbes/Tax Notes, 2025-08-25)",
+      "Fact 3: ES023, ES027 (AFC, ACE) operator framing—\"donate first; credit at filing,\" \"no-cost vehicle\"—[operator-statement]; must pair with liquidity and liability fences."
+     ],
+     "summary": "---",
+     "links": [
+      "https://kpmg.com/us/en/taxnewsflash/news/2026/06/treasury-previews-sgo-tax-credits.html"
+     ],
+     "subcategory": "1.3 Expert and preview signals (nonfinal)",
+     "id": "src-0-2"
+    }
+   ]
+  },
+  {
+   "name": "2. True eligible population and usable-credit segmentation",
+   "sources": [
+    {
+     "name": "IRS FS-2023-09; 26 U.S.C. §26; SOI Publication 1304",
+     "facts": [
+      "Fact 1: Nonrefundable credits cannot produce a refund after liability reaches zero; eligibility differs from usable amount. (IRS, 2023 — https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds)",
+      "Fact 2: SOI Table 1.1 reports 111,545,061 returns with income tax after credits (TY2023) and average total income tax $19,251—not post-§26 residual room at the $1,700 threshold. (IRS SOI, 2026-03-27 — https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304)",
+      "Fact 3: NTUF secondary summary: 30.5% of returns reported no income-tax liability (TY2023)—not equivalent to §25F unusability after other credits. [secondary-summary]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds",
+      "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304",
+      "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304"
+     ],
+     "subcategory": "2.1 Nonrefundability and credit stack",
+     "id": "src-1-0"
+    },
+    {
+     "name": "CRS R48724; child ecca-usable-credit-denominator",
+     "facts": [
+      "Fact 1: CRS states the $1,700 cap applies regardless of filing status; statute says \"any taxpayer\" while form mechanics remain unpublished. [persuasive] (CRS, 2025-09-26 — https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf)",
+      "Fact 2: Child S3 (Validated): MFJ $1,700 vs $3,400 bindingly unresolved—suppress couple totals; deduplicate person-level outreach.",
+      "Fact 3: Child S4 (Validated): State participation ≠ same-gift net benefit—§25F(b)(2) reduces federal credit; offset data interface unfinished (Notice §3.06)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf",
+      "https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf"
+     ],
+     "subcategory": "2.2 Filing status, MFJ cap, and same-gift offsets",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Child ecca-usable-credit-denominator S8 Validated; parent rejected.md",
+     "facts": [],
+     "summary": "---",
+     "links": [],
+     "subcategory": "2.3 Analogue and scenario boundaries",
+     "id": "src-1-2"
+    }
+   ]
+  },
+  {
+   "name": "3. Benefit take-up and administrative burden",
+   "sources": [
+    {
+     "name": "Bendtsen 2026; Linos et al.; FAFSA H&R Block experiment",
+     "facts": [
+      "Fact 1: Meta-analysis: compliance assistance +8.31 pp on final benefit receipt; information reducing learning demands +3.39 pp. (Bendtsen, 2026 — https://doi.org/10.1002/pam.70085)",
+      "Fact 2: Six large EITC nudge RCTs: no evidence nudges changed filing or EITC claiming. (Linos et al. — https://doi.org/10.1257/pol.20200603)",
+      "Fact 3: FAFSA embedded in tax prep with prefilled data: large filing lifts; information-only condition not significant."
+     ],
+     "summary": "",
+     "links": [
+      "https://doi.org/10.1002/pam.70085",
+      "https://doi.org/10.1257/pol.20200603",
+      "https://doi.org/10.1002/pam.70085"
+     ],
+     "subcategory": "3.1 What moves final receipt vs application",
+     "id": "src-2-0"
+    },
+    {
+     "name": "GF021–GF023 (Publication 5088)",
+     "facts": [
+      "Fact 1: VITA volunteers may not accept payment or solicit business; §7216 consents must be separate; refusing consent does not block e-filing. (IRS Pub. 5088 — https://www.irs.gov/pub/irs-pdf/p5088.pdf)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/p5088.pdf",
+      "https://www.irs.gov/pub/irs-pdf/p5088.pdf"
+     ],
+     "subcategory": "3.2 Free-tax-assistance ethics and consent",
+     "id": "src-2-1"
+    }
+   ]
+  },
+  {
+   "name": "4. Cash-flow, benefit latency, and lawful synchronization",
+   "sources": [
+    {
+     "name": "Child ecca-lawful-liquidity-synchronization; GF012–GF015 (draft Form W-4)",
+     "facts": [
+      "Fact 1: Draft W-4 Step 3 permits estimating \"federal scholarship tax credit\" for withholding—prospective estimate only. (IRS draft W-4 — https://www.irs.gov/pub/irs-dft/fw4--dft.pdf)",
+      "Fact 2: Child LQ1 (Weak): cash-first donation default with timing-and-liquidity disclosure; no §25F-branded bridge without independent consumer-finance validation.",
+      "Fact 3: Child LQ3 (Validated): optional W-4 content must be separate from donation default; §6682 penalty exposure disclosed."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-dft/fw4--dft.pdf",
+      "https://www.irs.gov/pub/irs-dft/fw4--dft.pdf"
+     ],
+     "subcategory": "4.1 No §25F-authorized rail",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Child LQ6 Validated; GF004–GF009; Federal Reserve SHED",
+     "facts": [
+      "Fact 1: Withholding and estimated tax follow different timing rules (Publication 505; Form 1040-ES). (IRS — https://www.irs.gov/pub/irs-pdf/p505.pdf)",
+      "Fact 2: Child LQ6: mixed W-2 + 1099 / MFJ households need two clocks within a combined-liability view; MFJ-cap assumption flagged unresolved.",
+      "Fact 3: SHED: material share of households face constrained liquidity for small shocks—segment prior only. [survey]"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/p505.pdf",
+      "https://www.irs.gov/pub/irs-pdf/p505.pdf"
+     ],
+     "subcategory": "4.2 Dual clocks and household liquidity",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "5. Embedded distribution — preparers, software, payroll, payments",
+   "sources": [
+    {
+     "name": "GF068–GF073 (MeF TY2026 developer materials)",
+     "facts": [
+      "Fact 1: MeF materials distribute schemas through registered developer portals; no opened source documents a live §25F return line for TY2026 individual filing. [IRS-MeF-release-memo] (IRS, 2026-05-28 — https://www.irs.gov/tax-professionals/release-memo-for-tax-year-2026-modernized-e-file-schema-and-business-rules-for-individual-tax-returns-version-1-point-0)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/tax-professionals/release-memo-for-tax-year-2026-modernized-e-file-schema-and-business-rules-for-individual-tax-returns-version-1-point-0",
+      "https://www.irs.gov/tax-professionals/release-memo-for-tax-year-2026-modernized-e-file-schema-and-business-rules-for-individual-tax-returns-version-1-point-0"
+     ],
+     "subcategory": "5.1 Tax-software and preparer boundaries",
+     "id": "src-4-0"
+    },
+    {
+     "name": "OPM CFC FAQ; GF039–GF048; child ecca-intermediary-channel-legality",
+     "facts": [
+      "Fact 1: OPM: charitable payroll deductions exist after-tax; no §25F-specific flow established. (OPM — https://www.opm.gov/frequently-asked-questions/combined-federal-campaign-faq/cfc-donations/if-a-donor-makes-a-cfc-payroll-deduction-are-those-contributions-taken-pre-tax-or-after-tax/)",
+      "Fact 2: GF043–GF048: PayPal Giving Fund and Blackbaud Giving Fund—platform charity is initial donee with advisory designation. [vendor-terms]",
+      "Fact 3: GF039–GF041: Benevity terms—foundation is receipt issuer; payroll deductions held pending transfer."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.opm.gov/frequently-asked-questions/combined-federal-campaign-faq/cfc-donations/if-a-donor-makes-a-cfc-payroll-deduction-are-those-contributions-taken-pre-tax-or-after-tax/",
+      "https://www.paypal.com/us/paypal-giving-fund/policies/donor-terms-of-service"
+     ],
+     "subcategory": "5.2 Payroll and workplace giving as operational analogues",
+     "id": "src-4-1"
+    },
+    {
+     "name": "Child CH Insight 1; GF050–GF053 (Regulation E)",
+     "facts": [],
+     "summary": "---",
+     "links": [],
+     "subcategory": "5.3 Payment-event granularity",
+     "id": "src-4-2"
+    }
+   ]
+  },
+  {
+   "name": "6. Scholarship supply, throughput, and operating economics",
+   "sources": [
+    {
+     "name": "Child ecca-sgo-throughput-economics T2, T8 Validated; GF074–GF077",
+     "facts": [
+      "Fact 1: Child T2: contribution and beneficiary-service streams carry distinct control obligations; funds raised is not proof of service-side health.",
+      "Fact 2: Child T8: no pre-launch import of ordinary-charity direct-mail CAC or 1:5 ratios for near-dollar-credit donors.",
+      "Fact 3: GF076: AFC spokesperson Brian Jodice declined to confirm $300+ estimate; stated \"too early to pinpoint donor acquisition costs.\" [estimate] (Chalkbeat, 2026-06-30 — https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/)",
+      "Fact 4: Florida Auditor General Report 2025-185: large contribution inflow coexisted with degraded payment timeliness—[adjacent-analogue-not-§25F-authority]. (FL AG, 2025 — https://flauditor.gov/pages/pdf_files/2025-185.pdf)"
+     ],
+     "summary": "",
+     "links": [
+      "https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/",
+      "https://flauditor.gov/pages/pdf_files/2025-185.pdf",
+      "https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/"
+     ],
+     "subcategory": "6.1 Dual-queue capacity and acquisition governance",
+     "id": "src-5-0"
+    },
+    {
+     "name": "Child T4 Validated, T6 Strong; ES004 [practitioner-analysis]",
+     "facts": [],
+     "summary": "---",
+     "links": [],
+     "subcategory": "6.2 Payments and multistate operations",
+     "id": "src-5-1"
+    }
+   ]
+  },
+  {
+   "name": "7. Measurement, equity, and trust",
+   "sources": [
+    {
+     "name": "ES018, ES027; child S4; child LQ1",
+     "facts": [],
+     "summary": "---",
+     "links": [],
+     "subcategory": "7.2 Trust, mental accounting, and operator claims",
+     "id": "src-6-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "A \"universal\" program must make benefit representation liability-aware at the decision stage, rather than represent ever",
+   "text": "A \"universal\" program must make benefit representation liability-aware at the decision stage, rather than represent every eligible person as a full $1,700 user. The take-up bridge is limited to claim-realization stages evaluated separately for zero, partial, full, and cannot_estimate bands.",
+   "tags": [],
+   "restsOn": "Child ecca-usable-credit-denominator S1 and Insights 1–2; IRS FS-2023-09; 26 U.S.C. §26; SOI Publication 1304; parent §25F/SOI fact block.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-2",
+    "src-1-1",
+    "src-3-0",
+    "src-5-0",
+    "src-3-1"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Listing-State participation and same-gift State offset are independent conditions; participation alone does not establis",
+   "text": "Listing-State participation and same-gift State offset are independent conditions; participation alone does not establish full federal net benefit. Where offset amount or treatment is unknown, the honest output is cannot_estimate; documented offset computes dollar-for-dollar under §25F(b)(2).",
+   "tags": [],
+   "restsOn": "Child S4 and Insight 4; 26 U.S.C. §25F(b)(2); Notice 2025-70 §3.06; ES012.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-1",
+    "src-0-1",
+    "src-3-1",
+    "src-3-0",
+    "src-5-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Person-level acquisition can remain separate, but household-level benefit claims must reconcile to the expected tax retu",
+   "text": "Person-level acquisition can remain separate, but household-level benefit claims must reconcile to the expected tax return and preserve the unresolved MFJ-cap state; $1,700 per return is conservative/persuasive only—$3,400 is not established.",
+   "tags": [],
+   "restsOn": "Child S3 and Insight 3; child LQ6; CRS R48724 [persuasive]; §§25F, 6013, 7701; Taft, Dolan, Soni; CCA 199924056 [nonprecedential]. ### Cash, timing, and lawful defaults",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-1",
+    "src-3-1",
+    "src-3-0",
+    "src-0-1",
+    "src-5-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Pending independent validation of alternatives, the product-owned default should be a direct cash contribution with timi",
+   "text": "Pending independent validation of alternatives, the product-owned default should be a direct cash contribution with timing disclosure—not a promise that §25F eliminates current cash burden. §25F silence does not prohibit separately lawful finance; it authorizes nothing.",
+   "tags": [],
+   "restsOn": "Child LQ1, LQ3, Insights 1–4; GF012–GF015; Federal Reserve SHED; ES023, ES027.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-3-0",
+    "src-5-0",
+    "src-1-1",
+    "src-4-1"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Mixed-income households need an optional, progressively disclosed dual-clock view because withholding timing and estimat",
+   "text": "Mixed-income households need an optional, progressively disclosed dual-clock view because withholding timing and estimated-tax timing are distinct even when liability is combined.",
+   "tags": [],
+   "restsOn": "Child LQ6 and Insights 2–4; GF004–GF009; Publication 505; Form 1040-ES. ### Evidence, routing, and operations",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-3-0",
+    "src-5-0",
+    "src-1-1",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Auditability and adaptation require separately instrumented contribution, withholding-adjustment, settlement/remittance,",
+   "text": "Auditability and adaptation require separately instrumented contribution, withholding-adjustment, settlement/remittance, acknowledgment, and return-claim events.",
+   "tags": [],
+   "restsOn": "Child CH1 and Insights 1, 6; child LQ Insight 3; child T4; GF050–GF053; Notice 2025-70 §4.05.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-1-1",
+    "src-3-1",
+    "src-3-0",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Distribution reach should follow contract and operational-flow diligence on recipient and control; a cleared disqualifie",
+   "text": "Distribution reach should follow contract and operational-flow diligence on recipient and control; a cleared disqualifier is not proof of qualification.",
+   "tags": [],
+   "restsOn": "Child CH1 and Insights 2–3; GF027–GF048; Notice 2025-70 §4.03; Rev. Proc. 2026-6.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-3-1",
+    "src-1-1",
+    "src-3-0",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Contribution acquisition and scholarship delivery require independent queue gates; funds raised cannot stand in for serv",
+   "text": "Contribution acquisition and scholarship delivery require independent queue gates; funds raised cannot stand in for service-side control health.",
+   "tags": [],
+   "restsOn": "Child T2, T8, Insights 1–3, 8; GF074–GF077; Florida AG 2025-185 [adjacent-analogue]; §25F 90% allocation fact.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-3-0",
+    "src-3-1",
+    "src-1-1",
+    "src-4-1"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "The current operational North Star is verified eligible, reconciled contribution dollars; claim-confirmed, offset-adjust",
+   "text": "The current operational North Star is verified eligible, reconciled contribution dollars; claim-confirmed, offset-adjusted benefit is delayed validation once observable.",
+   "tags": [],
+   "restsOn": "Child T8 and Insight 8; child S1; GF061–GF062, GF074–GF077; parent run objective.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-2",
+    "src-5-0",
+    "src-3-0",
+    "src-1-1",
+    "src-3-1"
+   ]
+  },
+  {
+   "id": "i10",
+   "num": 10,
+   "title": "Contribution acquisition and post-contribution claim realization are different funnels; preparer assistance is a testabl",
+   "text": "Contribution acquisition and post-contribution claim realization are different funnels; preparer assistance is a testable priority for the latter, not proven §25F superiority or the sole lawful path.",
+   "tags": [],
+   "restsOn": "Bendtsen 2026; Linos et al.; FAFSA H&R Block experiment; GF021–GF023, GF068–GF073; child S3, S4.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-0",
+    "src-5-0",
+    "src-3-1",
+    "src-3-0",
+    "src-1-1"
+   ]
+  },
+  {
+   "id": "i11",
+   "num": 11,
+   "title": "Reconciliation, recovery, and State-partition handling can reorder channel economics relative to headline fees; the oper",
+   "text": "Reconciliation, recovery, and State-partition handling can reorder channel economics relative to headline fees; the operator must test its actual transaction mix.",
+   "tags": [],
+   "restsOn": "Child T4, T6, Insights 6–7; child CH Insight 1; parent payment-vendor facts; ES004; Notice 2025-70 §4.02.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-2",
+    "src-3-0",
+    "src-1-1",
+    "src-5-0",
+    "src-3-1"
+   ]
+  },
+  {
+   "id": "i12",
+   "num": 12,
+   "title": "Analogues may inform transparent priors and sensitivity ranges, but organizational controls must prevent them from becom",
+   "text": "Analogues may inform transparent priors and sensitivity ranges, but organizational controls must prevent them from becoming observed §25F claims.",
+   "tags": [],
+   "restsOn": "Child S8 and Insight 9; child T8 and Insight 8; parent rejected.md boundaries; ES021.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-2",
+    "src-3-0",
+    "src-5-0",
+    "src-3-1",
+    "src-1-1"
+   ]
+  },
+  {
+   "id": "i13",
+   "num": 13,
+   "title": "\"Redirect your taxes\" is an experimental metaphor that requires progressive, state-dependent disclosure—not blanket supp",
+   "text": "\"Redirect your taxes\" is an experimental metaphor that requires progressive, state-dependent disclosure—not blanket suppression or unsupported fraud claims.",
+   "tags": [],
+   "restsOn": "ES009, ES016, ES018, ES027; child LQ1 and Insight 8; child S4; Federal Reserve SHED.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-1",
+    "src-3-0",
+    "src-1-1",
+    "src-5-0",
+    "src-6-0"
+   ]
+  },
+  {
+   "id": "i14",
+   "num": 14,
+   "title": "§25F-specific stale-state mis-selling is a product risk because unresolved reporting, offset, recipient, and State-list ",
+   "text": "§25F-specific stale-state mis-selling is a product risk because unresolved reporting, offset, recipient, and State-list parameters can change after an eligibility result is rendered.",
+   "tags": [],
+   "restsOn": "Notice 2025-70; Rev. Proc. 2026-6; child CH Insight 6; child S Insight 8; ES001–ES007, GF001. ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-1",
+    "src-3-1",
+    "src-5-0",
+    "src-4-1",
+    "src-3-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Validated",
+   "assertion": "Every eligible taxpayer must be shown a computed, versioned net-benefit result — zero / partial ($1–$1,699) / full ($1,700 modeled band) / cannot_estimate — derived from both residual §26(a) liability (with first-in-first-out carryforward) and the §25F(b)(2) same-gift State-credit offset, never a flat $1,700 from eligibility or participating-State status or an operator \"stack both credits\" promise. cannot_estimate applies only when same-gift offset amount or treatment is materially unknown; when a documented, effective-dated State rule establishes the offset, the engine must compute a dollar-for-dollar §25F(b)(2) reduction.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current SGO, operator, and advocacy donor surfaces and pre-launch tools (as of July 16, 2026) that headline flat $1,700, promise State + federal stacking, or model liability and carryforward without same-gift offset resolution.",
+   "nonObviousAngle": "",
+   "elaboration": "Section 25F is nonrefundable and credit ordering under §26(a) means a count of liable returns or a mean tax figure cannot identify who has zero, partial, or full $1,700 room (Insight 1; child ecca-usable-credit-denominator S1). Listing-State participation and the §25F(b)(2) same-gift reduction are independent conditions: participation can enable a qualified path while a State credit on the same gift still reduces the federal credit dollar-for-dollar (Insight 2; child S4 Validated). Step 6b deepening confirmed the legal crux as HOLDS-ESTABLISHED while strengthening the market gap on offset resolution and versioned cannot_estimate: first-party pages (ACE, CSFP, EdChoice, SchoolChoiceUSA) still promise flat $1,700 or stack-with-state, and no opened tool computes §25F(b)(2) same-gift offset across the searched set; eftccredit.com's calculator models liability and carryforward only—partial adoption that narrows but does not refute the offset and cannot_estimate gap. Band magnitudes remain modeled, not observed; SOI liable-return counts are upper bounds only; MFJ cap treatment stays bindingly unresolved; no universal $1,700 claim is permitted.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Statute and Notice 2025-70 confirm the same-gift reduction; a configured §25F microsimulation places the full-$1,700 band measurably below the SOI liable-return count with a nontrivial partial band. Disconfirmer: final guidance permits an unreduced federal credit alongside a same-gift State credit, or the modeled full band equals the liable-return count within a predeclared tolerance with a negligible partial band.",
+   "howToResolve": "Primary statutory check (established); run the pre-registered microsimulation (Tax-Calculator / PolicyEngine); re-check the offset data interface when Treasury publishes implementing guidance; monitor first-party operator calculators for same-gift offset computation.",
+   "validation": "Test 1 — PASS (market gap confirmed and strengthened on offset + cannot_estimate; partially adopted on liability/carryforward alone). Test 2 — Crux: full benefit cannot be inferred from eligibility or listing-State participation alone; depends on §26(a) ordering + §25F(b)(2) offset. Retreat: PASS. Reach: PASS (zero-offset, high-liability State still requires liability gate). Test 3 — HOLDS-ESTABLISHED ([26 USC §25F](https://www.law.cornell.edu/uscode/text/26/25F); [§26(a)](https://www.law.cornell.edu/uscode/text/26/26); [Notice 2025-70](https://www.irs.gov/pub/irs-drop/n-25-70.pdf)); band magnitude outside crux — HOLDS-PENDING. Step 6b — Validated reconfirmed 2026-07-16. Value: 90 ---",
+   "testing": {
+    "test1": "PASS (market gap confirmed and strengthened on offset + cannot_estimate",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED ([26 USC §25F](https://www"
+   },
+   "insightRefs": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Strong",
+   "assertion": "A universal program's primary operating metric must be verified-eligible, receipt-matched, reconciled contribution dollars by source and channel; gross reach may lead operationally but cannot establish verified §25F value or channel payback; claim-confirmed, offset-adjusted benefit is delayed validation once observable.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current §25F discourse and fundraising practice that optimizes on reach, gross receipts, and imported ordinary-charity direct-mail customer-acquisition cost (CAC) or a generic $1-spent-to-$5-raised ratio as if those transfer to near-dollar-credit donors.",
+   "nonObviousAngle": "",
+   "elaboration": "Optimizing on unreconciled dollars selects channels that create economically unusable or unverifiable activity (Insight 9). Chalkbeat (June 30, 2026) circulates $100–$340+ per-donor figures and a ~$1:$5 aim, but American Federation for Children spokesperson Brian Jodice declined to confirm internal $300+ estimates and said it is \"too early to pinpoint donor acquisition costs\"—these remain [estimate], not measured §25F cohort economics (GF074–GF077). Ordinary-charity direct-mail ranges ($1.00–$1.50 per dollar raised) are [analogue] benchmarks, not §25F outcomes (Insight 12; child ecca-sgo-throughput-economics T8 Validated). The near-dollar §25F credit changes incentives, settlement paths, and verification burden enough that imported charity economics cannot be assumed pre-cohort. Pairing a verified-contribution numerator with pending_claim and cannot_attribute states preserves honest learning before return-claim infrastructure matures.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Through the first full §25F credit year (2027), no primary authority will publish channel-level CAC or payback for near-dollar-credit donors; operators planning on imported ordinary-charity ratios will misprice acquisition unless post-launch measurement proves transfer within a predeclared tolerance. Disconfirmer: post-launch cohort data show near-dollar-credit donors match ordinary-charity benchmark performance by channel within a predeclared tolerance, and retained contribution economics cover acquisition plus controls inside the allowance without external subsidy—for that channel only.",
+   "howToResolve": "After TY2027 launch, measure per-channel CAC and payback on verified eligible contributions by funding source; compare to ordinary-charity ranges; read final §25F reporting rules for any simpler denominator Treasury defines.",
+   "validation": "Test 1 — PASS. Test 2 — Crux: gross/reach and imported charity CAC do not establish verified eligible reconciled §25F value or channel payback. Retreat: PASS. Reach: PASS (payroll channel still measured on verified-reconciled dollars). Test 3 — HOLDS-PENDING — structural non-establishment HOLDS-ESTABLISHED ([§25F](https://www.law.cornell.edu/uscode/text/26/25F); [Notice 2025-70](https://www.irs.gov/pub/irs-drop/n-25-70.pdf); [FSTC page](https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc); [Chalkbeat 2026-06-30](https://www.chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs/)); channel payback equivalence — HOLDS-PENDING. Value: 86 ---",
+   "testing": {
+    "test1": "PASS",
+    "test2": "",
+    "test3": "HOLDS-PENDING — structural non-establishment HOLDS-ESTABLISHED ([§25F](https://www"
+   },
+   "insightRefs": [
+    9,
+    12
+   ]
+  },
+  {
+   "id": "s11",
+   "num": 11,
+   "tier": "Strong",
+   "assertion": "For partial, offset, or unresolved married-filing-jointly (MFJ) cases, redirect/no-cost copy must be experimental and calculator-state-bound, disclose partial benefit, current cash burden, carryforward, and same-gift offset, block unqualified full or net-zero claims while displaying computed partial results, and be tested against neutral framing on a single preregistered primary comprehension outcome.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current operator and advocacy market practice that markets the credit as a \"no-cost vehicle\" (ACE ES027) or frictionless \"donate first, credit follows\" default (AFC ES023) without binding copy to computed net-benefit states.",
+   "nonObviousAngle": "",
+   "elaboration": "The redirection metaphor can obscure that the taxpayer makes a current cash contribution and may receive only partial, delayed, offset-reduced, or unobservable benefit (Insight 13). Child ecca-lawful-liquidity-synchronization LQ1 establishes no §25F-authorized advance, escrow, payroll, or intermediary synchronization rail; draft Form W-4 Step 3 permits prospective estimation only, not contribution settlement. Where §25F(b)(2) applies or MFJ cap treatment remains unresolved, unqualified \"redirect your taxes\" or \"no-cost\" framing risks false certainty. Progressive, state-dependent disclosure preserves outreach for straightforward cases without hiding material uncertainty from complex ones. No measured §25F fraud or harm effect is claimed; the stance is a testable comprehension hypothesis, not incidence evidence.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "In a segmented, preregistered comprehension experiment, unqualified no-cost/redirect copy produces worse comprehension of current cash timing and net benefit than state-bound copy displaying the computed partial result on the single preregistered primary outcome. Disconfirmer: unqualified framing matches or exceeds state-bound copy on that outcome in every predeclared affected segment; secondary complaint or abandonment outcomes cannot rescue the crux.",
+   "howToResolve": "Run the preregistered comprehension test across partial / offset / unresolved-MFJ segments; monitor final §25F rules and calculator state logic.",
+   "validation": "Test 1 — PASS. Test 2 — Crux: unqualified no-cost/redirect copy produces measurably worse comprehension than state-bound copy with computed partial result (single preregistered primary outcome). Retreat: PASS. Reach: PASS (partial-benefit taxpayer in same-gift-offset State). Test 3 — HOLDS-PENDING — legal relevance of disclosure states HOLDS-ESTABLISHED ([§25F(b)(2)](https://www.law.cornell.edu/uscode/text/26/25F); [§26(a)](https://www.law.cornell.edu/uscode/text/26/26); [Notice 2025-70 §3.06](https://www.irs.gov/pub/irs-drop/n-25-70.pdf)); behavioral limb — HOLDS-PENDING. Value: 81 ---",
+   "testing": {
+    "test1": "PASS",
+    "test2": "",
+    "test3": "HOLDS-PENDING — legal relevance of disclosure states HOLDS-ESTABLISHED ([§25F(b)(2)](https://www"
+   },
+   "insightRefs": [
+    13
+   ]
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Weak",
+   "assertion": "Until affirmative authority creates a §25F funding mechanism, a product must keep authorization of the cash contribution explicit and separate; it may prefill or default only non-monetary preparation, routing, documentation, and claim-assistance steps, and must not describe those defaults as making the cash outlay automatic or costless.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market instinct and operator framing that treats redirection as automatic, frictionless, or \"no-cost,\" and latent product designs that would auto-enroll or payroll-fund eligible taxpayers without separate payment authorization.",
+   "nonObviousAngle": "",
+   "elaboration": "Section 25F authorizes a credit for qualified cash contributions made during the taxable year; the verified record establishes no §25F-specific advance, escrow, payroll, or intermediary synchronization rail (Insight 4; child LQ1/LQ3). Form W-4's draft credit-estimation reference is prospective estimation under §3402, not authorization to collect or settle a contribution. The crux is a legal-authority boundary, not an architectural preference to default every non-monetary stage: a neutral non-defaulting product satisfies the same fence. §25F silence does not prohibit independently lawful finance products—that remains a standing fence only, not a green light. Cash consent is necessary but not claimed as the sole gate or highest-leverage intervention.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Through the first §25F claim year (TY2027, filed 2028), no primary authority will authorize an operator-run automatic or advance funding mechanism that removes the taxpayer's in-year cash outlay without separate payment authorization. Disconfirmer: Treasury/IRS or other competent authority creates affirmative §25F/W-4/payroll authority letting an operator initiate, advance, or settle the cash contribution through withholding or payroll without separate payment authorization.",
+   "howToResolve": "Monitor final §25F regulations and W-4/payroll guidance for an authorized funding rail; optional usability studies compare consent-anchored flows against \"no-cost/automatic\" controls but cannot establish the legal crux.",
+   "validation": "Test 1 — WEAK (segment-limited gap—some compliance baselines already separate cash). Test 2 — Crux: current §25F/W-4 authority does not let an operator initiate, advance, or settle the contribution through withholding/payroll without separate payment authorization. Retreat: PASS. Reach: PASS (employer auto-enrollment payroll proposal still constrained). Test 3 — HOLDS-ESTABLISHED ([§25F](https://www.law.cornell.edu/uscode/text/26/25F); [Form W-4 (2026)](https://www.irs.gov/pub/irs-pdf/fw4.pdf); [Pub. 505](https://www.irs.gov/publications/p505); [§3402](https://www.law.cornell.edu/uscode/text/26/3402); [FSTC page](https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc)). Test 1 WEAK caps tier despite legal establishment. Value: 76 ---",
+   "testing": {
+    "test1": "WEAK (segment-limited gap—some compliance baselines already separate cash)",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED ([§25F](https://www"
+   },
+   "insightRefs": [
+    4
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "Before routing through any rail, a universal program must pass a contract-and-operational-flow recipient/control gate; charitable branding, 501(c)(3) status, and contract text alone are insufficient; passing removes one disqualifier only and does not prove §25F qualification.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current charitable-platform and workplace-giving market practice that treats a partner's charitable status and giving branding as sufficient for integration without verifying initial donee, legal control, remittance path, acknowledgment issuer, or SGO evidence access.",
+   "nonObviousAngle": "",
+   "elaboration": "First-party terms repeatedly show the platform charity—not the listed SGO—as initial donee and receipt issuer: PayPal Giving Fund, Blackbaud/YourCause Giving Fund, Every.org, Benevity partner foundations, and Daffy patterns (Insight 7; child ecca-intermediary-channel-legality CH1 Validated). IRS exempt-organization agency and conduit doctrine screen on control and facts, not labels. A transparent contract can still diverge from actual operations; the gate pairs contract review with operational-flow evidence. Outcomes are Blocked — counsel review or recipient/control documented; neither substitutes for SGO-list, substantiation, or final qualification review. No intermediary ban, direct-to-SGO mandate, or look-through safe harbor is asserted.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "A representative pull of first-party workplace/giving-fund terms will continue to show branding that does not reliably entail the listed SGO as initial donee with no substitution, and Rev. Proc. 2026-6 contains no look-through or conduit safe harbor. Disconfirmer: representative terms pull shows the label reliably entails the listed SGO as initial donee with no substitution, or final §25F guidance blesses a defined federated look-through or names a conduit safe harbor.",
+   "howToResolve": "Pull and counsel-review first-party terms for each target vendor; monitor Notice 2025-70 §4.03 and §4.05 rulemaking; sample contract-to-remittance/receipt reconciliation by rail.",
+   "validation": "Test 1 — WEAK (enterprise diligence exists ad hoc; universal gate not market-standard). Test 2 — Crux: branding, 501(c)(3) status, and contract text alone do not reliably establish listed SGO as initial donee controlling actual flow. Retreat: PASS. Reach: PASS (new payroll-giving module). Test 3 — HOLDS-ESTABLISHED (+ flow reconciliation HOLDS-PENDING) ([PPGF terms](https://www.paypal.com/us/paypal-giving-fund/policies/donor-terms-of-service); [Blackbaud/YourCause FAQ](https://webfiles-sc1.blackbaud.com/files/support/helpfiles/npoconnect/content/npo-faq-about-blackbaud-giving-fund-bbgf.html); [Rev. Proc. 2026-6](https://www.irs.gov/pub/irs-drop/rp-26-06.pdf); [Notice 2025-70 §4.03](https://www.irs.gov/pub/irs-drop/n-25-70.pdf)). Value: 71 ---",
+   "testing": {
+    "test1": "WEAK (enterprise diligence exists ad hoc",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED (+ flow reconciliation HOLDS-PENDING) ([PPGF terms](https://www"
+   },
+   "insightRefs": [
+    7
+   ]
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "Contribution acquisition and post-contribution claim realization are distinct funnels; among taxpayers who already made an eligible contribution, the claim funnel should test consented prefilled quality-reviewed assistance against reminder-only outreach for realized §25F claims—not contribution lift, preparer exclusivity, or reminder sufficiency.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice that conflates \"get people to donate\" with \"get them the credit,\" leans on reminder/awareness nudges, and (in some operator plans) implies preparer-only claim architecture.",
+   "nonObviousAngle": "",
+   "elaboration": "Compliance assistance shows larger average effects on final benefit receipt than information-only interventions in the cited meta-analysis (+8.31 percentage points vs +3.39 percentage points); six Earned Income Tax Credit nudge randomized controlled trials found no change in filing or claiming; the Free Application for Federal Student Aid tax-prep experiment's information-only arm was null while prefilled assistance produced large lifts (Insight 10). After an eligible contribution, consented prefilled quality-reviewed assistance may improve §25F claim realization relative to reminder-only outreach—especially given non-obvious offset, carryforward, and unresolved-MFJ math (Insight 3) and the fact that the return claim is its own evidence event (Insight 6). Assistance is not shown to lift the initial contribution; reminders are not sufficient; preparers are not the exclusive channel. §7216 consent and VITA non-solicitation fences apply; no documented §25F return schema exists yet for automatic in-return claiming.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "In a §25F randomized post-contribution population, consented prefilled/quality-reviewed claim assistance beats reminder-only on realized §25F claiming among taxpayers who have already contributed. Disconfirmer: in that post-contribution population, reminder-only matches consented prefilled/quality-reviewed assistance on realized claims within a predeclared tolerance. Contribution lift is a different funnel and neither confirms nor refutes the crux.",
+   "howToResolve": "Run separate measurement for acquisition and claim realization against reminder-only controls; track final §25F forms/schemas and §7216 consent design.",
+   "validation": "Test 1 — WEAK (claim-funnel separation scarce; tax-prep partially separates filing). Test 2 — Crux: consented prefilled quality-reviewed assistance improves realized §25F claiming vs reminder-only among prior contributors. Retreat: PASS. Reach: PASS (bounded—fully automated filing requires separate test). Test 3 — HOLDS-PENDING — transfer analogues + §7216/VITA fences HOLDS-ESTABLISHED ([Bendtsen 2026](https://doi.org/10.1002/pam.70085); [Linos et al.](https://doi.org/10.1257/pol.20200603); [§7216 center](https://www.irs.gov/tax-professionals/section-7216-information-center)); §25F-specific RCT — HOLDS-PENDING. Value: 71 ---",
+   "testing": {
+    "test1": "WEAK (claim-funnel separation scarce",
+    "test2": "",
+    "test3": "HOLDS-PENDING — transfer analogues + §7216/VITA fences HOLDS-ESTABLISHED ([Bendtsen 2026](https://doi"
+   },
+   "insightRefs": [
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "Before household or couple totals or aggregate audience counts, universal outreach must deduplicate to a versioned expected tax unit, preserve MFJ cap as unresolved, and use $1,700 per return only as an explicitly conservative assumption—never headline $3,400.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current SGO and advocacy market practice that headlines \"$1,700 ($3,400 for married couples)\" or \"each spouse claims $1,700\" as settled, and sizes reach from person-level lists that silently double-count joint returns.",
+   "nonObviousAngle": "",
+   "elaboration": "Marketing systems operate on persons; §25F benefit calculation and claim presentation occur on a return (Insight 3). Section 25F(b)(1) caps credit at $1,700 for \"any taxpayer\" without resolving per-return versus per-spouse treatment on a joint return. CRS R48724 supports a conservative $1,700-per-return read—persuasive, not binding; §7701(a)(38) defines the joint return; §7701(a)(14) defines \"taxpayer\"; Taft v. Helvering supports aggregate joint computation while Dolan, Soni, and nonprecedential CCA 199924056 keep spouses distinct in some Code applications. MFJ binding application remains BINDINGLY-UNRESOLVED; $3,400 is not established. Person-level outreach without household totals remains outside this claim; tax-unit matching gates totals and aggregates, not the lawfulness of person-level contact.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Through calendar year 2026, no binding Treasury/IRS guidance establishes $3,400 for joint filers or fixes $1,700 per return; practitioner conflict persists. Disconfirmer: under then-current unresolved rules, audited tax-unit reconciliation changes neither household-level claims nor aggregate reach beyond a predeclared materiality threshold.",
+   "howToResolve": "Full-population tax-unit reconciliation audit with predeclared materiality threshold; monitor Treasury proposed regulations (previewed for end-September 2026 per practitioner relays) and final form mechanics when published—if binding guidance resolves the joint cap, update versioned cap_treatment and display the resolved amount.",
+   "validation": "Test 1 — WEAK (segment-concentrated—AZ-style credit marketing). Test 2 — Crux: before MFJ cap resolved, unreconciled household/couple totals or aggregate reach can materially overstate credit or double-count returns. Retreat: PASS. Reach: PASS (high-liability two-earner couple). Test 3 — HOLDS-PENDING — overstatement/double-count risk HOLDS-ESTABLISHED; materiality audit HOLDS-PENDING ([§25F(b)(1)](https://www.law.cornell.edu/uscode/text/26/25F); [§6013](https://www.law.cornell.edu/uscode/text/26/6013); [CRS R48724](https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf) persuasive only). Value: 69 ---",
+   "testing": {
+    "test1": "WEAK (segment-concentrated—AZ-style credit marketing)",
+    "test2": "",
+    "test3": "HOLDS-PENDING — overstatement/double-count risk HOLDS-ESTABLISHED"
+   },
+   "insightRefs": [
+    3
+   ]
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "An SGO scaling a universal donor base must run separate predeclared control-health signals and pause controls for the contribution/donor stream and the applicant/award/payment stream; funds raised or a single blended dashboard cannot alone establish that it is safe to grow the service side.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "growth-stage nonprofit and fundraising-platform market practice that headlines dollars raised and donor counts as the scale key performance indicator, assuming downstream scholarship-service capacity follows automatically.",
+   "nonObviousAngle": "",
+   "elaboration": "Section 25F imposes distinct obligations on contribution processing (cash qualified contributions; separate accounts; no earmarking) and beneficiary service (household-income verification; renewal-then-sibling priority; 90% scholarship-spend allocation rule)—and defines neither as proof of the other (Insight 8). The 90% rule is an allocation requirement, not throughput evidence. Florida Auditor General Report 2025-185 is an [adjacent-analogue-not-§25F-authority] exemplar: roughly $569 million in contributions coexisted with untimely tuition and transportation payments and reimbursement delays—large inflow with degraded service controls. Coupling may be used only after predeclared post-launch evidence shows reliable donor→applicant relationships; no two-physical-system mandate is required.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Under load, applicant/award/payment control-health will degrade on a schedule decoupled from total funds raised for at least one audited analogue or early §25F operator, so a funds-raised-only gate would keep admitting work after service breaks. Disconfirmer: an audited analogue or §25F operator demonstrates validated causal coupling strong enough that a blended dashboard preserves both contribution controls and service timeliness across volume swings.",
+   "howToResolve": "Pre-register per-stream service-level objectives; run separate consoles in parallel post-launch; test coupling across volume swings; permit blended dashboard only after local validation.",
+   "validation": "Test 1 — WEAK (blended fundraising dashboards common; independent pause controls uneven). Test 2 — Crux: without predeclared local evidence of coupling, fundraising volume is not a valid proxy for applicant/award/payment control health. Retreat: PASS. Reach: PASS (donor surge with flat applicant volume). Test 3 — HOLDS-ESTABLISHED (principle) — [FL AG 2025-185](https://flauditor.gov/pages/pdf_files/2025-185.pdf); [§25F(d)(1)](https://www.law.cornell.edu/uscode/text/26/25F) — coupling test HOLDS-PENDING. Value: 67 ---",
+   "testing": {
+    "test1": "WEAK (blended fundraising dashboards common",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED (principle) — [FL AG 2025-185](https://flauditor"
+   },
+   "insightRefs": [
+    8
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "Value",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "U.S. individual taxpayers in participating states who have sufficient federal income-tax liability to use some or all of the nonrefundable §25F credit. The research must separately test transfer to W-2 employees, self-employed taxpayers, paid-preparer clients, self-filers, married households, multilingual users, taxpayers with constrained liquidity, and taxpayers whose state credits or low liability reduce usable federal credit.",
+ "map": [
+  {
+   "component": "Questions",
+   "detail": "Who can claim the credit, when, and for how much? What makes a contribution valid? How do federal and state implementation, SGO recognition, separate accounts, scholarship rules, substantiation, and enforcement constrain distribution?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Federal income-tax law, administrative law, nonprofit law, public finance, restricted-fund accounting, tax administration."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Benefits administration, regulated product design, financial compliance, audit systems, public-sector implementation, legal epidemiology."
+  },
+  {
+   "component": "Questions",
+   "detail": "How many taxpayers have sufficient liability? Which filing statuses and income bands can use $1,700 immediately or via carryforward? How do state credits, withholding, estimated taxes, deductions, and other nonrefundable credits interact?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax microsimulation, household finance, labor economics, demographic statistics, actuarial segmentation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Insurance eligibility, means-tested benefit take-up, credit underwriting, customer lifetime modeling, survey methodology."
+  },
+  {
+   "component": "Questions",
+   "detail": "Why do eligible people fail to claim valuable credits? Which frictions are learning, psychological, compliance, or administrative? What interventions reduce each burden?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Behavioral public economics, administrative-burden research, tax salience, bounded rationality, financial literacy."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Medicaid/SNAP/EITC enrollment, FAFSA completion, retirement-plan participation, vaccine uptake, organ-donation defaults, civic participation."
+  },
+  {
+   "component": "Questions",
+   "detail": "How can a taxpayer contribute cash before receiving the tax benefit without bearing an unacceptable liquidity cost? Can withholding or estimated-tax adjustments safely synchronize the benefit? Which advance, payroll, or bridge mechanisms are lawful?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Household liquidity, payroll withholding, estimated taxation, consumer finance, payment timing, credit risk."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Advance premium tax credits, earned-income-tax-credit timing, refund-anticipation products, payroll-linked savings, point-of-sale rebates, buy-now-pay-later risk."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can annual redirection become a pre-committed or recurring election rather than a fresh donation decision? What defaults, active choices, implementation intentions, reminders, and friction asymmetries produce durable take-up without deception?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Behavioral economics, judgment and decision-making, human-computer interaction, choice architecture."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Automatic retirement enrollment, green-energy default tariffs, organ donation, subscription renewal, direct deposit, automatic voter registration."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can preparers and tax software identify likely eligibility, prompt action at the right moment, transmit documentation, and verify successful claims? What incentives, integrations, liability, and workflow costs govern adoption?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax preparation, software distribution, platform economics, channel sales, professional services operations."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Embedded finance, electronic health-record prompts, pharmacy vaccination, point-of-sale financing, app-store distribution, benefits brokerage."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can payroll providers and employers make the redirection visible in take-home pay, support contribution timing, or offer an annual active choice? What are the employer’s legal and administrative burdens?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Payroll operations, employee benefits, withholding, workplace giving, B2B2C distribution."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Retirement auto-enrollment, payroll-deduction savings, commuter benefits, health savings accounts, employer matching, open enrollment."
+  },
+  {
+   "component": "Questions",
+   "detail": "Could banks, cards, donor wallets, or payment processors identify and streamline eligible cash transfers without violating cash-contribution, fee, advice, or privacy rules?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Payments, banking, identity, fraud prevention, transaction economics."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Open banking, tax payment rails, charitable round-ups, account-to-account payments, digital identity, know-your-customer controls."
+  },
+  {
+   "component": "Questions",
+   "detail": "Does “redirect taxes you already owe” outperform “donate”? Does that framing remain accurate for nonrefundability, state-credit interactions, and liquidity? What makes the offer credible rather than “too good to be true”?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Mental accounting, framing, loss aversion, tax morale, trust, risk communication, nonprofit signaling."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Energy rebates, insurance subsidies, public-benefit communication, credence goods, fraud-warning design, political identity."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can participation become a visible local norm? Which messengers are independent and trusted? When do school, family, congregation, employer, or neighborhood networks create reinforcement rather than redundancy or pressure?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Diffusion of innovations, social norms, network science, persuasion, community organizing."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Complex contagion, public commitments, peer effects in retirement saving and solar adoption, workplace campaigns, civic mobilization."
+  },
+  {
+   "component": "Questions",
+   "detail": "How does a one-time contribution become a reliable annual redirection? Which cues, pre-commitments, calendars, receipts, and data portability survive changes in liability, preparer, employer, or state?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Habit formation, lifecycle marketing, tax-calendar operations, retention analysis."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Prescription adherence, annual benefits enrollment, insurance renewal, recurring giving, subscription switching, implementation intentions."
+  },
+  {
+   "component": "Questions",
+   "detail": "Can SGOs lawfully and credibly absorb broad taxpayer participation? How should application, verification, award, reserve, school-payment, and reconciliation capacity gate acquisition?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Operations research, queueing, service design, restricted-fund management, scholarship administration."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Claims processing, disaster-relief disbursement, public-benefit casework, capacity planning, inventory control."
+  },
+  {
+   "component": "Questions",
+   "detail": "What is the correct denominator—eligible taxpayers, reachable taxpayers, or exposed taxpayers? How do we measure valid redirected tax, successful claims, renewal, cost, errors, spillovers, and harm? Which randomization unit avoids contamination?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Experimental design, causal inference, tax microsimulation, managerial accounting, product analytics."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Encouragement designs, cluster trials, stepped-wedge rollout, uplift modeling, funnel instrumentation, fraud analytics."
+  },
+  {
+   "component": "Questions",
+   "detail": "Who cannot use the credit because of liability or liquidity? Do digital, language, disability, banking, preparer, and trust barriers concentrate participation? What accommodations prevent a universal-adoption campaign from becoming regressively selective?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Distributional public finance, accessibility, digital inclusion, consumer protection, language access."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Differential benefit take-up, unbanked access, disability design, algorithmic fairness, procedural justice."
+  },
+  {
+   "component": "Questions",
+   "detail": "What data are needed to estimate usable credit, issue substantiation, integrate with preparers/payroll, prevent prohibited routing, measure outcomes, and support annual renewal? What must never be centralized?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Systems architecture, identity resolution, privacy engineering, security, auditability, data governance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Zero-knowledge/verification patterns, consent receipts, federated workflows, event sourcing, healthcare data minimization."
+  },
+  {
+   "component": "Questions",
+   "detail": "Who controls the adoption bottleneck? How can preparers, software, payroll, employers, or institutions be compensated lawfully? What asset compounds—distribution agreements, trust, workflow integration, claim-success data, or scholarship capacity?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Industrial organization, platform strategy, channel incentives, transaction-cost economics, competitive strategy."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Payment-network adoption, benefits marketplaces, embedded insurance, standards competition, regulatory moats."
+  },
+  {
+   "component": "Questions",
+   "detail": "What happens when messages overstate zero cost, taxpayers misestimate liability, contributions are invalid, SGOs lack capacity, receipts fail, returns are audited, data leak, intermediaries steer improperly, or regulations change?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Risk management, fraud, tax controversy, cybersecurity, crisis communications, compliance monitoring."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Safety engineering, pre-mortems, model risk, financial mis-selling, incident command."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "1.1 Enacted §25F mechanics",
+    "category": "1. Legal eligibility and program implementation",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "1.2 Implementation uncertainty and State participation",
+    "category": "1. Legal eligibility and program implementation",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "01c-expert-signals.md (ES001–ES045)",
+    "category": "1. Legal eligibility and program implementation",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS FS-2023-09; 26 U.S.C. §26; SOI Publication 1304",
+    "category": "2. True eligible population and usable-credit segmentation",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "CRS R48724; child ecca-usable-credit-denominator",
+    "category": "2. True eligible population and usable-credit segmentation",
+    "factCount": 3
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Child ecca-usable-credit-denominator S8 Validated; parent rejected.md",
+    "category": "2. True eligible population and usable-credit segmentation",
+    "factCount": 0
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Bendtsen 2026; Linos et al.; FAFSA H&R Block experiment",
+    "category": "3. Benefit take-up and administrative burden",
+    "factCount": 3
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "GF021–GF023 (Publication 5088)",
+    "category": "3. Benefit take-up and administrative burden",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Child ecca-lawful-liquidity-synchronization; GF012–GF015 (draft Form W-4)",
+    "category": "4. Cash-flow, benefit latency, and lawful synchronization",
+    "factCount": 3
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Child LQ6 Validated; GF004–GF009; Federal Reserve SHED",
+    "category": "4. Cash-flow, benefit latency, and lawful synchronization",
+    "factCount": 3
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "GF068–GF073 (MeF TY2026 developer materials)",
+    "category": "5. Embedded distribution — preparers, software, payroll, payments",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "OPM CFC FAQ; GF039–GF048; child ecca-intermediary-channel-legality",
+    "category": "5. Embedded distribution — preparers, software, payroll, payments",
+    "factCount": 3
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Child CH Insight 1; GF050–GF053 (Regulation E)",
+    "category": "5. Embedded distribution — preparers, software, payroll, payments",
+    "factCount": 0
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Child ecca-sgo-throughput-economics T2, T8 Validated; GF074–GF077",
+    "category": "6. Scholarship supply, throughput, and operating economics",
+    "factCount": 4
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Child T4 Validated, T6 Strong; ES004 [practitioner-analysis]",
+    "category": "6. Scholarship supply, throughput, and operating economics",
+    "factCount": 0
+   },
+   {
+    "id": "src-6-0",
+    "type": "source",
+    "tier": 1,
+    "label": "ES018, ES027; child S4; child LQ1",
+    "category": "7. Measurement, equity, and trust",
+    "factCount": 0
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "A \"universal\" program must make benefit representation liability-aware at the decision stage, rather than represent ever",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Listing-State participation and same-gift State offset are independent conditions; participation alone does not establis",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Person-level acquisition can remain separate, but household-level benefit claims must reconcile to the expected tax retu",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Pending independent validation of alternatives, the product-owned default should be a direct cash contribution with timi",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Mixed-income households need an optional, progressively disclosed dual-clock view because withholding timing and estimat",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Auditability and adaptation require separately instrumented contribution, withholding-adjustment, settlement/remittance,",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Distribution reach should follow contract and operational-flow diligence on recipient and control; a cleared disqualifie",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Contribution acquisition and scholarship delivery require independent queue gates; funds raised cannot stand in for serv",
+    "num": 8
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "The current operational North Star is verified eligible, reconciled contribution dollars; claim-confirmed, offset-adjust",
+    "num": 9
+   },
+   {
+    "id": "i10",
+    "type": "insight",
+    "tier": 2,
+    "label": "Contribution acquisition and post-contribution claim realization are different funnels; preparer assistance is a testabl",
+    "num": 10
+   },
+   {
+    "id": "i11",
+    "type": "insight",
+    "tier": 2,
+    "label": "Reconciliation, recovery, and State-partition handling can reorder channel economics relative to headline fees; the oper",
+    "num": 11
+   },
+   {
+    "id": "i12",
+    "type": "insight",
+    "tier": 2,
+    "label": "Analogues may inform transparent priors and sensitivity ranges, but organizational controls must prevent them from becom",
+    "num": 12
+   },
+   {
+    "id": "i13",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Redirect your taxes\" is an experimental metaphor that requires progressive, state-dependent disclosure—not blanket supp",
+    "num": 13
+   },
+   {
+    "id": "i14",
+    "type": "insight",
+    "tier": 2,
+    "label": "§25F-specific stale-state mis-selling is a product risk because unresolved reporting, offset, recipient, and State-list ",
+    "num": 14
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Every eligible taxpayer must be shown a computed, versioned net-benefit result — zero / pa",
+    "num": 2,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "A universal program's primary operating metric must be verified-eligible, receipt-matched,",
+    "num": 8,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s11",
+    "type": "spov",
+    "tier": 3,
+    "label": "For partial, offset, or unresolved married-filing-jointly (MFJ) cases, redirect/no-cost co",
+    "num": 11,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Until affirmative authority creates a §25F funding mechanism, a product must keep authoriz",
+    "num": 1,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Before routing through any rail, a universal program must pass a contract-and-operational-",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "Contribution acquisition and post-contribution claim realization are distinct funnels; amo",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Before household or couple totals or aggregate audience counts, universal outreach must de",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "An SGO scaling a universal donor base must run separate predeclared control-health signals",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "ECCA Universal Tax Redirection"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-1-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i4"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i7"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i8"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i8"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i9"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i9"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i9"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i10"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i10"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i10"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i11"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i11"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i11"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i11"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i12"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i12"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i12"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i12"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i12"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i13"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i13"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i13"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i13"
+   },
+   {
+    "from": "src-6-0",
+    "to": "i13"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i14"
+   },
+   {
+    "from": "src-3-1",
+    "to": "i14"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i14"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i14"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i14"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i9",
+    "to": "s8"
+   },
+   {
+    "from": "i12",
+    "to": "s8"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i13",
+    "to": "s11"
+   },
+   {
+    "from": "s11",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s9"
+   },
+   {
+    "from": "i6",
+    "to": "s9"
+   },
+   {
+    "from": "i10",
+    "to": "s9"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i8",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 16,
+  "facts": 37,
+  "insights": 14,
+  "spovs": 8,
+  "experts": 1,
+  "tiers": {
+   "Validated": 1,
+   "Strong": 2,
+   "Weak": 5
+  }
+ },
+ "children": [
+  {
+   "slug": "ecca-lawful-liquidity-synchronization",
+   "title": "ECCA Lawful Liquidity Synchronization",
+   "question": "What lawful withholding, estimated-tax, after-tax payroll, payment-timing, or bridge mechanism can synchronize a §25F cash contribution with the taxpayer’s cash benefit without misestimating liability or creating impermissible credit or consumer-finance risk?",
+   "gate": "Approved Step 1d — running → [brainlifts/ecca-lawful-liquidity-synchronization/]",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "ecca-usable-credit-denominator",
+   "title": "ECCA Usable-Credit Denominator",
+   "question": "How many tax units can use $1–$1,699 or the full $1,700 after other nonrefundable credits, filing status, carryforward, and the statutory reduction for State credit allowed on the same contribution?",
+   "gate": "Approved Step 1d — running → [brainlifts/ecca-usable-credit-denominator/](../ecc",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "ecca-intermediary-channel-legality",
+   "title": "ECCA Intermediary Channel Legality",
+   "question": "Which payroll, workplace-giving, payment-processor, bank-wallet, donor-advised-fund, preparer, and tax-software structures preserve a qualified cash contribution to the listed SGO and a valid controlling acknowledgment?",
+   "gate": "Approved Step 1d — running → [brainlifts/ecca-intermediary-channel-legality/](..",
+   "exists": true,
+   "status": "complete"
+  },
+  {
+   "slug": "ecca-sgo-throughput-economics",
+   "title": "ECCA SGO Throughput Economics",
+   "question": "Can an SGO acquire and serve population-scale individual donors while processing scholarships, compliance, audits, technology, payments, and support within lawful spending and operating constraints?",
+   "gate": "Approved Step 1d — running → [brainlifts/ecca-sgo-throughput-economics/](../ecca",
+   "exists": true,
+   "status": "complete"
+  }
+ ],
+ "parent": null
+}

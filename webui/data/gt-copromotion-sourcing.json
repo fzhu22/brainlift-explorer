@@ -1,0 +1,629 @@
+{
+ "slug": "gt-copromotion-sourcing",
+ "folder": "gt-copromotion-sourcing",
+ "title": "Sourcing the Top 1% Through Competition Co-Promotion: A Go-to-Market BrainLift (grades 3-6)",
+ "headline": "To find gifted kids through competitions, don't buy the list and don't buy the logo - become the contest and own the funnel.",
+ "owners": "Autonomous multi-agent BrainLift system (focused re-run, fast mode). Produced by a cross-family panel: a Claude-Opus SPOV generator; two cold spikiness-testers on different families (Grok + Composer) with two blind decoys (both rejected); a GPT-Terra red-teamer that ran two crux/depth rounds (decorrelated from the generator); and a Composer citation-checker for crux verification. It reuses the citation-checked facts and validated insights of the prior gtm-competition-channel-sourcing run plus fresh, primary-sourced cost verification done in-session (Jul 17-18, 2026). Frame: market, intensity m",
+ "purpose": {
+  "northStar": "Find the most cost-effective, lawful go-to-market motion to source roughly the top ~1% of U.S. grade 3-6 students into a paid gifted online after-school accelerator by using academic competitions as a co-promotion channel - a partner promotes Alpha's qualifying test to its families, interested families self-opt-in on an Alpha-owned page, and no under-13 personal data changes hands. \"Cost-effective\" is measured on the honest denominator: fully-loaded cost per retained, qualified, paying enrollee, not cost per sign-up.",
+  "inScope": [
+   "The co-promotion channel mechanics and the build-versus-buy decision (sponsor an existing contest, versus host your own, versus run a national challenge); how to interpret and lawfully claim competition-sourced talent; and how to convert skeptical paying parents at the destination."
+  ],
+  "outOfScope": [
+   "Program design and pedagogy; the validity of Alpha's own outcome numbers (treated as self-reported); post-enrollment retention beyond the paying threshold; non-U.S. populations."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Category: The working analog and the co-promotion funnel",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Partner schools use existing assessment data to flag roughly the top 2% of grade 2-3 math students; National Math Stars ships free award packets and the family self-initiates the application, and the model is engineered to need no data-sharing agreements (\"no student data sharing needed\").",
+      "Iowa invited 785 students (top 2% of grade-3 state-test math); 569 applied - 72.5% - across 291 schools in 151 districts, for a free program."
+     ],
+     "summary": "Link to source: https://nationalmathstars.org/awards/",
+     "links": [
+      "https://nationalmathstars.org/awards/"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Co-promotion economics (verified in-session)",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "A non-corporate contest host is \"free to set and collect entry fees\" up to $30 per student, and mathleague.org \"waives all rights to entry fees collected at the contest\"; mathleague-run contests charge about $20 per student plus a $5 processing fee."
+     ],
+     "summary": "Link to source: https://mathleague.org/responsibility.php",
+     "links": [
+      "https://mathleague.org/responsibility.php"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Registration is $18 per student ($28 remote); sponsorship tiers run from Copper (about $500, ~50 students) to Platinum ($21,000); certificate/email naming of the sponsor is documented for the Senior Scholarship ($1,000) tier, and co-branding placement is subject to Math Kangaroo approval."
+     ],
+     "summary": "Link to source: https://mathkangaroo.org/mks/wp-content/uploads/2023/07/MK2024-Sponsorship-Proposal-for-Companies.pdf",
+     "links": [
+      "https://mathkangaroo.org/mks/wp-content/uploads/2023/07/MK2024-Sponsorship-Proposal-for-Companies.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Source",
+     "facts": [
+      "Both design and run custom sponsored K-12 challenges with parent-gated under-13 signup and PII-out submissions; pricing is quote-only (no public rate), and the nearest public anchor is NASA's multi-year Phase II SBIR contract to Future Engineers (~$900K)."
+     ],
+     "summary": "Link to source: https://www.competitionsciences.org/",
+     "links": [
+      "https://www.competitionsciences.org/"
+     ],
+     "subcategory": "",
+     "id": "src-1-2"
+    }
+   ]
+  },
+  {
+   "name": "Category: The data wall",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "A school may authorize collection of a child's data only \"for the use and benefit of the school, and for no other commercial purpose\"; test scores are education records, not directory information, and cannot be re-disclosed or used for marketing without prior written parental consent."
+     ],
+     "summary": "Link to source: https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+     "links": [
+      "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Pool size, skew, and what you may claim",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "U.S. public grades 3-6 enrollment is about 14.14 million (NCES); the AMC 8 drew 80,725 students in 2024; a Westat evaluation found MATHCOUNTS competitors about 61% male and 34% Asian.",
+      "Validity attaches to the interpretation for a specific use, and a norm-referenced percentile requires a representative reference sample (AERA/APA/NCME Standards, 2014)."
+     ],
+     "summary": "Link to source: https://www.mathcounts.org/sites/default/files/u1706/Westat%20final%20report.pdf",
+     "links": [
+      "https://www.mathcounts.org/sites/default/files/u1706/Westat%20final%20report.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    }
+   ]
+  },
+  {
+   "name": "Category: Credence-good conversion and the rented yardstick",
+   "sources": [
+    {
+     "name": "Source",
+     "facts": [
+      "Education quality is a credence good buyers struggle to verify even after purchase (Darby & Karni, 1973); a money-back guarantee is an established quality signal under information asymmetry (Moorthy & Srinivasan, 1995).",
+      "A parent-obtained CTY Online SCAT costs $65 and a Northwestern CTD above-level CogAT costs $150 - validated instruments a new entrant can rent for credibility."
+     ],
+     "summary": "Link to source: https://cty.jhu.edu/testing/online-scat",
+     "links": [
+      "https://cty.jhu.edu/testing/online-scat"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Co-promotion is the only lawful way a competition can \"market for you.\" Because no partner may hand over an under-13 lis",
+   "text": "Co-promotion is the only lawful way a competition can \"market for you.\" Because no partner may hand over an under-13 list (COPPA's school-consent limit; FERPA's treatment of scores as non-directory records), the workable motion is that the partner distributes a co-branded recognition artifact - or hosts the event, or sends an endorsement - and the parent self-initiates on an Alpha-owned page. This is verified in the wild: National Math Stars ships school awards with a parent-initiated application, and mathleague.org and MOEMS invite outside organizations to host. This bridges children's-privacy law, B2B2C channel design, and consent UX. [FTC COPPA FAQ; ED/PTAC FERPA; National Math Stars; mathleague.org] Value: 88",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "The strongest promotion and the lowest cost do not coincide, so the highest-leverage move is to become your own promoter",
+   "text": "The strongest promotion and the lowest cost do not coincide, so the highest-leverage move is to become your own promoter. Verified pricing shows a spectrum: the most active promotion (a trusted agency emailing families - the state-DOE route) is the slowest and most expensive; a co-branded award sponsorship is a cheap middle; and hosting your own contest is cheapest of all and gives you the whole funnel, because you keep the entry fees and control the consent. Sponsoring buys a logo; hosting and awarding buy the funnel, the consent, and the data. This bridges channel economics, build-versus-buy strategy, and diffusion/trust. [mathleague.org fee-retention; Math Kangaroo sponsor tiers; National Math Stars; ICS/Future Engineers] Value: 86",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-1",
+    "src-0-0",
+    "src-1-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Competitions are high-yield biased seeds, not a selection frame, and cannot yield a representative national top tier on ",
+   "text": "Competitions are high-yield biased seeds, not a selection frame, and cannot yield a representative national top tier on their own. Pools are tiny and skewed (AMC 8 ~80,725 against ~14.14M grades 3-6; MATHCOUNTS ~61% male, ~34% Asian), so a national percentile cannot be inferred from them, and reaching a representative tail requires a non-competition universal-screening fill path. This bridges sampling/representativeness, channel economics, and equity/access. [NCES; AMC 8 participation; Westat MATHCOUNTS evaluation; Card & Giuliano] Value: 92",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "The custom assessment is a credence-good product, so sell a testable-fit trial and rent the yardstick",
+   "text": "The custom assessment is a credence-good product, so sell a testable-fit trial and rent the yardstick. A parent cannot verify education quality even after buying, and a single early score is noisy, so the honest and higher-converting offer is a money-back trial rather than a verdict - and a new entrant should borrow an already-validated above-level instrument (CTY SCAT, CTD CogAT) for credibility before forging its own. This bridges measurement epistemics, credence-good marketing, and talent-search infrastructure. [Darby & Karni 1973; Moorthy & Srinivasan 1995; AERA/APA/NCME; CTY/CTD] Value: 84",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Own the conversion loop and claim only what you can substantiate",
+   "text": "Own the conversion loop and claim only what you can substantiate. The partner should be only an artifact distributor (a co-branded QR to an Alpha-owned page), while Alpha owns every step that needs trust, explanation, or money; and the parent-facing promise should be a pre-registered, dated, falsifiable benchmark, never \"top 10,000\" or \"MIT-level by 8th grade,\" which are unsubstantiable and legally exposed. This bridges diffusion/operations, base rates, and claims-substantiation law. [National Math Stars; Iowa DOE; NCES; FTC substantiation] Value: 82",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Promising",
+   "assertion": "Don't sponsor the contest - host it. Own the funnel, not the logo.",
+   "feature": "an \"Alpha runs the room\" kit - host a local mathleague.org contest and keep the entry fee you set (up to $30 per student, since mathleague waives its cut for non-corporate contests); ship a no-PII school-awards kit where a teacher hands a co-branded Alpha award with a QR code to a parent-initiated qualifier; and sponsor a co-branded Math Kangaroo award (Copper is about $500 for ~50 students, with exact placement and co-brand terms subject to Math Kangaroo approval) once the funnel converts.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, where education brands buy contest sponsorships for a logo, chase family lists, or pay coaches per sign-up.",
+   "nonObviousAngle": "this overlaps promotion economics with operations reliability and children's-privacy law. The strongest promotion a partner can give you - a trusted adult actively putting your test in front of families - and the lowest cost almost never coincide. The most active promotion (a state department of education emailing families) is the slowest and most expensive; the cheapest strong co-promotion is the one you operate yourself, because hosting or awarding buys the whole funnel plus the consent plus the data, while sponsoring buys only a logo.",
+   "elaboration": "a trusted local teacher personally handing an award is the highest-credibility, lowest-suspicion way to reach skeptical parents, and the operator mechanics are real (mathleague lets non-corporate hosts keep the entry fees; the no-PII school-awards model already works at National Math Stars). The spiky part - that this beats a paid sponsorship on cost per paying enrollee - is the bet to test.",
+   "whyItWins": "a trusted local teacher personally handing an award is the highest-credibility, lowest-suspicion way to reach skeptical parents, and the operator mechanics are real (mathleague lets non-corporate hosts keep the entry fees; the no-PII school-awards model already works at National Math Stars). The spiky part - that this beats a paid sponsorship on cost per paying enrollee - is the bet to test.",
+   "statusQuo": "pay a partner or a coach to push Alpha, replaced by being the local operator so the promotion, the consent, and the data are all yours - and cheap.",
+   "audienceFit": "strong for privacy-wary, skeptical parents, who trust a recognition handed over by a known adult far more than a brand's ad.",
+   "prediction": "by 2027-06-30, in pre-registered matched regions, an Alpha-hosted-contest-plus-no-PII-awards funnel beats a paid logo-sponsorship of an existing contest on fully-loaded cost per paid enrollment (loaded staff hours, venue, proctoring, insurance, processing, awards, platform, and acquisition all counted; one documented attribution rule; a fixed 120-day window). Disconfirmer: the sponsorship's paid cost-per-enrollee ties or beats the hosted funnel's.",
+   "howToResolve": "run that matched-region beachhead with the cost inclusions and failure margin locked in advance; note mathleague fee retention is gross, not net, so the honest read is fully-loaded cost, not fee revenue.",
+   "validation": "Test 1 PASS/WEAK (mildly market-spiky; one family notes some players already host); Test 2 crux + retreat-resistance PASS, reach still bounded (define \"materially worse school access\" thresholds); Test 3 HOLDS-PENDING (hosting mechanics and the no-PII model verified; the cost-ordering pends the beachhead). Value: 78",
+   "testing": {
+    "test1": "PASS/WEAK (mildly market-spiky",
+    "test2": "crux + retreat-resistance PASS, reach still bounded (define \"materially worse school access\" thresholds)",
+    "test3": "HOLDS-PENDING (hosting mechanics and the no-PII model verified"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Contest winners are a biased seed list, not the national top 1%.",
+   "feature": "a two-source funnel that treats competitions as high-yield seeds while adding a non-competition universal-screening fill path (the no-PII school-awards kit) for reach, paired with a pre-registered, dated readiness benchmark that replaces \"top 10,000\" and \"MIT-level by 8th grade\" in parent-facing copy.",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, where enrichment and \"gifted\" brands treat a contest win as proof of national top-1% standing and recruit and advertise on that basis.",
+   "nonObviousAngle": "this overlaps sampling theory with measurement-validity standards and advertising law. A competition pool is a small, self-selected, skewed seed, not a ranking - the AMC 8 draws about 80,725 students against roughly 14.14 million U.S. public grades 3-6, and a third-party evaluation of MATHCOUNTS found participants about 61% male and 34% Asian - so a percentile read off that pool does not generalize to a national norm, and an unqualified \"top 1%\" claim is exposed under advertising-substantiation rules.",
+   "elaboration": "the measurement principle is canonical - validity attaches to the interpretation for a use, and a norm-referenced percentile requires a representative reference group (AERA/APA/NCME Standards) - and the pool math and demographic skew are documented, so a contest-only \"top 1%\" is provably unsupported.",
+   "whyItWins": "the measurement principle is canonical - validity attaches to the interpretation for a use, and a norm-referenced percentile requires a representative reference group (AERA/APA/NCME Standards) - and the pool math and demographic skew are documented, so a contest-only \"top 1%\" is provably unsupported.",
+   "statusQuo": "infer a national percentile from a contest leaderboard and market it, replaced by treating contests as seeds and claiming only what a representative above-level norm (or a validated calibration with stated uncertainty) can substantiate.",
+   "audienceFit": "strong; discerning parents and regulators reward a substantiated bar and punish inflated claims.",
+   "prediction": "by 2027-09-30, sourcing drawn only from math-competition performers yields a cohort skewed above 55% male and below 20% grades 3-4, and cannot substantiate a \"national top 1%\" claim against a representative above-level norm. Disconfirmer: competition-only sourcing yields a representative top tier that a nationally normed reference supports, with no fill path.",
+   "howToResolve": "this crux is already established against primary sources; the remaining open question is operational - whether schools participate in the universal-screening fill path at a cost that beats the contest-only route.",
+   "validation": "Test 1 PASS/PASS; Test 2 crux load-bearing with reach PASS (it constrains any self-selected funnel claiming a national percentile), narrowed so it requires a representative norm or a validated calibration with uncertainty bounds; Test 3 HOLDS-ESTABLISHED. The most defensible stance in this run. Value: 88",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "crux load-bearing with reach PASS (it constrains any self-selected funnel claiming a national percentile), narrowed so it requires a representative norm or a validated calibration ",
+    "test3": "HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Sell a money-back tryout, not a passing score.",
+   "feature": "a \"testable-fit tryout\" - a paid two-to-four-week trial block with a no-questions refund, using a rented, already-validated yardstick as the credible entry signal (a parent-obtained CTY SCAT at $65 or a Northwestern CTD above-level CogAT at $150) rather than an unvalidated proprietary \"pass.\"",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice, where selective programs gate on a test and then hard-sell the acceptance (\"your child qualified - enroll now\"); money-back guarantees are rare in gifted education.",
+   "nonObviousAngle": "this overlaps credence-good economics with psychometrics. Education quality is a credence good a parent cannot verify even after buying, and a single early score is a noisy conjecture - so the trust-maker is not the verdict but a guaranteed money-back exit, with the trial itself serving as the evidence a high-trust decision needs.",
+   "elaboration": "for a credence good bought by skeptical parents, direct experience converts where claims cannot, and a money-back guarantee is an established quality signal under information asymmetry (Moorthy & Srinivasan, 1995); a guaranteed exit removes the risk that blocks a high-ticket commitment.",
+   "whyItWins": "for a credence good bought by skeptical parents, direct experience converts where claims cannot, and a money-back guarantee is an established quality signal under information asymmetry (Moorthy & Srinivasan, 1995); a guaranteed exit removes the risk that blocks a high-ticket commitment.",
+   "statusQuo": "an opaque one-shot pass/fail used as a hard sell, replaced by a low-risk trial whose call to action is \"try Alpha for a few weeks; full refund if it is not the right fit.\"",
+   "audienceFit": "strong; education-invested, skeptical parents will pay to test the claim long before they will trust a verdict.",
+   "prediction": "by 2027-05-31, in a pre-registered A/B at matched price and matched acquisition spend, the money-back tryout yields at least 1.5x the net (refund-adjusted, revenue-recognized) paid enrollments of a \"your child qualified, enroll\" offer within a fixed window, with one primary outcome (net recognized revenue per randomized eligible parent) and assignment locked before exposure. Disconfirmer: the hard-sell nets at or above the tryout after refunds.",
+   "howToResolve": "run that A/B; the credence-good and money-back-guarantee mechanisms are established, so only the magnitude is open - and it rests on the channel's unproven paid-conversion rate, so prove it on one beachhead first.",
+   "validation": "Test 1 PASS/PASS; Test 2 crux + retreat-resistance PASS (given the locked primary outcome), cross-category reach still a hypothesis; Test 3 HOLDS-PENDING (mechanism established; magnitude pends the A/B). Value: 82",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "crux + retreat-resistance PASS (given the locked primary outcome), cross-category reach still a hypothesis",
+    "test3": "HOLDS-PENDING (mechanism established"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Ilana Walder-Biesanz",
+   "who": "Founder and CEO, National Math Stars",
+   "focus": "identifying \"1-in-1,000\" math talent at grades 2-3 through school, district, and state-DOE partnerships, using a no-PII recognition-to-application funnel",
+   "whyFollow": "the near-exact working analog of the co-promotion motion (and the source of the Iowa benchmark)",
+   "where": "https://nationalmathstars.org/team"
+  },
+  {
+   "name": "David Lubinski & Camilla Benbow",
+   "who": "co-directors of the Study of Mathematically Precocious Youth, Vanderbilt",
+   "focus": "above-level identification of the extreme tail and its longitudinal outcomes",
+   "whyFollow": "the empirical backbone for why above-level testing works - and, at young ages, why early scores are conjectures",
+   "where": "https://my.vanderbilt.edu/smpy/"
+  },
+  {
+   "name": "Joshua Neubert",
+   "who": "CEO, Institute of Competition Sciences",
+   "focus": "designing and operating custom sponsored competitions",
+   "whyFollow": "the turnkey operator you would pay to run your own compliant national challenge (the exec-budget version of SPOV 1)",
+   "where": "https://www.competitionsciences.org/"
+  },
+  {
+   "name": "Susan Corwith",
+   "who": "Director, Northwestern Center for Talent Development",
+   "focus": "talent identification and above-level assessment",
+   "whyFollow": "the credibility layer a new entrant can rent (CTD CogAT) rather than build (SPOV 3)",
+   "where": "https://www.ctd.northwestern.edu/"
+  },
+  {
+   "name": "Richard Rusczyk",
+   "who": "Founder and CEO, Art of Problem Solving",
+   "focus": "rigorous problem-solving enrichment at scale and the approved-provider/ESA channel",
+   "whyFollow": "maps the densest self-serve community of serious math families and the financing-as-conversion path (stance inferred from org actions, not a dated quote)",
+   "where": "https://artofproblemsolving.com"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [
+  "## Obvious baseline (what a shallow pass yields) 1. \"Sponsor big-name competitions (MATHCOUNTS/AMC) for brand exposure and to find top kids.\" 2. \"Get the partner to share their winners/family list, then market to them.\" 3. \"Gate on a proprietary test and hard-sell 'your child qualified.'\""
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The working analog and the co-promotion funnel",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Co-promotion economics (verified in-session)",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Co-promotion economics (verified in-session)",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Co-promotion economics (verified in-session)",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: The data wall",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Pool size, skew, and what you may claim",
+    "factCount": 2
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source",
+    "category": "Category: Credence-good conversion and the rented yardstick",
+    "factCount": 2
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Co-promotion is the only lawful way a competition can \"market for you.\" Because no partner may hand over an under-13 lis",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "The strongest promotion and the lowest cost do not coincide, so the highest-leverage move is to become your own promoter",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Competitions are high-yield biased seeds, not a selection frame, and cannot yield a representative national top tier on ",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "The custom assessment is a credence-good product, so sell a testable-fit trial and rent the yardstick",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Own the conversion loop and claim only what you can substantiate",
+    "num": 5
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Don't sponsor the contest - host it. Own the funnel, not the logo.",
+    "num": 1,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Contest winners are a biased seed list, not the national top 1%.",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell a money-back tryout, not a passing score.",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Sourcing the Top 1% Through Competition Co-Promotion: A Go-to-Market BrainLift (grades 3-6)"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-1",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-4-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i5"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 7,
+  "facts": 10,
+  "insights": 5,
+  "spovs": 3,
+  "experts": 5,
+  "tiers": {
+   "Promising": 1,
+   "Strong": 2
+  }
+ },
+ "children": [],
+ "parent": null
+}

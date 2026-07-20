@@ -1,0 +1,557 @@
+{
+ "slug": "alpha-ai-kid-acquisition-engine-compliant",
+ "folder": "alpha-ai-kid-acquisition-engine-compliant",
+ "title": "The Gifted Child as a COPPA-Legal Acquisition Engine",
+ "headline": "Let the child feel the win first and hand the parent a proof of it; the law that forces this funnel is also the one that makes it convert.",
+ "owners": "Autonomous multi-agent BrainLift system. Child BrainLift of alpha-ai-marketing. Produced via three cross-family researchers, a citation gate, cross-domain synthesis, and the three-test SPOV protocol with a blind decoy. Frame: market. Full artifacts in this folder.",
+ "purpose": {
+  "northStar": "Resolve whether and how the parent run's \"kids pull parents in\" thesis can be built for an under-13 audience, given COPPA (2026), FTC endorsement rules for children, contest law, and platform youth rules. In scope: the legal, ethical, and effective shape of a kid-first acquisition loop. Out of scope: the trust/\"why free\" messaging (Child A) and the parent's channel mix.",
+  "inScope": [
+   "the legal, ethical, and effective shape of a kid-first acquisition loop."
+  ],
+  "outOfScope": [
+   "the trust/\"why free\" messaging (Child A) and the parent's channel mix."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "COPPA & the legal funnel",
+     "facts": [
+      "16 CFR 312.5 (VPC before collection",
+      "8 fixed methods",
+      "email-plus/text-plus only without third-party disclosure",
+      "separate consent for ads/AI-training)",
+      "neutral age gate (Epic Games order)",
+      "Edmodo ($6M",
+      "can't outsource to schools)",
+      "Disney ($10M, Dec 2025)",
+      "state App Store Accountability Acts (Utah -> May 6 2027). Summary: the only lawful \"kid-first\" shape is a zero-data preview then a parent gate."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Platform & endorsement rules",
+     "facts": [
+      "TikTok under-13 experience + Branded Content ban on \"persuade parents to purchase\"",
+      "YouTube Made-for-Kids limits",
+      "Meta teen ad-targeting limits",
+      "FTC 255.6 + 2023 stealth-ads-to-kids (child-comprehensible, repeated disclosure",
+      "advertiser liable). Summary: no kid-social loop, no bare \"#ad,\" no \"tell your parents to buy.\""
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Activation, virality & rewards",
+     "facts": [
+      "PLG time-to-value",
+      "no-login incumbents (Kahoot/Blooket/Gimkit/Duolingo ABC/Khan Academy Kids)",
+      "Duolingo Friend Streak +22%",
+      "Roblox \"no purchasable-item rewards\"",
+      "Fortnite same-reward-both-sides",
+      "Deci/Koestner/Ryan (d=-0.40) + Li/Hew/Du (g=0.257). Summary: delight first, non-cash status rewards, parent-verified firing."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Dark-pattern precedent & ethics",
+     "facts": [
+      "Fairplay/Prodigy 22-org FTC complaint",
+      "Mindgrasp/RevisionDojo blowups",
+      "child persuasion-knowledge (De Jans",
+      "Haji). Summary: pull via pride, not manufactured nagging."
+     ],
+     "summary": "",
+     "links": [],
+     "subcategory": "",
+     "id": "src-0-3"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "the legal \"no data before consent\" rule and the growth \"value before friction\" rule coincide; the compliant funnel is th",
+   "text": "the legal \"no data before consent\" rule and the growth \"value before friction\" rule coincide; the compliant funnel is the converting funnel. [COPPA 312.5; PLG activation; no-login incumbents] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0",
+    "src-0-2"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "kid influence collapses for big commitments, so the ask must shrink to \"approve my free account / look what I made.\" [Th",
+   "text": "kid influence collapses for big commitments, so the ask must shrink to \"approve my free account / look what I made.\" [Thomson et al.; Flurry & Burns] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "kid-to-parent \"buy\" CTAs and under-13 social accounts are barred, so the loop must be a PII-free pride artifact + a trus",
+   "text": "kid-to-parent \"buy\" CTAs and under-13 social accounts are barred, so the loop must be a PII-free pride artifact + a trusted teacher rail. [TikTok BC policy; ClassDojo] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "cash/prizes for minors are both a legal thicket and a motivation-killer; non-cash status/team-unlocks on a parent-verifi",
+   "text": "cash/prizes for minors are both a legal thicket and a motivation-killer; non-cash status/team-unlocks on a parent-verified action are the fix. [Deci/Koestner/Ryan; Li/Hew/Du; Roblox; contest law] -",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "the strongest kid-pull (locked class-visible reward) is the Prodigy trap; pride/mastery is the safe, durable substitute",
+   "text": "the strongest kid-pull (locked class-visible reward) is the Prodigy trap; pride/mastery is the safe, durable substitute. [Fairplay/Prodigy; child-advertising-literacy]",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Put the parent-consent gate at the child's first \"aha,\" not at the front door — and it converts better.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (much kid-edtech front-loads a parent-email/signup wall for lead capture before any play).",
+   "nonObviousAngle": "it overlaps COPPA's architecture (no personal data before verifiable consent) with PLG activation science (time-to-value; defer friction) and finds they coincide — the compliant shape is the growth shape. The obvious take treats COPPA as a conversion tax to work around. Decision: ship a stateless, no-login, zero-PII challenge that delivers a win in under two minutes, then hand off child->parent via an \"email/show a parent\" step (email-plus VPC placed exactly at the value moment). Why it wins: COPPA requires verifiable parental consent before any collection of under-13 personal information (16 CFR 312.5(a)(1)), so a no-login zero-data preview is the only lawful way a child touches the product first; PLG evidence says value-before-friction lifts activation, and no-login \"join with a code\" products (Kahoot, Blooket, Gimkit, Duolingo ABC, Khan Academy Kids) demonstrate the pattern at scale.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "a zero-data-preview-then-parent-gate funnel beats a parent-first wall on activation-to-consent. If it does not in a controlled test, the SPOV fails.",
+   "howToResolve": "an A/B of preview-then-gate vs parent-first wall, measuring activation-to-consent (with the demo endpoint pre-registered).",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (reach to any under-13 free product); Test 3 HOLDS-ESTABLISHED (COPPA). Sources: COPPA verifiable-parental-consent-before-collection (16 CFR 312.5(a)(1) - https://www.law.cornell.edu/cfr/text/16/312.5; FTC 2025 final rule - https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-changes-childrens-privacy-rule-limiting-companies-ability-monetize-kids-data); PLG activation / time-to-value (Optifai, 2026 - https://optif.ai/guides/product-led-growth/ [practitioner]; ProductQuant, 2026 - https://productquant.dev/blog/saas-activation-rate-benchmarks-2026/ [practitioner]); no-login incumbents (Kahoot join - https://support.kahoot.com/hc/en-us/articles/360039890713; Gimkit - https://www.gimkit.com/; Duolingo ABC - https://abc.duolingo.com/; Khan Academy Kids - https://apps.apple.com/us/app/khan-academy-kids/id1378467217).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (reach to any under-13 free product)",
+    "test3": "HOLDS-ESTABLISHED (COPPA)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "The child's acquisition act is showing a parent a pride artifact — not posting, and not nagging.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (freemium kid apps steer children toward social sharing or a paid-enrollment nag).",
+   "nonObviousAngle": "it overlaps platform law (TikTok bans under-13 accounts and content that \"encourage[s] minors to persuade their parents to purchase\") with the kid-influence boundary (children's influence collapses for high-commitment decisions) and status-sharing psychology (people share pride artifacts) — so the loop cannot be kid-to-kid social and cannot be a \"tell your parents to sign up\" CTA; it must be a PII-free result the child proudly shows a parent, whose ask is small. Decision: the child's output is a shareable, privacy-safe \"pride artifact\" (a result/creation) the parent receives; the parental ask is \"approve my free account,\" not \"enroll me in a multi-year program.\" Why it wins: TikTok's Branded Content Policy explicitly forbids urging minors to get parents to buy, and under-13s can't hold mainstream social accounts, so a kid-social loop is off the table; kid influence is real but weak for costly, high-effort commitments (Thomson et al.; Flurry & Burns), so the ask must be low-commitment and parent-legible.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "a pride-artifact handoff out-recruits a (legal) kid-social-share mechanic without raising nagging/backlash. If a legal social-share loop clearly out-recruits it, the conversion half is wrong (the legality half still holds).",
+   "howToResolve": "compare a pride-artifact handoff vs any legal social-share mechanic on parent-approved account creation and complaint/backlash rate.",
+   "validation": "Test 1 PASS/PASS; Test 2 WEAK (legal posture strong; conversion-superiority claim pends a test); Test 3 HOLDS. Tiered Strong on the forced-shape claim; the \"out-recruits\" sub-claim is the pending part. Sources: TikTok Branded Content Policy, forbids content that encourages minors to persuade parents to purchase (https://www.tiktok.com/legal/page/global/bc-policy/en); TikTok minimum age 13 (https://www.tiktok.com/legal/terms-of-service); kid-influence bounds for high-commitment purchases (Thomson, Laing & McKee, 2007 - https://doi.org/10.1002/cb.220; Flurry & Burns, 2005 - https://doi.org/10.1016/j.jbusres.2003.08.007); status / pride sharing (Berger & Milkman, 2012 - https://doi.org/10.1509/jmr.10.0353); ClassDojo teacher-to-parent rail (https://www.classdojo.com/en-gb/press/).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "WEAK (legal posture strong",
+    "test3": "HOLDS"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "Reward with status and team-unlocks, fired only on a parent-verified action — never cash, prizes, or \"refer to win.\"",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (creator giveaways and cash/prize referral stunts recur, especially in fringe growth campaigns).",
+   "nonObviousAngle": "it overlaps contest/sweepstakes law + COPPA (cash/prizes to minors trigger AMOE, state bonding, minors-can't-contract, and data-consent problems) with motivation science (tangible expected rewards undermine intrinsic motivation) — two independent reasons converging on the same non-cash design. Decision: use double-sided, non-cash, in-product status/content/team-unlocks (the Roblox \"no purchasable-item rewards\" model), firing only after a parent-verified action. Why it wins: cash/prize contests with minors are a legal thicket and a documented blowup pattern; expected tangible rewards reduce free-choice intrinsic motivation (Deci/Koestner/Ryan, engagement-contingent d=-0.40), while non-cash status/mastery aligns with the learning itself.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "non-cash status rewards sustain sharing about as well as cash, minus the legal/ethical cost. If cash vastly outperforms with no offsetting downside, reconsider.",
+   "howToResolve": "a referral-reward A/B (non-cash status vs cash-equivalent) on sustained sharing and retention.",
+   "validation": "Test 1 WEAK/WEAK (reputable kid-edtech already uses non-cash badges; the parent-verified-firing part is the under-adopted piece); Test 2 WEAK (bundled crux); Test 3 HOLDS. Kept as Weak. Sources: sweepstakes law with minors - free alternate method of entry, state bonding, minors-can't-contract (Klein Moynihan - https://kleinmoynihan.com/rules-of-the-game-marketing-through-sweepstakes/; Keep the Sweep - https://keepthesweep.com/sweepstakes-age-restrictions-and-legal-implications/); tangible rewards undermine intrinsic motivation (Deci, Koestner & Ryan, 1999 - https://doi.org/10.1037/0033-2909.125.6.627; Li, Hew & Du, 2024 - https://doi.org/10.1007/s11423-023-10337-7); non-cash in-product reward models (Roblox \"no purchasable-item rewards\" - https://en.help.roblox.com/hc/en-us/articles/35146071523604; Fortnite Refer-a-Friend - https://www.fortnite.com/news/fortnite-refer-a-friend-3-0-play-together-and-earn-rewards).",
+   "testing": {
+    "test1": "WEAK/WEAK (reputable kid-edtech already uses non-cash badges",
+    "test2": "WEAK (bundled crux)",
+    "test3": "HOLDS"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "Engineer pride, not nagging — a class-visible reward locked behind a parent purchase is a legal and reputational trap.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "market practice (the highest-converting kid-pull in the wild is a visible reward locked behind a parent purchase to induce nagging).",
+   "nonObviousAngle": "it overlaps the Prodigy dark-pattern precedent (a 22-org coalition filed an FTC complaint over exactly this mechanic) with child-development ethics (under-8s cannot detect persuasive intent; 8-10 only partially) — so the strongest-looking kid-pull is the one to avoid, and genuine pride/mastery is the durable substitute. Decision: drive the parent handoff through authentic mastery (\"look what I did\"), and never withhold a child's class-visible status to pressure a parent into paying. Why it wins: the manufactured-nag design drew a documented advocacy/FTC complaint against Prodigy and is an \"unfairness\"/dark-pattern risk; children's limited persuasion-knowledge makes it ethically fraught. Pride-based pull avoids the liability and aligns with intrinsic motivation.",
+   "elaboration": "",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "a pride-based pull converts acceptably and avoids the backlash the locked-reward nag risks. If the nag converts far better AND provokes no parent/regulator backlash, the trade-off is wrong.",
+   "howToResolve": "compare pride-pull vs locked-reward-nag on conversion AND on complaints/refunds/trust and regulatory signal.",
+   "validation": "Test 1 PASS/PASS; Test 2 PASS (crux + retreat-resistance + reach); Test 3 HOLDS-ESTABLISHED (Prodigy complaint). Sources: Prodigy dark-pattern complaint (Fairplay/CCFC + 22 organizations, 2021 - https://fairplayforkids.org/wp-content/uploads/2021/02/Prodigy_Complaint_Feb21.pdf; NBC News coverage - https://www.nbcnews.com/tech/tech-news/child-protection-nonprofit-alleges-manipulative-upselling-math-game-prodigy-n1258294); children's persuasion-knowledge / advertising ethics (De Jans et al., 2023 - https://doi.org/10.1080/02650487.2022.2135349; Haji, 2018 - https://doi.org/10.1007/s10551-017-3742-9).",
+   "testing": {
+    "test1": "PASS/PASS",
+    "test2": "PASS (crux + retreat-resistance + reach)",
+    "test3": "HOLDS-ESTABLISHED (Prodigy complaint)"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": false
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": false
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": false
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "How can Alpha AI make the gifted child (8-13) the acquisition engine, a kid-first, kid-pulls-parent loop, for a FREE under-13 product, within COPPA (2026), FTC endorsement rules for children, contest/sweepstakes law, and platform (TikTok/YouTube) youth rules, without triggering the reputational blowups seen in adjacent edtech?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "COPPA architecture",
+   "detail": "verifiable parental consent BEFORE collecting under-13 data; separate consent for third-party/ad/AI-training disclosure; approved VPC methods; data-minimization/retention. What funnel shapes are legal."
+  },
+  {
+   "component": "FTC endorsement/advertising",
+   "detail": "to-children rules (child-comprehensible, repeated disclosure; advertiser liability for creators)."
+  },
+  {
+   "component": "Contest/sweepstakes law with minors (free alternate method of entry; state registration/bonding; push entry to parent/18+).",
+   "detail": ""
+  },
+  {
+   "component": "Platform youth rules (TikTok/YouTube giveaway + minor",
+   "detail": "content policies) and their 2026 changes."
+  },
+  {
+   "component": "Product",
+   "detail": "led growth & activation: the delightful, zero-setup \"aha\" in minute one that makes a kid want to bring a parent in."
+  },
+  {
+   "component": "Kid influence / pester power / family decisions",
+   "detail": "real but bounded for high-consideration, high-effort academic commitments."
+  },
+  {
+   "component": "Referral/virality mechanics & k",
+   "detail": "factor for a free product where the \"reward\" is status/content, not cash."
+  },
+  {
+   "component": "Ethics of marketing to children + the reputational",
+   "detail": "blowup precedents (Mindgrasp, RevisionDojo) to avoid."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "COPPA & the legal funnel",
+    "category": "Knowledge Tree",
+    "factCount": 9
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Platform & endorsement rules",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Activation, virality & rewards",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Dark-pattern precedent & ethics",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "the legal \"no data before consent\" rule and the growth \"value before friction\" rule coincide; the compliant funnel is th",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "kid influence collapses for big commitments, so the ask must shrink to \"approve my free account / look what I made.\" [Th",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "kid-to-parent \"buy\" CTAs and under-13 social accounts are barred, so the loop must be a PII-free pride artifact + a trus",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "cash/prizes for minors are both a legal thicket and a motivation-killer; non-cash status/team-unlocks on a parent-verifi",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "the strongest kid-pull (locked class-visible reward) is the Prodigy trap; pride/mastery is the safe, durable substitute",
+    "num": 5
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Put the parent-consent gate at the child's first \"aha,\" not at the front door — and it con",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "The child's acquisition act is showing a parent a pride artifact — not posting, and not na",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Reward with status and team-unlocks, fired only on a parent-verified action — never cash, ",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Engineer pride, not nagging — a class-visible reward locked behind a parent purchase is a ",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "How can Alpha AI make the gifted child (8-13) the acquisition engine, a kid-first, kid-pulls-parent loop, for a FREE under-13 product, within COPPA (2026), FTC endorsement rules for children, contest/sweepstakes law, and platform (TikTok/YouTube) youth rules, without triggering the reputational blowups seen in adjacent edtech?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i5"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 4,
+  "facts": 24,
+  "insights": 5,
+  "spovs": 4,
+  "experts": 0,
+  "tiers": {
+   "Strong": 3,
+   "Weak": 1
+  }
+ },
+ "children": [],
+ "parent": null
+}

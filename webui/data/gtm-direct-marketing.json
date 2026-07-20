@@ -1,0 +1,758 @@
+{
+ "slug": "gtm-direct-marketing",
+ "folder": "gtm-direct-marketing",
+ "title": "Alpha GTM BrainLift — Direct-to-Family Marketing: Make Learning Cool Without Backfiring, and Sell to the Parent Who Buys",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system (targeted-refinement run), building on a team member's draft. Heterogeneous, cross-family panel (decorrelated by design): three researchers — researcher-cartographer (marketing landscape), researcher-frontier (legality), researcher-foundations (motivation/coolness/diffusion); citation-checker (gate + Test 3 crux check); synthesis + SPOV drafting by the orchestrator (Claude); Test 1 cold-disagreement by spov-spikiness-tester across GPT / Claude / Composer; Test 2 crux/depth by a GPT red-teamer (decorrelated from the Claude generator). Reused, already-gate",
+ "purpose": {
+  "northStar": "Decide the direct-to-audience marketing strategy — channel mix, message, credibility-building, and legal guardrails — that gets qualified U.S. families to START learning on the platform. The central tension the evidence keeps forcing: the child is the motivation/coolness engine (and the user), but the parent is the buyer, payer, and legal authority — so the strategy must win the child's identity and the parent's trust, through different signals, without the one backfiring on the other. This is an internal decision-menu: most choices below can only be settled by an experiment Alpha runs, so the deliverable is a depth-gated menu of candidate-valid marketing stances, each with the experiment that would resolve it.",
+  "inScope": [
+   "Inbound vs ads: efficacy of inbound/content/owned/creator marketing vs paid advertising for a high-ticket credence good.",
+   "Motivation & drive among parents and kids; life goals for parents and kids.",
+   "Establishing credibility for an unknown premium brand.",
+   "Legality of marketing to kids (COPPA, FTC, CARU, student-privacy)."
+  ],
+  "outOfScope": []
+ },
+ "dok2": [
+  {
+   "name": "4 — Establishing credibility",
+   "sources": [
+    {
+     "name": "credibility",
+     "facts": [
+      "credibility = expertise + trustworthiness; high-credibility sources cause more opinion change; \"sleeper effect\" (Hovland & Weiss 1951)."
+     ],
+     "summary": "pair demonstrable competence with a disinterested/trusted messenger.",
+     "links": [
+      "https://fbaum.unc.edu/teaching/articles/HovlandWeiss-POQ-1951.pdf",
+      "https://doi.org/10.1086/466756",
+      "https://doi.org/10.1017/S0003055417000363"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "\"Studying is uncool\" is a norm-LEGITIMACY problem, not a value-communication problem",
+   "text": "Coolness is conferred by autonomously diverging from a norm perceived as illegitimate/repressive (Warren & Campbell 2014), and the barrier is an injunctive norm — \"people like us disapprove of visible effort\" (Cialdini 1990; Bursztyn & Jensen 2015). Arguing studying's value concedes the norm; the lever is to delegitimize the anti-effort norm itself, recasting conformity to \"school is lame\" as the un-autonomous, follower move.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Top-down endorsement is self-defeating: authority supplies the exact cue that destroys both coolness and intrinsic motivation",
+   "text": "When an authority (teacher, brand, parent) declares studying cool, the act becomes controlled/extrinsic — triggering the overjustification effect (Deci/Koestner/Ryan 1999, worse for children) and stripping the autonomy that confers cool (Warren & Campbell 2014). The credible source of \"cool\" must be peers or the self, never the institution. (Formalizes the draft's seed insight.)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Extrinsic gamification is structurally mismatched to Alpha's audience and norm — and most harmful for the youngest",
+   "text": "A leaderboard amplifies the existing norm: it cut performance 24% (top −40%) where the local norm didn't reward achievement (Bursztyn & Jensen 2015); tangible rewards undermine intrinsic motivation, worse for kids (Deci/Koestner/Ryan 1999); public-rank designs draw documented qualitative dislike/anxiety (Bai/Hew/Huang 2020 — whose meta is otherwise net-positive on gamification, so the load-bearing primary evidence is Bursztyn & Jensen's measured effort suppression, not an outcome decrement from the gamification metas). The reflexive \"make learning fun with points and leaderboards\" can worsen the exact anti-effort norm Alpha must beat. ### Theme B — The channel inversion (what actually reaches them)",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "For a deliberated credence good, paid claims-based ads are the WEAKEST lever; broad reach + demonstrable experience + trusted-peer word-of-mouth are the strong ",
+   "text": "Education is a credence good (Darby & Karni 1973) bought through high-involvement central-route scrutiny (Vaughn 1980; Petty & Cacioppo 1986), so claims get discounted — consistent with the scaled-persuasion nulls (Kalla & Broockman; Bird/Castleman [harvested]). Growth comes from broad mental-availability reach + light-buyer penetration (Binet & Field 60/40; Sharp; 95-5), WoM dominates first-time/expensive decisions and is most-trusted (McKinsey 20-50%; Nielsen 88%), and organic inbound is eroding (68% zero-click; AI Overviews −60% CTR). Fund owned/founder/creator reach + experiential proof + engineered WoM, not performance claims-ads. ### Theme C — The dyad + the law converge on one design",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "The law and the decision-science point to the SAME funnel: parent-as-buyer, child-as-EXPERIENCER, never child-as-data-target",
+   "text": "The parent is the legal authority and actual decider, and outcomes rank below fit (NCES; Tyton [harvested]); the law makes marketing to the child fraught (COPPA 2025 separate-consent; FTC ed-tech/Edmodo; CARU; kidfluencer law) while expressly permitting marketing to parents (SOPIPA §22584(l)). Yet child pull predicts conversion (SDT; the \"2x → 2-hour\" flip [harvested]). Both directions resolve identically: reach the parent as buyer; let the child EXPERIENCE the product — don't harvest/target the child as a data subject.",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "\"Cool\" and \"credible\" pull in opposite directions, so Alpha needs a two-audience, two-stage brand sequenced along the diffusion curve",
+   "text": "Cool is built from niche/subcultural/authentic/autonomous signals (Warren et al. 2019; niche-cool → mass-cool), whereas credibility rests on expertise + trustworthiness/proof (Hovland & Weiss 1951) and trusted peers (\"a person like me,\" teachers/scientists > institutional leaders — Edelman 2025). Diffusion says win identity-driven early adopters first, then cross to the majority (Rogers; Berger & Heath 2007). The kid-facing brand should be authentic/subcultural/autonomous; the parent-facing brand proven/credible — sequenced niche-cool → mass-credible, not one undifferentiated message.",
+   "tags": [],
+   "restsOn": "expertise + trustworthiness/proof (Hovland & Weiss 1951) and trusted peers (\"a person like me,\" teachers/scientists > institutional leaders — Edelman 2025). Diffusion says win identity-driven early adopters first, then cross to the majority (Rogers; Berger & Heath 2007). The kid-facing brand should be authentic/subcultural/autonomous; the parent-facing brand proven/credible — sequenced niche-cool → mass-credible, not one undifferentiated message.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Sell IDENTITY and intrinsic life-goals, not outcome claims — and the two audiences want different identities",
+   "text": "Identity-based motivation (Oyserman & Destin 2010) and possible selves (Markus & Nurius 1986) make \"who I'm becoming\" a stronger driver than utility claims; intrinsic life-goals beat extrinsic for well-being (Bradshaw 2023; Kasser & Ryan 1993); parents already rank academic outcomes below fit (NCES); and Alpha's verified flip showed \"two-hour/time-back\" beat \"2x learning.\" Message the child a possible-self identity and the parent an intrinsic-aspiration future for their child — with outcome proof kept as support, not the lead. ---",
+   "tags": [],
+   "restsOn": "",
+   "spovRefs": [],
+   "sourceRefs": []
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Validated",
+   "assertion": "Cut paid UNVERIFIABLE-outcome-claim advertising to ~zero; reallocate every dollar to founder/creator reach, free experiential trials, verifiable proof, and engineered word-of-mouth. (candidate D)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insight 4. Education is a credence good (Darby & Karni 1973) bought through high-involvement, central-route scrutiny (Vaughn 1980; Petty & Cacioppo 1986), so unverifiable outcome claims (\"2x / MIT-level\") get discounted — consistent with the scaled-persuasion nulls: Kalla & Broockman 2018 (49 field experiments; mass persuasion ≈ zero) and, squarely in education, Bird/Castleman 2021 (800k+ FAFSA nudges null, including framing/timing arms). The same evidence base shows what does move families: verifiable information (Andrabi/Das/Khwaja 2017 report cards: +0.11 SD, −17% fees, +4.5% enrollment; Hastings & Weinstein 2008), broad reach/mental availability (Binet & Field 60/40; Sharp; the 95-5 rule), trusted-peer WoM (Nielsen 88%; McKinsey 20-50%, strongest for first-time/expensive), and experiential trials (Alpha's Shadow Day; Mathnasium's free-diagnostic motion). The novelty is the sign flip on orthodox \"buy performance ads\": for this good the unverifiable-claim ad is near-worthless while the same dollar in reach + experience + proof + WoM does the work — and the category is saturated with exactly the claims that don't work. This is the narrowed claim: the absolute \"zero paid ads\" is refuted (credible, verifiable info moves demand), so it targets unverifiable-claim creative specifically, keeping verifiable proof. Caveat: Kalla-Broockman is political-persuasion external validity, mitigated by the in-education Bird/Castleman null.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, a pre-registered geo holdout cutting unverifiable outcome-claim creative to ~$0 (reach + experiential + verifiable-proof spend held constant) does not worsen cost per qualified trial-start beyond a pre-set noise band; if it measurably worsens, falsified. The \"unverifiable claim\" vs \"verifiable proof\" creative taxonomy must be pre-registered; \"brand lift\" alone doesn't count.",
+   "howToResolve": "Pre-register the claim-vs-proof taxonomy, run the geo holdout, compare cost/qualified-trial-start. Because the directional mechanism is already established, the only open question is the equal-spend ranking among proof/trial/reach/WoM for Alpha — recommended deepening pass (Step 6b): harden that magnitude with more in-category evidence before scaling.",
+   "validation": "Test 1 — off-consensus (GPT 4 / Composer 3 / Claude DISPUTED): PASS. Test 2 — crux extracted; retreat-resistance PASS only in the narrowed form (the absolute version wriggles out by relabeling ads \"information\"); reach WEAK (tight to high-ticket credence education). Test 3 — narrowed core HOLDS-ESTABLISHED (both directional halves primary-sourced); the absolute version REFUTED (correctly excluded); the equal-spend Alpha ranking HOLDS-PENDING → Validated (established + off-consensus + widely violated); Strong on the fully-specified magnitude. ---",
+   "testing": {
+    "test1": "off-consensus (GPT 4 / Composer 3 / Claude DISPUTED): PASS",
+    "test2": "",
+    "test3": "narrowed core HOLDS-ESTABLISHED (both directional halves primary-sourced)"
+   },
+   "insightRefs": [
+    4
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "Attack the legitimacy of the \"studying is uncool\" norm; don't argue studying's value. (candidate A)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1 + 2 — the heart of the original draft. Coolness comes from autonomously diverging from a norm seen as illegitimate/repressive (Warren & Campbell 2014: divergence raises coolness only when the norm is \"unnecessary or illegitimate\"; diverging from a legitimate norm did not), the barrier is an injunctive norm (Cialdini 1990), and peer behavior tracks the local norm (Bursztyn & Jensen 2015). Arguing studying's value concedes the norm and argues inside it; the spiky move is to delegitimize the anti-effort norm itself — make conformity to \"school is lame\" look like the un-autonomous, follower behavior. This reframes a \"message\" problem as a norm-legitimacy problem. Caveat: Warren & Campbell measured (largely adult) brand-coolness perceptions, not under-13 trial-start — that transfer is the pending part.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, in kid audiences where anti-effort is an injunctive norm, pre-registered creative framing that norm as illegitimate/repressive beats equal-spend value/benefit creative on qualified kid trial-starts; parity or worse falsifies it (no post-hoc reclassification of which creative was the \"norm attack\").",
+   "howToResolve": "A/B the two creative classes at equal spend in matched anti-effort-norm segments. Established mechanism nugget (already true, routinely violated): generic \"learning is cool\" diverges from a legitimate norm and so does not create coolness — only anti-illegitimate-norm framing does.",
+   "validation": "Test 1 — off-consensus (GPT 7 / Composer 4 / Claude DISPUTED): PASS. Test 2 — crux + retreat-resistance PASS (pre-reg), reach PASS (transfers to sports/music, where effort is uncool only via a local norm). Test 3 — mechanism HOLDS-ESTABLISHED, the comparative + under-13 transfer HOLDS-PENDING → Strong (carries a Validated mechanism nugget).",
+   "testing": {
+    "test1": "off-consensus (GPT 7 / Composer 4 / Claude DISPUTED): PASS",
+    "test2": "crux + retreat-resistance PASS (pre-reg), reach PASS (transfers to sports/music, where effort is uncool only via a local norm)",
+    "test3": "mechanism HOLDS-ESTABLISHED, the comparative + under-13 transfer HOLDS-PENDING → Strong (carries a Validated mechanism nugget)"
+   },
+   "insightRefs": [
+    1
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "Alpha cannot be the SPEAKER of \"cool\"; it must design conditions where peers/near-peers perform the coolness. (candidate B)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insight 2 (the draft's \"top-down backfires\" seed, sharpened). Authority endorsement makes the act controlled/extrinsic, triggering the overjustification effect (Deci/Koestner/Ryan 1999: controlling rewards undermine intrinsic motivation, significantly more for children) and stripping the autonomy that confers cool (Warren & Campbell 2014). So Alpha — or teachers/parents — declaring \"learning is cool\" backfires; Alpha's job is to engineer peer/near-peer/self-discovery (student-made artifacts, near-peer creators, subcultures) rather than assert desirability in its own voice. Why contested: developmental evidence shows authority retains strong influence for younger under-13s (peer dominance rises into adolescence), so the universal version is partly contested at the youngest end; and a near-peer creator can blur \"authority\" vs \"peer.\" Same adult-coolness-measurement caveat as POV 2.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2027-12-31, for under-13 prospects a \"cool\" signal surfaced via peers/near-peers/self-expression beats the identical signal asserted by Alpha/teachers/parents on kid desirability + trial-start; if authority-asserted matches/beats, falsified (source categories pre-defined; no relabeling a winning authority as a \"peer\").",
+   "howToResolve": "A/B identical \"cool\" content by pre-defined source category (brand/authority vs near-peer/self).",
+   "validation": "Test 1 — off-consensus, spiky (GPT 3 / Composer 3 / Claude DISPUTED): PASS. Test 2 — crux + retreat-resistance PASS (pre-defined sources), reach PASS. Test 3 — mechanism HOLDS-ESTABLISHED but extrapolated from rewards→endorsement, with a developmental rival → Strong (low / partially contested); downgrade toward Weak if the youngest-age authority effect dominates.",
+   "testing": {
+    "test1": "off-consensus, spiky (GPT 3 / Composer 3 / Claude DISPUTED): PASS",
+    "test2": "crux + retreat-resistance PASS (pre-defined sources), reach PASS",
+    "test3": "mechanism HOLDS-ESTABLISHED but extrapolated from rewards→endorsement, with a developmental rival → Strong (low / partially contested)"
+   },
+   "insightRefs": [
+    2
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "No public leaderboard or expected tangible reward as the acquisition/onboarding hook until the local norm rewards achievement. (candidate C)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insight 3. A public comparative leaderboard amplifies the existing norm: in a real classroom it cut performance 24%, concentrated in the top quartile (−40%) most at risk of being seen, by attempting fewer questions (Bursztyn & Jensen 2015); expected tangible rewards undermine intrinsic motivation, worse for children (Deci/Koestner/Ryan 1999); rank-based rewards reduce high-performer effort (NBER 31135). So the reflexive growth hook (points/leaderboards/cash-style prizes) can select for and reinforce the wrong behavior in the exact audience Alpha must win. The defensible form is not \"no gamification\" — gamification is net-positive on average (Bai/Hew/Huang 2020, g≈0.50; its leaderboard \"anxiety/jealousy\" is a qualitative dislike theme, not an outcome decrement) — but specifically no public rank or expected tangible reward as the acquisition hook before the norm is pro-achievement. Use mastery/progress/autonomy framing instead.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, for under-13 acquisition/onboarding before a pro-learning peer norm exists, a public-rank/expected-reward hook yields lower downstream autonomous engagement (and/or worse-fit users) than a mastery/autonomy hook at equal acquisition volume; parity/better on downstream autonomous engagement falsifies it.",
+   "howToResolve": "A/B the hook (public-rank/reward vs mastery/autonomy), pre-registering \"downstream autonomous engagement.\" Established mechanism nugget: public leaderboards measurably suppress effort, worst for the most-exposed (Bursztyn & Jensen) — yet leaderboards are ubiquitous in ed-tech.",
+   "validation": "Test 1 — off-consensus (GPT 5 / Composer 4 / Claude DISPUTED): PASS. Test 2 — crux + retreat-resistance PASS (narrowed to public-rank/expected-reward), reach PASS. Test 3 — general mechanism HOLDS-ESTABLISHED, the acquisition-hook→downstream-engagement transfer HOLDS-PENDING; Bai/Hew/Huang recast as qualitative → Strong (carries a Validated mechanism nugget).",
+   "testing": {
+    "test1": "off-consensus (GPT 5 / Composer 4 / Claude DISPUTED): PASS",
+    "test2": "crux + retreat-resistance PASS (narrowed to public-rank/expected-reward), reach PASS",
+    "test3": "general mechanism HOLDS-ESTABLISHED, the acquisition-hook→downstream-engagement transfer HOLDS-PENDING"
+   },
+   "insightRefs": [
+    3
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "One undifferentiated message can't maximize both kid pull and parent trust; split kid-facing coolness surfaces from parent-facing credibility/proof surfaces, and sequence niche-cool → mass-credible. (candidate F)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insight 6. Cool and credible want opposite signals: cool = subcultural/authentic/autonomous (Warren et al. 2019; niche→mass), credible = expertise + trustworthiness/proof (Hovland & Weiss 1951) carried by trusted peers (\"a person like me,\" teachers/scientists > institutional leaders — Edelman 2025). Audiences weight different cues, credibility is audience-relative, identity cues diverge by audience (Berger & Heath 2007), and diffusion says win identity-driven early adopters first, then cross to the majority (Rogers). Per the red-team, the defensible form is not \"two separate brands\" (too strong) but \"one undifferentiated message can't maximize both\" — differentiate surfaces and sequence. Most teams chase one consistent voice; the dyad makes that self-limiting.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a differentiated two-audience system (kid coolness surfaces + parent credibility/proof surfaces) beats a single undifferentiated message on the compound metric (kid pull × parent conversion); if the unified message matches/beats, falsified (\"two-stage\" and \"unified\" operationalized before testing).",
+   "howToResolve": "A/B a differentiated surface/sequence system vs a unified message on kid-pull × parent-conversion.",
+   "validation": "Test 1 — off-consensus (GPT 4 / Composer 4 / Claude DISPUTED): PASS. Test 2 — crux + retreat-resistance PASS (operationalized), reach PASS. Test 3 — mechanism HOLDS-ESTABLISHED, the compound-metric A/B HOLDS-PENDING → Strong. ---",
+   "testing": {
+    "test1": "off-consensus (GPT 4 / Composer 4 / Claude DISPUTED): PASS",
+    "test2": "crux + retreat-resistance PASS (operationalized), reach PASS",
+    "test3": "mechanism HOLDS-ESTABLISHED, the compound-metric A/B HOLDS-PENDING → Strong"
+   },
+   "insightRefs": [
+    6
+   ]
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "Sell two DIFFERENT identities (the kid a possible-self, the parent an intrinsic-parent identity); demote outcome claims to supporting proof rather than leading with them. (candidate G)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insight 7. Identity-based motivation (Oyserman & Destin 2010) and possible selves (Markus & Nurius 1986) make \"who I'm becoming\" a strong driver; intrinsic aspirations beat extrinsic for well-being (Kasser & Ryan 1993; Bradshaw 2023); parents rank academic outcomes below fit (NCES); Alpha's \"2x → 2-hour\" flip is consistent [self-reported]. The spike is two different identities + demoting outcomes to proof. Why Weak: the crux is about conversion (ad → enroll), but the established identity/aspiration literature is about motivation/well-being, not ad conversion — and direct-response evidence generally favors concrete outcome claims for conversion (a credible rival); the flip is a self-reported anecdote, not primary evidence.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, kid possible-self creative and parent intrinsic-identity creative out-convert outcome/score-claim creative for each audience (with verifiable proof available as support); if outcome-claim creative converts as well or better, falsified.",
+   "howToResolve": "A/B identity-led vs outcome-led creative per audience, proof held available to both. The test must close the motivation→conversion gap.",
+   "validation": "Test 1 — softer (GPT 7 MAINSTREAM / Composer 5 / Claude DISPUTED): PASS weakly (the spike is \"two identities + demote outcomes,\" not the \"identity not outcomes\" truism). Test 2 — crux + retreat-resistance PASS only for the revised form, reach PASS. Test 3 — motivation mechanism HOLDS-ESTABLISHED, conversion-superiority PARTLY-CONTESTED → Weak.",
+   "testing": {
+    "test1": "softer (GPT 7 MAINSTREAM / Composer 5 / Claude DISPUTED): PASS weakly (the spike is \"two identities + demote outcomes,\" not the \"identity not outcomes\" truism)",
+    "test2": "crux + retreat-resistance PASS only for the revised form, reach PASS",
+    "test3": "motivation mechanism HOLDS-ESTABLISHED, conversion-superiority PARTLY-CONTESTED → Weak"
+   },
+   "insightRefs": [
+    7
+   ]
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "Market to the parent as buyer; make the child purely an EXPERIENCER — don't build growth on child-directed data targeting or persuasion, even where it's legal. (candidate E)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insight 5. The legal-risk asymmetry is established: COPPA's 2025 separate-consent rule, FTC ed-tech enforcement (Edmodo), CARU, and kidfluencer law make child-directed data/marketing fraught, while SOPIPA §22584(l) expressly permits marketing to parents, who are the deciders anyway (NCES; Tyton). The spike is the strategic claim — that going direct-to-kid for growth is wrong even where legal, and child pull should come from parent-consented experience. Why Weak: the established (legal) half is near-consensus and not spiky; the spiky (economics) half — that this beats a child-direct/hybrid funnel on risk-adjusted CAC — is unproven and has a credible rival (lawful child \"pull\"/pester-power can work).",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a parent-directed + consented-child-experience funnel beats a child-direct acquisition funnel on legal/brand-risk-adjusted CAC, even where child tactics are lawful; if a compliant child-directed or hybrid funnel wins on risk-adjusted CAC, falsified (risk-adjusted CAC + allowed tactics pre-defined).",
+   "howToResolve": "A/B parent-directed+experience vs compliant child-directed/hybrid on pre-defined risk-adjusted CAC.",
+   "validation": "Test 1 — softer (GPT 6 DISPUTED / Composer 8 MAINSTREAM / Claude MAINSTREAM): WEAK (the data half restates COPPA). Test 2 — crux + retreat-resistance PASS only if risk-adjusted CAC pre-defined, reach WEAK. Test 3 — legal half HOLDS-ESTABLISHED (not spiky), strategic-economics half HOLDS-PENDING / PARTLY-CONTESTED → Weak. ---",
+   "testing": {
+    "test1": "softer (GPT 6 DISPUTED / Composer 8 MAINSTREAM / Claude MAINSTREAM): WEAK (the data half restates COPPA)",
+    "test2": "crux + retreat-resistance PASS only if risk-adjusted CAC pre-defined, reach WEAK",
+    "test3": "legal half HOLDS-ESTABLISHED (not spiky), strategic-economics half HOLDS-PENDING / PARTLY-CONTESTED → Weak"
+   },
+   "insightRefs": [
+    5
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "Who / Focus / Why Follow / Where.",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Caleb Warren & Margaret Campbell",
+   "who": "",
+   "focus": "coolness & autonomy. Why: the empirical engine for \"attack the illegitimate norm,\" and why bounded autonomous divergence reads as cool",
+   "whyFollow": "",
+   "where": "https://doi.org/10.1086/676680"
+  },
+  {
+   "name": "Leonardo Bursztyn & Robert Jensen",
+   "who": "",
+   "focus": "social-image and peer pressure in education. Why: the evidence that visibility/leaderboards amplify the local norm (and can cut effort), the backbone of the anti-top-down and anti-leaderboard stances",
+   "whyFollow": "",
+   "where": "https://doi.org/10.1093/qje/qjv021"
+  },
+  {
+   "name": "Robert Cialdini",
+   "who": "",
+   "focus": "norms (injunctive vs descriptive) & influence. Why: the framework for which norm to target and when norms bite",
+   "whyFollow": "",
+   "where": "https://www.influenceatwork.com/"
+  },
+  {
+   "name": "Richard Ryan & Edward Deci",
+   "who": "",
+   "focus": "Self-Determination Theory; the overjustification effect. Why: why controlling rewards/authority endorsement undermine intrinsic motivation — worse for children",
+   "whyFollow": "",
+   "where": "https://selfdeterminationtheory.org/"
+  },
+  {
+   "name": "Daphna Oyserman",
+   "who": "",
+   "focus": "identity-based motivation. Why: difficulty reads as \"important\" or \"not for me\" depending on identity-congruence — the basis for selling a becoming-identity",
+   "whyFollow": "",
+   "where": "https://dornsife.usc.edu/profile/daphna-oyserman/"
+  },
+  {
+   "name": "Tim Kasser",
+   "who": "",
+   "focus": "intrinsic vs extrinsic life goals. Why: intrinsic aspirations (growth, relationships) beat extrinsic (image/wealth) for well-being — guides the parent/child message",
+   "whyFollow": "",
+   "where": "https://doi.org/10.1037/0022-3514.65.2.410"
+  },
+  {
+   "name": "Jonah Berger",
+   "who": "",
+   "focus": "identity signaling, word-of-mouth, contagion. Why: how learning could become an identity-symbolic, shareable behavior",
+   "whyFollow": "",
+   "where": "https://marketing.wharton.upenn.edu/profile/jberger/"
+  },
+  {
+   "name": "Les Binet & Peter Field",
+   "who": "",
+   "focus": "marketing effectiveness (brand vs activation). Why: the 60/40 evidence that broad brand reach, not just activation, drives growth",
+   "whyFollow": "",
+   "where": "https://www.thinkbox.tv/research/thinkbox-research/the-long-and-the-short-of-it"
+  },
+  {
+   "name": "Byron Sharp & John Dawes",
+   "who": "",
+   "focus": "penetration, mental availability, the 95-5 rule. Why: growth comes from reaching many light/not-yet-in-market buyers — reframes the funnel",
+   "whyFollow": "",
+   "where": "https://marketingscience.info"
+  },
+  {
+   "name": "Rand Fishkin",
+   "who": "",
+   "focus": "zero-click search & audience behavior. Why: the 2026 data showing organic inbound/SEO is eroding (68% zero-click), pushing toward owned audience + reach",
+   "whyFollow": "",
+   "where": "https://sparktoro.com/blog/"
+  },
+  {
+   "name": "FTC (Bureau of Consumer Protection) & CARU / BBB National Programs (Dona Fraser)",
+   "who": "",
+   "focus": "children's privacy & advertising law/enforcement. Why: the binding guardrails (COPPA 2025, ed-tech enforcement, child-ad self-regulation)",
+   "whyFollow": "",
+   "where": "https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy"
+  },
+  {
+   "name": "Future of Privacy Forum (Student Privacy) & U.S. Dept. of Education SPPO",
+   "who": "",
+   "focus": "FERPA/PPRA/SOPIPA. Why: the student-data rules and the SOPIPA carve-out that permits marketing to parents",
+   "whyFollow": "",
+   "where": "https://studentprivacycompass.org/"
+  },
+  {
+   "name": "Tyton Partners (\"Choose to Learn\") & NCES",
+   "who": "",
+   "focus": "how parents actually choose schools. Why: the parent decides, and academic outcomes rank below fit/teachers/safety",
+   "whyFollow": "",
+   "where": "https://tytonpartners.com/"
+  },
+  {
+   "name": "MacKenzie Price & Joe Liemandt",
+   "who": "",
+   "focus": "the program's GTM. Why: the verified \"2x → 2-hour / time-back\" message flip (treat outcome multipliers as self-reported/unaudited)",
+   "whyFollow": "",
+   "where": "https://michaelbhorn.substack.com/p/the-ai-behind-alpha"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": false
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": false
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "What direct-to-audience GTM strategy — channel mix (inbound/owned/creator vs paid ads), message, credibility-building, and legal guardrails — should Alpha use to reach qualified U.S. families (both parents and kids) and get them to START learning on the platform?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Persuasion & influence (social psych):",
+   "detail": "source credibility, social proof, authority, reactance, persuasion-knowledge model."
+  },
+  {
+   "component": "Motivation psychology:",
+   "detail": "Self-Determination Theory (autonomy/competence/relatedness), intrinsic vs extrinsic, overjustification effect, expectancy-value, identity-based motivation, possible/future selves."
+  },
+  {
+   "component": "Aspirations / life goals:",
+   "detail": "parental aspirations for children; youth aspirations; intrinsic vs extrinsic life goals (aspiration index)."
+  },
+  {
+   "component": "Behavioral economics:",
+   "detail": "nudges and their at-scale nulls; certainty/commitment; defaults."
+  },
+  {
+   "component": "Information economics / trust:",
+   "detail": "credence goods, signaling, asymmetric information, certification, money-back guarantees as signals."
+  },
+  {
+   "component": "Marketing theory:",
+   "detail": "inbound/content marketing; the funnel (TOFU/MOFU/BOFU); brand-building vs performance; reach & mental availability; paid vs organic acquisition; CAC/LTV."
+  },
+  {
+   "component": "Diffusion of innovations & social contagion:",
+   "detail": "early adopters; subcultural→mass (\"cool lifecycle\"); identity signaling; virality."
+  },
+  {
+   "component": "Coolness & consumer culture:",
+   "detail": "autonomy→coolness; brand coolness dimensions; injunctive vs descriptive norms; norm legitimacy."
+  },
+  {
+   "component": "Sociology of education / peer effects:",
+   "detail": "peer pressure in education; status; anti-nerd / \"acting white\" norms; leaderboards as norm amplifiers."
+  },
+  {
+   "component": "Creator/founder-led marketing:",
+   "detail": "parasocial trust; owned audiences; influencer credibility."
+  },
+  {
+   "component": "Law & ethics (adjacent, hard constraint):",
+   "detail": "COPPA, FTC Act §5 (unfair/deceptive), CARU self-regulation, FTC Endorsement Guides, student-privacy law (FERPA/PPRA/SOPIPA), state kids'-privacy / age-appropriate-design codes."
+  },
+  {
+   "component": "Learning science / ed-psych (adjacent):",
+   "detail": "habit formation, engagement, gamification limits."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "credibility",
+    "category": "4 — Establishing credibility",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Studying is uncool\" is a norm-LEGITIMACY problem, not a value-communication problem",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Top-down endorsement is self-defeating: authority supplies the exact cue that destroys both coolness and intrinsic motivation",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Extrinsic gamification is structurally mismatched to Alpha's audience and norm — and most harmful for the youngest",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "For a deliberated credence good, paid claims-based ads are the WEAKEST lever; broad reach + demonstrable experience + trusted-peer word-of-mouth are the strong ",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "The law and the decision-science point to the SAME funnel: parent-as-buyer, child-as-EXPERIENCER, never child-as-data-target",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Cool\" and \"credible\" pull in opposite directions, so Alpha needs a two-audience, two-stage brand sequenced along the diffusion curve",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Sell IDENTITY and intrinsic life-goals, not outcome claims — and the two audiences want different identities",
+    "num": 7
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Cut paid UNVERIFIABLE-outcome-claim advertising to ~zero; reallocate every dollar to found",
+    "num": 1,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "Attack the legitimacy of the \"studying is uncool\" norm; don't argue studying's value. (can",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Alpha cannot be the SPEAKER of \"cool\"; it must design conditions where peers/near-peers pe",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "No public leaderboard or expected tangible reward as the acquisition/onboarding hook until",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "One undifferentiated message can't maximize both kid pull and parent trust; split kid-faci",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Sell two DIFFERENT identities (the kid a possible-self, the parent an intrinsic-parent ide",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Market to the parent as buyer; make the child purely an EXPERIENCER — don't build growth o",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "What direct-to-audience GTM strategy — channel mix (inbound/owned/creator vs paid ads), message, credibility-building, and legal guardrails — should Alpha use to reach qualified U.S. families (both parents and kids) and get them to START learning on the platform?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i6"
+   },
+   {
+    "from": "i4",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 1,
+  "facts": 1,
+  "insights": 7,
+  "spovs": 7,
+  "experts": 15,
+  "tiers": {
+   "Validated": 1,
+   "Strong": 4,
+   "Weak": 2
+  }
+ },
+ "children": [],
+ "parent": null
+}

@@ -1,0 +1,1171 @@
+{
+ "slug": "ecca-sgo-throughput-economics",
+ "folder": "ecca-sgo-throughput-economics",
+ "title": "ECCA SGO Throughput Economics",
+ "headline": "Tag acquisition funding; measure payback on verified eligible contributions—not imported charity benchmarks.",
+ "owners": "Autonomous multi-agent BrainLift system (researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge, citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor). Child lineage: Depth 1; parent = ecca-universal-tax-redirection.",
+ "purpose": {
+  "northStar": "This BrainLift answers whether a Scholarship Granting Organization (SGO) can acquire and serve population-scale individual donors while processing scholarships, compliance, audits, technology, payments, and support within Section 25F (Federal Scholarship Tax Credit) spending and operating constraints—and what operators must instrument before launch because no citation-gated source yet measures live §25F customer acquisition cost (CAC), conversion, retention, queue thresholds, verification time, throughput, or cost per verified redirected dollar. The gated record supports separate control obligations on the contribution side and the beneficiary-service side, reconciled all-in payment evaluation, conditional multistate ledger and feed-recovery gates, and funding-source-tagged acquisition governance; it does not prove that near-dollar-credit donors match ordinary-charity direct-mail economics, that every SGO must run two physical consoles, or that final multistate rules will require separate platform instances. Treasury's June 2026 preview remains nonbinding design intent; Institute on Taxation and Economic Policy (ITEP) March 2025 bill terms describe the introduced Educational Choice for Children Act, not enacted §25F; Chalkbeat and practitioner figures are estimates; Student First and EFTC claims are vendor/practitioner-tagged; participating-State counts are date-stamped (29 jurisdictions on the IRS Federal Scholarship Tax Credit page as of July 6, 2026, up from earlier 27-State rosters in pre-launch commentary).",
+  "inScope": [
+   "Donor-acquisition governance, conversion, and payback instrumentation for individual §25F taxpayers (measured after launch, not imported).",
+   "Scholarship application, verification, award, and disbursement throughput design and pacing gates.",
+   "Queueing, staffing, and service-level design for compliance and support without universal thresholds.",
+   "Restricted-fund accounting, reserve policy, and the 90% scholarship-spend requirement as an operating envelope.",
+   "Payment processing fees, reconciliation, recovery, and technology vendor constraints.",
+   "Capacity gates that throttle acquisition before backlogs or control failures.",
+   "External marketing subsidy needs when acquisition competes with obligatory controls inside the allowance.",
+   "Concrete, buildable operating models and pacing rules for SGO operators and vendors."
+  ],
+  "outOfScope": [
+   "Lawful liquidity synchronization (parent child ecca-lawful-liquidity-synchronization).",
+   "Usable-credit denominator segmentation (parent child ecca-usable-credit-denominator).",
+   "Intermediary channel legality (parent child ecca-intermediary-channel-legality).",
+   "IRS donor-ID and reporting portal architecture (deferred parent candidate).",
+   "Generic school-choice policy debate."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "Source: 26 U.S.C. § 25F (Cornell LII)",
+     "facts": [
+      "Fact 1: An SGO must maintain one or more separate accounts exclusively for qualified contributions. (T001 — Cornell LII §25F)",
+      "Fact 2: An SGO must spend not less than 90% of organizational income on scholarships for eligible students. (T005)",
+      "Fact 3: A qualified contribution is a cash charitable contribution used to fund scholarships for eligible students solely within the State in which the organization is listed. (T006)",
+      "Fact 4: Scholarship priority is first for prior-year recipients, then eligible siblings; earmarking for a particular student is prohibited. (T003, T009)",
+      "Fact 5: The federal credit allowed to any taxpayer shall not exceed $1,700 per taxable year. (T004)",
+      "Fact 6: §25F(h) directs Treasury/IRS to issue enforcement and recordkeeping regulations; the statutory text does not prescribe a numeric audit frequency. (T013)"
+     ],
+     "summary": "- Link to source: https://www.law.cornell.edu/uscode/text/26/25F",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/25F"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Source: Notice 2025-70 (Treasury/IRS)",
+     "facts": [
+      "Fact 1: Treasury anticipates that SGO income for the 90% test may include all organizational income, not only segregated qualified contributions. (T026)",
+      "Fact 2: Notice requests comment on startup-cost treatment and income/expense fluctuations. (T028)",
+      "Fact 3: Notice asks whether the 90% requirement applies on an all-States aggregate basis or State-by-State for multistate organizations. (T029)",
+      "Fact 4: Forthcoming proposed regulations are anticipated to require electronic submission of State elections, lists, and certifications. (T032)"
+     ],
+     "summary": "- Link to source: https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Source: IRS Federal Scholarship Tax Credit page (reviewed July 7, 2026)",
+     "facts": [
+      "Fact 1: Beginning January 1, 2027, individual taxpayers may be able to claim an FSTC for certain cash contributions up to $1,700 to listed SGOs. (T022)",
+      "Fact 2: As of the page's July 6, 2026 snapshot, 29 jurisdictions had made advance elections to participate for 2027 (date-stamped roster; earlier commentary cited 27). (T024)",
+      "Fact 3: A State must participate and submit an SGO list before a taxpayer can donate and claim the credit. (T023)"
+     ],
+     "summary": "- Link to source: https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Source: Treasury preview reporting (June 2026) [gov-preview-nonbinding]",
+     "facts": [
+      "Fact 1: Attributed reporting describes possible per-State §25F accounts for multistate SGOs and contemplated verification channels. (TES001, TES003)",
+      "Fact 2: Attributed reporting describes annual financial and programmatic audits per covered State. (TES002)"
+     ],
+     "summary": "- Link to source: https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit",
+     "links": [
+      "https://www.currentfederaltaxdevelopments.com/blog/2026/6/11/treasury-previews-regulatory-framework-for-new-section-25f-education-freedom-tax-credit"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Source: Chalkbeat (Matt Barnum, June 30, 2026) [estimate]",
+     "facts": [
+      "Fact 1: Sources described AFC staff estimates of $300+ per donor to persuade a taxpayer to donate. (T103)",
+      "Fact 2: AFC spokesperson Brian Jodice declined to confirm the $300+ figure, cited an industry aim of ~$1:$5 (~$340 on a $1,700 gift), and said \"it's too early to pinpoint donor acquisition costs.\" (T104)",
+      "Fact 3: Jim Blew speculated marketing may cost more like $100 per donor. (T105)",
+      "Fact 4: Derrell Bradford stated \"Ten percent is not a lot\" to scale the program quickly. (T107)"
+     ],
+     "summary": "- Link to source: https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs",
+     "links": [
+      "https://chalkbeat.org/2026/06/30/federal-school-choice-tax-credit-has-steep-marketing-costs"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "Source: SupportingAdvancement / Greenfield (1999) and AFP ranges",
+     "facts": [
+      "Fact 1: Direct-mail acquisition is commonly $1.00–$1.50 cost per dollar raised, often exceeding first-year gift value on acquisition. (T245–T247)"
+     ],
+     "summary": "- Link to source: https://supportingadvancement.com/cost_per_dollar_raised",
+     "links": [
+      "https://supportingadvancement.com/cost_per_dollar_raised"
+     ],
+     "subcategory": "",
+     "id": "src-0-5"
+    },
+    {
+     "name": "Source: EFTC practitioner analysis (June 30, 2026) [practitioner-analysis]",
+     "facts": [
+      "Fact 1: EFTC argues the $170 (10%) non-scholarship allowance must jointly cover staff, technology, audits, legal, compliance, verification, and acquisition. (TES004)",
+      "Fact 2: As of early July 2026, no participating State had opened SGO certification; certification awaits end-of-September proposed regulations. (T127)",
+      "Fact 3: EFTC's $24 billion nationwide participation figure is an attributed estimate without a linked primary administration projection. (TES007)"
+     ],
+     "summary": "- Link to source: https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026",
+     "links": [
+      "https://eftccredit.com/news/25f-sgo-marketing-cost-10-percent-cap-june-2026"
+     ],
+     "subcategory": "",
+     "id": "src-0-6"
+    },
+    {
+     "name": "Source: Federal Student Aid workflow (analogue)",
+     "facts": [
+      "Fact 1: Application errors are addressed through verification and correction processes distinct from initial matching. (T143)",
+      "Fact 2: Financial-aid offices authorize disbursements through need analysis and packaging after eligibility steps. (T144)"
+     ],
+     "summary": "- Link to source: https://fsapartners.ed.gov/financial-aid-delivery/application-and-verification",
+     "links": [
+      "https://fsapartners.ed.gov/financial-aid-delivery/application-and-verification"
+     ],
+     "subcategory": "",
+     "id": "src-0-7"
+    },
+    {
+     "name": "Source: Florida Auditor General Report 2025-185 [adjacent-analogue-not-§25F-authority]",
+     "facts": [
+      "Fact 1: Step Up did not timely process tuition and transportation payments; tested tuition delays reached 15–35 days; transportation payments reached 76–80 days. (T226–T229)",
+      "Fact 2: Management attributed delays to manual ACH entry and insufficient server processing power—implementation failure, not rail-intrinsic slowness. (T228)",
+      "Fact 3: Eight of 69 tested reimbursements paid 62–138 days after request (average 90 days) vs a 60-day handbook standard. (T230)",
+      "Fact 4: Step Up processed new and renewal applications concurrently on first-come basis despite renewal-priority requirement. (T232)",
+      "Fact 5: July 2023–March 2024 FTC contributions totaled $569 million while payment controls degraded. (T233)"
+     ],
+     "summary": "- Link to source: https://flauditor.gov/pages/pdf_files/2025-185.pdf",
+     "links": [
+      "https://flauditor.gov/pages/pdf_files/2025-185.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-8"
+    },
+    {
+     "name": "Source: Arizona ESA audit reporting [adjacent-analogue-not-§25F-authority]",
+     "facts": [
+      "Fact 1: Broad auto-processing with collapsed review coverage allowed documentation and other issues to pass in sampled cases. (T191–T194)"
+     ],
+     "summary": "- Link to source: https://phoenixnewtimes.com/news/arizona-esa-program-audit-most-alarming-findings-40666615",
+     "links": [
+      "https://phoenixnewtimes.com/news/arizona-esa-program-audit-most-alarming-findings-40666615"
+     ],
+     "subcategory": "",
+     "id": "src-0-9"
+    },
+    {
+     "name": "Source: INFORMS / queueing theory",
+     "facts": [
+      "Fact 1: Little's Law relates queue size to arrival rate and time in system; admission-control research can reduce admissions as queues lengthen. (T171–T174)"
+     ],
+     "summary": "- Link to source: https://informs.org/explore/history-of-o.r.-excellence/o.r.-methodologies/queueing-models",
+     "links": [
+      "https://informs.org/explore/history-of-o.r.-excellence/o.r.-methodologies/queueing-models"
+     ],
+     "subcategory": "",
+     "id": "src-0-10"
+    },
+    {
+     "name": "Source: GAO Green Book and COSO",
+     "facts": [
+      "Fact 1: Internal control serves operations, reporting, and compliance simultaneously. (T041–T043, T113–T114)"
+     ],
+     "summary": "- Link to source: https://www.gao.gov/greenbook · https://coso.org/guidance-on-ic",
+     "links": [
+      "https://www.gao.gov/greenbook",
+      "https://coso.org/guidance-on-ic"
+     ],
+     "subcategory": "",
+     "id": "src-0-11"
+    },
+    {
+     "name": "Source: Stripe US pricing and bank debits",
+     "facts": [
+      "Fact 1: Domestic cards: 2.9% + 30¢ per successful transaction. (T243)",
+      "Fact 2: ACH Direct Debit: 0.8% capped at $5, plus optional $1.50 verification; default 4 business days confirmation/settlement for ACH Direct Debit. (T244)"
+     ],
+     "summary": "- Link to source: https://stripe.com/us/pricing · https://stripe.com/payments/us-bank-debits",
+     "links": [
+      "https://stripe.com/us/pricing",
+      "https://stripe.com/payments/us-bank-debits"
+     ],
+     "subcategory": "",
+     "id": "src-0-12"
+    },
+    {
+     "name": "Source: Givebutter pricing and payment processing",
+     "facts": [
+      "Fact 1: 0% platform fee with tips enabled; 3% platform fee if tips disabled; payouts 2–3 business days. (T153–T154, T147–T149)"
+     ],
+     "summary": "- Link to source: https://givebutter.com/pricing · https://givebutter.com/nonprofit-payment-processing",
+     "links": [
+      "https://givebutter.com/pricing",
+      "https://givebutter.com/nonprofit-payment-processing"
+     ],
+     "subcategory": "",
+     "id": "src-0-13"
+    },
+    {
+     "name": "Source: IRS Pub. 4221-PC",
+     "facts": [
+      "Fact 1: Organizations must document receipts and expenditures; grants to individuals require case histories. (T035–T037)"
+     ],
+     "summary": "- Link to source: https://www.irs.gov/pub/irs-pdf/p4221pc.pdf",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/p4221pc.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-14"
+    },
+    {
+     "name": "Source: Propel Nonprofits / nonprofit financials guidance",
+     "facts": [
+      "Fact 1: Restricted contributions are not available for general operations; undivided reporting can inflate apparent surplus. (T188–T190, T213–T215)"
+     ],
+     "summary": "- Link to source: https://propelnonprofits.org/resources/managing-restricted-funds",
+     "links": [
+      "https://propelnonprofits.org/resources/managing-restricted-funds"
+     ],
+     "subcategory": "",
+     "id": "src-0-15"
+    },
+    {
+     "name": "Source: State-program audited financials [adjacent-analogue-not-§25F-authority]",
+     "facts": [
+      "Fact 1: Georgia GOAL audited statements show scholarship obligations distinct from operating expense lines under a statutory cap context. (T163–T166)",
+      "Fact 2: Florida Step Up allocated $53.5 million administrative costs tested against a 3% cap—Florida-specific analogue. (T235)"
+     ],
+     "summary": "- Link to source: https://goalscholarship.org/doclib/20260518_2025goalauditedfinancials.pdf · https://flauditor.gov/pages/pdf_files/2025-185.pdf",
+     "links": [
+      "https://goalscholarship.org/doclib/20260518_2025goalauditedfinancials.pdf",
+      "https://flauditor.gov/pages/pdf_files/2025-185.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-16"
+    },
+    {
+     "name": "Source: Blackbaud CSRconnect data feeds",
+     "facts": [
+      "Fact 1: Recurring bulk files generate nightly; failed transmissions are not retried—the next file contains data since the last successful feed. (T251)",
+      "Fact 2: SFTP activation can take up to four weeks; PGP encryption required for sensitive feeds. (T252)"
+     ],
+     "summary": "- Link to source: https://yourcause.com/products/csrconnect · https://webfiles-sc1.blackbaud.com/files/support/helpfiles/grantsconnect/content/gc-data-feeds.html",
+     "links": [
+      "https://yourcause.com/products/csrconnect",
+      "https://webfiles-sc1.blackbaud.com/files/support/helpfiles/grantsconnect/content/gc-data-feeds.html"
+     ],
+     "subcategory": "",
+     "id": "src-0-17"
+    },
+    {
+     "name": "Source: Student First Tech resources [vendor-marketing]",
+     "facts": [
+      "Fact 1: Student First lists siloed donation, student, and disbursement systems as a common SGO challenge—practitioner pain point, not audit proof."
+     ],
+     "summary": "- Link to source: https://www.studentfirsttech.com/resources/top-6-common-challenges-for-sgos",
+     "links": [
+      "https://www.studentfirsttech.com/resources/top-6-common-challenges-for-sgos"
+     ],
+     "subcategory": "",
+     "id": "src-0-18"
+    },
+    {
+     "name": "Source: Demand, backlog, and control-failure analogues",
+     "facts": [
+      "Fact 1: Arizona historical evidence documents waitlists and donation-to-distribution lags in State scholarship programs. (T137–T139)",
+      "Fact 2: Step Up operator press-release throughput claims (2026) are [operator-statement], not independently audited metrics. (T236–T242)"
+     ],
+     "summary": "- Link to source: https://files.eric.ed.gov/fulltext/ED457295.pdf · https://www.stepupforstudents.org/wp-content/uploads/SFO-Renewal-Press-Release.pdf ---",
+     "links": [
+      "https://files.eric.ed.gov/fulltext/ED457295.pdf",
+      "https://www.stepupforstudents.org/wp-content/uploads/SFO-Renewal-Press-Release.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-19"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "The 90% scholarship-spend requirement creates a conditional funding-and-liquidity problem, not a discretionary marketing",
+   "text": "The 90% scholarship-spend requirement creates a conditional funding-and-liquidity problem, not a discretionary marketing wallet—restricted contributions, unresolved income basis, and acquisition-cost scenarios must be mapped before paid acquisition is approved.",
+   "tags": [],
+   "restsOn": "T005, T026–T029, T188–T190, T213–T215, T103–T107, TES004. ### Queueing, pacing, and control gates",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-8",
+    "src-0-10",
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "Donor/contribution queues and applicant/award/payment queues must be modeled separately, then jointly gated; coupling is",
+   "text": "Donor/contribution queues and applicant/award/payment queues must be modeled separately, then jointly gated; coupling is permitted only where observed.",
+   "tags": [],
+   "restsOn": "T171–T174, T143–T146, T001/T006/T007, T035–T037, T226–T231.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-13"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Funds raised is a scale input, but control health is the necessary companion gate—never the sole gate.",
+   "text": "Funds raised is a scale input, but control health is the necessary companion gate—never the sole gate.",
+   "tags": [],
+   "restsOn": "T041–T043, T113–T114, T226–T231, T191–T195.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-5"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Renewal and sibling priority requires auditable differentiated routing, whether implemented as a priority queue or a pri",
+   "text": "Renewal and sibling priority requires auditable differentiated routing, whether implemented as a priority queue or a priority-first batch.",
+   "tags": [],
+   "restsOn": "T003/T009, T232, T186. (Statutory insight retained; T3 SPOV failed originality/depth gate.) ### Eligibility, payments, and platform design",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-8"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Automation requires documented review and exception control; the evidence does not select ex-ante risk tiering over ex-p",
+   "text": "Automation requires documented review and exception control; the evidence does not select ex-ante risk tiering over ex-post sampling.",
+   "tags": [],
+   "restsOn": "TES003, T130, T143–T144, T191–T194. (T7 SPOV failed for asserting an unsupported architecture default.)",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-9"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Payment performance is an end-to-end implementation and reconciliation problem, not a rail stereotype.",
+   "text": "Payment performance is an end-to-end implementation and reconciliation problem, not a rail stereotype.",
+   "tags": [],
+   "restsOn": "T243, T244, T147–T158, T228, T226–T230, T035–T037.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-13"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "A shared multistate platform is a conditional control design, not a demonstrated cost saving.",
+   "text": "A shared multistate platform is a conditional control design, not a demonstrated cost saving.",
+   "tags": [],
+   "restsOn": "TES001, T026–T029, T249–T252, T001/T006/T007.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-5"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "\"Verified-and-reconciled redirected dollar\" is a proposed measurement construct, not a live §25F unit economic.",
+   "text": "\"Verified-and-reconciled redirected dollar\" is a proposed measurement construct, not a live §25F unit economic.",
+   "tags": [],
+   "restsOn": "T001/T006/T007, T035–T037, T143–T144, T149/T154. (T5 SPOV failed for retreatable metric without decision constraint beyond T2/T4.) ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-6"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Validated",
+   "assertion": "Before scaling paid acquisition, an SGO must record, per acquisition dollar, whether it is funded from unrestricted sources or the statutory allowance, instrument measured per-channel payback on verified, eligible contributions, and explicitly refuse to plan on ordinary-charity direct-mail CAC or a generic 5:1 ratio as if they transfer to near-dollar-credit donors.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current §25F discourse and fundraising practice that cites $100–$340-per-donor estimates and \"$1 spent → $5 raised\" as transferable planning numbers for near-dollar federal credit donors.",
+   "nonObviousAngle": "",
+   "elaboration": "The near-dollar-for-dollar §25F credit changes donor incentives, settlement paths, and verification burden enough that ordinary-charity direct-mail benchmarks cannot be assumed to hold before comparable cohorts are observed. Chalkbeat reporting (June 30, 2026) circulates $100–$340+ figures and an industry ~$1:$5 framing, but American Federation for Children (AFC) spokesperson Brian Jodice declined to confirm internal $300+ estimates and stated it is \"too early to pinpoint donor acquisition costs\"—these remain estimates, not measured §25F cohort economics. SupportingAdvancement and Association of Fundraising Professionals (AFP) ranges document ordinary-charity direct-mail acquisition commonly at or above first-year gift value; they are analogue benchmarks, not near-dollar §25F donors. The IRS Federal Scholarship Tax Credit page and Notice 2025-70 publish program mechanics and solicit comments on multistate design; neither publishes measured channel CAC, payback, conversion, retention, or verified-eligible-contribution outcomes before launch. As of July 2026, proposed regulations had not issued and no State had opened SGO certification (EFTC practitioner analysis, [practitioner-analysis]). Enacted economics use a cash $1,700 near-dollar credit—not ITEP's March 2025 bill-version securities/stock-shelter model. Pairing restricted-fund governance (which pool may lawfully fund acquisition) with donor-queue instrumentation converts acquisition from a benchmark import into a measured, funding-source-tagged decision variable buildable pre-launch.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Through the first full §25F credit year (2027), no primary authority will publish channel-level CAC or payback for near-dollar-credit donors; operators that plan on imported ordinary-charity ratios will misprice acquisition unless post-launch measurement proves transfer within a predeclared tolerance. Disconfirmer: Post-launch cohort data show near-dollar-credit donors match ordinary-charity benchmark performance by channel within a predeclared tolerance and retained contribution economics cover acquisition plus controls inside the applicable allowance without external subsidy—for that channel only (not retroactive validation of pre-launch import).",
+   "howToResolve": "After launch, measure per-channel CAC and payback on verified eligible contributions by funding source; compare to ordinary-charity direct-mail ranges; read final §25F reporting rules for any simpler planning denominator Treasury defines.",
+   "validation": "Test 1 — PASS (strongest cross-family market-gap; all three cold testers PASS). Test 2 — crux confirmed: ordinary-charity direct-mail CAC/payback is not an established pre-cohort planning input; PASS retreat-resistance and reach (payroll vs direct-mail channels). Test 3 — HOLDS-ESTABLISHED (Step 6b reconfirmed 2026-07-16). Value: [Val 100 | ltv3 use3 nov3 gap3 aud3 dep3] ---",
+   "testing": {
+    "test1": "PASS (strongest cross-family market-gap",
+    "test2": "crux confirmed: ordinary-charity direct-mail CAC/payback is not an established pre-cohort planning input",
+    "test3": "HOLDS-ESTABLISHED (Step 6b reconfirmed 2026-07-16)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Validated",
+   "assertion": "An SGO should stand up separate telemetry for the contribution/donor stream and the applicant/award/payment stream, gate each stream against its own control-health signals, and never use total funds raised (or a single blended dashboard) as proof that it is safe to grow the other stream.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "growth-stage nonprofits and fundraising platforms that headline dollars raised and donor counts as the scale key performance indicator (KPI), assuming downstream service capacity follows automatically.",
+   "nonObviousAngle": "",
+   "elaboration": "Section 25F imposes distinct operating obligations on the contribution side (cash qualified contributions; separate accounts; no earmarking) and the beneficiary-service side (household-income verification; renewal-then-sibling priority; scholarship spending rules). It does not define donor inflow as proof of applicant, award, or payment timeliness. IRS Publication 4221-PC and exempt-organization recordkeeping guidance require organizations to document receipts and expenditures separately; grants to individuals require case histories covering recipient, purpose, selection method, and relationship to donors or officers—contribution documentation and grant-side control evidence are different record sets, not interchangeable KPIs. The IRS Federal Scholarship Tax Credit page publishes participation mechanics only; it supplies no measured donor→applicant coupling or service-side control metrics. Florida Auditor General Report 2025-185 (an adjacent State-program analogue, not §25F authority) documented Step Up receiving $569 million in Florida Tax Credit contributions during July 2023–March 2024 while audited samples found untimely tuition and transportation payments, 62–138-day reimbursements against a 60-day handbook standard, and information-technology and workload backlogs—large contribution inflow coexisting with degraded payment controls. That pattern supports non-substitutability absent validated coupling; it does not prove universal decoupling or mandate two physical consoles. A dual-queue console with per-stream pause switches, named owners, recovery procedures, and an explicit coupling watch (linking streams only when observed data show stable donor→applicant relationships) is buildable pre-launch without importing any §25F throughput threshold.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Under load, applicant/award/payment control-health metrics will degrade on a schedule decoupled from total funds raised for at least one audited analogue or early §25F operator, so a funds-raised-only gate would keep admitting work after service quality breaks. Disconfirmer: An audited analogue or §25F operator demonstrates stable, validated causal coupling strong enough that a single blended dashboard preserves both contribution controls and service timeliness across volume swings.",
+   "howToResolve": "Post-launch, run separate consoles in parallel and test whether service-quality breaches lead or lag funds-raised milestones; inspect any integrated-queue analogue for the same decoupling pattern.",
+   "validation": "Test 1 — PASS (borderline-to-original; all three PASS). Test 2 — crux confirmed: contribution metrics alone cannot establish service control health without validated coupling; PASS retreat-resistance and reach (donor surge vs applicant spike scenarios). Test 3 — HOLDS-ESTABLISHED (Step 6b reconfirmed 2026-07-16; Treasury June 2026 preview [gov-preview-nonbinding] corroborates distinct donor-side vs beneficiary-side design intent only). Value: [Val 88 | ltv3 use3 nov2 gap2 aud3 dep3] ---",
+   "testing": {
+    "test1": "PASS (borderline-to-original",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED (Step 6b reconfirmed 2026-07-16"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Validated",
+   "assertion": "An SGO should choose and continuously evaluate its payment configuration on reconciled all-in cost, settlement timing, failed/returned-payment handling, manual-touch rate, ledger completeness, dispute evidence, and outage recovery—and should explicitly reject both \"pick the rail with the lowest headline fee\" and \"ACH is slow\" as decision rules.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "payment vendors and buyers who compare advertised per-transaction pricing and misread Florida audit delays as an intrinsic ACH rail defect.",
+   "nonObviousAngle": "",
+   "elaboration": "Vendor pages show materially different economics: Stripe lists domestic cards at 2.9% + 30¢ on its US pricing page, while US bank debits publish 0.8% capped at $5, optional $1.50 verification, and separate confirmation/settlement timelines (for example, four business days for ACH Direct Debit confirmation and settlement vs two business days for Instant Bank Payments). Givebutter adds platform-fee and hold mechanics (0% with tips vs 3% without; 2–3 business-day payouts). Headline rail price therefore differs from end-to-end operating performance. Florida Report 2025-185, Finding 1, shows tuition used ACH electronically via Step Up's EMA platform while transportation was manually processed after email survey approval; management attributed tested tuition delays to \"manual entry of information into the ACH payment system and insufficient server processing power.\" Reimbursement delays were attributed to IT delays and personnel workload backlogs—not to ACH as an intrinsically slow or weakly controlled rail. Charity recordkeeping requires evidence linking receipts to expenditures. A payment reconciliation and recovery scorecard that reconciles processor and bank records to the general ledger and then to the award or case system, scoring each configuration on all-in cost, manual-touch rate, returned-payment handling, and time-to-recover after outage or feed failure, is buildable now against vendor-documented behavior and the organization's own reconciliation mix.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Across an SGO's actual transaction mix, reconciled all-in cost and recovery will reorder payment configurations differently than headline per-transaction fees whenever reconciliation, manual work, or recovery differ materially. Disconfirmer: One configuration simultaneously has the lowest headline fee, the lowest reconciled all-in cost, and equivalent traceability, return handling, and recovery across the operator's real mix—making headline price decision-sufficient for that operator.",
+   "howToResolve": "Run the scorecard on candidate configurations against real volumes and an outage drill; compare to audited analogues' reconciled costs; re-score when transaction mix shifts.",
+   "validation": "Test 1 — PASS (borderline but survives; all three PASS). Test 2 — crux confirmed: headline rail price alone is insufficient when reconciliation, returns, manual work, and recovery differ; PASS retreat-resistance and reach (identical fees, different implementation workflows). Test 3 — HOLDS-ESTABLISHED (Florida delay attributed to implementation, not rail). Value: [Val 86 | ltv3 use3 nov2 gap2 aud3 dep2] ---",
+   "testing": {
+    "test1": "PASS (borderline but survives",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED (Florida delay attributed to implementation, not rail)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Strong",
+   "assertion": "A multistate SGO should require, and test, State-level ledger segregation, contribution-to-receipt traceability, reproducible per-State report extracts, and idempotent feed ingestion with backfill before onboarding each additional State—and should treat any \"one shared platform saves money\" claim as unproven until implementation, support, and recovery costs are observed.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "fundraising, corporate social responsibility (CSR), and grants platforms sold on centralized breadth and implied economies of scale, pitching multistate expansion as \"add a State in the same system.\"",
+   "nonObviousAngle": "",
+   "elaboration": "Enacted §25F requires qualified contributions in separate account(s) used solely within the listed State, but as of July 16, 2026 it does not finalize per-State ledger segregation, aggregate-versus-State-by-State 90% testing, or multistate reporting boundaries. Notice 2025-70 §4.02 explicitly requests comments on whether multistate requirements apply in aggregate or State-by-State and what recordkeeping would let a multistate SGO demonstrate compliance for each State—the State-control premise remains conditional in primary authority. Attributed Treasury-preview reporting ([gov-preview-nonbinding]) describes a multistate SGO appearing on multiple State lists if it maintains a separate §25F account per State, but that is design intent, not final rule. Blackbaud CSRconnect data-feed documentation (vendor primary, not §25F law) states nightly bulk files with no automatic retry after failure—the next day's file contains data since the last successful feed—and SFTP activation can take up to four weeks with PGP required for sensitive feeds. These facts support a conditional control-design inference: expansion before tested partition plus recovery drill is epistemically weak if final rules require State-level boundaries; they do not prove every shared platform fails, mandate separate instances, or establish net savings. A State-onboarding readiness gate—State-partitioned ledger, reproducible per-State report extract, and idempotent-ingestion/backfill drill simulating a failed recurring feed—must pass before a State is added.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "If final rules require State-level account or reporting boundaries, at least one multistate operator that skipped a segregation-and-backfill drill before expansion will fail to reproduce complete per-State records after a recurring-feed outage plus jurisdiction-specific correction. Disconfirmer: Final rules permit aggregate multistate treatment or a shared platform demonstrates complete, recoverable per-State reporting without separate instances or unpriced remediation in a documented drill.",
+   "howToResolve": "Read final aggregate-versus-State-by-State rule; run segregation plus failed-feed recovery drill on candidate platforms; price remediation before signing multistate contracts.",
+   "validation": "Test 1 — PASS (borderline-to-original; all three PASS). Test 2 — conditional crux confirmed; PASS retreat-resistance (permits passing shared platform) and reach (single-jurisdiction correction after outage). Test 3 — HOLDS-PENDING (vendor recovery documented; State-boundary premise unsettled in enacted §25F). Value: [Val 76 | ltv2 use3 nov2 gap2 aud2 dep3] ---",
+   "testing": {
+    "test1": "PASS (borderline-to-original",
+    "test2": "",
+    "test3": "HOLDS-PENDING (vendor recovery documented"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Sherrill F. Norman, CPA (Florida Auditor General)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Value",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Matt Barnum (Chalkbeat)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Ashling Preston (American Federation for Children)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Linda Green (Columbia / queueing research)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Jacqueline M. Nowicki (U.S. Government Accountability Office)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Lindsey Perry (Arizona Auditor General)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "Scholarship Granting Organization operators and growth leaders planning §25F mass-market acquisition: executive teams, finance and compliance officers, scholarship operations managers, and technology vendors serving SGOs. Secondary users: funders evaluating whether external subsidy is required for marketing within the 10% admin cap, and parent-run architects setting capacity gates before scaling distribution.",
+ "map": [
+  {
+   "component": "Questions",
+   "detail": "What spending, scholarship, and governance rules bound SGO operations under §25F? What is not proved by the 90% rule alone?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Nonprofit law, restricted-fund accounting, public finance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "State SGO oversight, audit standards for nonprofits."
+  },
+  {
+   "component": "Questions",
+   "detail": "What CAC, conversion, and payback look like for mass-market individual donors? When must marketing be externally funded?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Customer acquisition cost analysis, nonprofit fundraising economics, unit economics."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Tax-credit marketing precedents, paid-media efficiency, referral loops."
+  },
+  {
+   "component": "Questions",
+   "detail": "How do application volume, income verification, prioritization rules, and school payments translate into processing load?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Scholarship administration, casework operations, education finance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Financial aid verification, public-benefit eligibility systems."
+  },
+  {
+   "component": "Questions",
+   "detail": "What staffing and SLA design prevents backlogs as donor counts rise? Where are the binding bottlenecks?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Operations research, queueing theory, service design."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Claims processing, disaster-relief disbursement, call-center workforce planning."
+  },
+  {
+   "component": "Questions",
+   "detail": "What systems are required for donor onboarding, receipts, scholarship workflow, and audit trails? How do payment fees scale?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Nonprofit technology, payments economics, systems implementation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Fundraising platform TCO, identity verification vendors."
+  },
+  {
+   "component": "Questions",
+   "detail": "What controls break under volume? How do audits, no-earmark rules, and income verification scale?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Internal controls, nonprofit compliance, risk management."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Fraud analytics, whistleblower patterns, regulatory examination."
+  },
+  {
+   "component": "Questions",
+   "detail": "What can existing state tax-credit scholarship programs teach about scale—and what differs for federal individual donors?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Program evaluation, comparative policy implementation."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Corporate-credit donor models vs retail taxpayer campaigns."
+  },
+  {
+   "component": "Questions",
+   "detail": "When is separate fundraising for marketing lawful and necessary? What runway and reserve policies are prudent?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Nonprofit finance, managerial accounting, capital planning."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Growth-stage nonprofit board governance."
+  },
+  {
+   "component": "Questions",
+   "detail": "What is the correct denominator for program efficiency—eligible, reached, or verified claimants?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Program evaluation, managerial accounting, causal measurement."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Social-impact bond metrics, funnel instrumentation."
+  },
+  {
+   "component": "Questions",
+   "detail": "At what donor inflow should acquisition pause? What failure modes appear first—scholarship backlog, receipt errors, or compliance breakdown?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Capacity planning, incident response, pre-mortem analysis."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Safety engineering, staged rollouts, kill-switch design."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: 26 U.S.C. § 25F (Cornell LII)",
+    "category": "Knowledge Tree",
+    "factCount": 6
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Notice 2025-70 (Treasury/IRS)",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: IRS Federal Scholarship Tax Credit page (reviewed July 7, 2026)",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Treasury preview reporting (June 2026) [gov-preview-nonbinding]",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Chalkbeat (Matt Barnum, June 30, 2026) [estimate]",
+    "category": "Knowledge Tree",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: SupportingAdvancement / Greenfield (1999) and AFP ranges",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: EFTC practitioner analysis (June 30, 2026) [practitioner-analysis]",
+    "category": "Knowledge Tree",
+    "factCount": 3
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Federal Student Aid workflow (analogue)",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-8",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Florida Auditor General Report 2025-185 [adjacent-analogue-not-§25F-authority]",
+    "category": "Knowledge Tree",
+    "factCount": 5
+   },
+   {
+    "id": "src-0-9",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Arizona ESA audit reporting [adjacent-analogue-not-§25F-authority]",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-10",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: INFORMS / queueing theory",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-11",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: GAO Green Book and COSO",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-12",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Stripe US pricing and bank debits",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-13",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Givebutter pricing and payment processing",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-14",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: IRS Pub. 4221-PC",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-15",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Propel Nonprofits / nonprofit financials guidance",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-16",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: State-program audited financials [adjacent-analogue-not-§25F-authority]",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-17",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Blackbaud CSRconnect data feeds",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-18",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Student First Tech resources [vendor-marketing]",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-19",
+    "type": "source",
+    "tier": 1,
+    "label": "Source: Demand, backlog, and control-failure analogues",
+    "category": "Knowledge Tree",
+    "factCount": 2
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "The 90% scholarship-spend requirement creates a conditional funding-and-liquidity problem, not a discretionary marketing",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "Donor/contribution queues and applicant/award/payment queues must be modeled separately, then jointly gated; coupling is",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Funds raised is a scale input, but control health is the necessary companion gate—never the sole gate.",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Renewal and sibling priority requires auditable differentiated routing, whether implemented as a priority queue or a pri",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Automation requires documented review and exception control; the evidence does not select ex-ante risk tiering over ex-p",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Payment performance is an end-to-end implementation and reconciliation problem, not a rail stereotype.",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "A shared multistate platform is a conditional control design, not a demonstrated cost saving.",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Verified-and-reconciled redirected dollar\" is a proposed measurement construct, not a live §25F unit economic.",
+    "num": 8
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "Before scaling paid acquisition, an SGO must record, per acquisition dollar, whether it is",
+    "num": 8,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "An SGO should stand up separate telemetry for the contribution/donor stream and the applic",
+    "num": 2,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "An SGO should choose and continuously evaluate its payment configuration on reconciled all",
+    "num": 4,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "A multistate SGO should require, and test, State-level ledger segregation, contribution-to",
+    "num": 6,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "ECCA SGO Throughput Economics"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-8",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-10",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-13",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-8",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-9",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-13",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-5",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-6",
+    "to": "i8"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s8"
+   },
+   {
+    "from": "i2",
+    "to": "s8"
+   },
+   {
+    "from": "i8",
+    "to": "s8"
+   },
+   {
+    "from": "i7",
+    "to": "s8"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "i3",
+    "to": "s2"
+   },
+   {
+    "from": "i5",
+    "to": "s2"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s4"
+   },
+   {
+    "from": "i2",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s6"
+   },
+   {
+    "from": "i1",
+    "to": "s6"
+   },
+   {
+    "from": "i5",
+    "to": "s6"
+   },
+   {
+    "from": "i4",
+    "to": "s6"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 20,
+  "facts": 45,
+  "insights": 8,
+  "spovs": 4,
+  "experts": 7,
+  "tiers": {
+   "Validated": 3,
+   "Strong": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "ecca-universal-tax-redirection",
+  "title": "ECCA Universal Tax Redirection"
+ }
+}

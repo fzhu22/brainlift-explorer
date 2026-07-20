@@ -1,0 +1,1213 @@
+{
+ "slug": "mcat-anki-contrarian-bets",
+ "folder": "mcat-anki-contrarian-bets",
+ "title": "Contrarian & Outside-the-Frame Bets for an MCAT Study App Built on Anki — Strategy, Adherence, AI, Pedagogy, and the Whole Student",
+ "headline": "Presentation → candidate map: 1←#3 · 2←#5 · 3←#1 · 4←#4 · 5←#9 · 6←#2 · 7←#6 · 8←#8 · 9←#7.",
+ "owners": "Autonomous multi-agent BrainLift system. Built by a heterogeneous, cross-family panel run in isolation: - 6 cross-family researchers — researcher-foundations (base disciplines: transfer, coaching, habit/behavioral-econ, sleep, OSS/network economics), researcher-advocate (evidence FOR), researcher-adversary (evidence AGAINST / failure modes), researcher-cartographer (landscape, base rates, market structure), researcher-frontier (competitors / business models / practitioner stances), researcher-edge (bleeding-edge preprints + 2025–26 product launches). - citation-checker, synthesizer, 2 domain-e",
+ "purpose": {
+  "northStar": "For a desktop + mobile MCAT study app built on Anki, surface the spiky, defensible bets from OUTSIDE the learning-science / honest-measurement frame — the strategy & distribution, behavioral-adherence, contrarian-pedagogy, AI-tutor-native, and whole-student (physiology / time / economics) lenses — including the places these directly contradict the two prior runs (their \"ban streaks,\" \"AI only for severe-test generation,\" \"fork Anki,\" transfer-engineering, and three-score architecture). The deliverable is not a single answer but a depth-gated menu of candidate-valid contrarian BETS a human should test.",
+  "inScope": [
+   "Strategy / distribution / open-source & platform economics of building on Anki + the AnKing/AnkiHub graph.",
+   "Behavioral adherence & motivation (and whether adherence is even the binding constraint for this cohort).",
+   "Contrarian pedagogy (teach-to-the-test, transfer skepticism, calibrated-attempt vs card-volume steering).",
+   "AI-tutor architecture (Socratic / post-commitment vs answer-vending; AI-native vs retrieval-first).",
+   "Whole-student physiology & time (sleep/circadian as a scheduling input).",
+   "Explicitly: the points where the evidence supports contradicting Runs A and B."
+  ],
+  "outOfScope": [
+   "Re-deriving Runs A/B's themes (three-score Memory/Performance/Readiness split, calibration/Brier, disconfirmer-miss routing, deep-structure sort gate, etc.) — except where contradicted.",
+   "Proving any SPOV true — these are bets to test, not settled findings (see ceiling note).",
+   "Ingesting, modeling, or mimicking AAMC secure exam content (a hard legal wall, respected throughout).",
+   "Vendor self-reported score jumps as evidence of efficacy."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "A — MCAT outcome evidence & the Anki transfer gap",
+   "sources": [
+    {
+     "name": "Rowe et al. 2025 (Research Square preprint)",
+     "facts": [
+      "DOK 2 — Summary: The only MCAT-specific Anki study is a null in a narrow band — an evidence GAP, not proof Anki fails to help the MCAT. Perceived benefit ≠ measured benefit."
+     ],
+     "summary": "- Link to source: https://doi.org/10.21203/rs.3.rs-6615175/v1",
+     "links": [
+      "https://doi.org/10.21203/rs.3.rs-6615175/v1"
+     ],
+     "subcategory": "Subcategory: Anki ↔ exam-score evidence",
+     "id": "src-0-0"
+    },
+    {
+     "name": "Lu et al. 2021; Frappa et al. 2026; Wothe 2023; Gilbert 2023",
+     "facts": [
+      "DOK 2 — Summary: Anki's positive causal evidence is USMLE-specific (a recall-heavy exam); whether it transfers to the MCAT's passage/reasoning construct and ~3.8-month window is unproven (FOR↔AGAINST conflict #1: a GAP, not a contradiction)."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1007/s40670-021-01386-9",
+     "links": [
+      "https://doi.org/10.1007/s40670-021-01386-9"
+     ],
+     "subcategory": "Subcategory: Anki ↔ exam-score evidence",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Chen & Corridon 2020 (JMECD)",
+     "facts": [
+      "DOK 2 — Summary: Practice performance predicts; practice volume does not — the empirical basis for steering by calibrated attempts, weighed against the small pilot n."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1177/2382120520981979",
+     "links": [
+      "https://doi.org/10.1177/2382120520981979"
+     ],
+     "subcategory": "Subcategory: Practice performance vs volume",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Subcategory: Practice performance vs volume",
+     "facts": [
+      "DOK 2 — Summary: What high scorers do most distinctively is practice-exam behavior > flashcards — supporting calibrated-attempt steering over card volume."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1080/10401334.2025.2492620",
+     "links": [
+      "https://doi.org/10.1080/10401334.2025.2492620"
+     ],
+     "subcategory": "Subcategory: Practice performance vs volume",
+     "id": "src-0-3"
+    }
+   ]
+  },
+  {
+   "name": "B — AI tutoring is design-dependent (sign flips on guardrails)",
+   "sources": [
+    {
+     "name": "Bastani et al. 2025 (PNAS)",
+     "facts": [
+      "DOK 2 — Summary: The same technology helps (guarded) and harms (answer-vending) in one RCT → design is the moderator, not AI presence (FOR↔AGAINST conflict #2)."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1073/pnas.2422633122",
+     "links": [
+      "https://doi.org/10.1073/pnas.2422633122"
+     ],
+     "subcategory": "Subcategory: Harm (unguarded)",
+     "id": "src-1-0"
+    },
+    {
+     "name": "Liu et al. 2026 (arXiv); Kosmyna et al. 2025 (arXiv) + Stanković critique",
+     "facts": [
+      "DOK 2 — Summary: Bleeding-edge signal converges with Bastani: unguarded AI erodes the unassisted performance the MCAT scores."
+     ],
+     "summary": "- Link to source: arXiv 2604.04721 (Liu); arXiv 2506.08872 (Kosmyna)",
+     "links": [],
+     "subcategory": "Subcategory: Harm (unguarded)",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Subcategory: Help (guarded)",
+     "facts": [
+      "DOK 2 — Summary: Well-designed (Socratic, guardrailed) AI can match human tutoring — but the 32% QC tax means guardrails leak, so the bar is \"designed to resist,\" not \"incapable.\""
+     ],
+     "summary": "- Link to source: https://doi.org/10.1038/s41598-025-97652-6 (Kestin); https://doi.org/10.1371/journal.pone.0304013 (Pardos & Bhandari); https://doi.org/10.1080/00461520.2011.611369 (VanLehn); arXiv 2512.23633 (Eedi/LearnLM)",
+     "links": [
+      "https://doi.org/10.1038/s41598-025-97652-6",
+      "https://doi.org/10.1371/journal.pone.0304013",
+      "https://doi.org/10.1080/00461520.2011.611369"
+     ],
+     "subcategory": "Subcategory: Help (guarded)",
+     "id": "src-1-2"
+    },
+    {
+     "name": "Thoeni 2025; Franco, Irmert & Isaksson 2026; Artsi et al. 2024 (BMC Med Educ)",
+     "facts": [
+      "DOK 2 — Summary: AI tutoring is genuinely split; AI item generation is acceptable in formative, open-resource settings but not validated for high-stakes/closed-book — reinforcing \"AI as bounded complement,\" never the proprietary content moat."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1186/s12909-024-05239-y (Artsi et al.)",
+     "links": [
+      "https://doi.org/10.1186/s12909-024-05239-y"
+     ],
+     "subcategory": "Subcategory: Nulls & AI item-generation quality",
+     "id": "src-1-3"
+    }
+   ]
+  },
+  {
+   "name": "C — Engagement / adherence / motivation tradeoffs",
+   "sources": [
+    {
+     "name": "Subcategory: Dropout & behavior base rates",
+     "facts": [
+      "DOK 2 — Summary: Adherence is a real first-order problem in free-consumer/MOOC populations — but those denominators are mismatched to paying, deadline-driven MCAT users (the basis for the SPOV 4 inversion)."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1126/science.aav7958",
+     "links": [
+      "https://doi.org/10.1126/science.aav7958"
+     ],
+     "subcategory": "Subcategory: Dropout & behavior base rates",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Subcategory: Gamification effects (split by outcome)",
+     "facts": [
+      "DOK 2 — Summary: Different outcomes explain the split — cognitive learning benefits, while intrinsic-motivation/competence is harmed by leaderboards/badges/tangible-competitive mechanics (FOR↔AGAINST conflict #3). The boundary is tangible/competitive/status, not all feedback."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1007/s10648-019-09498-w (Sailer & Homner); https://doi.org/10.1016/j.compedu.2014.08.019 (Hanus & Fox); https://doi.org/10.1007/s11423-023-10337-7 (Li/Hew/Du); https://doi.org/10.1037/0033-2909.125.6.627 (Deci)",
+     "links": [
+      "https://doi.org/10.1007/s10648-019-09498-w",
+      "https://doi.org/10.1016/j.compedu.2014.08.019",
+      "https://doi.org/10.1007/s11423-023-10337-7",
+      "https://doi.org/10.1037/0033-2909.125.6.627"
+     ],
+     "subcategory": "Subcategory: Gamification effects (split by outcome)",
+     "id": "src-2-1"
+    }
+   ]
+  },
+  {
+   "name": "D — Strategy / distribution / moats",
+   "sources": [
+    {
+     "name": "open-spaced-repetition (FSRS); Anki/AnkiHub (Elmes); Jamal et al. 2024; UWorld market evidence; Hilton 2019",
+     "facts": [
+      "DOK 2 — Summary: The scheduler is commoditized and the community graph is the distribution; the durable moat is proprietary exam-shaped content + trust/update-flow, not the engine and not content-in-general. (01b FIX: AnKing surname left unspecified — \"Nick (The AnKing) & Andrew Sanchez (AnkiHub).\")"
+     ],
+     "summary": "- Link to source: https://github.com/open-spaced-repetition/srs-benchmark/pull/290 (FSRS-7); https://forums.ankiweb.net (Elmes→AnkiHub); https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11376538 (Jamal 2024); https://doi.org/10.1007/s11423-019-09700-4 (Hilton 2019)",
+     "links": [
+      "https://github.com/open-spaced-repetition/srs-benchmark/pull/290",
+      "https://forums.ankiweb.net",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11376538",
+      "https://doi.org/10.1007/s11423-019-09700-4"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "Eghbal 2020; competitor teardown (frontier)",
+     "facts": [
+      "DOK 2 — Summary: Building on a community graph inherits quality/liability + sustainability risk; the AI-tutor wave shows adoption ≠ launch. (All vendor score-jumps — Memm +11.6, MyMCAT.ai +11.2, Kaplan +20/24%, Sketchy — quarantined as [self-reported]; \"$20B+/7–8% CAGR\" kept only as [market-estimate] given divergent $10.9B–$142.8B figures.)"
+     ],
+     "summary": "- Link to source: Working in Public (Stripe Press, 2020), https://nadia.xyz",
+     "links": [
+      "https://nadia.xyz"
+     ],
+     "subcategory": "",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "E — Transfer / lever ranking / time-limited prep",
+   "sources": [
+    {
+     "name": "Barnett & Ceci 2002; Detterman & Sternberg 1993; Sala & Gobet 2019; Macnamara et al. 2014",
+     "facts": [
+      "DOK 2 — Summary: At MCAT timescales, far-transfer engineering is a weak bet and raw reps cap out — but this is bounded (spacing/desirable-difficulty cut partly the other way; SPOV 10 was rejected for over-claiming)."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1037/0033-2909.128.4.612 (Barnett & Ceci); https://doi.org/10.1177/0956797614535810 (Macnamara)",
+     "links": [
+      "https://doi.org/10.1037/0033-2909.128.4.612",
+      "https://doi.org/10.1177/0956797614535810"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "Cepeda et al. 2006; Gilraine & Penney 2021; coaching metas (Powers & Rock; Briggs; DerSimonian & Laird); Koretz/Linn",
+     "facts": [
+      "DOK 2 — Summary: Durable learning favors spacing; a dated exam is a different objective where cramming buys small, fading points — so \"teach to the test\" is defensible only as honestly-labeled, small-payoff late extraction."
+     ],
+     "summary": "- Link to source: https://doi.org/10.1037/0033-2909.132.3.354 (Cepeda); https://doi.org/10.26300/94pe-5j18 (Gilraine & Penney; RESt https://doi.org/10.1162/rest_a_01299)",
+     "links": [
+      "https://doi.org/10.1037/0033-2909.132.3.354",
+      "https://doi.org/10.26300/94pe-5j18",
+      "https://doi.org/10.1162/rest_a_01299"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    }
+   ]
+  },
+  {
+   "name": "F — Whole-student physiology & timing",
+   "sources": [
+    {
+     "name": "Giuntella, Saccardo & Sadoff (NBER w32550); Okano 2019; Hu et al. 2020; Zerbini 2017; de Bruijn 2020 — with the small-correlation caveat (Dewald 2010)",
+     "facts": [
+      "DOK 2 — Summary: Sleep is a real causal lever (RCT 0.10–0.11 SD) and spacing is partly sleep-dependent consolidation — defensible enough to be a scheduling input, but with a small-effect caveat and no MCAT-specific or MCAT-point claim yet."
+     ],
+     "summary": "- Link to source: https://www.nber.org/papers/w32550 (Giuntella et al.); https://doi.org/10.1038/s41539-019-0055-z (Okano); https://doi.org/10.1037/bul0000223 (Hu et al.) --- Honest closing summary. This BrainLift is a menu of nine contrarian BETS, not a verdict — and the absence of any Validated or Strong tier is the correct, non-sycophantic result for a deliberately spiky, forward-looking run whose decisive cruxes all resolve at 2027 experiments or market outcomes. Lead the human's testing with the three cleanest bet-to-evidence paths: the sleep lever (turn sleep/circadian into an explicit scheduling primitive), the answer-withholding AI architecture (Socratic, post-commitment, retrieval-first), and the don't-fork strategy (ride FSRS + the open AnKing/AnkiHub graph; make the moat proprietary exam-shaped content + adherence/auto-sequencing). They converge on one buildable program that needs neither AAMC secure content, nor a better-than-FSRS engine, nor an AI-tutor money pit — and that defers engagement mechanics until the cohort's real bottleneck is measured. Every claim here is something a human should run an experiment to settle, not take on faith.",
+     "links": [
+      "https://www.nber.org/papers/w32550",
+      "https://doi.org/10.1038/s41539-019-0055-z",
+      "https://doi.org/10.1037/bul0000223"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Use rare calibrated exam-like attempts as the allocation/steering signal; do NOT let card volume, or a single MCAT-null, stand in for Anki efficacy",
+   "text": "Contradicts: \"Anki-native learning-science features are the main wedge\" + \"card/question-level diagnostics are the optimization unit.\" Rests on: Rowe 2025 MCAT-null is range-restricted/underpowered [preprint — evidence GAP, not disconfirmation]; Anki-positive evidence is USMLE-only (Lu 2021; Frappa 2026; Wothe 2023); Chen & Corridon FL r=0.92 vs #exams r=0.24 ns [n=19 pilot — weak]; AAMC PMQ practice-readiness 86% vs 47% > flashcards 78% vs 52%; Koretz/Linn inflation ~3–5×. Resolved tension: full-lengths are both the best predictor AND a testing-effect learning event, but Goodhart/Campbell ⇒ treat them as rare steering signals, not daily targets.",
+   "tags": [
+    "TESTABLE-HYPOTHESIS"
+   ],
+   "restsOn": "Rowe 2025 MCAT-null is range-restricted/underpowered [preprint — evidence GAP, not disconfirmation]; Anki-positive evidence is USMLE-only (Lu 2021; Frappa 2026; Wothe 2023); Chen & Corridon FL r=0.92 vs #exams r=0.24 ns [n=19 pilot — weak]; AAMC PMQ practice-readiness 86% vs 47% > flashcards 78% vs 52%; Koretz/Linn inflation ~3–5×. Resolved tension: full-lengths are both the best predictor AND a testing-effect learning event, but Goodhart/Campbell ⇒ treat them as rare steering signals, not daily targets.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-2",
+    "src-4-1",
+    "src-0-0",
+    "src-3-0"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "A Socratic AI tutor can be a CORE mode iff it resists PREMATURE answer-vending; post-commitment explanations are allowed and probably necessary",
+   "text": "Contradicts: prior \"AI limited to severe-test generation\" (keeps the anti-crutch concern). Rests on: Bastani 2025 (unguarded −17% unassisted, guardrailed mitigates); Liu 2026 [preprint]; VanLehn 2011 ITS d=0.76; Kestin 2025 d=0.63–1.3; Eedi/LearnLM [preprint]; Pardos & Bhandari ≈human but 32% QC-fail (guardrails LEAK → \"designed to resist,\" not \"architecturally unable\"). Resolved: forbidden = premature answer-vending before a calibrated attempt, not explanation; novices need worked examples / answer-then-fade; QC + source grounding; cannot ingest AAMC items.",
+   "tags": [
+    "TESTABLE-HYPOTHESIS / DESIGN-CONSTRAINT"
+   ],
+   "restsOn": "Bastani 2025 (unguarded −17% unassisted, guardrailed mitigates); Liu 2026 [preprint]; VanLehn 2011 ITS d=0.76; Kestin 2025 d=0.63–1.3; Eedi/LearnLM [preprint]; Pardos & Bhandari ≈human but 32% QC-fail (guardrails LEAK → \"designed to resist,\" not \"architecturally unable\"). Resolved: forbidden = premature answer-vending before a calibrated attempt, not explanation; novices need worked examples / answer-then-fade; QC + source grounding; cannot ingest AAMC items.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-1-2",
+    "src-1-0",
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "For paying, self-selected, deadline-driven MCAT students, adherence may NOT be the binding constraint, so engagement mechanics are a low-priority distraction un",
+   "text": "Contradicts: both the sibling's anti-engagement stance AND the generic \"gamification fixes retention\" strategy. Rests on: MOOC/free-consumer dropout is population-mismatched to paying MCAT users; Sailer & Homner g=.49; Hanus & Fox lower grades; Li/Hew/Du competence g=0.277, CI~0 [null, not \"toxic\"]; Deci 1999. Resolved: never build status/public-ranking/tangible/streak-preservation; allow friction-removing + self-referenced/verbal feedback. (Differentiated from sibling Run-B SPOV 8 by the inversion: adherence may not be binding here.)",
+   "tags": [
+    "TESTABLE-HYPOTHESIS"
+   ],
+   "restsOn": "MOOC/free-consumer dropout is population-mismatched to paying MCAT users; Sailer & Homner g=.49; Hanus & Fox lower grades; Li/Hew/Du competence g=0.277, CI~0 [null, not \"toxic\"]; Deci 1999. Resolved: never build status/public-ranking/tangible/streak-preservation; allow friction-removing + self-referenced/verbal feedback. (Differentiated from sibling Run-B SPOV 8 by the inversion: adherence may not be binding here.)",
+   "spovRefs": [
+    8
+   ],
+   "sourceRefs": [
+    "src-2-1",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "The moat is PROPRIETARY exam-shaped content + distribution/trust/update-flow, NOT spaced repetition and NOT content-in-general",
+   "text": "Contradicts: \"fork Anki / own the two-tier engine.\" Rests on: FSRS free+MIT+default v23.10, FSRS-7 2026; Elmes→AnkiHub flow; Jamal 2024 86.2% [med students, not pre-med]; UWorld proprietary-content value; Hilton 2019 (OER ≈ commercial efficacy ⇒ content-generally isn't the moat). Resolved: ride the AnKing/AnkiHub graph by default; build only the minimum control layer for exam-shaped workflows/guardrails/measurement + legally-licensed/original practice.",
+   "tags": [
+    "STRATEGY/BUILDABILITY"
+   ],
+   "restsOn": "FSRS free+MIT+default v23.10, FSRS-7 2026; Elmes→AnkiHub flow; Jamal 2024 86.2% [med students, not pre-med]; UWorld proprietary-content value; Hilton 2019 (OER ≈ commercial efficacy ⇒ content-generally isn't the moat). Resolved: ride the AnKing/AnkiHub graph by default; build only the minimum control layer for exam-shaped workflows/guardrails/measurement + legally-licensed/original practice.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0",
+    "src-5-0",
+    "src-0-3"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Late-stage \"teach to the test\" is defensible ONLY as small-payoff score extraction + legally-safe strategy work + honest labeling",
+   "text": "Contradicts: the pure desirable-difficulty / durable-learning posture. Rests on: Cepeda 2006 spacing>massing equal time; Gilraine & Penney 2021 (+0.14 SD, ~70% fade, NO SAT/grad effect — [partly disconfirming] → lead with Koretz inflation + coaching 0.1–0.2 SD instead); AAMC litigation over derivative secure-exam content incl. AI/LLM modeling [legal guardrail]. Resolved: safe late mode = pacing/stamina/error-triage/timing + retrieval-cram>reread-cram + scheduling around the student's OWN AAMC FLs; never item-level mimicry or ingestion/modeling of AAMC items.",
+   "tags": [
+    "TESTABLE-HYPOTHESIS / LEGAL-CONSTRAINED"
+   ],
+   "restsOn": "Cepeda 2006 spacing>massing equal time; Gilraine & Penney 2021 (+0.14 SD, ~70% fade, NO SAT/grad effect — [partly disconfirming] → lead with Koretz inflation + coaching 0.1–0.2 SD instead); AAMC litigation over derivative secure-exam content incl. AI/LLM modeling [legal guardrail]. Resolved: safe late mode = pacing/stamina/error-triage/timing + retrieval-cram>reread-cram + scheduling around the student's OWN AAMC FLs; never item-level mimicry or ingestion/modeling of AAMC items.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-1",
+    "src-5-0"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Sleep should VISIBLY change the scheduler, because spacing is partly sleep-dependent consolidation, not a pure memory-decay equation",
+   "text": "Contradicts: \"the app's main knobs are cognitive tasks\" + the prior \"anxiety/wellness don't-build.\" Rests on: NBER w32550 sleep-incentive +0.10–0.11 SD [working paper; grades, not MCAT]; Okano 2019 ~25% variance [correlational]; Hu 2020 TMR g=0.29 [lab mechanism]; Zerbini 2017 chronotype×timing; Cepeda 2006 + Diekelmann & Born (spacing↔sleep consolidation). Resolved: counts ONLY if sleep/chronotype changes visible scheduling (gaps straddle sleep; protect pre-exam sleep); no MCAT-point claim.",
+   "tags": [],
+   "restsOn": "NBER w32550 sleep-incentive +0.10–0.11 SD [working paper; grades, not MCAT]; Okano 2019 ~25% variance [correlational]; Hu 2020 TMR g=0.29 [lab mechanism]; Zerbini 2017 chronotype×timing; Cepeda 2006 + Diekelmann & Born (spacing↔sleep consolidation). Resolved: counts ONLY if sleep/chronotype changes visible scheduling (gaps straddle sleep; protect pre-exam sleep); no MCAT-point claim.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0",
+    "src-4-1"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "\"Fewer learner choices\" is a testable product bet, NOT a proven abandonment mechanism",
+   "text": "Contradicts: feature-rich personalization + exposed routing. Rests on: Bjork/Dunlosky/Kornell (learners self-direct badly — the one solid support); Sheeran & Webb; Lally; Fogg; no verified Anki-abandonment rate [GAP]; edu-app D30 [free-consumer mismatch]; choice-overload [contested/non-replicating]. Resolved: opinionated auto-sequencing sits ON TOP of the open AnKing/AnkiHub graph (not a closed garden); rare attempts steer, daily cards sustain.",
+   "tags": [
+    "TESTABLE BET"
+   ],
+   "restsOn": "Bjork/Dunlosky/Kornell (learners self-direct badly — the one solid support); Sheeran & Webb; Lally; Fogg; no verified Anki-abandonment rate [GAP]; edu-app D30 [free-consumer mismatch]; choice-overload [contested/non-replicating]. Resolved: opinionated auto-sequencing sits ON TOP of the open AnKing/AnkiHub graph (not a closed garden); rare attempts steer, daily cards sustain.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-3-0",
+    "src-5-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Weak",
+   "assertion": "(candidate #3) Sleep and circadian timing should be first-class INPUTS to the review scheduler — review gaps deliberately straddle a sleep period, hard/new material lands at the student's chronotype peak, and the app actively protects pre-exam sleep as an explicit, overridable scheduling decision — because spacing's benefit is partly sleep-dependent consolidation, not a pure memory-decay equation. (This is a causal-lever claim about the schedule itself — NOT a promise of MCAT points.)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The bet is that \"wellness\" copy is the wrong frame: sleep is a scheduling primitive. It contradicts the prior assumption that the app's main knobs are cognitive tasks, and Run B's \"anxiety/wellness = don't-build\" (this is a different, causal lever). Evidence with effect sizes: a sleep-incentive field RCT raised course performance +0.10–0.11 SD ([working paper; grades, not MCAT], Giuntella, Saccardo & Sadoff — NBER w32550); sleep quality/duration/consistency ≈ 25% of grade variance ([correlational/wearable], Okano 2019); TMR meta g=0.29 in NREM2/SWS, not REM/wake ([lab mechanism], Hu 2020); spacing↔sleep consolidation (Cepeda 2006; Diekelmann & Born 2010); chronotype × exam-timing gap ~55th→43rd percentile (Zerbini 2017). Honest caveats (the weak side): broad metas find sleep↔achievement correlations small (Dewald 2010 quality r=0.096, duration r=0.069; a 2025 meta r≈0.13–0.17); sleep-extension trials reliably raise sleep but usually measure sleep, not exam score; the strongest grade effects are in children 7–11 (an adult high-stakes transfer gap); and the MCAT-specific scheduling effect is unproven. Experts: extends Walker / Okano / Diekelmann-Born into a scheduling primitive; in tension with strict Bjork desirable-difficulty (spacing-for-difficulty vs spacing-for-consolidation). - Prediction (or Disconfirmer): In a pre-registered RCT reporting by 2027-09-01, a sleep-straddling / chronotype-aligned / pre-exam-sleep-protecting schedule beats a matched same-content, same-volume control on a calibrated full-length by ≥0.10 SD. A null or ≤0 effect disconfirms the SCHEDULING claim (not merely \"sleep matters\"). - How to resolve it: Run that RCT — manipulate the schedule while holding content and volume fixed (the control must equalize study content). The mechanistic sub-facts (sleep causal on grades; spacing↔sleep consolidation) already hold; only the MCAT-scheduling crux pends. - Validation: Test 1 — GPT 9/10 \"mainstream,\" Claude \"truism\" → both families nod; the spike lives only in operationalizing sleep as an explicit scheduling input. Test 2 — PASS (cleanest causal-lever crux): \"sleep-aware scheduling beats a matched schedule by ≥0.10 SD,\" retreat-resistant (a null kills it), reach passes (consolidation-heavy prep: USMLE, language, music). Test 3 — HOLDS-PENDING (causal grade effect + spacing↔sleep mechanism hold vs primary sources; MCAT-scheduling crux pends the 2027 RCT). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Weak",
+   "assertion": "(candidate #5) A Socratic AI tutor should be a CORE mode — not a banned crutch and not merely a background question-generator — but ONLY if it is architected to refuse premature answer-vending: worked explanations are withheld until the student commits an attempt, and the system is designed to resist (not merely discouraged from) becoming a solution vending machine.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The bet is that the dangerous variable is answer-vending, not AI presence. It contradicts Run B's \"AI restricted to severe-test generation / anti-AI-authoring\" (keeping B's anti-crutch concern, rejecting its ban). Evidence — the sign flips on design within single RCTs: unguarded GPT −17% on the unassisted exam, but a guardrailed GPT-Tutor largely mitigated the harm (Bastani 2025 PNAS); post-removal solve rate 0.57 (AI) vs 0.73 (control), d≈−0.42, with AI users persisting less ([preprint], Liu 2026); ITS d=0.76 ≈ human tutoring (VanLehn 2011); AI tutoring d=0.63→0.73–1.3 vs active class (Kestin 2025); +5.5pp on novel problems, 76.4% drafts approved ([preprint], Eedi/LearnLM). Honest caveats: Pardos & Bhandari 2024 — ChatGPT hints ≈ human-authored, but 32% failed QC → guardrails leak, so the bar is \"designed to resist,\" not \"architecturally incapable\"; genuine nulls exist (Thoeni 2025; Franco-Irmert-Isaksson 2026, N=572 — no overall effect, AI access → fewer practice Qs + delegative use → worse finals + benefits concentrate among the already-advantaged); and it cannot ingest AAMC secure items. Experts: extends VanLehn + Bastani (guardrails are the hinge); disagrees both Run-B anti-AI-authoring AND the unguarded-AI optimists. - Prediction (or Disconfirmer): In an RCT reporting by 2027-09-01, an answer-withholding (post-commitment-explanation) arm matches or beats a no-AI retrieval control on an UNASSISTED full-length, while an always-answer arm underperforms the control. If the withholding arm also underperforms the no-AI control on the unassisted test, \"core mode\" fails. - How to resolve it: A 3-arm RCT (no-AI retrieval / post-commitment AI / always-answer AI), outcome = unassisted full-length. The design-dependent sign-flip mechanism already holds; the architecture-specific crux pends. - Validation: Test 1 — GPT 6/10 dispute, Claude \"truism\" → mixed (the \"Socratic > vending\" framing reads as common sense to one family). Test 2 — PASS (clean sign-flip crux), retreat-resistant, reach passes (USMLE / LSAT-logic / coding-interview prep). Test 3 — HOLDS-PENDING (design-dependent sign flip holds vs primary sources; architecture crux pends). Merge-compatible with SPOV 5 below — two faces of one \"retrieval-spine + bounded Socratic AI\" architecture. ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Weak",
+   "assertion": "(candidate #1) Do NOT fork Anki to beat FSRS or own a custom memory algorithm. Ride the open, MIT-licensed FSRS engine and the AnKing/AnkiHub content graph by default, and build the ONLY proprietary asset as a thin control layer — exam-shaped practice + adherence/sequencing/guardrails/measurement — on top of the commodity engine.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: (Hardened per Test 2 from \"don't fork Anki\" → \"don't fork the memory algorithm; build only the minimum control layer.\") The bet is that the moat is proprietary exam-shaped content + distribution/trust/update-flow, not the scheduler. It contradicts Run B's \"two-tier fork Anki / own the engine.\" Evidence: FSRS is free + MIT, default in Anki since v23.10; FSRS-7 (35-param) merged 2026-03-11 → the algorithm is commoditized (Jarrett Ye / open-spaced-repetition); Damien Elmes transferred Anki ops + OSS stewardship to AnkiHub (Feb 2026) → the community graph is distribution; UWorld's moat is proprietary CONTENT (>90% usage), not its algorithm; Hilton 2019 — open educational resources ≈ commercial efficacy (g=0.01 ns, N=100,012) ⇒ content-in-general isn't a moat, only exam-shaped/proprietary content + distribution is. Honest caveats: a commodity engine doesn't hand you customers — the thin layer must be genuinely valuable; community content carries quality/liability exposure (errors; AnkiHub runs ~8,000+ note-corrections/mo). Experts: agrees Spolsky (\"commoditize your complement\"), Tirole/Klemperer (platform / switching-cost economics); disagrees the \"fork the engine\" school. - Prediction (or Disconfirmer): By 2027-09-01, no from-scratch MCAT app whose headline differentiator is a custom scheduler shows an independently-measured ≥5% retention/accuracy edge over stock Anki + FSRS-7 on equal content. (Non-retreatable: a measured ≥5% engine edge disconfirms.) - How to resolve it: Market + head-to-head measurement (independent retention/accuracy test, equal content: custom-scheduler app vs stock Anki+FSRS-7). Sub-facts (FSRS free/MIT/default; Elmes→AnkiHub) already HOLD. - Validation: Test 1 — GPT 8/10 dispute, Claude spiky → PASS (both families). Test 2 — WEAK → hardened (a real crux existed, but \"don't fork Anki\" was too broad/retreatable; hardened to \"don't fork the memory algorithm; build the minimum control layer\"); reach: any credentialing-exam app on a commodity SRS. Test 3 — HOLDS-PENDING (engine-commoditization sub-facts established; the \"no ≥5% edge\" market crux pends 2027). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Weak",
+   "assertion": "(candidate #4) For paying, self-selected, deadline-driven MCAT students, adherence is probably NOT the binding constraint — so do NOT prioritize streaks/points/competitive gamification until THIS cohort's actual bottleneck is measured; default the budget to comprehension + friction-removal, not engagement mechanics.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: (Hardened per Test 2 → \"don't prioritize streaks until the bottleneck is measured.\") This is an inversion: it contradicts BOTH the sibling/Run-B anti-engagement stance AND the generic \"gamification fixes retention\" orthodoxy — maybe there's no retention problem to fix here. Evidence: the famous dropout numbers are free-consumer/MOOC and population-mismatched to paying MCAT users (edX 52% never enter / 3.13% completion; MOOC median 12.6%; edu-app D30 ≈2–3.6%); gamification competence effect g=0.277 with CI lower bound ≈0 ([null, not \"toxic\"], Li, Hew & Du 2024); tangible/engagement-contingent rewards harm (Deci 1999 −0.28/−0.36/−0.40), positive verbal feedback helps (+0.33); leaderboards+badges → lower grades + motivation (Hanus & Fox 2015). Honest caveats (load-bearing weakness): this rests on an UNVERIFIED gap — there is no verified Anki-abandonment rate; and counter-evidence exists — behavioral engagement is the strongest engagement→achievement predictor in a 2025 meta (Reeve et al., 652 ES), game elements mitigate attrition for low-self-efficacy learners (Schneider 2023), and cognitive-learning gamification is net-positive (Sailer & Homner g=.49). So the inversion is a BET, not a finding. Experts: extends Deci/Ryan (SDT); disagrees gamification orthodoxy and the sibling's engagement-centering. - Prediction (or Disconfirmer): In an RCT on PAYING MCAT students reporting by 2027-09-01, competitive/streak gamification does NOT improve a calibrated full-length by ≥3 percentile points vs an identical-content control, AND exit data ranks comprehension/strategy above consistency as the top barrier. (Disconfirmer: the streak/competitive arm beats control ≥3 pct, or the measured bottleneck IS adherence.) - How to resolve it: Measure the bottleneck first (instrument where paying users actually stall), then run the gamification RCT on the paying cohort. - Validation: Test 1 — GPT 7/10 dispute, Claude spiky → PASS. Test 2 — WEAK (crux rests on the unproven \"not-binding-for-THIS-cohort\" gap → hardened to \"don't prioritize streaks until the bottleneck is measured\"); reach: bar/CPA/NCLEX paid deadline cohorts. Test 3 — HOLDS-PENDING (population-mismatch + reward-harm sub-facts hold; the \"not binding for this cohort\" crux is an open measurement). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Weak",
+   "assertion": "(candidate #9) Reject the \"AI-tutor-native app replaces the flashcard\" thesis. The winning 2026 architecture is retrieval-FIRST — spaced cards + rare calibrated exam-like attempts as the spine — with conversational AI as a bounded complement, because the MCAT scores UNASSISTED performance and leading with a chat tutor degrades exactly that.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The bet is that the flashcard is the spine AI should serve, not a legacy artifact. It contradicts the AI-native maximalist thesis. Evidence: the MCAT is scored closed-book/unassisted; unguarded AI erodes unassisted performance (Bastani −17%; Liu 2026 0.57 vs 0.73, d≈−0.42; Kosmyna cognitive-offloading [preprint, small-n, contested by Stanković]); the retrieval/testing effect is robust (Adesope 2017; Yang 2021 g≈0.50, 222 studies); AI wins only conditional on guardrails (VanLehn, Kestin) and carries a 32% QC tax (Pardos). Honest caveats: this is a market-publication prediction (could flip with better models/guardrails); \"chat-first\" is somewhat wriggly; and AI genuinely helps when guardrailed — hence \"bounded complement,\" not \"ban.\" Experts: extends Bastani; disagrees AI-native maximalists. Merge note: this is SPOV 2 from the other side — retrieval is the spine; Socratic post-commitment AI is the bounded core support. - Prediction (or Disconfirmer): By 2027-09-01, no AI-tutor-native (chat-first, flashcard-demoted) MCAT product publishes an independently-measured UNASSISTED advantage over a retrieval-first app at equal study time. - How to resolve it: Market scan + head-to-head unassisted-outcome measurement. Sub-facts (unassisted-erosion; testing-effect robustness; guardrail-conditional AI) HOLD. - Validation: Test 1 — GPT 9/10 (mildly) dispute, Claude spiky → PASS (mildly on GPT). Test 2 — WEAK (real crux, but \"chat-first\" wriggly + market-publication form → unify with SPOV 2: \"retrieval is the spine, Socratic AI a bounded core support\"); reach: any closed-book exam. Test 3 — HOLDS-PENDING (time-bounded; could flip with better models). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Weak",
+   "assertion": "(candidate #2) Treat the AAMC secure-content IP wall not merely as a limit but as a MOAT to exploit: build the deepest legally-licensed/original exam-shaped bank and schedule around the student's OWN official AAMC full-lengths — because the wall that blocks you blocks every AI-content competitor harder (the cheapest AI-question path is the illegal one).",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The bet inverts a constraint into a barrier-to-entry that favors legally-clean content + own-data players. It contradicts the \"AI commoditizes all practice content\" thesis and extends UWorld's proprietary-content thesis. Evidence: AAMC litigates derivative/AI-modeled secure-exam items (Princeton Review lineage) → no one can legally model real items; the cheapest \"AI-generates-MCAT-practice\" path is the infringing one; UWorld's durable moat is exactly legally-clean proprietary content. Honest caveats (why Weak): the \"moat\" half is unproven (legal/strategy, market-resolved); a legally-clean original bank is expensive and may not match AAMC fidelity; only the legal crux (AAMC enforces) is firmly held. Experts: extends UWorld content-moat reasoning; against AI-content commoditizers. - Prediction (or Disconfirmer): By 2027-09-01, ≥1 \"AI-generates-MCAT-practice\" entrant that models real AAMC items faces legal/takedown action OR pivots, and none ships a legal product that ingests AAMC items. (Disconfirmer: a competitor legally ingests/models AAMC items at scale, unchallenged.) - How to resolve it: Market/legal observation + IP primary sources (AAMC enforcement record). Legal sub-fact HOLDS; \"moat pays off\" crux PENDS the market. - Validation: Test 1 — GPT 8/10 dispute, Claude spiky → PASS. Test 2 — WEAK (legal crux sound; the \"moat\" is the unproven, retreatable part); reach: any aggressive-IP test-maker (NBME, LSAC). Test 3 — HOLDS-PENDING (AAMC-litigates established; moat-payoff pends). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "(candidate #6) Steer WHERE to study next by a handful of rare, calibrated, exam-like attempts — never by card counts or daily-question volume. Volume may track effort/work, but allocation decisions (what to stop, cram, sleep on, test next) should be driven only by rare calibrated attempts, kept phase-separated so they never become the daily optimization target.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: (Hardened per Test 2 from \"never by volume\" → \"volume may track work; allocation decisions are driven by rare calibrated attempts.\") It contradicts \"more cards = more ready\" and Run A's card/question-level diagnostics as the optimization unit. Evidence: MCAT full-length performance predicts the real score (median r=0.92; β≈0.74), but amount of practice per se did NOT (r=0.24, ns) (Chen & Corridon 2020) [n=19, single UAE post-bacc, pilot — suggestive, NOT proof]; AAMC PMQ — practice-exam behaviors show the biggest top/bottom gaps (final-readiness FL 86% vs 47%) and exceed flashcards (78% vs 52%) (Swan Sein et al. 2025); Anki↔MCAT efficacy is unproven (Rowe 2025 null is range-restricted/underpowered = a GAP); Goodhart/Campbell + score inflation ~3–5× (Koretz/Linn) ⇒ attempts must stay rare + phase-separated. Honest caveats: the load-bearing predictor rests on an n=19 pilot; \"never by volume\" was retreatable (hardened); over-testing risks rebuilding AAMC/UWorld full-lengths (IP + cost). Experts: extends predictive-validity-of-practice-tests; disagrees Run A's card-level diagnostic lead. - Prediction (or Disconfirmer): In a study reporting by 2027-09-01, allocating study time by periodic calibrated-FL diagnostics beats a card-volume-driven plan (matched total time) on a held-out full-length by ≥0.15 SD. - How to resolve it: Matched-time RCT (calibrated-attempt-steered allocation vs volume-driven); replicate Chen at scale (the n=19 pilot must be confirmed). Sub-facts PARTLY hold (predictive validity strong but small-n). - Validation: Test 1 — GPT 8/10 dispute, Claude spiky → PASS. Test 2 — WEAK (crux ok but leans on n=19 + \"never by volume\" retreatable → hardened); reach: any cumulative high-stakes exam. Test 3 — HOLDS-PENDING (predictive validity established but pilot-scale; allocation crux pends). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Weak",
+   "assertion": "(candidate #8) Take sequencing decisions AWAY from the learner: an opinionated auto-sequencer running ON TOP of the open AnKing/AnkiHub graph (rare attempts steer, daily cards sustain, with a visible \"why this\" + override) beats exposing personalization knobs and visible routing controls.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: The bet is that fewer choices beats more personalization. It contradicts feature-rich personalization + exposed routing. Evidence: learners self-direct badly and judge learning by current fluency (Bjork, Dunlosky & Kornell 2013) — the one solid support; the intention–action gap (intentions → action ~half the time, Sheeran & Webb; habit median 66 days, Lally; Fogg M×A×T). Honest caveats (why Weak / a BET): the central premise (overwhelm/choice drives Anki quitting) is unverified — no Anki-abandonment rate exists (GAP); choice-overload is a famously contested/non-replicating effect (Scheibehenne 2010); expertise-reversal + the bimodal power-user audience cut against removing knobs. So it's a testable bet grounded only on Bjork/Dunlosky, not a proven mechanism. Experts: extends Bjork/Dunlosky/Kornell; disagrees personalization orthodoxy. - Prediction (or Disconfirmer): An auto-sequencer is buildable on the open graph by 2026-12-31; in an RCT reporting by 2027-09-01 it beats a self-routed/knob-exposed control (same content + time) on a calibrated FL by ≥0.10 SD AND yields higher completion. - How to resolve it: Build it on the AnKing/AnkiHub graph; RCT auto-sequenced vs self-routed; separately measure the abandonment mechanism (close the GAP). - Validation: Test 1 — GPT 7/10 dispute, Claude spiky → PASS. Test 2 — WEAK (choice-overload contested + abandonment GAP); reach: weak-metacognition self-study (language, coding). Test 3 — HOLDS-PENDING (self-direction-failure holds; abandonment mechanism + RCT pend). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": [
+    3
+   ]
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "(candidate #7) \"Teaching to the test\" is legitimate but ONLY as a small-payoff, honestly-labeled, legally-walled, late-stage score-EXTRACTION mode — pacing, stamina, error-triage, timing on your OWN/licensed materials — never item-level mimicry or ingestion/modeling of AAMC content. The defining feature is honest phase-labeling: \"this mode extracts points; it does not build durable knowledge.\"",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "- Elaboration: (Hardened per Test 2 → lead with inflation, not Gilraine's +0.14; sharpen the build/no-build threshold.) It contradicts BOTH desirable-difficulty purists AND teach-to-test maximizers. Lead evidence — score inflation / Campbell's law: high-stakes gains run ~3–5× real improvement (Koretz/Linn); coaching effects are small (≈0.1–0.2 SD; ~10–34 SAT-equivalent pts); retrieval-cram > reread-cram at equal time (Cepeda); AAMC IP is a hard legal wall. Honest caveats (partly-disconfirming, surfaced up front): Gilraine & Penney 2021 found a ~2-week cram raised contemporaneous scores +0.14 SD but ~70% faded within a year AND produced no SAT/graduation effect — i.e., the big-payoff version is partly disconfirmed, which is exactly why the bet is \"small-payoff, honestly-labeled\"; and honest-labeling itself partly dodges falsification (a known weakness). Experts: extends Koretz/Linn; disagrees both purist and maximalist camps. - Prediction (or Disconfirmer): By 2027-09-01, a 2–4-week extraction mode adds ≤3–5 scaled points, most NOT persisting to a 3+-month re-test. A >8-point durable gain means the framing is wrong (it's real learning, not extraction); ~0 points means it's not worth building. - How to resolve it: Pre/post + delayed re-test RCT of the extraction mode; primary-source IP check on what is legally buildable. - Validation: Test 1 — GPT 8/10 dispute, Claude \"truism\" → mixed. Test 2 — WEAK (Gilraine's \"no SAT effect\" partly disconfirms a big payoff; honest-labeling dodges falsification → sharpened threshold); reach: any secure-item-IP exam. Test 3 — PARTLY (Gilraine partly disconfirms; inflation + coaching-small + retrieval-cram HOLD). ---",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "",
+   "howToResolve": "",
+   "validation": "",
+   "testing": {
+    "test1": "",
+    "test2": "",
+    "test3": ""
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "For a desktop + mobile MCAT study app built on Anki, what are the spiky, defensible bets from OUTSIDE the learning-science / honest-measurement frame — the strategy & distribution, behavioral-adherence, contrarian-pedagogy, AI-tutor-native, and whole-student (physiology / time / economics) lenses — including the places these CONTRADICT the two prior BrainLifts?",
+ "targetUser": "",
+ "map": [
+  {
+   "component": "Strategy / distribution / economics",
+   "detail": "diffusion of innovations (Rogers); network effects + two-sided content marketplaces (AnkiHub model); open-source economics & commoditize-your-complement; jobs-to-be-done; category design; switching costs; pricing/unit economics of test prep; freemium/loss-leader dynamics; the \"complement to a credential\" market."
+  },
+  {
+   "component": "Behavioral economics / adherence / habit",
+   "detail": "habit formation (Wood; Lally); BJ Fogg behavior model; the intention–action gap; dropout/attrition in ed-tech & MOOCs; streak/loss-aversion mechanics; commitment devices; variable reward; notification/attention design; self-regulated learning failure base rates."
+  },
+  {
+   "component": "Contrarian cognitive science",
+   "detail": "the transfer-skeptic tradition (Detterman & Sternberg \"Transfer on Trial\"; Barnett & Ceci taxonomy); desirable-difficulties skepticism / boundary conditions; coaching & test-prep score-gain effect sizes (Powers & Rock; Briggs); massed vs spaced near a deadline; \"teaching to the test\" / predictive validity of practice tests; deliberate-practice limits (Macnamara meta)."
+  },
+  {
+   "component": "AI",
+   "detail": "tutor-native: intelligent tutoring system effect sizes (VanLehn 2011, ITS ~human tutor); LLM-tutor 2024–2026 results (Khanmigo, LearnLM, Bastani field RCTs both directions); Socratic AI; automatic item generation; personalization/mastery learning (Bloom 2-sigma); AI cost curve."
+  },
+  {
+   "component": "Whole",
+   "detail": "student / physiology / time-economics: sleep & memory consolidation (Walker; targeted memory reactivation); exercise & cognition; circadian timing of study/testing; time-on-task vs yield triage; opportunity cost / coverage economics; burnout & sustainable pace; nutrition/caffeine [lower-evidence]."
+  },
+  {
+   "component": "Market/competitive reality (no product doc → not a forced teardown, but the frontier scout covers it)",
+   "detail": "UWorld, AnKing/AnkiHub, Memm, Blueprint/Cramble, Jack Westin, Sketchy, AI-tutor entrants — how they work, their moats, and where they're weak."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Rowe et al. 2025 (Research Square preprint)",
+    "category": "A — MCAT outcome evidence & the Anki transfer gap",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Lu et al. 2021; Frappa et al. 2026; Wothe 2023; Gilbert 2023",
+    "category": "A — MCAT outcome evidence & the Anki transfer gap",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Chen & Corridon 2020 (JMECD)",
+    "category": "A — MCAT outcome evidence & the Anki transfer gap",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Subcategory: Practice performance vs volume",
+    "category": "A — MCAT outcome evidence & the Anki transfer gap",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Bastani et al. 2025 (PNAS)",
+    "category": "B — AI tutoring is design-dependent (sign flips on guardrails)",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Liu et al. 2026 (arXiv); Kosmyna et al. 2025 (arXiv) + Stanković critique",
+    "category": "B — AI tutoring is design-dependent (sign flips on guardrails)",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Subcategory: Help (guarded)",
+    "category": "B — AI tutoring is design-dependent (sign flips on guardrails)",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Thoeni 2025; Franco, Irmert & Isaksson 2026; Artsi et al. 2024 (BMC Med Educ)",
+    "category": "B — AI tutoring is design-dependent (sign flips on guardrails)",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Subcategory: Dropout & behavior base rates",
+    "category": "C — Engagement / adherence / motivation tradeoffs",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Subcategory: Gamification effects (split by outcome)",
+    "category": "C — Engagement / adherence / motivation tradeoffs",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "open-spaced-repetition (FSRS); Anki/AnkiHub (Elmes); Jamal et al. 2024; UWorld market evidence; Hilton 2019",
+    "category": "D — Strategy / distribution / moats",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Eghbal 2020; competitor teardown (frontier)",
+    "category": "D — Strategy / distribution / moats",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Barnett & Ceci 2002; Detterman & Sternberg 1993; Sala & Gobet 2019; Macnamara et al. 2014",
+    "category": "E — Transfer / lever ranking / time-limited prep",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Cepeda et al. 2006; Gilraine & Penney 2021; coaching metas (Powers & Rock; Briggs; DerSimonian & Laird); Koretz/Linn",
+    "category": "E — Transfer / lever ranking / time-limited prep",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Giuntella, Saccardo & Sadoff (NBER w32550); Okano 2019; Hu et al. 2020; Zerbini 2017; de Bruijn 2020 — with the small-correlation caveat (Dewald 2010)",
+    "category": "F — Whole-student physiology & timing",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Use rare calibrated exam-like attempts as the allocation/steering signal; do NOT let card volume, or a single MCAT-null, stand in for Anki efficacy",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "A Socratic AI tutor can be a CORE mode iff it resists PREMATURE answer-vending; post-commitment explanations are allowed and probably necessary",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "For paying, self-selected, deadline-driven MCAT students, adherence may NOT be the binding constraint, so engagement mechanics are a low-priority distraction un",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "The moat is PROPRIETARY exam-shaped content + distribution/trust/update-flow, NOT spaced repetition and NOT content-in-general",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Late-stage \"teach to the test\" is defensible ONLY as small-payoff score extraction + legally-safe strategy work + honest labeling",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Sleep should VISIBLY change the scheduler, because spacing is partly sleep-dependent consolidation, not a pure memory-decay equation",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Fewer learner choices\" is a testable product bet, NOT a proven abandonment mechanism",
+    "num": 7
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #3) Sleep and circadian timing should be first-class INPUTS to the review sched",
+    "num": 1,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #5) A Socratic AI tutor should be a CORE mode — not a banned crutch and not mer",
+    "num": 2,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #1) Do NOT fork Anki to beat FSRS or own a custom memory algorithm. Ride the op",
+    "num": 3,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #4) For paying, self-selected, deadline-driven MCAT students, adherence is prob",
+    "num": 4,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #9) Reject the \"AI-tutor-native app replaces the flashcard\" thesis. The winning",
+    "num": 5,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #2) Treat the AAMC secure-content IP wall not merely as a limit but as a MOAT t",
+    "num": 6,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #6) Steer WHERE to study next by a handful of rare, calibrated, exam-like attem",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #8) Take sequencing decisions AWAY from the learner: an opinionated auto-sequen",
+    "num": 8,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "(candidate #7) \"Teaching to the test\" is legitimate but ONLY as a small-payoff, honestly-l",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "For a desktop + mobile MCAT study app built on Anki, what are the spiky, defensible bets from OUTSIDE the learning-science / honest-measurement frame — the strategy & distribution, behavioral-adherence, contrarian-pedagogy, AI-tutor-native, and whole-student (physiology / time / economics) lenses — including the places these CONTRADICT the two prior BrainLifts?"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i1"
+   },
+   {
+    "from": "src-1-2",
+    "to": "i2"
+   },
+   {
+    "from": "src-1-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i4"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i5"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i6"
+   },
+   {
+    "from": "src-4-1",
+    "to": "i6"
+   },
+   {
+    "from": "src-3-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i7"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i6",
+    "to": "s1"
+   },
+   {
+    "from": "i5",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s2"
+   },
+   {
+    "from": "i5",
+    "to": "s2"
+   },
+   {
+    "from": "i1",
+    "to": "s2"
+   },
+   {
+    "from": "i4",
+    "to": "s2"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s3"
+   },
+   {
+    "from": "i5",
+    "to": "s3"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "i1",
+    "to": "s3"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "i1",
+    "to": "s4"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i2",
+    "to": "s5"
+   },
+   {
+    "from": "i1",
+    "to": "s5"
+   },
+   {
+    "from": "i7",
+    "to": "s5"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s6"
+   },
+   {
+    "from": "i4",
+    "to": "s6"
+   },
+   {
+    "from": "i1",
+    "to": "s6"
+   },
+   {
+    "from": "i3",
+    "to": "s6"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s7"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "i6",
+    "to": "s7"
+   },
+   {
+    "from": "i7",
+    "to": "s7"
+   },
+   {
+    "from": "i3",
+    "to": "s8"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s9"
+   },
+   {
+    "from": "i1",
+    "to": "s9"
+   },
+   {
+    "from": "i6",
+    "to": "s9"
+   },
+   {
+    "from": "i4",
+    "to": "s9"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 15,
+  "facts": 15,
+  "insights": 7,
+  "spovs": 9,
+  "experts": 0,
+  "tiers": {
+   "Weak": 9
+  }
+ },
+ "children": [],
+ "parent": null
+}

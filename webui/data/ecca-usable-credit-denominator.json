@@ -1,0 +1,1222 @@
+{
+ "slug": "ecca-usable-credit-denominator",
+ "folder": "ecca-usable-credit-denominator",
+ "title": "ECCA Usable-Credit Denominator",
+ "headline": "Model usable §25F bands; never treat liable filers as full $1,700 users.",
+ "owners": "Autonomous multi-agent BrainLift system (researcher-foundations, researcher-advocate, researcher-adversary, researcher-cartographer, researcher-frontier, researcher-edge, citation-checker, synthesizer, spov-generator, skeptic-validator, red-teamer, domain-expert-cogsci, domain-expert-mas, spov-spikiness-testers, editor). Child lineage: Depth 1; parent = ecca-universal-tax-redirection.",
+ "purpose": {
+  "northStar": "This BrainLift answers how many U.S. tax units can use zero, partial ($1–$1,699), or the full $1,700 of Section 25F (Federal Scholarship Tax Credit) after the section 26(a) limitation, the Schedule 3 nonrefundable-credit stack, filing-status treatment, same-gift State-credit offsets, and carryforward mechanics — and what operators, modelers, and product teams must build to size audiences and display net benefit honestly. No citation-gated source publishes a nationwide taxpayer-level distribution of post-stack residual room; every denominator count is modeled, not observed, until microsimulation or post-2027 administrative bins exist. Unresolved-law and data-interface fences (married-filing-jointly cap, alternative minimum tax coordination, State-to-IRS offset reporting) must remain explicit product states, not silent assumptions.",
+  "inScope": [
+   "Tax-unit-level counts and segments of federal liability usable against §25F after other nonrefundable credits.",
+   "Section 26 credit ordering, filing-status differences, and State same-gift offset reduction under §25F(b)(2).",
+   "Carryforward mechanics when current-year residual room is below $1,700.",
+   "Microsimulation methods, uncertainty intervals, and validation where public Statistics of Income (SOI) tables are insufficient.",
+   "Buildable eligibility estimators, audience filters, and benefit-display rules for SGO operators and distribution partners."
+  ],
+  "outOfScope": [
+   "Lawful liquidity or payroll synchronization (parent child ecca-lawful-liquidity-synchronization).",
+   "Intermediary legal recipient models (parent child ecca-intermediary-channel-legality).",
+   "IRS donor-ID and reporting architecture (deferred parent candidate).",
+   "SGO operating throughput and acquisition economics (parent child ecca-sgo-throughput-economics).",
+   "Whether school-choice tax credits are desirable policy."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "1. Statutory usability and credit stack",
+   "sources": [
+    {
+     "name": "26 U.S.C. §25F (Cornell LII) — https://www.law.cornell.edu/uscode/text/26/25F",
+     "facts": [
+      "Fact 1: §25F allows a nonrefundable credit up to $1,700 for qualified cash contributions to listed scholarship-granting organizations in participating States (D002).",
+      "Fact 2: §25F(b)(2) reduces the allowed federal credit by the amount allowed as a State tax credit for the same qualified contribution (D003).",
+      "Fact 3: §25F(f)(1) limits current-year credit to the §26(a) aggregate after named preceding subpart-A credits; excess triggers carryforward (D004).",
+      "Fact 4: Unused credit carries forward up to five succeeding years on a first-in-first-out basis; no carryforward after the fifth year (D005)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.law.cornell.edu/uscode/text/26/25F"
+     ],
+     "subcategory": "§25F and §26 limitation",
+     "id": "src-0-0"
+    },
+    {
+     "name": "26 U.S.C. §26 (Cornell LII) — https://www.law.cornell.edu/uscode/text/26/26",
+     "facts": [
+      "Fact 1: §26(a)(2) folds regular tax and alternative minimum tax into the limitation formula (D009).",
+      "Fact 2: AMT coordination with §25F remains unaddressed in Notice 2025-70 — product must treat AMT detail as unresolved where material (D141)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.law.cornell.edu/uscode/text/26/26",
+      "https://www.law.cornell.edu/uscode/text/26/26"
+     ],
+     "subcategory": "§25F and §26 limitation",
+     "id": "src-0-1"
+    },
+    {
+     "name": "Notice 2025-70 (IRS PDF) — https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+     "facts": [
+      "Fact 1: Notice §2.02 restates credit ordering before §25F (§§21, 22, 24, 25, 25A, 25B, 25C, 25E, 26) (D016).",
+      "Fact 2: Notice §3.06 requests comments on State-provided information for §25F(b)(2) offset compliance — offset data interface unfinished (D017)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+      "https://www.irs.gov/pub/irs-drop/n-25-70.pdf"
+     ],
+     "subcategory": "§25F and §26 limitation",
+     "id": "src-0-2"
+    },
+    {
+     "name": "Schedule 3 (Form 1040) — https://www.irs.gov/pub/irs-pdf/f1040s3.pdf",
+     "facts": [
+      "Fact 1: Schedule 3 aggregates multiple nonrefundable credits whose ordering affects residual liability (D027, D028)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-pdf/f1040s3.pdf",
+      "https://www.irs.gov/pub/irs-pdf/f1040s3.pdf"
+     ],
+     "subcategory": "Return architecture and ordering evidence",
+     "id": "src-0-3"
+    },
+    {
+     "name": "Instructions for Form 8863 — https://www.irs.gov/instructions/i8863",
+     "facts": [
+      "Fact 1: Education-credit limits use Form 1040 line 18 less specified Schedule 3 credits, demonstrating stack-sensitive residual room (D044)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/instructions/i8863",
+      "https://www.irs.gov/instructions/i8863"
+     ],
+     "subcategory": "Return architecture and ordering evidence",
+     "id": "src-0-4"
+    }
+   ]
+  },
+  {
+   "name": "2. Tax-unit residual liability and filing status",
+   "sources": [
+    {
+     "name": "SOI Table 1.1 TY2023 — https://www.irs.gov/pub/irs-soi/23in11si.xls",
+     "facts": [
+      "Fact 1: 160,602,107 total individual returns; 111,545,061 with income tax after credits (D060, D062).",
+      "Fact 2: Average total income tax $19,251 — does not identify sub-$1,700 residual share (D063)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-soi/23in11si.xls",
+      "https://www.irs.gov/pub/irs-soi/23in11si.xls"
+     ],
+     "subcategory": "",
+     "id": "src-1-0"
+    },
+    {
+     "name": "SOI Table 1.2 TY2023 (filing status) — https://www.irs.gov/pub/irs-soi/23in12ms.xls",
+     "facts": [
+      "Fact 1: Returns with tax after credits by status — MFJ+SS 43,450,056; Single 56,392,459; HoH 8,401,698; MFS 3,300,850 (D067–D070)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/pub/irs-soi/23in12ms.xls",
+      "https://www.irs.gov/pub/irs-soi/23in12ms.xls"
+     ],
+     "subcategory": "",
+     "id": "src-1-1"
+    },
+    {
+     "name": "Instructions for Form 1040 — https://www.irs.gov/instructions/i1040gi",
+     "facts": [
+      "Fact 1: Filing status changes tax, deductions, and credit access (D031, D034).",
+      "Fact 2: Joint returns compute tax on aggregate income with joint-and-several liability; MFS returns report separately with credit restrictions (D032, D033, D040, D043)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/instructions/i1040gi",
+      "https://www.irs.gov/instructions/i1040gi"
+     ],
+     "subcategory": "",
+     "id": "src-1-2"
+    },
+    {
+     "name": "§25F(b)(1) + practitioner conflict — primary statute vs. [practitioner-opinion]",
+     "facts": [
+      "Fact 1: MFJ $1,700 vs. $3,400 cap unresolved — statute silent; IRS FSTC page shows only $1,700 (DP040); competing practitioner reads (D134, D137, D142)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "",
+     "id": "src-1-3"
+    }
+   ]
+  },
+  {
+   "name": "3. State participation and same-gift offsets",
+   "sources": [
+    {
+     "name": "IRS Federal Scholarship Tax Credit page — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+     "facts": [
+      "Fact 1: Taxpayers may claim only for contributions to listed SGOs in participating States (D021).",
+      "Fact 2: 29 States with advance elections as of July 6, 2026 — dated operating input (D022, D023).",
+      "Fact 3: IRS uses conditional \"may be able to claim\" for \"certain\" cash contributions up to $1,700 (DES001)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc"
+     ],
+     "subcategory": "",
+     "id": "src-2-0"
+    },
+    {
+     "name": "Rev. Proc. 2026-6 / IR-2025-121 — https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-schola",
+     "facts": [
+      "Fact 1: Credit begins January 1, 2027; nonrefundable; capped at $1,700 (D018, D022).",
+      "Fact 2: States must elect and supply annual SGO lists; mechanics for list submission partially deferred (D011, D019)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill",
+      "https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-scholarship-granting-organizations-under-the-one-big-beautiful-bill"
+     ],
+     "subcategory": "",
+     "id": "src-2-1"
+    }
+   ]
+  },
+  {
+   "name": "4. Nonrefundability, messaging, and operator claims",
+   "sources": [
+    {
+     "name": "IRS FS-2023-09 — https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds",
+     "facts": [
+      "Fact 1: Nonrefundable credits cannot generate a refund after liability reaches zero (D054)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds",
+      "https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds"
+     ],
+     "subcategory": "",
+     "id": "src-3-0"
+    },
+    {
+     "name": "School Choice USA blog — [operator-claim] https://www.schoolchoiceusa.org/blog/federal-education-freedom-tax-credit-2026",
+     "facts": [
+      "Fact 1: Operator claim that donors can \"stack both credits for maximum benefit\" conflicts with §25F(b)(2) (D143)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.schoolchoiceusa.org/blog/federal-education-freedom-tax-credit-2026",
+      "https://www.schoolchoiceusa.org/blog/federal-education-freedom-tax-credit-2026"
+     ],
+     "subcategory": "",
+     "id": "src-3-1"
+    }
+   ]
+  },
+  {
+   "name": "5. Data, microsimulation, and uncertainty",
+   "sources": [
+    {
+     "name": "Publication 1304 hub — https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-publication-1304-complete-report",
+     "facts": [
+      "Fact 1: SOI publications are aggregated return samples without return-level post-stack residual bins (D072, D073)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-publication-1304-complete-report",
+      "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-publication-1304-complete-report"
+     ],
+     "subcategory": "",
+     "id": "src-4-0"
+    },
+    {
+     "name": "SOI PUF documentation — https://www.irs.gov/statistics/soi-tax-stats-individual-public-use-microdata-files",
+     "facts": [
+      "Fact 1: Traditional PUFs are heavily redacted; IRS is transitioning to a Synthetic Public-Use File (D078, DES003)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.irs.gov/statistics/soi-tax-stats-individual-public-use-microdata-files",
+      "https://www.irs.gov/statistics/soi-tax-stats-individual-public-use-microdata-files"
+     ],
+     "subcategory": "",
+     "id": "src-4-1"
+    },
+    {
+     "name": "McClelland, Khitatrakun & Lu (2020) — https://www.microsimulation.pub/articles/00216",
+     "facts": [
+      "Fact 1: Reforms affecting few heterogeneous units may be estimated imprecisely; bootstrap and normal intervals can diverge (D099, D101)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.microsimulation.pub/articles/00216",
+      "https://www.microsimulation.pub/articles/00216"
+     ],
+     "subcategory": "",
+     "id": "src-4-2"
+    },
+    {
+     "name": "Tax-Calculator 6.7.0 / PolicyEngine US — https://github.com/PSLmodels/Tax-Calculator/releases/tag/6.7.0 · https://www.policyengine.org/us/model",
+     "facts": [
+      "Fact 1: Open-source federal individual tax microsimulation infrastructure exists for configured §25F modeling (D092, D096, D098).",
+      "Fact 2: PUF-based modeling generally outperforms Current Population Survey-based work (D094)."
+     ],
+     "summary": "",
+     "links": [
+      "https://github.com/PSLmodels/Tax-Calculator/releases/tag/6.7.0",
+      "https://www.policyengine.org/us/model",
+      "https://www.policyengine.org/us/model"
+     ],
+     "subcategory": "",
+     "id": "src-4-3"
+    }
+   ]
+  },
+  {
+   "name": "6. Analogues (scenario-only)",
+   "sources": [
+    {
+     "name": "CRS R48724 — https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf",
+     "facts": [
+      "Fact 1: State scholarship programmes differ in donor type, cap, percentage, liability limits, filing treatment, and carryforward (D122)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf",
+      "https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-5-0"
+    },
+    {
+     "name": "CRS IN12611 (§25D carryforward) — https://www.everycrsreport.com/reports/IN12611.html",
+     "facts": [
+      "Fact 1: Residential clean-energy credit shows substantial carryforward use but permits indefinite carryforward and larger amounts — [adjacent-analogue-not-§25F-authority] (D158, D159)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.everycrsreport.com/reports/IN12611.html",
+      "https://www.everycrsreport.com/reports/IN12611.html"
+     ],
+     "subcategory": "",
+     "id": "src-5-1"
+    },
+    {
+     "name": "Urban Institute (Sep 2025) — [scenario-not-observed] https://www.urban.org/sites/default/files/2025-09/Final_What_Comes_Next_for_Federal_Tax_Credit_Scholarships.pdf",
+     "facts": [
+      "Fact 1: Urban's ~3% Arizona participation scenario multiplied against liable filers yields ~3.3M claimants — assumption-dependent, not observed §25F uptake (D147, D148)."
+     ],
+     "summary": "",
+     "links": [
+      "https://www.urban.org/sites/default/files/2025-09/Final_What_Comes_Next_for_Federal_Tax_Credit_Scholarships.pdf",
+      "https://www.urban.org/sites/default/files/2025-09/Final_What_Comes_Next_for_Federal_Tax_Credit_Scholarships.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-5-2"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "A precise usable-credit denominator is a configured policy-model output, not an aggregate tax statistic.",
+   "text": "A precise usable-credit denominator is a configured policy-model output, not an aggregate tax statistic.",
+   "tags": [],
+   "restsOn": "D004, D016, D062, D073, D098, D100.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-3"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "Aggregate calibration is insufficient for the partial-benefit band; validation must test credit overlap and tax-unit con",
+   "text": "Aggregate calibration is insufficient for the partial-benefit band; validation must test credit overlap and tax-unit construction.",
+   "tags": [],
+   "restsOn": "D062, D073, D094, D155, D157.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-2",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "State-program and other-credit analogues are test generators, not denominator evidence.",
+   "text": "State-program and other-credit analogues are test generators, not denominator evidence.",
+   "tags": [],
+   "restsOn": "D110, D113, D117, D122, D158, D159. ### Eligibility mechanics",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-2-1"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "\"Has positive federal liability\" is insufficient for identifying full-$1,700 users, especially in the marginal-liability",
+   "text": "\"Has positive federal liability\" is insufficient for identifying full-$1,700 users, especially in the marginal-liability segment.",
+   "tags": [],
+   "restsOn": "D004, D016, D027, D044, D054.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-2",
+    "src-2-0"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "State participation and same-gift State-credit offsets are separate operational axes.",
+   "text": "State participation and same-gift State-credit offsets are separate operational axes.",
+   "tags": [],
+   "restsOn": "D003, D015, D017, D021.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-2"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Carryforward is a contingent future-use path, not current usable value.",
+   "text": "Carryforward is a contingent future-use path, not current usable value.",
+   "tags": [],
+   "restsOn": "D004, D005, D016, D158, D159. ### Segmentation, uncertainty, and governance",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-1"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "Outreach may be person-level, but usability must be measured at the return or tax-unit level with an explicit unresolved",
+   "text": "Outreach may be person-level, but usability must be measured at the return or tax-unit level with an explicit unresolved joint-cap state.",
+   "tags": [],
+   "restsOn": "D031–D033, D040, D134, D137, D155, D157.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Publish decision-relevant ranges with model provenance, and suppress unstable cuts.",
+   "text": "Publish decision-relevant ranges with model provenance, and suppress unstable cuts.",
+   "tags": [],
+   "restsOn": "D081, D099, D101, D156.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-4-3"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Eligibility is a versioned operational state, not a permanent taxpayer attribute.",
+   "text": "Eligibility is a versioned operational state, not a permanent taxpayer attribute.",
+   "tags": [],
+   "restsOn": "D011, D019, D022, DES007. ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-5-0"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Validated",
+   "assertion": "Eligibility engines must keep \"State participates / scholarship-granting organization listed\" separate from \"State credit allowed on the same gift,\" and must suppress a net §25F benefit — not display the full $1,700 — whenever the same-gift offset amount or its treatment is unknown.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice treating a participating State as a full-benefit proxy and operator claims that donors can \"stack both credits for maximum benefit.\" Non-obvious angle: Participation determines whether a contribution can qualify; §25F(b)(2) independently reduces the federal amount dollar-for-dollar by a State credit on the same contribution — one boolean cannot determine net federal benefit. Buildable feature: Net-Benefit Rules Engine — effective-dated State-participation list and a distinct same-gift offset field; unknown offset returns cannot_estimate net benefit instead of $1,700.",
+   "nonObviousAngle": "",
+   "elaboration": "§25F(b)(2) reduces allowed credit by the amount allowed as a State tax credit for qualified contributions made during the taxable year (D003, D015). Notice 2025-70 §2.02 restates the rule; §3.06 requests comments on State-provided information for offset compliance — the data interface is unfinished (D017, DP047). EdChoice and Bipartisan Policy Center confirm reduction, not stacking (D127, D129). Operator stacking claims conflict with authority (D143, [conflicts-with-authority]).",
+   "whyItWins": "",
+   "statusQuo": "\"participating State = full $1,700\" or \"stack both credits\" → two-field model with net-benefit suppression when offset is unresolved.",
+   "audienceFit": "Strong for donors in States with their own scholarship tax credits; per-taxpayer offset magnitude is State-specific and partly unresolved, so suppression is appropriate until data exists.",
+   "prediction": "Statute and Notice 2025-70 confirm same-gift reduction; stacking claims are refuted. Disconfirmer: final guidance permits an unreduced federal credit alongside a same-gift State credit.",
+   "howToResolve": "Primary statutory check (established); monitor final offset data interface and return-line reporting when Treasury publishes implementing guidance.",
+   "validation": "Test 1 — market gap confirmed (all three PASS). Test 2 — crux extracted; retreat-resistant; reach demonstrated (listed SGO + qualifying State credit still shows reduced federal benefit). Test 3 — HOLDS-ESTABLISHED on statutory split; implementation interface HOLDS-PENDING (Step 6b reconfirmed 2026-07-16). Value: [Val 89 | ltv3 use3 nov2 gap3 aud3 dep2] ---",
+   "testing": {
+    "test1": "market gap confirmed (all three PASS)",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED on statutory split"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Validated",
+   "assertion": "Products must withhold any married-filing-jointly ($3,400) headline until binding Treasury or Internal Revenue Service (IRS) guidance resolves whether the $1,700 cap applies once per joint return or separately to each spouse; person-level outreach must deduplicate to one joint return.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice that headlines \"$1,700 ($3,400 for married couples)\" or \"each spouse claims $1,700\" as settled law. Non-obvious angle: Outreach is person-level, but §25F usability is a return-level property; displaying $3,400 asserts an unresolved statutory reading (\"any taxpayer\") as fact and risks double-counting one joint return in audience sizing. Buildable feature: Net-Benefit Rules Engine — filing-status input with cap_treatment = unresolved for married-filing-jointly, rendering suppression or a labeled range instead of $3,400, plus person→return deduplication in audience counts.",
+   "nonObviousAngle": "",
+   "elaboration": "Section 25F(b)(1) caps credit at $1,700 \"to any taxpayer for any taxable year\" without resolving per-return versus per-spouse treatment on a joint return (Cornell LII §25F). Notice 2025-70 requests comments and announces forthcoming proposed regulations but does not rule on joint filers. As of July 2026, the IRS Federal Scholarship Tax Credit page lists only \"up to $1,700\" with conditional \"may be able to claim\" language and no $3,400 authorization (DP040). No implementing §25F regulation appeared in the Federal Register through mid-July 2026 (DP043). Competing practitioner reads persist ($1,700 per return vs. $3,400 per couple; D134, D137, D142).",
+   "whyItWins": "",
+   "statusQuo": "\"$1,700 ($3,400 MFJ)\" headline → per-return $1,700 with explicit \"joint cap unresolved\" state and suppressed couple total.",
+   "audienceFit": "Strong for married donors in participating States — 43,450,056 married-filing-jointly or surviving-spouse returns had income tax after credits in tax year 2023 (D067). This is an unresolved-law fence, not a magnitude claim.",
+   "prediction": "Through calendar year 2026, no binding guidance establishes $3,400 for joint filers; practitioner conflict persists. Disconfirmer: Treasury regulations or IRS instructions expressly permit $3,400 on one joint return (or fix $1,700 per return), after which the product may display the resolved amount.",
+   "howToResolve": "Monitor Treasury proposed regulations (previewed for end-September 2026 per DP042/DES007) and re-check primary rule text when published.",
+   "validation": "Test 1 — market gap confirmed (all three cold testers PASS). Test 2 — crux extracted; retreat-resistant; reach demonstrated (two-spouse ample-liability case still requires deduplication). Test 3 — HOLDS-ESTABLISHED (Step 6b reconfirmed 2026-07-16). Value: [Val 88 | ltv3 use3 nov2 gap3 aud3 dep2] ---",
+   "testing": {
+    "test1": "market gap confirmed (all three cold testers PASS)",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED (Step 6b reconfirmed 2026-07-16)"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Validated",
+   "assertion": "Teams must treat Arizona, Iowa, Florida, and residential clean-energy (§25D) uptake and carryforward figures as scenario generators and explicitly labeled bounds — never as measured §25F denominators or usable-credit distributions.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market and analyst practice that extrapolates State uptake (for example, Arizona's ~3%) or another credit's behavior into a §25F claimant projection. Non-obvious angle: Structural mismatch in cap, credit percentage, liability rules, filing treatment, carryforward term, population, and same-gift offset blocks identified transport even when an analogue rate is precisely measured. Buildable feature: Analogue Scenario Library — ingest analogue parameters to stress-test the Denominator Service microsimulation, tagging every derived number [scenario-not-observed], never feeding the headline denominator.",
+   "nonObviousAngle": "",
+   "elaboration": "§25F — $1,700 dollar cap, §25F(b)(2) same-gift offset, five-year first-in-first-out carryforward, §26 stack excluding §25D. Arizona uses filing-status-specific dollar caps; Iowa allows 75% of contribution; Florida permits ten-year carryforward (D110, D113, D117). §25D uses percentage of property expenditures, often much larger amounts, indefinite carryforward, different population (D158, D159). Congressional Research Service Table 1 documents State-program heterogeneity (D122). Urban Institute labels its 3% rate assumption-dependent, not a universal participation rate (D147, D148). No harmonized taxpayer-level transfer study exists as of 2026-07-14.",
+   "whyItWins": "",
+   "statusQuo": "\"Arizona 3% × liable filers ≈ claimants\" as forecast → same figure used only as labeled scenario bound with adversarial test cases from programme heterogeneity.",
+   "audienceFit": "Strong for policy analysts, modelers, growth teams, and investors — guards against the most common sizing error in this market.",
+   "prediction": "Documented structural differences will diverge from any §25F-configured estimate; no primary source supports substituting an analogue rate. Disconfirmer: a harmonized study demonstrates predictive transfer under matched legal, population, and implementation conditions.",
+   "howToResolve": "Compare programme parameters head-to-head; require matched-conditions transfer evidence before any transport.",
+   "validation": "Test 1 — market gap confirmed (all three PASS; borderline-to-original). Test 2 — crux extracted; retreat-resistant (permits scenarios, forbids unqualified transport); reach demonstrated (stable Arizona rate still cannot become national federal full-$1,700 denominator). Test 3 — HOLDS-ESTABLISHED. Value: [Val 82 | ltv3 use2 nov3 gap2 aud3 dep2] ---",
+   "testing": {
+    "test1": "market gap confirmed (all three PASS",
+    "test2": "",
+    "test3": "HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  },
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Operators and modelers must set the §25F acquisition denominator from a versioned microsimulation that outputs zero, partial, and full-$1,700 tax-unit bands, and must stop treating \"has federal tax liability\" or the SOI count of returns with income tax after credits (~111.5 million) as the addressable full-benefit market.",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "current market practice quoting the flat $1,700 cap to \"anyone who owes federal tax\" and sizing audiences from coarse SOI taxable-return counts. Non-obvious angle: A count plus a mean tax liability does not identify the share below a $1,700 threshold; high-liability returns can inflate the average while many positive-liability returns sit in a partial band after the credit stack. Buildable feature: Usable-Credit Denominator Service — Tax-Calculator 6.7.0 / PolicyEngine configured for final §25F rules, returning weighted tax-unit counts in zero / partial / full bands by State and filing status, each tagged \"modeled, not observed claimants,\" with SOI aggregates as labeled upper bounds only.",
+   "nonObviousAngle": "",
+   "elaboration": "§25F is nonrefundable; allowed credit is bounded by §26(a) after named personal credits (D004, D009, D016). Nonrefundable credits cannot refund past zero liability (D054). SOI Table 1.1 reports 111,545,061 returns with income tax after credits and average total income tax $19,251 — not post-stack residual room bins (D062, D063, D073). Publication 1304 publishes no §25F-stack distribution. Configured microsimulation is the available tool (D098, D100).",
+   "whyItWins": "",
+   "statusQuo": "\"≈111.5M liable returns is the market; everyone gets $1,700\" → \"addressable full-benefit denominator is a modeled strict subset net of §26 limitation, Schedule 3 stack, and State offset; SOI shown as upper bound only.\"",
+   "audienceFit": "Strong for SGO growth teams and microsimulation modelers; open bet is size of the marginal-liability gap (modeled, pending), not whether the structural gap exists.",
+   "prediction": "A §25F-configured microsimulation on public-use-file data will place the full-$1,700 band measurably below the SOI liable-return count with a nontrivial partial band. Disconfirmer: modeled full band equals SOI count within predeclared tolerance and partial band is negligible.",
+   "howToResolve": "Run configured microsimulation; compare to SOI aggregate; confirm against §25F administrative bins once available (2028+).",
+   "validation": "Test 1 — market gap confirmed (all three PASS; originality borderline). Test 2 — crux extracted; retreat-resistant; reach demonstrated (State without offset still requires three federal bands). Test 3 — PARTLY-CONTESTED: legal stack + SOI non-identification HOLDS-ESTABLISHED; full band materially below SOI count HOLDS-PENDING (magnitude modeled, not observed). Value: [Val 84 | ltv2 use3 nov3 gap2 aud3 dep2] ---",
+   "testing": {
+    "test1": "market gap confirmed (all three PASS",
+    "test2": "",
+    "test3": "PARTLY-CONTESTED: legal stack + SOI non-identification HOLDS-ESTABLISHED"
+   },
+   "insightRefs": []
+  }
+ ],
+ "experts": [
+  {
+   "name": "Daniel Feenberg",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Value",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Robert McClelland",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Max Ghenis / Pavel Makarchuk (PolicyEngine)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Kayci D. Petenko (Archer & Greiner)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Marie Sapirie (Tax Notes / Forbes)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Victoria Bryant (IRS SOI)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "Jacqueline Nowicki (GAO)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  },
+  {
+   "name": "James Ziliak / Bruce Meyer / Matt Unrath (National Academies)",
+   "who": "",
+   "focus": "",
+   "whyFollow": "",
+   "where": ""
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": true
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "U.S. individual taxpayers in participating states whom an SGO or its distribution partners might reach with §25F redirection offers. Priority segments: single vs married filers, taxpayers with state tax-credit scholarships on the same gift, taxpayers with low or volatile federal liability, households using other nonrefundable credits (child tax credit, education credits, foreign tax credit ordering), and operators who must size audiences and display accurate benefit amounts. Secondary users: tax preparers, microsimulation modelers, and growth teams setting acquisition denominators.",
+ "map": [
+  {
+   "component": "Questions",
+   "detail": "How does §25F sit in the personal credit stack? When do other nonrefundable credits absorb liability first?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Federal income-tax law, §26 limitation rules, tax code ordering."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Tax-compliance software design, preparer workflow logic."
+  },
+  {
+   "component": "Questions",
+   "detail": "What data and models produce taxpayer-level usable-credit counts? Which public sources are insufficient and what must be built?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax microsimulation, public finance, demographic statistics."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Policy scoring methods, survey weighting, privacy-preserving estimation."
+  },
+  {
+   "component": "Questions",
+   "detail": "How do joint vs separate filing, dependents, and spouse liability affect per-taxpayer usability?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Household taxation, labor economics, family finance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Married-filer behavioral responses, MFS penalty literature."
+  },
+  {
+   "component": "Questions",
+   "detail": "How do state scholarship tax credits reduce the federal credit? How do programs vary by state and stack with partial federal liability?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "State tax law, federal-state interaction, public finance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Multi-jurisdiction benefit design, opt-in state administration."
+  },
+  {
+   "component": "Questions",
+   "detail": "When is carryforward the realistic path to full benefit? How many taxpayers need multi-year usability?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Tax accounting, intertemporal household finance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "NOL and credit carryforward behavior, retention modeling."
+  },
+  {
+   "component": "Questions",
+   "detail": "Which income bands and occupations have stable vs volatile usable liability year to year?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Labor economics, tax salience, income volatility research."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Gig work, bonus timing, unemployment spikes."
+  },
+  {
+   "component": "Questions",
+   "detail": "How do education credits, foreign tax credits, residential energy credits, and similar items constrain §25F usability?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Individual taxation, cross-border tax, energy incentive law."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Credit overlap rules in commercial tax software."
+  },
+  {
+   "component": "Questions",
+   "detail": "What do IRS Statistics of Income tables actually show? Where must synthetic or proprietary microdata fill gaps?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Official statistics, data governance, measurement error."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Census linkage, academic tax-model repositories."
+  },
+  {
+   "component": "Questions",
+   "detail": "How should products display $1, $1,699, or $1,700 without misleading partial-credit users?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Behavioral economics, consumer protection, risk communication."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Insurance eligibility messaging, means-tested program take-up."
+  },
+  {
+   "component": "Questions",
+   "detail": "How often must denominators be refreshed as law, state lists, and taxpayer populations change?"
+  },
+  {
+   "component": "Base disciplines",
+   "detail": "Model risk management, forecasting, governance."
+  },
+  {
+   "component": "Adjacent fields",
+   "detail": "Regulatory change monitoring, versioned eligibility engines."
+  }
+ ],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "26 U.S.C. §25F (Cornell LII) — https://www.law.cornell.edu/uscode/text/26/25F",
+    "category": "1. Statutory usability and credit stack",
+    "factCount": 4
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "26 U.S.C. §26 (Cornell LII) — https://www.law.cornell.edu/uscode/text/26/26",
+    "category": "1. Statutory usability and credit stack",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Notice 2025-70 (IRS PDF) — https://www.irs.gov/pub/irs-drop/n-25-70.pdf",
+    "category": "1. Statutory usability and credit stack",
+    "factCount": 2
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Schedule 3 (Form 1040) — https://www.irs.gov/pub/irs-pdf/f1040s3.pdf",
+    "category": "1. Statutory usability and credit stack",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "Instructions for Form 8863 — https://www.irs.gov/instructions/i8863",
+    "category": "1. Statutory usability and credit stack",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-0",
+    "type": "source",
+    "tier": 1,
+    "label": "SOI Table 1.1 TY2023 — https://www.irs.gov/pub/irs-soi/23in11si.xls",
+    "category": "2. Tax-unit residual liability and filing status",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-1",
+    "type": "source",
+    "tier": 1,
+    "label": "SOI Table 1.2 TY2023 (filing status) — https://www.irs.gov/pub/irs-soi/23in12ms.xls",
+    "category": "2. Tax-unit residual liability and filing status",
+    "factCount": 1
+   },
+   {
+    "id": "src-1-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Instructions for Form 1040 — https://www.irs.gov/instructions/i1040gi",
+    "category": "2. Tax-unit residual liability and filing status",
+    "factCount": 2
+   },
+   {
+    "id": "src-1-3",
+    "type": "source",
+    "tier": 1,
+    "label": "§25F(b)(1) + practitioner conflict — primary statute vs. [practitioner-opinion]",
+    "category": "2. Tax-unit residual liability and filing status",
+    "factCount": 1
+   },
+   {
+    "id": "src-2-0",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS Federal Scholarship Tax Credit page — https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc",
+    "category": "3. State participation and same-gift offsets",
+    "factCount": 3
+   },
+   {
+    "id": "src-2-1",
+    "type": "source",
+    "tier": 1,
+    "label": "Rev. Proc. 2026-6 / IR-2025-121 — https://www.irs.gov/newsroom/treasury-irs-allow-states-to-make-an-advance-election-to-participate-in-the-new-federal-tax-credit-for-individual-contributions-to-schola",
+    "category": "3. State participation and same-gift offsets",
+    "factCount": 2
+   },
+   {
+    "id": "src-3-0",
+    "type": "source",
+    "tier": 1,
+    "label": "IRS FS-2023-09 — https://www.irs.gov/newsroom/tax-credits-for-individuals-what-they-mean-and-how-they-can-help-refunds",
+    "category": "4. Nonrefundability, messaging, and operator claims",
+    "factCount": 1
+   },
+   {
+    "id": "src-3-1",
+    "type": "source",
+    "tier": 1,
+    "label": "School Choice USA blog — [operator-claim] https://www.schoolchoiceusa.org/blog/federal-education-freedom-tax-credit-2026",
+    "category": "4. Nonrefundability, messaging, and operator claims",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-0",
+    "type": "source",
+    "tier": 1,
+    "label": "Publication 1304 hub — https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-publication-1304-complete-report",
+    "category": "5. Data, microsimulation, and uncertainty",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-1",
+    "type": "source",
+    "tier": 1,
+    "label": "SOI PUF documentation — https://www.irs.gov/statistics/soi-tax-stats-individual-public-use-microdata-files",
+    "category": "5. Data, microsimulation, and uncertainty",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-2",
+    "type": "source",
+    "tier": 1,
+    "label": "McClelland, Khitatrakun & Lu (2020) — https://www.microsimulation.pub/articles/00216",
+    "category": "5. Data, microsimulation, and uncertainty",
+    "factCount": 1
+   },
+   {
+    "id": "src-4-3",
+    "type": "source",
+    "tier": 1,
+    "label": "Tax-Calculator 6.7.0 / PolicyEngine US — https://github.com/PSLmodels/Tax-Calculator/releases/tag/6.7.0 · https://www.policyengine.org/us/model",
+    "category": "5. Data, microsimulation, and uncertainty",
+    "factCount": 2
+   },
+   {
+    "id": "src-5-0",
+    "type": "source",
+    "tier": 1,
+    "label": "CRS R48724 — https://www.congress.gov/crs_external_products/R/PDF/R48724/R48724.2.pdf",
+    "category": "6. Analogues (scenario-only)",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-1",
+    "type": "source",
+    "tier": 1,
+    "label": "CRS IN12611 (§25D carryforward) — https://www.everycrsreport.com/reports/IN12611.html",
+    "category": "6. Analogues (scenario-only)",
+    "factCount": 1
+   },
+   {
+    "id": "src-5-2",
+    "type": "source",
+    "tier": 1,
+    "label": "Urban Institute (Sep 2025) — [scenario-not-observed] https://www.urban.org/sites/default/files/2025-09/Final_What_Comes_Next_for_Federal_Tax_Credit_Scholarships.pdf",
+    "category": "6. Analogues (scenario-only)",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "A precise usable-credit denominator is a configured policy-model output, not an aggregate tax statistic.",
+    "num": 1
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "Aggregate calibration is insufficient for the partial-benefit band; validation must test credit overlap and tax-unit con",
+    "num": 7
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "State-program and other-credit analogues are test generators, not denominator evidence.",
+    "num": 9
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "\"Has positive federal liability\" is insufficient for identifying full-$1,700 users, especially in the marginal-liability",
+    "num": 2
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "State participation and same-gift State-credit offsets are separate operational axes.",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Carryforward is a contingent future-use path, not current usable value.",
+    "num": 5
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "Outreach may be person-level, but usability must be measured at the return or tax-unit level with an explicit unresolved",
+    "num": 3
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Publish decision-relevant ranges with model provenance, and suppress unstable cuts.",
+    "num": 6
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Eligibility is a versioned operational state, not a permanent taxpayer attribute.",
+    "num": 8
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "Eligibility engines must keep \"State participates / scholarship-granting organization list",
+    "num": 4,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "Products must withhold any married-filing-jointly ($3,400) headline until binding Treasury",
+    "num": 3,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "Teams must treat Arizona, Iowa, Florida, and residential clean-energy (§25D) uptake and ca",
+    "num": 8,
+    "spovTier": "Validated"
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Operators and modelers must set the §25F acquisition denominator from a versioned microsim",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "ECCA Usable-Credit Denominator"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-4-3",
+    "to": "i1"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i7"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i7"
+   },
+   {
+    "from": "src-2-1",
+    "to": "i9"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i2"
+   },
+   {
+    "from": "src-2-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-5-2",
+    "to": "i4"
+   },
+   {
+    "from": "src-5-1",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-4-3",
+    "to": "i6"
+   },
+   {
+    "from": "src-5-0",
+    "to": "i8"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s4"
+   },
+   {
+    "from": "i8",
+    "to": "s4"
+   },
+   {
+    "from": "i7",
+    "to": "s4"
+   },
+   {
+    "from": "i3",
+    "to": "s4"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "i7",
+    "to": "s3"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i9",
+    "to": "s8"
+   },
+   {
+    "from": "i4",
+    "to": "s8"
+   },
+   {
+    "from": "i3",
+    "to": "s8"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s1"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "i3",
+    "to": "s1"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 20,
+  "facts": 31,
+  "insights": 9,
+  "spovs": 4,
+  "experts": 9,
+  "tiers": {
+   "Validated": 3,
+   "Strong": 1
+  }
+ },
+ "children": [],
+ "parent": {
+  "slug": "ecca-universal-tax-redirection",
+  "title": "ECCA Universal Tax Redirection"
+ }
+}

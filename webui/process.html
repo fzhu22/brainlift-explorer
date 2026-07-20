@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How a BrainLift is generated — the multi-agent pipeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="proc-body">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span>
+      </div>
+      <div class="brand-text">
+        <h1>How a BrainLift is generated</h1>
+        <p>The autonomous multi-agent pipeline, end to end</p>
+      </div>
+    </div>
+    <a class="nav-link" href="index.html">&larr; Back to the Explorer</a>
+  </header>
+
+  <main class="proc-scroll">
+    <!-- INTRO -->
+    <section class="proc-hero">
+      <div class="proc-hero-main">
+        <h2>From raw facts to defensible, non-obvious stances</h2>
+        <p>A <b>BrainLift</b> turns authoritative sources into <b>Spiky Points of View (SPOVs)</b>: prescriptive,
+        defensible, contrarian stances. A panel of specialized AI agents on <b>four different model families</b> builds it
+        bottom-up through the four Depth-of-Knowledge (DOK) levels, then validates each stance with a three-test
+        protocol. The deliverable is not one "winner" but a <b>depth-gated menu of candidate-valid SPOVs</b> — each
+        one worth a human's scarce test, each carrying the experiment that would settle it.</p>
+      </div>
+      <div class="dok-ladder" id="dokLadder"></div>
+    </section>
+
+    <!-- MODEL LINEUP -->
+    <section class="proc-block">
+      <h3 class="proc-h3">The model lineup — why four families</h3>
+      <p class="proc-lead">Agents are deliberately mixed across families so the panel is <b>decorrelated</b>. Same-family
+      agents share blind spots (~60% inter-model error correlation), so their agreement is near-worthless as evidence.
+      The real signal is a claim that <b>survives attack from a different family</b>. Critics always differ in family
+      from what they judge; the Test-2 adversary differs from the generator; Test-1 testers span families.</p>
+      <div class="model-legend" id="modelLegend"></div>
+    </section>
+
+    <!-- INTERACTIVE PIPELINE DIAGRAM -->
+    <section class="proc-block">
+      <h3 class="proc-h3">The pipeline — click any stage or agent</h3>
+      <p class="proc-lead">Each stage writes an artifact to <code>brainlifts/&lt;slug&gt;/</code> as it goes. Gates
+      (diamonds) can drop items to the reject log. Click a node for the full detail.</p>
+      <div class="proc-flow-wrap">
+        <div class="proc-flow" id="flowWrap">
+          <svg id="flow" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+        <aside class="proc-detail" id="procDetail">
+          <div class="pd-empty">
+            <div class="pd-empty-mark">◆</div>
+            <p>Click a stage or an agent in the diagram to see exactly what it does, which model runs it, what it
+            consumes, and what it produces.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VALIDATION DEEP DIVE -->
+    <section class="proc-block">
+      <h3 class="proc-h3">How validation works — the SPOV Testing Protocol</h3>
+      <p class="proc-lead">An LLM agreeing with a claim is <b>not</b> evidence it is good (documented sycophancy runs
+      46–95%). So every test removes agreement as a signal and replaces it with something that can actually fail. Three
+      tests run in order, cheapest first, stopping on the first fail.</p>
+      <div class="test-flow" id="testFlow"></div>
+      <div class="tier-legend" id="tierLegend"></div>
+      <div class="guardrails" id="guardrails"></div>
+    </section>
+
+    <!-- AGENT ROSTER -->
+    <section class="proc-block">
+      <h3 class="proc-h3">The full agent roster</h3>
+      <p class="proc-lead">Sixteen specialized roles. Color = model family. Click a card for detail.</p>
+      <div class="roster-grid" id="rosterGrid"></div>
+    </section>
+
+    <!-- CHILD BRAINLIFTS -->
+    <section class="proc-block">
+      <h3 class="proc-h3">Recursive child BrainLifts</h3>
+      <p class="proc-lead">When a sub-topic is <b>big</b> (a whole sub-domain), <b>genuinely contested</b>, and
+      <b>load-bearing</b> (the parent's SPOVs change with its resolution), the orchestrator does not settle it inline —
+      it spawns a <b>child BrainLift</b> that runs this exact same pipeline to completion first. The child's conclusions
+      become high-authority, pre-gated inputs to the parent's synthesis. Soft caps prevent runaway recursion: depth 4,
+      breadth 4 approved children per run, with a cycle guard against ancestor/sibling topics.</p>
+    </section>
+
+    <footer class="proc-foot">
+      BrainLift Explorer · the pipeline is defined in <code>AGENTS.md</code>, <code>.cursor/skills/brainlift/</code>,
+      and <code>.cursor/agents/</code>.
+    </footer>
+  </main>
+
+  <script src="process.js"></script>
+</body>
+</html>

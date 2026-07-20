@@ -1,0 +1,1626 @@
+{
+ "slug": "recruit-top-10k-guided",
+ "folder": "recruit-top-10k-guided",
+ "title": "Recruiting the Top ~10,000 U.S. 3rd–8th Graders into Alpha School (\"2 Hour Learning\"): A Cost-Effective Go-To-Market Decision-Menu (Guided Run)",
+ "headline": "",
+ "owners": "Autonomous multi-agent BrainLift system (guided run). Role roster (deliberately heterogeneous / cross-family so the panel is decorrelated): - Researchers — researcher-advocate (GPT, evidence FOR), researcher-adversary (Claude Sonnet, failure modes), researcher-cartographer (Claude Sonnet, neutral landscape/base rates), researcher-frontier (Claude Opus, industry/practitioner/current-year). - Citation gate — citation-checker (Claude Sonnet). - Synthesis — synthesizer (GPT) built the DOK 2 tree + DOK 3 insights. - SPOV generation — spov-generator (Claude Opus). - Critique / validation — skeptic-v",
+ "purpose": {
+  "northStar": "Given that Alpha supplies the instruction and the MIT-level outcomes are fixed (1575 SAT; 5s on AP Calculus BC, Physics C, and English Literature), what is the most cost-effective end-to-end way to identify, reach, convert, and retain the top ~10,000 U.S. public-school 3rd–8th graders into the ~2-hour/day program — where \"cost-effective\" is defined operationally as the lowest cost per RETAINED, QUALIFIED, DOSAGE-HITTING enrollee, measured as a 30-day activated unit (the user's chosen CAC window, traded for faster channel feedback against the known risk that a 30-day unit over-credits fragile enrollment)? This document is an internal decision-menu, not a single recommendation: most of the choices below can only be settled by an experiment the team runs, so the deliverable is the largest honest set of testable GTM stances, each with the experiment that would resolve it.",
+  "inScope": [
+   "Identification: instruments (above-level reasoning vs prior achievement vs nonverbal), scoring rules (conjunctive vs compensatory), timing/repetition across grades 3–8, and the correct rarity math (~1-in-2,000).",
+   "Reach / channels: B2B2C / schools, math-contest and enrichment communities, paid, referral, founder/owned-media; the cheapest acquisition wedge and its biases.",
+   "Conversion & retention: funnel mechanics, the CAC ladder and the correct denominator, logistics/financing as acquisition spend, dosage survival.",
+   "Equity / representativeness of the sampling frame, treated as an economic variable (it changes the denominator), per the hybrid default (open funnel + equity weighting).",
+   "Delivery model: hybrid — in-person demand-cluster hubs in Alpha cities + online for non-campus geographies.",
+   "Price/policy only as funnel friction: ESA / school-choice economics, priced tiers."
+  ],
+  "outOfScope": [
+   "Program design / pedagogy and the validity of Alpha's 2-hr/day model or its \"top 1–2% / ~2x faster\" outcome claims (fixed givens; Alpha's figures are internal / self-reported / unverified and are flagged as such wherever cited).",
+   "Tuition / monetization except where price is funnel friction.",
+   "Non-U.S. populations.",
+   "Post-enrollment retention beyond the dosage threshold."
+  ]
+ },
+ "dok2": [
+  {
+   "name": "Knowledge Tree",
+   "sources": [
+    {
+     "name": "1 Above-level testing & longitudinal outcomes",
+     "facts": [
+      "above-level testing (older-grade tests for younger gifted students) reduces ceiling effects and can distinguish within the top 1-in-10,000."
+     ],
+     "summary": "one of the few tools with headroom to rank inside the tail.",
+     "links": [
+      "https://gwern.net/doc/iq/high/smpy/2012-warne.pdf",
+      "https://gwern.net/doc/iq/high/smpy/1992-benbow.pdf",
+      "https://my.vanderbilt.edu/smpy/wp-content/uploads/sites/826/2013/02/PsychScience2006.pdf",
+      "https://gwern.net/doc/iq/high/smpy/2014-kell.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-0"
+    },
+    {
+     "name": "2 Reasoning → learning gains (relevant because the program supplies instruction)",
+     "facts": [
+      "GMA average validity .56 for job-training performance; predicts job-related learning/knowledge acquisition."
+     ],
+     "summary": "general reasoning predicts learning, not just static performance.",
+     "links": [
+      "https://www.emilkirkegaard.dk/en/wp-content/uploads/Schmidt-and-Hunter-1998-Validity-and-Utility-Psychological-Bulletin.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6811658/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9149944/"
+     ],
+     "subcategory": "",
+     "id": "src-0-1"
+    },
+    {
+     "name": "3 Universal screening surfaces missed talent",
+     "facts": [
+      "universal 2nd-grade NNAT screening raised the gifted rate among disadvantaged students ~180% with no change to eligibility standards; newly identified students had similar IQ distributions but lower prior achievement and \"benefited at least as much.\""
+     ],
+     "summary": "the bottleneck was referral, not ability — universal screening is the highest-credibility equity lever. Links: https://www.pnas.org/doi/abs/10.1073/pnas.1605043113 ; https://www.nber.org/system/files/working_papers/w21519/w21519.pdf",
+     "links": [
+      "https://www.pnas.org/doi/abs/10.1073/pnas.1605043113",
+      "https://www.nber.org/system/files/working_papers/w21519/w21519.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-2"
+    },
+    {
+     "name": "4 Ability structure at the tail (tilt / decorrelation)",
+     "facts": [
+      "ability tilt predicts domain of later accomplishment; abilities modestly decorrelate at the tail (SLODR, ~.10 order)."
+     ],
+     "summary": "the often-quoted within-top-1% SAT-M/SAT-V r≈.02 is the level-vs-tilt orthogonality (by construction), not the M-V correlation; near-zero within-top-1% M-V is a composite-selection artifact. This is the load-bearing basis for conjunctive screening (SPOV 3).",
+     "links": [
+      "https://my.vanderbilt.edu/smpy/"
+     ],
+     "subcategory": "",
+     "id": "src-0-3"
+    },
+    {
+     "name": "1 g ≈ achievement; incremental validity of sub-abilities is small",
+     "facts": [
+      "psychometric g had the largest effect on achievement (mean r²=0.540), more than all broad abilities combined; broad abilities mostly <10%."
+     ],
+     "summary": "most predictive juice is g; sub-scores add little.",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/30463669/",
+      "https://rjmcgill.com/wp-content/uploads/2017/06/wj-iv-chc-iv-spq.pdf",
+      "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/826/2013/02/SpearmanJPSP.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-4"
+    },
+    {
+     "name": "2 Stability / after-age-7 (the case for deferral, and the counter to the supply thesis)",
+     "facts": [
+      "205 studies, >85,000 participants; the reliability needed for individual decisions (rtt=.80) holds \"only over the age of 7 and for short intervals\"; mean ρ≈.76 at 5-year intervals."
+     ],
+     "summary": "early single scores are too noisy for irreversible decisions → repeated/deferred measurement.",
+     "links": [
+      "https://labs.la.utexas.edu/tucker-drob/files/2024/02/Breit-et-al.-2024-Stability-of-Cognitive-Abilities.pdf",
+      "https://gwern.net/doc/iq/high/fullerton/2017-mccoach.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-5"
+    },
+    {
+     "name": "3 Nonverbal \"culture-fair\" tests do not fix equity (refutes the decoy)",
+     "facts": [
+      "the NNAT equity sample was unrepresentative; the claim that minority students earn high NNAT scores as often as White students \"is not supported by the data.\""
+     ],
+     "summary": "nonverbal ≠ bias-free.",
+     "links": [
+      "https://journals.sagepub.com/doi/10.1177/001698620504900103",
+      "https://journals.sagepub.com/doi/10.1177/0016986221997800",
+      "https://journals.sagepub.com/doi/10.1177/0016986213477190"
+     ],
+     "subcategory": "",
+     "id": "src-0-6"
+    },
+    {
+     "name": "4 Aptitude-treatment interaction & dynamic assessment are weak in practice",
+     "facts": [
+      "ATI generalization \"thwarted by inconsistent findings\" (\"a hall of mirrors\"); \"substantiated claims of ATIs in practice were rare… still rare\"; \"none are yet applicable to instructional practice.\""
+     ],
+     "summary": "don't build a screen on matching learners to treatments — the science isn't there. Links: https://gojiberries.io/wp-content/uploads/2020/07/Cronbach_1975Beyond....pdf ; https://quantpsy.org/pubs/preacher_sterba_2019.pdf ; https://files.eric.ed.gov/fulltext/ED204407.pdf - Dynamic-assessment critiques (Frisby & Braden 1992; 2022 review; Grigorenko 2009). DOK 1: DA criticized for \"concept fuzziness… questionable psychometric properties… reliability of gain scores\"; not applied at scale. DOK 2: \"measure learning capacity directly\" is not yet operational. Links: https://journals.sagepub.com/doi/10.1177/002246699202600305 ; https://eprints.whiterose.ac.uk/id/eprint/190933/7/JLD-07-21-127.R4.pdf ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3575109/",
+     "links": [
+      "https://gojiberries.io/wp-content/uploads/2020/07/Cronbach_1975Beyond....pdf",
+      "https://quantpsy.org/pubs/preacher_sterba_2019.pdf",
+      "https://files.eric.ed.gov/fulltext/ED204407.pdf",
+      "https://journals.sagepub.com/doi/10.1177/002246699202600305",
+      "https://eprints.whiterose.ac.uk/id/eprint/190933/7/JLD-07-21-127.R4.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3575109/"
+     ],
+     "subcategory": "",
+     "id": "src-0-7"
+    },
+    {
+     "name": "5 Referral / teacher-rating leakage; ID without dosage is wasted; income gating",
+     "facts": [
+      "requiring a nomination before testing can push the false-negative rate \"easily over 60%.\""
+     ],
+     "summary": "opt-in/nomination gates silently discard most eligible talent.",
+     "links": [
+      "https://journals.sagepub.com/doi/10.1177/0016986216656256",
+      "https://files.eric.ed.gov/fulltext/EJ1441505.pdf",
+      "https://www.nber.org/system/files/working_papers/w17089/w17089.pdf",
+      "https://www.nber.org/system/files/working_papers/w24062/w24062.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-8"
+    },
+    {
+     "name": "1 Contest & enrichment pools (the cheapest, most biased wedge)",
+     "facts": [
+      "AMC 8 ~80,725 (2024) [Distinction/top-1% ~800]; MATHCOUNTS Competition Series 40,121 (2023–24) (FIX: specify Series + year); Math Kangaroo 53,562 US (2025), CA 21,612 (~40%) (FIX: one year; decoupled from Dhingra); AoPS community 1M+."
+     ],
+     "summary": "large, cheap, but math-tilted and clustered. Links: https://artofproblemsolving.com/wiki/index.php/AMC_8 ; https://www.mathcounts.org/sites/default/files/2026%20National%20Competition%20Fact%20Sheet.pdf ; https://mathkangaroo.org/mks/about-math-kangaroo/statistics/ - Ellison & Swanson (2010). DOK 1: AMC is a self-selected pool (~225K in ~3,000 schools); high achievers \"concentrated in a very small set of elite schools.\" DOK 2: contest pools are biased samples, not population maps.",
+     "links": [
+      "https://artofproblemsolving.com/wiki/index.php/AMC_8",
+      "https://www.mathcounts.org/sites/default/files/2026%20National%20Competition%20Fact%20Sheet.pdf",
+      "https://mathkangaroo.org/mks/about-math-kangaroo/statistics/",
+      "https://economics.mit.edu/sites/default/files/publications/NEW%20The%20Gender%20Gap%20in%20Secondary%20School%20Mathematics.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-9"
+    },
+    {
+     "name": "2 Talent-search / gifted programs (precedents for scale & price)",
+     "facts": [
+      "98th-percentile threshold; $50 membership; ~16,889 online-course enrollments/yr; ~80,000 talent-search reach/yr (FIX: specify the metric); >1.5M lifetime talent-search reach."
+     ],
+     "summary": "a low-friction tiered talent-search model at national scale.",
+     "links": [
+      "https://en.wikipedia.org/wiki/CTY",
+      "https://www.davidsongifted.org/gifted-programs/young-scholars/",
+      "https://en.wikipedia.org/wiki/Study_of_Mathematically_Precocious_Youth",
+      "https://en.wikipedia.org/wiki/Talent_Identification_Program"
+     ],
+     "subcategory": "",
+     "id": "src-0-10"
+    },
+    {
+     "name": "3 Universal / B2B2C precedents (fair + cheap, but buyer ≠ learner)",
+     "facts": [
+      "Arizona appropriated $850,000 to screen all 2nd graders via CogAT; Ohio requires whole-grade screening once in K-2 and once in 3-6; NYC eliminated its G&T exam (2021), shifting \"~a quarter eligible\" to \"85% eligible,\" low-income share 34%→47%."
+     ],
+     "summary": "states will fund universal screening — a cheap discovery rail, but politically governed and policy-volatile. Links: https://www.azed.gov/gifted-education ; https://oagc.com/wp-content/uploads/2024/08/Using-CogAT-for-Gifted-and-Talented-Identification-and-Screening-in-Ohio.ltrhd_.July-2024.pdf ; https://www.chalkbeat.org/newyork/2025/10/10/mamdani-proposal-for-gifted-and-talented-comes-amid-admissions-shift/ - Khanmigo / AI-tutoring B2B2C. DOK 1: \"$15 per student per year\" district pricing; New Hampshire first statewide (free); 700,000+ K-12 students / 380+ district partners reported. DOK 2: free-to-district B2B2C reaches scale, but the buyer (district) ≠ learner ≠ payer — a handoff problem.",
+     "links": [
+      "https://www.azed.gov/gifted-education",
+      "https://oagc.com/wp-content/uploads/2024/08/Using-CogAT-for-Gifted-and-Talented-Identification-and-Screening-in-Ohio.ltrhd_.July-2024.pdf",
+      "https://www.chalkbeat.org/newyork/2025/10/10/mamdani-proposal-for-gifted-and-talented-comes-amid-admissions-shift/",
+      "https://blog.khanacademy.org/built-in-the-open-how-pilot-districts-shaped-the-reimagined-khan-academy/"
+     ],
+     "subcategory": "",
+     "id": "src-0-11"
+    },
+    {
+     "name": "4 Private tutoring market (willingness-to-pay & community channels)",
+     "facts": [
+      "RSM \"over 80,000 students,\" does not franchise; Kumon broad-market worksheet model (~$150–200/subject/mo); Mathnasium >1,250 locations, free diagnostic as standard TOFU; Dhingra documents franchised after-school chains in 50+ countries (~$200/mo) and Asian-American/immigrant community clusters."
+     ],
+     "summary": "a large, paying enrichment market exists, concentrated in immigrant/affluent community clusters; the free diagnostic is the dominant entry instrument. Links: https://en.wikipedia.org/wiki/Russian_School_of_Mathematics ; https://www.cuemath.com/blog/mathnasium-cost/ ; https://world.edu/tutoring-kids-who-dont-need-it-is-a-booming-business-in-affluent-areas-where-parents-want-to-stack-the-deck/",
+     "links": [
+      "https://en.wikipedia.org/wiki/Russian_School_of_Mathematics",
+      "https://www.cuemath.com/blog/mathnasium-cost/",
+      "https://world.edu/tutoring-kids-who-dont-need-it-is-a-booming-business-in-affluent-areas-where-parents-want-to-stack-the-deck/"
+     ],
+     "subcategory": "",
+     "id": "src-0-12"
+    },
+    {
+     "name": "5 Founder-as-influencer & choice funding",
+     "facts": [
+      "\"over 1M followers,\" podcast + \"register interest\" forms; \"Bring Alpha to your city\" demand aggregation."
+     ],
+     "summary": "an owned-audience inbound funnel already exists for the partner.",
+     "links": [
+      "https://2hourlearning.com/founder/",
+      "https://www.the74million.org/article/exclusive-7-things-to-know-about-microschools-in-2026/"
+     ],
+     "subcategory": "",
+     "id": "src-0-13"
+    },
+    {
+     "name": "1 Cheap targeted help works post-identification",
+     "facts": [
+      "randomized 39,677 students; ECO ~$6/student (semi-customized info + net-cost info + fee waivers) moved high-achieving low-income students to apply/enroll at stronger colleges."
+     ],
+     "summary": "extremely cheap conversion works — on an already-identified, contactable pool.",
+     "links": [
+      "https://cep.lse.ac.uk/seminarpapers/13-06-14-CH.pdf",
+      "https://oreopoulos.faculty.economics.utoronto.ca/wp-content/uploads/2020/05/bettinger-et-al-the-role-of-application-assistance-and-information-in-college-decisions-qje-2012.pdf",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0167268114003217"
+     ],
+     "subcategory": "",
+     "id": "src-0-14"
+    },
+    {
+     "name": "2 Broad / online funnels leak",
+     "facts": [
+      "52% of registrants never enter courseware; ~3.13% completion; no improvement over six years."
+     ],
+     "summary": "remote, low-commitment funnels lose most registrants before they start.",
+     "links": [
+      "https://www.science.org/doi/10.1126/science.aav7958",
+      "https://edresearchforaction.org/wp-content/uploads/summer-melt-brief-1.pdf",
+      "https://www.maearlycollege.com/wp-content/uploads/2021/08/A-Trickle-or-a-Torrent-Understanding-the-Extent-of-Summer-Melt-Among-College-Intending-High-School-Graduates.pdf",
+      "https://nepc.colorado.edu/sites/default/files/Briggs_Theeffectofadmissionstestpreparation.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-15"
+    },
+    {
+     "name": "1 Dosage definition (what \"dosage-hitting\" means)",
+     "facts": [
+      "high-dosage = ≥3 sessions/wk, ~30–60 min, ≥10 wks (≥50 hrs), ratio ≤1:4; once-weekly shows little gain; pooled tutoring effect 0.37 SD (96 RCTs); during-school > after-school."
+     ],
+     "summary": "gains track actual dosage, so the denominator must be a dosage-hitter — and after-school delivery (the model here) is the weaker variant, raising the retention bar. Links: https://accelerate.us/research/defining-tutoring-dosage-for-program-implementation-and-applied-research/ ; https://www.nber.org/system/files/working_papers/w27476/w27476.pdf",
+     "links": [
+      "https://accelerate.us/research/defining-tutoring-dosage-for-program-implementation-and-applied-research/",
+      "https://www.nber.org/system/files/working_papers/w27476/w27476.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-16"
+    },
+    {
+     "name": "2 Funnel economics & private-school benchmarks",
+     "facts": [
+      "CAC = S&M spend / new customers; healthy LTV:CAC ≈ 3:1; B2B2C = \"qualified leads with no per-customer acquisition cost.\""
+     ],
+     "summary": "the correct unit is LTV per retained customer, not cost per lead.",
+     "links": [
+      "https://online.hbs.edu/blog/post/ltv-cac",
+      "https://metricmarketing.ca/blog/what-we-love-about-the-nais-ema-cost-per-enrollment-study/"
+     ],
+     "subcategory": "",
+     "id": "src-0-17"
+    },
+    {
+     "name": "3 EdTech CAC/churn — ROUGH ESTIMATES ONLY (DROP-relabeled; SEO/marketing-blog tier)",
+     "facts": [],
+     "summary": "directionally consistent with the dosage-denominator thesis (cheap leads churn), but labeled rough estimates because they come from marketing blogs, not primary research. Links: https://cufinder.io/blog/benchmarks/edtech/ ; https://retentioncheck.com/churn-benchmarks/edtech ; https://prooflytics.io/blog/cost-per-enrolled-student-benchmarks-edtech",
+     "links": [
+      "https://cufinder.io/blog/benchmarks/edtech/",
+      "https://retentioncheck.com/churn-benchmarks/edtech",
+      "https://prooflytics.io/blog/cost-per-enrolled-student-benchmarks-edtech"
+     ],
+     "subcategory": "",
+     "id": "src-0-18"
+    },
+    {
+     "name": "1 Alpha / 2 Hour Learning / TimeBack — FLAGGED: internal / self-reported / unverified",
+     "facts": [
+      "(DROPPED per citation gate: Alpha \"6.5x\"; \"~154-student MAP sample\"; \"Shopify for schools\" as a verbatim quote; the explicit \"does NOT admit by ability level\" disavowal — could not be independently re-confirmed this pass.)"
+     ],
+     "summary": "treat Alpha's outcome and growth figures as fixed givens / hypotheses, not evidence; the load-bearing recruitment facts here are tuition, funnel structure, and the founder's owned audience. Links: https://alpha.school/the-program/ ; https://alpha.school/locations/ ; https://alpha.school/admission/ ; https://www.justinbaeder.com/p/alpha-school-q-and-a - (DROPPED per citation gate: Alpha \"6.5x\"; \"~154-student MAP sample\"; \"Shopify for schools\" as a verbatim quote; the explicit \"does NOT admit by ability level\" disavowal — could not be independently re-confirmed this pass.)",
+     "links": [
+      "https://alpha.school/the-program/",
+      "https://alpha.school/locations/",
+      "https://alpha.school/admission/",
+      "https://www.justinbaeder.com/p/alpha-school-q-and-a"
+     ],
+     "subcategory": "",
+     "id": "src-0-19"
+    },
+    {
+     "name": "2 Base rates (the size of the prize)",
+     "facts": [
+      "public grades 3–8 ≈ 21.6–21.7M; top 0.05% ≈ 8,500–10,800 children; \"top 10,000\" ≈ top 0.05% (~1 in ~2,100 public; ~1 in ~2,370 incl. ~23.7M private)."
+     ],
+     "summary": "the target is roughly the entire qualified pool — the central fact behind SPOV 2. Countervailing note: high ability skews affluent, enlarging the can-pay subset.",
+     "links": [
+      "https://nces.ed.gov/programs/digest/d24/tables/dt24_203.65.asp?current=yes"
+     ],
+     "subcategory": "",
+     "id": "src-0-20"
+    },
+    {
+     "name": "3 ESA / school choice (price as funnel friction)",
+     "facts": [
+      "$1B funded for 2026–27; participants get $10,474 (disability up to $30,000; homeschool up to $2,000); spending on high-income households capped at 20%; participating schools must administer a nationally norm-referenced assessment."
+     ],
+     "summary": "ESA is a partial subsidy (far below tuition) and mandates assessment — so the screen doubles as a financing instrument (Insight 7), but ESA alone can't move a $40–75k decision (SPOV 10). Links: https://educationfreedom.texas.gov/ ; https://comptroller.texas.gov/economy/fiscal-notes/government/2026/esa-ftd/",
+     "links": [
+      "https://educationfreedom.texas.gov/",
+      "https://comptroller.texas.gov/economy/fiscal-notes/government/2026/esa-ftd/"
+     ],
+     "subcategory": "",
+     "id": "src-0-21"
+    },
+    {
+     "name": "4 Excellence & access gaps (why bias re-enters)",
+     "facts": [
+      "2024 grade-8 math = 8% Advanced; grade-4 math Advanced = 3% (FRPL) vs 15% (non-eligible), ~unchanged since 2013; top-SES quintile ~6× more likely to receive gifted services, gaps persisting even among top-5%/top-1% achievers, with low-SES students differentially leaving gifted programs."
+     ],
+     "summary": "both identification and retention are SES-skewed — the equity guard must extend through dosage, and survival must never become a selection signal (Insight 5, Insight 8). Links: https://nces.ed.gov/nationsreportcard/ ; https://news.vanderbilt.edu/files/Grissom-Redding-Bleiberg-Socioeconomic-Gaps-in-Receipt-of-Gifted-Services.pdf --- End of BrainLift. This document is a depth-gated menu of candidate-valid stances — each Strong/Weak/Promising SPOV carries the exact dated experiment that would move it toward Validated. No stance here is proven; every one is worth a scarce test.",
+     "links": [
+      "https://nces.ed.gov/nationsreportcard/",
+      "https://news.vanderbilt.edu/files/Grissom-Redding-Bleiberg-Socioeconomic-Gaps-in-Receipt-of-Gifted-Services.pdf"
+     ],
+     "subcategory": "",
+     "id": "src-0-22"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "i1",
+   "num": 1,
+   "title": "Use one repeated-entry, above-level, multi-dimensional reasoning battery, not parallel achievement/aptitude funnels",
+   "text": "The scarce trait is what the program cannot supply: above-level verbal+quantitative reasoning on novel, low-exposure content; the criterion is gains under supplied instruction above a prerequisite-readiness floor; and the most valuable rescued pool is the high-reasoning/depressed-achievement corner. Nonverbal-only screens do not fix equity (NNAT d≈.63 > achievement d≈.57). Rests on: Schmidt & Hunter (~.56 training) with the Sackett (2022) caveat (~.31 job-performance corrected; ~.56 training stands); Brandt et al. (2022)/Lechner et al. (2019) (Gf → gains); Card & Giuliano (universal screening); Bui/Craig/Imberman (readiness floor); McCoach (levels, not gains, after age 7); Zaboski (g ≈ achievement); Lohman / Lee et al. (2021) / Giessman et al. (2013) (nonverbal-only fails equity).",
+   "tags": [],
+   "restsOn": "Schmidt & Hunter (~.56 training) with the Sackett (2022) caveat (~.31 job-performance corrected; ~.56 training stands); Brandt et al. (2022)/Lechner et al. (2019) (Gf → gains); Card & Giuliano (universal screening); Bui/Craig/Imberman (readiness floor); McCoach (levels, not gains, after age 7); Zaboski (g ≈ achievement); Lohman / Lee et al. (2021) / Giessman et al. (2013) (nonverbal-only fails equity).",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-1",
+    "src-0-2",
+    "src-0-6",
+    "src-0-4",
+    "src-0-11"
+   ]
+  },
+  {
+   "id": "i2",
+   "num": 2,
+   "title": "At ~1-in-2,000, repeated deferred measurement is a necessity, not polish",
+   "text": "Regression-to-true-score takes an observed top-0.05% down to ~top 0.4% at r≈.80 (~10× false positives); SEM is largest at the tail; roughly half of one-time top-3% scorers don't repeat. Confirm with above-level retesting over time before committing scarce seats or heavy conversion spend. Rests on: RTM logic; Breit (2024) (rtt=.80 only over age 7); Lohman & Korb; base rate ~top 0.04–0.05%.",
+   "tags": [],
+   "restsOn": "RTM logic; Breit (2024) (rtt=.80 only over age 7); Lohman & Korb; base rate ~top 0.04–0.05%.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-0"
+   ]
+  },
+  {
+   "id": "i3",
+   "num": 3,
+   "title": "The full-stack outcome is a conjunction of weakly-correlated tail abilities, so the screen must be CONJUNCTIVE, not compensatory",
+   "text": "Because ability tilt predicts domain, a g-composite or math-only rank over-admits tilted profiles and misses the rarer full-stack child the outcomes require (AP Calc BC and AP English Lit). Set hard floors on uncoachable reasoning per dimension; stay permissive on exposure-loaded achievement. Citation note: the near-zero within-top-1% SAT-M/SAT-V figure (r≈.02) is the level-vs-tilt orthogonality and a composite-selection artifact — not the M-V correlation; lean on tilt-predicts-domain (Park/Wai) + modest tail decorrelation (SLODR ~.10). Rests on: Park/Lubinski/Benbow (2007); Wai/Lee/Kell (2022) (tilt → domain); Alpha's full-stack outcomes; SLODR-skew critique. ### Theme B — The acquisition wedge, and the bias that re-enters the funnel",
+   "tags": [],
+   "restsOn": "Park/Lubinski/Benbow (2007); Wai/Lee/Kell (2022) (tilt → domain); Alpha's full-stack outcomes; SLODR-skew critique. ### Theme B — The acquisition wedge, and the bias that re-enters the funnel",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-3",
+    "src-0-1",
+    "src-0-22",
+    "src-0-0",
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i4",
+   "num": 4,
+   "title": "Math contests are a high-yield SEED, not the recruitment spine",
+   "text": "They are cheap because they concentrate already-mobilized advanced families, but biased twice (SES self-selection and tilt) and near-uninformative about the verbal tail. Feed the spine; don't define it. The universal-discovery corrective is fair but not a cheap/accessible lever for a private accelerator. Rests on: Math Kangaroo / AMC 8 / AoPS / CTY pools; Ellison & Swanson; Park/Lubinski/Benbow (tilt); Card & Giuliano.",
+   "tags": [],
+   "restsOn": "Math Kangaroo / AMC 8 / AoPS / CTY pools; Ellison & Swanson; Park/Lubinski/Benbow (tilt); Card & Giuliano.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-9",
+    "src-0-11",
+    "src-0-3",
+    "src-0-14",
+    "src-0-12"
+   ]
+  },
+  {
+   "id": "i5",
+   "num": 5,
+   "title": "Universal screening REDUCES identification bias, but bias re-enters via opt-in conversion + dosage unless the program pays barriers down",
+   "text": "Identification is only the first filter; consent/application/transport/schedule/2-hr-day attendance compound multiplicatively, and selecting on dosage-survival re-imports SES bias. The fix is to treat logistics/support as CAC — never as a selection signal. Rests on: Card & Giuliano; NNAT d≈.63 / achievement d≈.57; NAEP excellence gap ~unchanged; afterschool transport/cost barriers; summer melt. ### Theme C — Channel architecture: discovery owner ≠ buyer ≠ payer",
+   "tags": [],
+   "restsOn": "Card & Giuliano; NNAT d≈.63 / achievement d≈.57; NAEP excellence gap ~unchanged; afterschool transport/cost barriers; summer melt. ### Theme C — Channel architecture: discovery owner ≠ buyer ≠ payer",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-22",
+    "src-0-11",
+    "src-0-4"
+   ]
+  },
+  {
+   "id": "i6",
+   "num": 6,
+   "title": "Schools are the fair DISCOVERY frame but not the buyer/conversion owner; the handoff must travel with the family",
+   "text": "A private $40–75k accelerator is politically exposed if it uses schools to cream-skim. The workable split is a free public-good challenge (institution-distributed) with a score report the family owns and carries across the FERPA boundary; ESA affordability is a separate buyer-side question. Rests on: Card & Giuliano; FERPA; Alpha/Unbound charter rejections + cream-skimming politics; Khanmigo/MATHCOUNTS free B2B2C; $40–75k tuition.",
+   "tags": [],
+   "restsOn": "Card & Giuliano; FERPA; Alpha/Unbound charter rejections + cream-skimming politics; Khanmigo/MATHCOUNTS free B2B2C; $40–75k tuition.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-19",
+    "src-0-12"
+   ]
+  },
+  {
+   "id": "i7",
+   "num": 7,
+   "title": "ESA/hub expansion only helps recruitment with an ESA-priced tier; otherwise ESA is a partial subsidy",
+   "text": "ESA ~$10,474 and private-school CPE ~$3,677 are far below $40–75k tuition, so ESA becomes a lever only via an ESA-priced (~$10k) tier/hub. The scalable kernel is one internal qualification+progress spine (vertically scaled, repeatable) plus state-by-state compliance adapters — not a universal ESA-compliance machine. Rests on: Texas TEFA ($10,474); NAIS/EMA CPE ($3,677); tuition $40–75k; GT/ESA analogs; need for a repeatable internal progress measure. ### Theme D — The cost denominator and the strategic fork",
+   "tags": [],
+   "restsOn": "Texas TEFA ($10,474); NAIS/EMA CPE ($3,677); tuition $40–75k; GT/ESA analogs; need for a repeatable internal progress measure. ### Theme D — The cost denominator and the strategic fork",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-2",
+    "src-0-19",
+    "src-0-17",
+    "src-0-11",
+    "src-0-18"
+   ]
+  },
+  {
+   "id": "i8",
+   "num": 8,
+   "title": "Account per retained dosage-hitter, but survival must NOT steer selection",
+   "text": "The novel claim: cheap-CAC channels are negatively correlated with dosage-survival, so naive cost-per-lead inverts the channel ranking. But optimizing survival is an SES-loaded collider — so book logistics/support as CAC, segment denominators by source/support-need, and validate an in-context dose→outcome curve before hard-coding any threshold. Rests on: Khanmigo dosage; edtech churn / \"learner isn't the buyer\"; summer melt; LA's BEST (suggestive, context-bound); paid-CAC + referral benchmarks.",
+   "tags": [],
+   "restsOn": "Khanmigo dosage; edtech churn / \"learner isn't the buyer\"; summer melt; LA's BEST (suggestive, context-bound); paid-CAC + referral benchmarks.",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-18",
+    "src-0-11",
+    "src-0-8",
+    "src-0-16",
+    "src-0-17"
+   ]
+  },
+  {
+   "id": "i9",
+   "num": 9,
+   "title": "The luxury/scarcity counter-thesis is real: for a premium parent-paid accelerator, exclusivity may beat egalitarian discovery on near-term cost-effectiveness",
+   "text": "Universal discovery is fair and statistically complete, but the near-term buyer may be a prestige-sensitive parent responding to scarcity/referrals/contest credentials/founder media — less fair, less complete, possibly cheaper per retained paying student. Keep as a live empirical GTM fork (not a moral one). Rests on: $40–75k tuition; founder/media distribution; referral economics (~16% higher LTV / ~18% lower churn, cross-domain) + higher conversion; RSM/AoPS/contest prestige; the fact that durable public-good B2B2C wins are all free. ---",
+   "tags": [],
+   "restsOn": "$40–75k tuition; founder/media distribution; referral economics (~16% higher LTV / ~18% lower churn, cross-domain) + higher conversion; RSM/AoPS/contest prestige; the fact that durable public-good B2B2C wins are all free. ---",
+   "spovRefs": [],
+   "sourceRefs": [
+    "src-0-11",
+    "src-0-9",
+    "src-0-2",
+    "src-0-18",
+    "src-0-17"
+   ]
+  }
+ ],
+ "spovs": [
+  {
+   "id": "s1",
+   "num": 1,
+   "tier": "Strong",
+   "assertion": "Defer the binding selection: admission must be a sequential process, not a one-shot entry event. (candidate #6)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1 and 2. At ~1-in-2,000, regression-to-true-score means an observed \"top 0.05%\" single sitting regresses toward ~top 0.4% at test-retest r≈.80 — on the order of ten false positives per true positive — and standard error of measurement is largest exactly at the tail. Breit et al. (2024) show the reliability needed for individual decisions (rtt=.80) holds \"only over the age of 7 and for short intervals,\" and roughly half of students who score top-3% once do not repeat. So committing a scarce seat or heavy conversion spend on one score systematically mis-allocates. The novelty is reframing selection from an admissions event into an options-style sequential commitment (provisional admit → confirm), which is contrarian against the one-shot-test default of virtually every selective program. This is the menu's strongest stance because its selection core is the most established.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2029-12-31, a deferred/sequential admit policy yields more retained 30-day activated dosage-hitters per seat than one-shot entry admission; if one-shot matches or exceeds it (CI excluding a deferral advantage), deferral is falsified. (Non-retreatable: \"the confirmation simply took longer\" does not count — the metric is fixed at retained dosage-hitters per seat.)",
+   "howToResolve": "Internal A/B on admit policy (provisional+confirmation vs one-shot) in matched cohorts, pre-registering the confirmation window and dosage threshold. The supporting RTM/stability substrate is independently checkable against Breit et al. (2024) and Lohman & Korb.",
+   "validation": "Test 1 — cold models split (Claude 5 / GPT 6 / Composer 3): PASS. Test 2 — GPT adversary extracted the crux \"deferred admit yields more retained dosage-hitters per seat than one-shot\"; retreat-resistance PASS, reach PASS (binds noisy VC seed selection — staged/optioned commitment beats one-shot bets on an early signal). Test 3 — substrate HOLDS-ESTABLISHED (RTM arithmetic + Breit rtt=.80-only-over-age-7 + Lohman & Korb \"~half of top-3% don't repeat\"); the per-seat cost claim is HOLDS-PENDING the internal A/B. ---",
+   "testing": {
+    "test1": "cold models split (Claude 5 / GPT 6 / Composer 3): PASS",
+    "test2": "",
+    "test3": "substrate HOLDS-ESTABLISHED (RTM arithmetic + Breit rtt="
+   },
+   "insightRefs": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "s2",
+   "num": 2,
+   "tier": "Strong",
+   "assertion": "The binding constraint is the payable-and-dosage intersection, not talent discovery. (candidate #12)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 5, 7, and 8. Base-rate arithmetic puts the top ~0.05% of ~21.6M public 3rd–8th graders at only ~8,500–10,800 children — the qualified pool is already barely the size of the target before any price or dosage filter. ESA support (~$10,474, Texas TEFA 2026–27) and typical tax-credit scholarships (~$3–4k) sit far below $40–75k tuition, and the 2-hr/day dosage requirement plus SES-loaded logistics shrink the convertible set further. A countervailing input is acknowledged: high ability skews affluent, which enlarges the can-pay subset — but not enough to make discovery the binding constraint. The novelty inverts the intuitive \"go find the geniuses\" framing. (Note: this is the strategic opposite of SPOV 11's luxury thesis in mechanism, yet both agree the convertible buyer set is small.)",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2029-12-31, even a near-perfect, free discovery instrument with no price/financing intervention falls well short of 10,000 retained full-pay 30-day dosage-hitters per year; reaching ≥10,000 that way falsifies it.",
+   "howToResolve": "Model the funnel top-down from the base rate (qualified → can-pay at current price → dosage-capable), then run a financing/priced-tier arm vs a discovery-only arm and compare retained dosage-hitters. Primary-source check: NCES base rates + ESA/scholarship amounts vs tuition + America-After-3PM SES-loading (all established).",
+   "validation": "Test 1 — MIXED/WEAK; cold models were sympathetic (Claude 7 / GPT 8-nod / Composer 6) — this is its one weakness (low spikiness). It is kept Strong because Test 2 produced the crispest, most-established crux on the menu. Test 2 — crux \"a discovery-optimized, no-new-financing GTM fails to reach 10,000 retained full-pay dosage-hitters in one year\"; retreat-resistance PASS (crisp), reach PASS (binds any luxury durable targeting \"the top 10k households\"). Test 3 — substrate HOLDS-ESTABLISHED (base-rate arithmetic ~8,500–10,800; ESA/scholarship << tuition; SES-loading of the can-pay set); the feasibility claim is HOLDS-PENDING the funnel model. ---",
+   "testing": {
+    "test1": "MIXED/WEAK",
+    "test2": "produced the crispest, most-established crux on the menu",
+    "test3": "substrate HOLDS-ESTABLISHED (base-rate arithmetic ~8,500–10,800"
+   },
+   "insightRefs": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "s3",
+   "num": 3,
+   "tier": "Strong",
+   "assertion": "One conjunctive, above-level, multi-dimensional reasoning screen — not a single composite or an achievement test. (candidate #1)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1, 2, and 3. The fixed outcomes span quantitative and verbal mastery (AP Calc BC/Physics C and AP English Lit), and ability tilt predicts domain, so a math-only or single g-composite rank over-admits tilted profiles and misses the rarer full-stack child. Citation fix applied: the near-zero SAT-M vs SAT-V correlation often cited within the top 1% is a composite-selection artifact; the frequently-quoted r≈.02 is the level-vs-tilt orthogonality (true by construction), not the M-V correlation. The load-bearing facts are therefore tilt-predicts-domain (Park / Wai) plus modest decorrelation of abilities at the tail (SLODR, on the order of ~.10). Put hard floors on uncoachable reasoning per dimension; stay permissive on exposure-loaded achievement (Lexile/vocab/contest history) so access-depressed talent is not screened out. This rejects both the single-composite default and the achievement-test default.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2029-12-31, a conjunctive+repeated cohort reaches the outcome bar at a materially higher rate than a single-sitting composite cohort at equal nominal percentile; a tie (CI excluding a >5pp conjunctive advantage) falsifies it.",
+   "howToResolve": "Held-out validation — score applicants both ways (conjunctive floors vs compensatory composite), admit on one rule, track outcome-bar attainment; or back-test against any cohort with per-dimension above-level scores. Primary-source check: tilt-predicts-domain + tail decorrelation.",
+   "validation": "Test 1 — split (Claude 4 / GPT 7 / Composer 4): PASS. Test 2 — crux \"single-floor or composite admits attain the full-stack bar ≥5pp worse than dual-floor admits\"; retreat-resistance PASS, reach PASS (binds elite hiring needing a genuine quant+verbal conjunction when the employer supplies weak-axis training). Test 3 — substrate HOLDS-ESTABLISHED (tilt-predicts-domain; tail decorrelation), with the re-anchoring above; the ≥5pp advantage is HOLDS-PENDING. This SPOV won the screen-scoring fork; its compensatory rival (candidate #2) failed the depth gate (see \"Tested but not validated\"). ---",
+   "testing": {
+    "test1": "split (Claude 4 / GPT 7 / Composer 4): PASS",
+    "test2": "",
+    "test3": "substrate HOLDS-ESTABLISHED (tilt-predicts-domain"
+   },
+   "insightRefs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s4",
+   "num": 4,
+   "tier": "Strong",
+   "assertion": "The test IS the funnel; the family owns the report — and the program is marketed zero times at the top of funnel. (candidate #3)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1, 5, and 6. A private $40–75k accelerator cannot credibly use public schools to cream-skim (cream-skimming politics; charter-application rejections; every durable B2B2C win in this space is free/public-good). The resolution is a free public-good challenge that the institution distributes but whose result the family owns — carrying the credible signal across the FERPA boundary with the family, not the school. This collapses three funnel stages into one artifact and makes qualification itself the lead-gen. The contrarian core is \"market the program zero times at TOFU\": the asset is a credential the family wants, not an ad. This is the spikiest stance on the menu.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, \"test-as-ad (family owns report)\" yields a lower cost per 30-day activated dosage-hitter than \"paid leads → separate internal assessment\" at equal spend in matched geos; equal or higher (CI excluding its advantage) falsifies it — and \"it built brand\" does not count.",
+   "howToResolve": "Pre-register matched geos, equal spend, and the \"zero TOFU marketing\" rule; run test-as-ad vs paid-lead-then-assess; compare cost per 30-day dosage-hitter. Substrate check: Card & Giuliano (universal screening surfaces hidden talent) + nudge/info-only nulls.",
+   "validation": "Test 1 — strongest cold disagreement on the menu (Claude 3 / GPT 3 / Composer 2): PASS (strong). Test 2 — crux \"test-as-ad beats paid-lead+assessment on cost per 30-day dosage-hitter at equal spend\"; retreat-resistance PASS (with pre-registered geos/spend/zero-marketing), reach PASS (binds a private bank hunting rare ultra-high-credit clients — qualification-as-owned-credential out-converts ad-then-qualify). Test 3 — substrate HOLDS-ESTABLISHED (Card & Giuliano + Bird ~800k nudge null + Bettinger info-only null); the head-to-head cost claim is HOLDS-PENDING. ---",
+   "testing": {
+    "test1": "strongest cold disagreement on the menu (Claude 3 / GPT 3 / Composer 2): PASS (strong)",
+    "test2": "",
+    "test3": "substrate HOLDS-ESTABLISHED (Card & Giuliano + Bird ~800k nudge null + Bettinger info-only null)"
+   },
+   "insightRefs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "s5",
+   "num": 5,
+   "tier": "Strong",
+   "assertion": "Logistics IS the acquisition channel: the best conversion dollar removes barriers for already-qualified families, booked as CAC. (candidate #8)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 5 and 8. Identification is only the first filter; consent → application → transport → schedule → 2-hr/day attendance compound multiplicatively, and every step is SES-loaded, so a fair applicant pool yields a biased dosage-hitting pool. The cheap behavioral interventions in the literature (ECO ~$6/student; texts ~$7/student; mentoring) move behavior only for an already-qualified, contactable target — exactly the barrier-removal target here. The reframe: count childcare/transport/fees as acquisition spend, not overhead, inverting the usual marketing ledger.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a randomized barrier-removal arm beats an equal-cost awareness/nudge arm on cost per 30-day activated dosage-hitter; if not (CI excluding a barrier-removal advantage), falsified — and \"it helped equity anyway\" does not rescue it.",
+   "howToResolve": "RCT — for qualified families with a locked, pre-registered barrier taxonomy and eligibility rule, randomize barrier-removal vs equal-cost awareness; compare cost per 30-day dosage-hitter. Reach analog (already RCT-suggestive): clinical-trial enrollment of underrepresented patients, where paying transport/childcare lifts retention more than recruitment ads.",
+   "validation": "Test 1 — MIXED/WEAK (Claude 6 / GPT 8-nod / Composer 5); GPT nodded, so spikiness is moderate. Test 2 — crux hardened to \"among qualified families with diagnosed barriers, barrier-removal beats equal-cost awareness on cost per 30-day dosage-hitter\"; retreat-resistance achieved only after locking the barrier taxonomy + eligibility (FAIL as first stated → PASS hardened); reach PASS. Test 3 — substrate HOLDS-ESTABLISHED (Card & Giuliano + behavioral-nudge nulls; clinical-trial analog); the RCT result is HOLDS-PENDING. (Its RCT-backed reach is why it ranks above SPOV 6 despite the mixed Test 1.) ---",
+   "testing": {
+    "test1": "MIXED/WEAK (Claude 6 / GPT 8-nod / Composer 5)",
+    "test2": "",
+    "test3": "substrate HOLDS-ESTABLISHED (Card & Giuliano + behavioral-nudge nulls"
+   },
+   "insightRefs": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "s6",
+   "num": 6,
+   "tier": "Strong",
+   "assertion": "Discover nationally, but concentrate conversion and retention into a few dense in-person hubs. (candidate #11)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 5, 8, and 9. Online-only funnels leak catastrophically (MOOC: 52% never enter courseware; ~3% completion), while dosage-dependent gains require sustained attendance that peer density and in-person logistics support. So separate the two motions: discover everywhere cheaply, convert/retain in clusters. This is the operational form of the user's chosen hybrid demand-cluster motion. The novelty: treat geography as a retention instrument, not a coverage problem — uniform national rollout is the anti-pattern.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, dense-hub cohorts out-retain matched isolated/remote admits on 30-day activated dosage-hit per dollar; parity (CI excluding a hub advantage) falsifies the concentration thesis.",
+   "howToResolve": "Compare hub vs remote/isolated cohorts (matched on qualification) on cost per 30-day dosage-hitter; pre-define \"density\" functionally (peers within radius / shared schedule) before measuring. Substrate check: LA's BEST dosage→gains + MOOC non-starts.",
+   "validation": "Test 1 — split (Claude 6 / GPT 7 / Composer 6): PASS. Test 2 — crux \"dense peer/logistics clusters beat matched isolated/remote on cost per 30-day dosage-hitter\"; retreat-resistance PASS (if density is pre-defined functionally), reach PASS (binds boutique brick-and-mortar services where cluster density predicts retention). Test 3 — substrate HOLDS-ESTABLISHED but context-shifted (LA's BEST is suggestive/context-bound; MOOC non-starts), making this the most caveated Strong; the hub advantage is HOLDS-PENDING. ---",
+   "testing": {
+    "test1": "split (Claude 6 / GPT 7 / Composer 6): PASS",
+    "test2": "",
+    "test3": "substrate HOLDS-ESTABLISHED but context-shifted (LA's BEST is suggestive/context-bound"
+   },
+   "insightRefs": [
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "s7",
+   "num": 7,
+   "tier": "Weak",
+   "assertion": "Capacity, not achievement: select for trainable reasoning and actively discount exposure-loaded achievement. (candidate #5)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1 and 5. If Alpha supplies the teaching, prior achievement (heavily exposure- and coaching-loaded) is partly a proxy for parental investment, while reasoning capacity predicts gains under instruction. Citation fix applied: anchor on Brandt et al. (2022) + Lechner et al. (2019) (fluid intelligence → competence gains, stronger for math than reading) and Sackett et al. (2022) (range-restriction-corrected GMA→job-performance ~.31; the GMA→training ~.56 finding stands). Why Weak: the substrate cuts both ways — Zaboski (2018) (psychometric g ≈ achievement, r²≈.54) and McCoach/Yu (after age 7, IQ adds little once prior achievement is controlled) push against the strong \"discount achievement\" form. The honest version is \"at equal reasoning, achievement adds little incremental prediction,\" not \"achievement is noise.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2029-12-31, intake achievement percentile does NOT positively predict reaching the outcome bar once the reasoning composite + SES are controlled (partial r ≈ 0 or negative); a positive, non-trivial incremental R² of achievement over reasoning falsifies it.",
+   "howToResolve": "On any admitted cohort, regress outcome-bar attainment on reasoning + achievement + SES with pre-registered thresholds; inspect achievement's incremental R². Reach: adult reskilling/coding bootcamps that supply instruction (select on aptitude over prior coding achievement).",
+   "validation": "Test 1 — split (Claude 6 / GPT 7 / Composer 5): PASS. Test 2 — crux hardened to \"at equal reasoning, achievement adds no material incremental prediction of 30-day dosage + early velocity\"; retreat-resistance FAIL as first stated → PASS with pre-registered thresholds/controls; reach PASS. Test 3 — substrate established but in genuine tension (McCoach/Zaboski cut against the strong form) → Weak; the incremental-validity claim is HOLDS-PENDING. ---",
+   "testing": {
+    "test1": "split (Claude 6 / GPT 7 / Composer 5): PASS",
+    "test2": "",
+    "test3": "substrate established but in genuine tension (McCoach/Zaboski cut against the strong form) → Weak"
+   },
+   "insightRefs": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "s8",
+   "num": 8,
+   "tier": "Weak",
+   "assertion": "Math contests are a high-yield SEED, never the recruitment spine. (candidate #7)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 4 and 5. Contest pools are cheap because they concentrate already-mobilized advanced families, but they are biased twice (SES self-selection and quantitative tilt) and near-uninformative about the verbal tail the outcomes require. Use them to seed, not define, the funnel. Why Weak: the discovery half is fully established, but the economic half (that contest-first can't match universal discovery on cost-per-qualified-retained) is pending, and cold models tended to nod — it reads close to consensus once stated.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2028-12-31, a contest-sourced cohort is measurably skewed (SES, gender) and under-surfaces the verbal tail vs a universal-discovery cohort, within pre-registered tolerances; matching on verbal-tail + demographic spread within tolerance falsifies the \"biased seed\" claim.",
+   "howToResolve": "Compare the demographic/verbal-tail composition and cost-per-qualified-retained of a contest-sourced vs universal-discovery cohort against pre-registered tolerances. Established substrate: Ellison & Swanson (AMC concentrated in a few elite schools), MATHCOUNTS/Westat skew, McBee >60% nomination false-negatives.",
+   "validation": "Test 1 — MIXED/WEAK (Claude 5 / GPT 8-nod / Composer 6); GPT nodded. Test 2 — economic crux hardened with pre-registered tolerances (FAIL as stated → PASS); reach PASS (binds elite-engineer hiring via Codeforces/Kaggle — narrow tilted pipelines miss equivalent talent). Test 3 — discovery substrate HOLDS-ESTABLISHED; the cost claim HOLDS-PENDING → Weak. ---",
+   "testing": {
+    "test1": "MIXED/WEAK (Claude 5 / GPT 8-nod / Composer 6)",
+    "test2": "economic crux hardened with pre-registered tolerances (FAIL as stated → PASS)",
+    "test3": "discovery substrate HOLDS-ESTABLISHED"
+   },
+   "insightRefs": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "s9",
+   "num": 9,
+   "tier": "Weak",
+   "assertion": "Ranking channels by cost-per-dosage-hitter inverts the cost-per-lead ranking. (candidate #9)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 1 and 8. The denominator is retained dosage-hitters, and the cheapest leads (broad online sign-ups) correlate with the weakest downstream survival, so optimizing cost-per-lead actively mis-allocates budget. Why Weak: the strong-form inversion (a negative correlation) is an inference layered on the solid claim that cost-per-lead is a poor predictor; cold models were mixed/sympathetic, and the literal inversion may instead be merely \"weak/zero correlation.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Across ≥4 live channels by 2028-12-31, cost-per-lead rank is negatively (or zero) correlated with cost-per-30-day-dosage-hitter rank; a positive correlation (Spearman ρ > +0.3) falsifies the inversion.",
+   "howToResolve": "Instrument ≥4 channels end-to-end; compute both rankings and their rank correlation. Reach: B2B SaaS (cheapest self-serve signups rank worst on cost per retained paying account). Substrate: LA's BEST dosage→gains; MOOC 52%-never-start.",
+   "validation": "Test 1 — MIXED/WEAK (Claude 6 / GPT 7 / Composer 7-nod). Test 2 — crux softened to the defensible \"cost-per-lead is a worse predictor than a dosage/density/payer-fit-conditioned channel score\"; retreat-resistance PASS, reach PASS. Test 3 — substrate HOLDS-ESTABLISHED (dosage→outcome; online non-starts); the literal inversion is HOLDS-PENDING → Weak (mixed T1 + inference sub-premise). ---",
+   "testing": {
+    "test1": "MIXED/WEAK (Claude 6 / GPT 7 / Composer 7-nod)",
+    "test2": "",
+    "test3": "substrate HOLDS-ESTABLISHED (dosage→outcome"
+   },
+   "insightRefs": [
+    1,
+    8
+   ]
+  },
+  {
+   "id": "s10",
+   "num": 10,
+   "tier": "Weak",
+   "assertion": "ESA / school-choice is insufficient (not irrelevant) for the top-10k objective. (candidate #10)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 7 and 9. Citation fix applied: the relevant magnitudes are Texas TEFA 2026–27 ~$10,474 (a state-specific high end) and typical tax-credit scholarships ~$3–4k — both far below $40–75k tuition. ESA helps only when paired with an ESA-priced (~$10k) tier or hub. Why Weak: the claim survives only after being hardened from the original \"irrelevant / red herring\" (which over-claimed) to \"insufficient / marginal,\" and its reach is weak; one cold family (GPT) disputed it strongly while others were lukewarm.",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "By 2029-12-31, among enrolled top-10k families, ESA availability does not materially raise conversion/retention once income and hub density are controlled; a >5pp ESA-attributable conversion lift (income-matched, broad-ESA states) falsifies it.",
+   "howToResolve": "Compare conversion/retention in broad-ESA vs non-ESA states, income- and hub-matched. Substrate: ESA/scholarship amounts vs tuition; SES-loading of the can-pay set.",
+   "validation": "Test 1 — PASS but uneven (Claude 5 / GPT 2 / Composer 5) — GPT disputed hard. Test 2 — crux holds only in the hardened \"insufficient\" form (\"ESA alone won't lift conversion >5pp controlling hub density + net price\"); retreat-resistance FAIL on \"irrelevant,\" PASS on \"insufficient\"; reach WEAK. Test 3 — substrate HOLDS-ESTABLISHED (arithmetic: ESA << tuition); the conversion claim is HOLDS-PENDING → Weak. ---",
+   "testing": {
+    "test1": "PASS but uneven (Claude 5 / GPT 2 / Composer 5) — GPT disputed hard",
+    "test2": "crux holds only in the hardened \"insufficient\" form (\"ESA alone won't lift conversion >5pp controlling hub density + net price\")",
+    "test3": "substrate HOLDS-ESTABLISHED (arithmetic: ESA << tuition)"
+   },
+   "insightRefs": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "s11",
+   "num": 11,
+   "tier": "Promising",
+   "assertion": "Luxury/scarcity prestige positioning may beat egalitarian discovery on near-term cost-per-retained-payer. (candidate #4)",
+   "feature": "",
+   "featureGroup": "",
+   "spikyRelativeTo": "",
+   "nonObviousAngle": "",
+   "elaboration": "Synthesizes Insights 8 and 9. The near-term buyer may be a prestige-sensitive parent who responds to scarcity, referrals, and founder media more than to an open call — less fair and less statistically complete, but possibly cheaper per retained paying student. Citation fix applied: drop the unsourced \"referred customers ~4x more likely to buy\"; the defensible referral economics are ~16% higher LTV and ~18% lower churn, and they verify only cross-domain (retail banking), not in education. Why Promising/weakest: the scarcity→commitment→dosage mechanism is unestablished, and the claim can retreat by redefining \"retained.\"",
+   "whyItWins": "",
+   "statusQuo": "",
+   "audienceFit": "",
+   "prediction": "Over 24 months (by 2028-12-31), luxury/scarcity delivers a lower cost per 30-day activated dosage-hitter than public-good universal discovery on a pre-registered denominator (30-day AND 12-month, net-revenue-adjusted); if public-good matches/beats it, falsified — \"long-run brand equity\" does not rescue it.",
+   "howToResolve": "Head-to-head GTM test (luxury/scarcity vs public-good) on the pre-registered net-revenue denominator. Needed in-domain primary-source check: the referral/scarcity economics currently rest on cross-domain banking data.",
+   "validation": "Test 1 — split (Claude 5 / GPT 5 / Composer 5): PASS. Test 2 — WEAK: retreat-resistance FAIL (can redefine \"retained\") → survives only with a pre-registered 30-day-AND-12-month net-revenue denominator; reach WEAK. Test 3 — PARTLY-CONTESTED: referral economics verify only cross-domain (banking ~16% LTV / ~18% churn) and the scarcity→commitment→dosage mechanism is unestablished. Kept as the weakest, most-caveated candidate. ---",
+   "testing": {
+    "test1": "split (Claude 5 / GPT 5 / Composer 5): PASS",
+    "test2": "WEAK: retreat-resistance FAIL (can redefine \"retained\") → survives only with a pre-registered 30-day-AND-12-month net-revenue denominator",
+    "test3": "PARTLY-CONTESTED: referral economics verify only cross-domain (banking ~16% LTV / ~18% churn) and the scarcity→commitment→dosage mechanism is unestablished"
+   },
+   "insightRefs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "experts": [
+  {
+   "name": "David Lubinski & Camilla Benbow",
+   "who": "psychologists running the 50-year Study of Mathematically Precocious Youth (SMPY)",
+   "focus": "above-level testing and the longitudinal outcomes of the top 1-in-10,000",
+   "whyFollow": "the empirical backbone for both identifying the tail and predicting who actually achieves at it",
+   "where": "https://my.vanderbilt.edu/smpy/"
+  },
+  {
+   "name": "David Card & Laura Giuliano",
+   "who": "labor economists",
+   "focus": "universal NNAT screening and its equity effect",
+   "whyFollow": "the single strongest causal evidence that universal screening surfaces missed disadvantaged talent without lowering the bar — the spine of the discovery argument",
+   "where": "https://www.pnas.org/doi/abs/10.1073/pnas.1605043113"
+  },
+  {
+   "name": "D. Betsy McCoach",
+   "who": "measurement/gifted-ed researcher (Fullerton Longitudinal)",
+   "focus": "ability vs achievement over time",
+   "whyFollow": "the strongest counter-evidence to the supply thesis — after age 7, IQ adds little once prior achievement is controlled; essential for honestly stress-testing SPOV 7",
+   "where": "https://gwern.net/doc/iq/high/fullerton/2017-mccoach.pdf"
+  },
+  {
+   "name": "Moritz Breit & Elliot Tucker-Drob",
+   "who": "researchers on the stability of cognitive abilities",
+   "focus": "age-dependent test-retest reliability",
+   "whyFollow": "the measurement basis for deferred/repeated selection (SPOV 1) — reliability sufficient for individual decisions appears \"only over age 7, short intervals.\"",
+   "where": "https://labs.la.utexas.edu/tucker-drob/"
+  },
+  {
+   "name": "Matthew McBee & Scott Peters",
+   "who": "identification psychometricians",
+   "focus": "screening design, nomination-stage false negatives, excellence gaps",
+   "whyFollow": "quantifies how referral/nomination gates leak talent (>60% false negatives) — the case for universal, not opt-in, discovery",
+   "where": "https://journals.sagepub.com/doi/10.1177/0016986216656256"
+  },
+  {
+   "name": "Raj Chetty",
+   "who": "economist",
+   "focus": "\"lost Einsteins\" / income gating of invention",
+   "whyFollow": "shows talent realization is gated by income and exposure, not ability alone — the economic reason discovery ≠ conversion",
+   "where": "https://opportunityinsights.org/paper/losteinsteins/"
+  },
+  {
+   "name": "Jason Grissom & Christopher Redding",
+   "who": "education-policy researchers",
+   "focus": "SES gaps in gifted identification and differential retention",
+   "whyFollow": "documents how bias re-enters after identification (low-SES students differentially leave) — the core of the equity-guard and the dosage-denominator caution",
+   "where": "https://news.vanderbilt.edu/files/Grissom-Redding-Bleiberg-Socioeconomic-Gaps-in-Receipt-of-Gifted-Services.pdf"
+  },
+  {
+   "name": "Caroline Hoxby & Sarah Turner",
+   "who": "economists of education",
+   "focus": "extremely cheap, semi-customized outreach (the ~$6/student ECO intervention)",
+   "whyFollow": "the proof that cheap conversion works only on an already-identified, contactable pool — the sequencing rule behind SPOVs 4 and 5",
+   "where": "https://cep.lse.ac.uk/seminarpapers/13-06-14-CH.pdf"
+  },
+  {
+   "name": "Benjamin Castleman & Lindsay Page",
+   "who": "behavioral-education researchers",
+   "focus": "nudges and \"summer melt.\"",
+   "whyFollow": "shows where low-cost nudges help (+7pp) and where intent overstates conversion (10–40% melt) — calibrates conversion expectations",
+   "where": "https://www.sciencedirect.com/science/article/abs/pii/S0167268114003217"
+  },
+  {
+   "name": "Justin Reich & José Ruipérez-Valiente",
+   "who": "online-learning researchers",
+   "focus": "MOOC completion/retention at scale",
+   "whyFollow": "the cautionary baseline for any remote funnel (52% never start; ~3% complete) — the empirical case for dense hubs (SPOV 6)",
+   "where": "https://www.science.org/doi/10.1126/science.aav7958"
+  },
+  {
+   "name": "Glenn Ellison",
+   "who": "economist",
+   "focus": "math-contest self-selection and concentration",
+   "whyFollow": "the evidence that contest pools are biased samples, not population maps — why contests are a seed, not the spine (SPOV 8)",
+   "where": "https://economics.mit.edu/sites/default/files/publications/NEW%20The%20Gender%20Gap%20in%20Secondary%20School%20Mathematics.pdf"
+  },
+  {
+   "name": "MacKenzie Price & Joe Liemandt",
+   "who": "the partner program's founders; founder-as-influencer distribution (1M+ owned audience) and demand aggregation (\"Bring Alpha to your city\")",
+   "focus": "premium model + owned-audience inbound",
+   "whyFollow": "this is the partner and the most directly relevant GTM precedent (their claims are self-reported — treat as hypotheses, not evidence). Pair with two channel resources worth tracking: NAIS/EMA private-school cost-per-enrollment benchmarks and Richard Rusczyk / AoPS for the enrichment-community channel",
+   "where": "https://2hourlearning.com/founder/"
+  }
+ ],
+ "pipeline": [
+  {
+   "step": "Setup",
+   "dok": "—",
+   "agents": [
+    "orchestrator"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "State the core question and target user, then break the problem into a first-principles map: every component and the base + adjacent disciplines it rests on. This seeds every researcher.",
+   "present": true
+  },
+  {
+   "step": "Research (parallel, cross-family)",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-foundations",
+    "researcher-advocate",
+    "researcher-adversary",
+    "researcher-cartographer",
+    "researcher-frontier",
+    "researcher-edge",
+    "researcher-market?"
+   ],
+   "artifact": "01-experts-and-facts.md",
+   "desc": "Six+ researchers on different model families gather raw, verifiable DOK 1 facts from the ground up (foundations, evidence for/against, neutral landscape, industry, bleeding edge).",
+   "present": true
+  },
+  {
+   "step": "Citation gate",
+   "dok": "DOK 1",
+   "agents": [
+    "citation-checker"
+   ],
+   "artifact": "01b-citations.md",
+   "desc": "Every fact must resolve to a real primary source. Unsupported, miscited or hallucinated facts are dropped to the reject log.",
+   "present": true
+  },
+  {
+   "step": "Expert-signal scan",
+   "dok": "DOK 1",
+   "agents": [
+    "researcher-frontier"
+   ],
+   "artifact": "01c-expert-signals.md",
+   "desc": "Harvest named experts' recent public positions as attributed, opinion-tagged facts — prime material for spiky POVs.",
+   "present": false
+  },
+  {
+   "step": "Synthesize",
+   "dok": "DOK 2 + 3",
+   "agents": [
+    "synthesizer"
+   ],
+   "artifact": "02-summary-insights.md",
+   "desc": "Organize verified facts into the DOK 2 Knowledge Tree, then forge DOK 3 insights: novel cross-domain connections that bridge at least two areas of the map.",
+   "present": true
+  },
+  {
+   "step": "Critique rounds (isolated, cross-family)",
+   "dok": "DOK 3",
+   "agents": [
+    "skeptic-validator",
+    "red-teamer",
+    "domain-expert-cogsci",
+    "domain-expert-mas"
+   ],
+   "artifact": "02b-insights-validated.md",
+   "desc": "Skeptic, red-teamer and two domain experts attack each insight in isolation. An originality screen cuts anything a generalist would already know.",
+   "present": true
+  },
+  {
+   "step": "Generate SPOV candidates",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-generator"
+   ],
+   "artifact": "03-spov-candidates.md",
+   "desc": "Overlap validated insights (at least two, from different areas) into 8-12 candidate Spiky POVs, each naming its concrete feature and disconfirmer.",
+   "present": true
+  },
+  {
+   "step": "SPOV Testing Protocol (the gate)",
+   "dok": "DOK 4",
+   "agents": [
+    "spov-spikiness-tester x3",
+    "red-teamer",
+    "citation-checker"
+   ],
+   "artifact": "04-spov-validation.md",
+   "desc": "Three tests, cheapest first: (1) cold spikiness on different families, (2) adversarial crux + retreat-resistance + reach, (3) verify the crux against primary sources. Tiers come only from the gate.",
+   "present": true
+  },
+  {
+   "step": "Assemble",
+   "dok": "DOK 1-4",
+   "agents": [
+    "editor"
+   ],
+   "artifact": "brainlift.md",
+   "desc": "A separate editor curates every surviving SPOV into a depth-gated, feature-organized menu in the Nessie format and writes the Purpose and Headline.",
+   "present": true
+  }
+ ],
+ "partial": false,
+ "coreQuestion": "",
+ "targetUser": "",
+ "map": [],
+ "obviousBaseline": [],
+ "graph": {
+  "nodes": [
+   {
+    "id": "src-0-0",
+    "type": "source",
+    "tier": 1,
+    "label": "1 Above-level testing & longitudinal outcomes",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-1",
+    "type": "source",
+    "tier": 1,
+    "label": "2 Reasoning → learning gains (relevant because the program supplies instruction)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-2",
+    "type": "source",
+    "tier": 1,
+    "label": "3 Universal screening surfaces missed talent",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-3",
+    "type": "source",
+    "tier": 1,
+    "label": "4 Ability structure at the tail (tilt / decorrelation)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-4",
+    "type": "source",
+    "tier": 1,
+    "label": "1 g ≈ achievement; incremental validity of sub-abilities is small",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-5",
+    "type": "source",
+    "tier": 1,
+    "label": "2 Stability / after-age-7 (the case for deferral, and the counter to the supply thesis)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-6",
+    "type": "source",
+    "tier": 1,
+    "label": "3 Nonverbal \"culture-fair\" tests do not fix equity (refutes the decoy)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-7",
+    "type": "source",
+    "tier": 1,
+    "label": "4 Aptitude-treatment interaction & dynamic assessment are weak in practice",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-8",
+    "type": "source",
+    "tier": 1,
+    "label": "5 Referral / teacher-rating leakage; ID without dosage is wasted; income gating",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-9",
+    "type": "source",
+    "tier": 1,
+    "label": "1 Contest & enrichment pools (the cheapest, most biased wedge)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-10",
+    "type": "source",
+    "tier": 1,
+    "label": "2 Talent-search / gifted programs (precedents for scale & price)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-11",
+    "type": "source",
+    "tier": 1,
+    "label": "3 Universal / B2B2C precedents (fair + cheap, but buyer ≠ learner)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-12",
+    "type": "source",
+    "tier": 1,
+    "label": "4 Private tutoring market (willingness-to-pay & community channels)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-13",
+    "type": "source",
+    "tier": 1,
+    "label": "5 Founder-as-influencer & choice funding",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-14",
+    "type": "source",
+    "tier": 1,
+    "label": "1 Cheap targeted help works post-identification",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-15",
+    "type": "source",
+    "tier": 1,
+    "label": "2 Broad / online funnels leak",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-16",
+    "type": "source",
+    "tier": 1,
+    "label": "1 Dosage definition (what \"dosage-hitting\" means)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-17",
+    "type": "source",
+    "tier": 1,
+    "label": "2 Funnel economics & private-school benchmarks",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-18",
+    "type": "source",
+    "tier": 1,
+    "label": "3 EdTech CAC/churn — ROUGH ESTIMATES ONLY (DROP-relabeled; SEO/marketing-blog tier)",
+    "category": "Knowledge Tree",
+    "factCount": 0
+   },
+   {
+    "id": "src-0-19",
+    "type": "source",
+    "tier": 1,
+    "label": "1 Alpha / 2 Hour Learning / TimeBack — FLAGGED: internal / self-reported / unverified",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-20",
+    "type": "source",
+    "tier": 1,
+    "label": "2 Base rates (the size of the prize)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-21",
+    "type": "source",
+    "tier": 1,
+    "label": "3 ESA / school choice (price as funnel friction)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "src-0-22",
+    "type": "source",
+    "tier": 1,
+    "label": "4 Excellence & access gaps (why bias re-enters)",
+    "category": "Knowledge Tree",
+    "factCount": 1
+   },
+   {
+    "id": "i1",
+    "type": "insight",
+    "tier": 2,
+    "label": "Use one repeated-entry, above-level, multi-dimensional reasoning battery, not parallel achievement/aptitude funnels",
+    "num": 1
+   },
+   {
+    "id": "i2",
+    "type": "insight",
+    "tier": 2,
+    "label": "At ~1-in-2,000, repeated deferred measurement is a necessity, not polish",
+    "num": 2
+   },
+   {
+    "id": "i3",
+    "type": "insight",
+    "tier": 2,
+    "label": "The full-stack outcome is a conjunction of weakly-correlated tail abilities, so the screen must be CONJUNCTIVE, not compensatory",
+    "num": 3
+   },
+   {
+    "id": "i4",
+    "type": "insight",
+    "tier": 2,
+    "label": "Math contests are a high-yield SEED, not the recruitment spine",
+    "num": 4
+   },
+   {
+    "id": "i5",
+    "type": "insight",
+    "tier": 2,
+    "label": "Universal screening REDUCES identification bias, but bias re-enters via opt-in conversion + dosage unless the program pays barriers down",
+    "num": 5
+   },
+   {
+    "id": "i6",
+    "type": "insight",
+    "tier": 2,
+    "label": "Schools are the fair DISCOVERY frame but not the buyer/conversion owner; the handoff must travel with the family",
+    "num": 6
+   },
+   {
+    "id": "i7",
+    "type": "insight",
+    "tier": 2,
+    "label": "ESA/hub expansion only helps recruitment with an ESA-priced tier; otherwise ESA is a partial subsidy",
+    "num": 7
+   },
+   {
+    "id": "i8",
+    "type": "insight",
+    "tier": 2,
+    "label": "Account per retained dosage-hitter, but survival must NOT steer selection",
+    "num": 8
+   },
+   {
+    "id": "i9",
+    "type": "insight",
+    "tier": 2,
+    "label": "The luxury/scarcity counter-thesis is real: for a premium parent-paid accelerator, exclusivity may beat egalitarian discovery on near-term cost-effectiveness",
+    "num": 9
+   },
+   {
+    "id": "s1",
+    "type": "spov",
+    "tier": 3,
+    "label": "Defer the binding selection: admission must be a sequential process, not a one-shot entry ",
+    "num": 1,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s2",
+    "type": "spov",
+    "tier": 3,
+    "label": "The binding constraint is the payable-and-dosage intersection, not talent discovery. (cand",
+    "num": 2,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s3",
+    "type": "spov",
+    "tier": 3,
+    "label": "One conjunctive, above-level, multi-dimensional reasoning screen — not a single composite ",
+    "num": 3,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s4",
+    "type": "spov",
+    "tier": 3,
+    "label": "The test IS the funnel; the family owns the report — and the program is marketed zero time",
+    "num": 4,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s5",
+    "type": "spov",
+    "tier": 3,
+    "label": "Logistics IS the acquisition channel: the best conversion dollar removes barriers for alre",
+    "num": 5,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s6",
+    "type": "spov",
+    "tier": 3,
+    "label": "Discover nationally, but concentrate conversion and retention into a few dense in-person h",
+    "num": 6,
+    "spovTier": "Strong"
+   },
+   {
+    "id": "s7",
+    "type": "spov",
+    "tier": 3,
+    "label": "Capacity, not achievement: select for trainable reasoning and actively discount exposure-l",
+    "num": 7,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s8",
+    "type": "spov",
+    "tier": 3,
+    "label": "Math contests are a high-yield SEED, never the recruitment spine. (candidate #7)",
+    "num": 8,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s9",
+    "type": "spov",
+    "tier": 3,
+    "label": "Ranking channels by cost-per-dosage-hitter inverts the cost-per-lead ranking. (candidate #",
+    "num": 9,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s10",
+    "type": "spov",
+    "tier": 3,
+    "label": "ESA / school-choice is insufficient (not irrelevant) for the top-10k objective. (candidate",
+    "num": 10,
+    "spovTier": "Weak"
+   },
+   {
+    "id": "s11",
+    "type": "spov",
+    "tier": 3,
+    "label": "Luxury/scarcity prestige positioning may beat egalitarian discovery on near-term cost-per-",
+    "num": 11,
+    "spovTier": "Promising"
+   },
+   {
+    "id": "apex",
+    "type": "apex",
+    "tier": 4,
+    "label": "Recruiting the Top ~10,000 U.S. 3rd–8th Graders into Alpha School (\"2 Hour Learning\"): A Cost-Effective Go-To-Market Decision-Menu (Guided Run)"
+   }
+  ],
+  "edges": [
+   {
+    "from": "src-0-1",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-6",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-11",
+    "to": "i1"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i2"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-1",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-22",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-0",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i3"
+   },
+   {
+    "from": "src-0-9",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-11",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-3",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-14",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-12",
+    "to": "i4"
+   },
+   {
+    "from": "src-0-22",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-11",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-4",
+    "to": "i5"
+   },
+   {
+    "from": "src-0-19",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-12",
+    "to": "i6"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-19",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-17",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-11",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-18",
+    "to": "i7"
+   },
+   {
+    "from": "src-0-18",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-11",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-8",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-16",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-17",
+    "to": "i8"
+   },
+   {
+    "from": "src-0-11",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-9",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-2",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-18",
+    "to": "i9"
+   },
+   {
+    "from": "src-0-17",
+    "to": "i9"
+   },
+   {
+    "from": "i1",
+    "to": "s1"
+   },
+   {
+    "from": "i2",
+    "to": "s1"
+   },
+   {
+    "from": "s1",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s2"
+   },
+   {
+    "from": "i7",
+    "to": "s2"
+   },
+   {
+    "from": "i8",
+    "to": "s2"
+   },
+   {
+    "from": "s2",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s3"
+   },
+   {
+    "from": "i2",
+    "to": "s3"
+   },
+   {
+    "from": "i3",
+    "to": "s3"
+   },
+   {
+    "from": "s3",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s4"
+   },
+   {
+    "from": "i5",
+    "to": "s4"
+   },
+   {
+    "from": "i6",
+    "to": "s4"
+   },
+   {
+    "from": "s4",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s5"
+   },
+   {
+    "from": "i8",
+    "to": "s5"
+   },
+   {
+    "from": "s5",
+    "to": "apex"
+   },
+   {
+    "from": "i5",
+    "to": "s6"
+   },
+   {
+    "from": "i8",
+    "to": "s6"
+   },
+   {
+    "from": "i9",
+    "to": "s6"
+   },
+   {
+    "from": "s6",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s7"
+   },
+   {
+    "from": "i5",
+    "to": "s7"
+   },
+   {
+    "from": "s7",
+    "to": "apex"
+   },
+   {
+    "from": "i4",
+    "to": "s8"
+   },
+   {
+    "from": "i5",
+    "to": "s8"
+   },
+   {
+    "from": "s8",
+    "to": "apex"
+   },
+   {
+    "from": "i1",
+    "to": "s9"
+   },
+   {
+    "from": "i8",
+    "to": "s9"
+   },
+   {
+    "from": "s9",
+    "to": "apex"
+   },
+   {
+    "from": "i7",
+    "to": "s10"
+   },
+   {
+    "from": "i9",
+    "to": "s10"
+   },
+   {
+    "from": "s10",
+    "to": "apex"
+   },
+   {
+    "from": "i8",
+    "to": "s11"
+   },
+   {
+    "from": "i9",
+    "to": "s11"
+   },
+   {
+    "from": "s11",
+    "to": "apex"
+   }
+  ]
+ },
+ "stats": {
+  "sources": 23,
+  "facts": 22,
+  "insights": 9,
+  "spovs": 11,
+  "experts": 12,
+  "tiers": {
+   "Strong": 6,
+   "Weak": 4,
+   "Promising": 1
+  }
+ },
+ "children": [],
+ "parent": null
+}
